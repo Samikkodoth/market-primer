@@ -1,0 +1,821 @@
+{
+  "date": "2026-11-23",
+  "session_label": "Monday 23 November 2026",
+  "prepared_for": "Read tonight or tomorrow (markets are closed on Tuesday)",
+  "headline": "The Sensex tanked 1,484 points to 82,436 and the Nifty slipped to 25,350 as investors sold bank shares after a four-week rally and Wall Street's AI rout deepened; Tata Steel fell 8% on a deal to buy control of APL Apollo Tubes, and the rupee fell 30 paise to 92.92.",
+  "mood": "Shaken",
+  "mood_note": "A day that began with gains ended with the Sensex's biggest fall in more than a month. Banks, which had led the rally, led the retreat. Smaller companies fell less, IT shares rose, and gold jumped as investors looked for safety.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Exchange data showed foreign investors bought ₹10,308.42 crore of Indian shares, net, on Friday, PTI reported, while provisional data showed domestic institutions sold about ₹4,860 crore.",
+    "The rupee's final close on Friday was 92.62 per dollar, slightly stronger than the provisional 92.67 we reported. Today it fell back to 92.92.",
+    "Mahanadi Coalfields' IPO, which was subscribed 0.49 times on day two, closed today about 1.5 times subscribed."
+  ],
+  "one_minute": [
+    "The Sensex fell 1,483.72 points (1.77%) to 82,435.99 and the Nifty 50 fell 450.95 points (1.75%) to 25,349.65, after a higher start.",
+    "Banks led the fall: the Nifty Bank index dropped 3.17%, with Axis Bank, ICICI Bank and HDFC Bank down more than 3% each. IT shares rose 1.69%.",
+    "On Friday night the Nasdaq fell 5.28% and Nvidia about 14% as AI worries deepened; today Korea fell 3.3% but Taiwan rose 2.2%.",
+    "Tata Steel agreed to buy control of APL Apollo Tubes in a deal worth up to ₹32,266 crore; Tata Steel fell 8.16% and APL Apollo as much as 22%.",
+    "The rupee fell 30 paise to 92.92 per dollar, gold rose about 2.5% on MCX, and Mahanadi Coalfields' IPO closed about 1.5 times subscribed."
+  ],
+  "big_picture": "Last week, India stood apart from a global sell-off in AI-linked shares. Foreign investors poured money into Indian banks, and the Sensex climbed to a nine-month high. Today the market came back to earth.\n\nTwo things happened at once. First, after four weeks of gains, many investors chose to lock in their profits, and they did it mostly in the big banks that had risen most. Second, Friday's crash on Wall Street, where the tech-heavy Nasdaq lost more than 5% in a day, made everyone more cautious.\n\nThis does not mean the rally is over. Analysts said a pause after a sharp run is normal, and that strong economic growth could support the market. The next tests are Wednesday's session after the holiday, whether foreign investors keep buying, and India's growth figures due on 30 November.",
+  "chain": [
+    {
+      "label": "Four-week rally",
+      "note": "The Sensex and Nifty had risen for four straight weeks, and the Nifty Bank index set records."
+    },
+    {
+      "label": "Wall Street crash",
+      "note": "On Friday the Nasdaq fell 5.28% on worries about AI spending, and Nvidia fell about 14%."
+    },
+    {
+      "label": "Investors lock in gains",
+      "note": "After a higher start, investors sold big bank and metal shares to book profits."
+    },
+    {
+      "label": "Banks drag the index",
+      "note": "Banks are the biggest part of the Nifty, so the 3.17% fall in the Nifty Bank index pulled everything down."
+    },
+    {
+      "label": "Sensex falls 1,484 points",
+      "note": "The rupee slipped 30 paise and gold jumped as investors looked for safety."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,435.99",
+      "change": "-1,483.72 (-1.77%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It fell more than 2,200 points from its high early in the day."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,349.65",
+      "change": "-450.95 (-1.75%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "",
+      "change": "-3.17%",
+      "direction": "down",
+      "what_it_is": "This tracks the biggest listed banks. It led today's fall after hitting records last week."
+    },
+    {
+      "name": "Nifty Metal",
+      "value": "",
+      "change": "-3.68%",
+      "direction": "down",
+      "what_it_is": "This tracks steel, aluminium and other metal companies. It was the weakest sector, dragged by Tata Steel."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "+1.69%",
+      "direction": "up",
+      "what_it_is": "This tracks software and IT services companies. It rose against the trend."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "about -1%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "about -0.7%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 smaller companies. They fell less than the big ones."
+    },
+    {
+      "name": "India VIX",
+      "value": "about 18",
+      "change": "up",
+      "direction": "up",
+      "what_it_is": "A measure of how much traders expect the Nifty to swing. Sources differed on the exact level, but agreed it rose."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.92",
+      "change": "-30 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs (provisional close). A higher number means a weaker rupee. It ended a five-day rise."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$91.94",
+      "change": "-0.68%",
+      "direction": "down",
+      "what_it_is": "The international price of a barrel of oil, as reported by PTI."
+    },
+    {
+      "name": "Gold (MCX)",
+      "value": "₹1,24,818",
+      "change": "+2.50%",
+      "direction": "up",
+      "what_it_is": "December gold futures per 10 grams on MCX, as reported by Kotak Neo at about 3:37 pm."
+    },
+    {
+      "name": "FII net buying (Friday)",
+      "value": "₹10,308.42 crore",
+      "change": "net bought",
+      "direction": "up",
+      "what_it_is": "How much more foreign investors bought than sold in Indian shares on Friday. Domestic institutions were net sellers of about ₹4,860 crore."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-tanks-1484-nifty-25350-banks-drag",
+      "category": "Stock market",
+      "title": "Sensex tanks 1,484 points to 82,436 and Nifty slips to 25,350 as investors sell bank shares after a four-week rally",
+      "tldr": "The Sensex fell 1,483.72 points, or 1.77%, to 82,435.99 and the Nifty 50 fell 450.95 points, or 1.75%, to 25,349.65. Markets opened higher, then reversed as investors sold big bank and metal shares to lock in recent gains. IT shares rose. Markets are shut on Tuesday.",
+      "what_happened": "The Sensex closed 1,483.72 points, or 1.77%, lower at 82,435.99, and the Nifty 50 fell 450.95 points, or 1.75%, to 25,349.65, PTI reported. It was the Sensex's biggest one-day fall in more than a month.\n\nThe day began well. The market opened higher, and Zee Business reported the Sensex touched 84,662.96 early on. It then slid steadily and hit a low of 82,395.88 near the close, more than 2,200 points below its high.\n\nBanks led the fall. The Nifty Bank index dropped 3.17% and the Nifty Metal index 3.68%. Axis Bank fell 3.95%, ICICI Bank 3.39%, HDFC Bank 3.22%, State Bank of India 2.91% and Kotak Mahindra Bank 2.52%. Tata Steel was the worst Nifty stock, down 8.16%, after announcing a large deal (see the Tata Steel story below).\n\nIT shares went the other way. The Nifty IT index rose 1.69%, with TCS, Tech Mahindra and HCL Tech among the gainers.\n\nSmaller companies fell less. The Nifty Midcap 100 fell about 1% and the Nifty Smallcap 100 about 0.7%. The total value of BSE-listed companies fell by about ₹5.24 lakh crore, to ₹508.94 lakh crore, Business Today reported.",
+      "simple_explanation": "The market's two main scoreboards, the Sensex and the Nifty, fell nearly 2% today. That is a big fall for one day.\n\nThe main reason is that many investors decided to cash in. Indian shares had risen for four weeks in a row, and bank shares had hit record highs. When prices have risen a lot, some people sell to lock in their profits. Today a lot of them did it at once, mostly in big banks.\n\nBecause banks like HDFC Bank and ICICI Bank count for a large part of the Sensex and Nifty, their fall dragged the whole index down. IT companies rose and softened the blow a little.",
+      "analogy": "Think of a crowded train that has been filling up for four weeks, with more people squeezing on at every station. One morning, a few big groups get off together at the same stop, and the train suddenly feels much emptier. Nothing is wrong with the train. Many passengers simply decided they had reached their stop at the same time.",
+      "why": "Reports blamed profit booking, which means selling shares to lock in gains. PTI noted the market had risen for four straight weeks, the Nifty Bank index had set records and the Nifty was close to 26,000. Ponmudi R of Enrich Money said investors booked profits after the higher opening.\n\nGlobal worries added pressure. Vinod Nair of Geojit Investments pointed to Friday's steep fall on Wall Street, which he linked to fears of an AI bubble and tighter US monetary policy. Business Today also cited weak foreign investor sentiment and a week shortened by Tuesday's holiday.\n\nBanks fell hardest partly because they had risen most. They are also the biggest part of the Nifty: HDFC Bank alone makes up about 9.9% of the index.\n\nNair said the market remains open to profit booking after its sharp rally, and pointed to the GDP data due on 30 November as key support. Kranthi Bathini of WealthMills Securities said some near-term correction would be healthy.",
+      "implications": {
+        "you": "If you have a Nifty 50 index fund or a large-company SIP, it lost close to 2% today. Last week it gained about 2.6%, so it is roughly back to where it was in the middle of last week. Midcap and smallcap funds fell less. One bad day does not change a long-term SIP.",
+        "markets": "Investors will watch on Wednesday whether the selling in banks continues. Foreign investors have been big buyers this month, so their next move matters. The GDP figures due on 30 November are the next big domestic event.",
+        "economy": "A one-day fall in share prices does not change the economy. The ₹5.24 lakh crore 'loss' is a paper fall in the value of shares, not money that has left anyone's bank account.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Indian markets are closed on Tuesday 24 November for Guru Nanak Jayanti and reopen on Wednesday. Watch whether bank shares recover, foreign investor flows, and the GDP figures for July to September due on 30 November.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Gap-up opening",
+        "Intraday",
+        "Profit booking",
+        "Nifty Bank",
+        "Nifty Metal",
+        "Nifty IT",
+        "Midcap",
+        "Smallcap",
+        "India VIX",
+        "Market capitalisation",
+        "Index weight",
+        "Large-cap",
+        "Correction",
+        "GDP",
+        "Index fund",
+        "SIP",
+        "Trading holiday",
+        "FPI"
+      ],
+      "explainers": {
+        "like12": "Imagine a scoreboard that adds up the share prices of 30 of India's biggest companies. That is the Sensex. Today its score dropped by almost 1,500 points.\n\nFor four weeks, the score had kept going up. Big banks were doing especially well. When something has gone up for a long time, some people think, 'Let me sell now and keep my winnings before it falls.' Today lots of people thought that at the same time, especially about bank shares.\n\nBanks are some of the biggest players on the scoreboard, so when they fell, the whole score fell. Computer services companies like TCS actually went up, but not enough to make up for the banks.",
+        "real_life": "Neha, 31, is a schoolteacher in Pune earning ₹45,000 a month. She puts ₹4,000 a month into a Nifty 50 index fund through a SIP. Her fund is now worth about ₹2 lakh.\n\nToday the Nifty fell 1.75%, so her fund lost about ₹3,500 on paper. That stings, but last week the Nifty rose about 2.6%, so she has only given back part of that gain.\n\nShe does not need to do anything. Her SIP buys units every month whether the market is up or down, and on down days her ₹4,000 buys a few more units. Her salary, FD and home loan EMI are not affected by today's fall."
+      }
+    },
+    {
+      "id": "wall-street-ai-rout-nasdaq-asia-mixed",
+      "category": "Global",
+      "title": "Wall Street's AI rout deepens: Nasdaq falls 5.3% on Friday and wipes out its 2026 gains; Korea drops 3.3% today while Taiwan rebounds",
+      "tldr": "On Friday night, US markets had one of their worst days in years. The Nasdaq fell about 5.3% and Nvidia about 14% as worries about AI spending grew. Today in Asia, South Korea's Kospi fell 3.3%, but Taiwan rose 2.2% and US futures bounced.",
+      "what_happened": "On Friday, after Indian markets had closed, the US tech-heavy Nasdaq Composite fell 5.28%, the S&P 500 3.70% and the Dow Jones 1.93%, PTI reported. The Associated Press (AP) said the fall pulled the Nasdaq into the red for 2026, and left the S&P 500 more than 10% below its 6 October record, which counts as a correction.\n\nAI-linked companies were hit hardest. Nvidia fell 14%, its ninth fall in ten trading days, AP said, and is down more than 30% since a scandal around its former chief executive broke earlier this month. Anthropic, the AI company that listed on the stock market on Thursday, fell 8.5%.\n\nIn Asia today, South Korea's Kospi fell 3.31% to 4,708.54. Taiwan's Taiex rose 2.2%, helped by chipmaker TSMC. Hong Kong's Hang Seng slipped 0.1% and China's Shanghai Composite rose 0.2%. Tokyo was closed for a holiday.\n\nAP reported that Taiwan barred short selling below the previous day's closing price, with some exceptions, and that South Korea, China and Taiwan have each announced steps to support their markets. US stock futures rose sharply on Monday: S&P 500 futures were up 2.6% early in the day.",
+      "simple_explanation": "For a few years, investors around the world poured money into companies linked to artificial intelligence, such as chipmaker Nvidia. Their shares rose a lot.\n\nNow many investors are worried that companies are spending far too much on AI and may not earn enough back. On Friday, that worry turned into a rush to sell in the US. The Nasdaq, which is full of tech companies, lost more than 5% in one day.\n\nSouth Korea, home to big chipmakers, fell again today. But Taiwan bounced back, and US futures pointed to a recovery. India has few AI companies, but a fall this big on Wall Street makes investors everywhere more careful.",
+      "analogy": "Think of a hugely hyped new restaurant where everyone wanted a table. Prices for a booking kept rising. Then a few reviews said the food might not be worth it. Suddenly people started cancelling their bookings at once, and the waiting list disappeared. The restaurant may still be good, but the rush to leave was as fast as the rush to get in.",
+      "why": "AP said the AI trade has been losing steam partly because investors worry that AI companies' share prices and spending plans are not justified. Problems at Nvidia, the most important AI chip company, have added to the nervousness.\n\nUS interest rates are another worry. Inflation in the US has stayed high, and traders now see about a 93.5% chance that the Federal Reserve will raise rates by a quarter of a percentage point in December, according to CME's FedWatch tool as cited by Analytics Insight. Higher rates make borrowing costlier for companies and tend to weigh on share prices.\n\nThe US 10-year Treasury yield eased to about 4.94% today, Upstox reported, which helped markets steady a little.",
+      "implications": {
+        "you": "If you only invest in Indian funds, this hits you indirectly, through today's fall in Indian shares. If you have an international or US-focused fund, especially one heavy in tech, its value may have fallen sharply since last week.",
+        "markets": "Last week, foreign money moved from AI-heavy Asian markets into India. A deeper global sell-off could reverse that, as investors sell everywhere. Whether US markets recover this week will matter for India.",
+        "economy": "A Fed rate hike in December could keep the US dollar strong and make the RBI's job of managing inflation and the rupee harder. The direct effect on Indian jobs is small for now.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Whether US markets recover this week, any further news from Nvidia, and the Federal Reserve's December decision on interest rates.",
+      "terms": [
+        "Nasdaq",
+        "S&P 500",
+        "Dow Jones",
+        "AI trade",
+        "Nvidia",
+        "Correction",
+        "Kospi",
+        "Bear market",
+        "Taiex",
+        "Short selling",
+        "Hang Seng",
+        "Shanghai Composite",
+        "Futures",
+        "Federal Reserve",
+        "Rate hike",
+        "CME FedWatch",
+        "US Treasury yield",
+        "IPO"
+      ],
+      "explainers": {
+        "like12": "Imagine a new toy that everyone at school wanted. Kids paid more and more to buy it from each other. Then some kids started saying, 'Is this toy really worth so much?' Suddenly lots of kids tried to sell theirs at once, and the price crashed.\n\nThat is what happened in America on Friday with companies that make artificial intelligence and the chips that power it. Investors had paid very high prices for their shares. Now many are worried those companies won't earn enough to justify it, so they sold in a hurry.\n\nToday some Asian markets kept falling and others bounced back. India's market also fell, partly because people everywhere were feeling nervous.",
+        "real_life": "Arjun, 34, is a software tester in Hyderabad earning ₹90,000 a month. Two years ago he started a ₹5,000 monthly SIP in a fund that invests in big US tech companies, alongside his Indian funds. That US fund is worth about ₹1.6 lakh.\n\nAfter Friday's crash on Wall Street, his US fund has probably fallen several percent. On paper he may have lost around ₹8,000 to ₹10,000 since last week. His Indian index fund also fell today, but by less.\n\nHis job and salary are not affected. The fall is a reminder of why many people spread money across different kinds of funds instead of putting it all in one theme."
+      }
+    },
+    {
+      "id": "tata-steel-apl-apollo-deal-shares-fall",
+      "category": "Companies",
+      "title": "Tata Steel to buy control of APL Apollo Tubes in a deal worth up to ₹32,266 crore; APL Apollo falls as much as 22% and Tata Steel ends 8.2% lower",
+      "tldr": "Tata Steel will buy the 26.6% stake held by APL Apollo Tubes' promoters for ₹15,510 crore and offer to buy another 26% from the public for up to ₹16,756 crore. It will also sell its own tubes and coated-steel businesses to APL Apollo for ₹28,000 crore. Investors sold both shares.",
+      "what_happened": "Tata Steel announced it will buy the 26.6% stake held by the promoters of APL Apollo Tubes, a big maker of steel pipes and tubes, at ₹2,100 per share, for ₹15,510 crore in cash, Kotak Neo and Business Today reported.\n\nBecause of the size of the purchase, Tata Steel must also make an open offer to buy up to another 26% of APL Apollo from public shareholders at ₹2,301.40 per share. If every eligible share is tendered, that would cost about ₹16,756 crore, taking the total to up to ₹32,266 crore.\n\nIn a separate set of deals, APL Apollo will buy Tata Steel's steel tubes business for up to ₹11,700 crore and its stake in Tata Steel Colors, which makes coated steel sheets, for ₹16,300 crore: ₹28,000 crore in all. The combined APL Apollo would have about 7.5 MTPA of capacity, with a target of 15.5 MTPA by 2035.\n\nAll of this needs regulatory approvals. Tata Steel expects to complete it within 2026-27.\n\nAPL Apollo's shares fell as much as 22.01% to a 52-week low of ₹1,655, Business Today said. Tata Steel closed 8.16% lower, PTI reported, after falling as much as 9.70% to ₹160.50 during the day.",
+      "simple_explanation": "Tata Steel makes steel. APL Apollo turns steel into pipes, tubes and similar products that builders use. Tata Steel wants to own more of this later, more profitable part of the business.\n\nSo it is doing two things at once. It is buying a controlling share of APL Apollo. And it is moving its own pipe and coated-steel businesses into APL Apollo, which will pay Tata Steel for them.\n\nInvestors did not like it today. Both companies' shares fell sharply. Reports did not give one clear reason, but the deal is large and complicated, and it will take time and a lot of borrowing to complete.",
+      "analogy": "Imagine a big flour mill that decides to take control of a popular bakery chain. At the same time, the mill hands its own small bakeries to that chain, and the chain pays for them. It could make sense, because bread sells for more than flour. But people watching wonder: is the mill paying too much, how will the chain pay for the mill's bakeries, and will the two run well together?",
+      "why": "Tata Steel said the deal combines its finished-steel businesses with APL Apollo's factories and large sales network. Chief executive T V Narendran called it the creation of a future 'downstream powerhouse', meaning a strong business in finished steel products.\n\nThe reports did not explain exactly why investors sold. Kotak Neo Research listed funding, how well the businesses are combined, and how much they will add to profits as the key things to watch. APL Apollo plans to pay for the Tata businesses first with borrowed money and later replace it with long-term funding, Business Today said.\n\nTata Steel's fall also came on a day when metal shares were among the weakest, with the Nifty Metal index down 3.68%.",
+      "implications": {
+        "you": "If you own either share directly, you saw a big fall today. Most people hold these companies only through mutual funds or index funds, where each is a small part, so the effect on a typical SIP is small.",
+        "markets": "APL Apollo's public shareholders can choose to sell into the open offer at ₹2,301.40 once it opens. Investors will watch for approvals and details of how the deal will be funded.",
+        "economy": "The deal is about who owns and runs steel-product factories. It may bring more investment in new capacity over time, but it has no immediate effect on jobs.",
+        "prices": "No immediate effect on the price of pipes, roofing sheets or other steel products."
+      },
+      "watch": "Regulatory approvals, the open offer timetable, and how Tata Steel and APL Apollo plan to fund the deals.",
+      "terms": [
+        "Acquisition",
+        "Stake",
+        "Promoter",
+        "Open offer",
+        "Downstream",
+        "Colour-coated steel",
+        "MTPA",
+        "Subsidiary",
+        "Regulatory approval",
+        "52-week low",
+        "Target price",
+        "Nifty Metal"
+      ],
+      "explainers": {
+        "like12": "Tata Steel is a giant company that makes steel. APL Apollo is a company that takes steel and turns it into pipes and tubes, the kind used to build houses, fences and factories.\n\nTata Steel has decided it wants to control APL Apollo. It is buying the big share owned by APL Apollo's founders, and it has to offer to buy more shares from ordinary people too. That rule is there so small shareholders get a fair chance to sell when a company changes hands.\n\nAt the same time, Tata Steel is handing its own pipe factories to APL Apollo. People on the stock market were unsure about such a big, complicated plan, so both companies' share prices fell today.",
+        "real_life": "Suresh, 45, runs a small hardware shop in Indore and earns about ₹60,000 a month. A few years ago he bought 20 shares of APL Apollo because he sells its pipes. Today their price fell sharply, as much as 22% at one point.\n\nOnce the open offer starts, he will be able to decide whether to offer his shares to Tata Steel at ₹2,301.40 each, or keep them. If many shareholders offer theirs, not all may be accepted, because the offer is only for 26% of the company.\n\nFor his shop, nothing changes for now. He can still buy APL Apollo and Tata pipes at today's prices, and the deal needs approvals before anything is final."
+      }
+    },
+    {
+      "id": "rupee-falls-30-paise-gold-jumps-oil-steady",
+      "category": "Rupee & oil",
+      "title": "Rupee falls 30 paise to 92.92, ending a five-day rise; gold jumps 2.5% on MCX and oil stays near $92",
+      "tldr": "The rupee fell 30 paise to a provisional 92.92 per dollar as the stock market slump weighed on it, ending five days of gains. Gold futures on MCX rose about 2.5% to around ₹1.25 lakh per 10 grams as worried investors bought it. Brent crude slipped to about $92 a barrel.",
+      "what_happened": "The rupee fell 30 paise to settle at a provisional 92.92 against the US dollar, PTI reported. It had closed at 92.62 on Friday, after five straight days of gains. During the day it weakened as far as 93.11.\n\nGold rose sharply. On MCX, December gold futures were up 2.50% at ₹1,24,818 per 10 grams at about 3:37 pm, and silver futures were up 3.15% at ₹1,52,473 per kilogram, Kotak Neo reported. Gold had fallen for the previous five sessions, Upstox said. Global gold futures rose about 3% to around $3,622 an ounce.\n\nOil was a little lower. Brent crude fell 0.68% to $91.94 a barrel, PTI reported.",
+      "simple_explanation": "The rupee has been getting stronger for a week. Today it lost some ground, so a dollar costs about 30 paise more than on Friday.\n\nThe main reason is the big fall in Indian shares. When shares fall, some investors take money out of India, and to do that they swap rupees for dollars. That makes the dollar a little more expensive.\n\nGold went the other way. When people are worried about share markets, they often buy gold because they trust it to hold its value. Gold had dropped for five days in a row, so some buyers also saw today as a chance to buy it cheaper.",
+      "analogy": "Think of a busy market where everyone suddenly gets nervous. Some people pack up and leave, swapping their rupees for dollars to take home, so the dollar's price rises a little. Others rush to the jeweller, because gold feels safe when things look shaky. Both moves come from the same feeling of worry.",
+      "why": "Forex traders said the sharp fall in Indian shares pulled the rupee down, PTI reported. A softer US dollar, lower US Treasury yields and weak oil prices stopped the fall from being bigger.\n\nGold was helped by a dip in the US dollar and in US bond yields, Upstox said. The dollar index was around 103.63. When bond yields fall, holding gold, which pays no interest, becomes more attractive. Investors also moved money into gold as shares fell around the world on worries about AI spending.\n\nOil eased as traders balanced plentiful supply against concern about tensions in the Middle East, Kotak Neo said.",
+      "implications": {
+        "you": "A 30-paise move makes little difference to most household budgets. If you are buying gold jewellery this week, prices are higher than on Friday.",
+        "markets": "The rupee is still much stronger than earlier this month, when it was above 94 per dollar. Traders will watch whether foreign investors keep buying Indian shares, which has been the rupee's main support.",
+        "economy": "A slightly weaker rupee makes imports such as oil and electronics a little costlier, but helps exporters such as IT companies. Today's move is small.",
+        "prices": "No change to petrol or diesel prices from today's small moves. Gold jewellery costs more than it did on Friday."
+      },
+      "watch": "Whether the rupee holds below 93 per dollar, foreign investor flows, and whether gold's rebound continues after last week's fall.",
+      "terms": [
+        "Exchange rate",
+        "Paise",
+        "Provisional",
+        "Rupee depreciation",
+        "Winning streak",
+        "Dollar index",
+        "US Treasury yield",
+        "MCX",
+        "Futures",
+        "Silver",
+        "Safe haven",
+        "Losing streak",
+        "Brent crude",
+        "Barrel",
+        "Import bill"
+      ],
+      "explainers": {
+        "like12": "A dollar has a price in rupees, just like a mango has a price in a shop. Today one dollar cost about ₹92.92, which is 30 paise more than on Friday. So the rupee became a tiny bit weaker.\n\nWhy? The Indian share market had a bad day. Some foreign investors sold their Indian shares and changed their rupees back into dollars. When lots of people want dollars, the dollar gets a little more expensive.\n\nGold did the opposite. When grown-ups get nervous about shares, many buy gold, because they trust it to keep its value. So gold's price went up quite a lot today.",
+        "real_life": "Kavita, 38, is an accountant in Lucknow earning ₹70,000 a month. She is planning to buy a pair of gold earrings weighing 10 grams for her niece's wedding next month.\n\nToday gold futures on MCX rose about 2.5%, roughly ₹3,000 more per 10 grams than on Friday. If shop prices follow, her earrings would cost around ₹3,000 more than they would have on Friday, before making charges and GST.\n\nThe rupee's 30-paise fall does not affect her directly. Petrol prices have not changed, and her salary, FD and EMI are the same. If she were paying for something in dollars, such as an online course, it would cost very slightly more."
+      }
+    },
+    {
+      "id": "mahanadi-coalfields-ipo-closes-subscribed",
+      "category": "IPO",
+      "title": "Mahanadi Coalfields IPO closes about 1.5 times subscribed as big institutions bid heavily; ordinary investors apply for less than half their share",
+      "tldr": "The IPO of Mahanadi Coalfields, a Coal India company that mines about a fifth of India's coal, closed on Monday. Bloomberg said it was subscribed 1.5 times overall, with big institutions bidding for about five times their share. Retail investors applied for under half of the shares kept for them.",
+      "what_happened": "Bidding for the IPO of Mahanadi Coalfields, a subsidiary of Coal India, closed on Monday. The issue, worth about $953 million, was subscribed 1.5 times overall, Bloomberg reported.\n\nDemand was very uneven. Qualified institutional buyers, such as mutual funds and insurers, bid for 4.95 times the shares kept for them. Non-institutional investors bid for 66% of their portion, and retail investors only 46%, Bloomberg said. Finimize reported similar figures.\n\nThe IPO is an offer for sale: Coal India is selling a 10% stake, so the money goes to Coal India, not to Mahanadi Coalfields. Anchor investors had been allotted shares worth about ₹2,295 crore before the issue opened, Finimize said. The sale values Mahanadi Coalfields at about $9.6 billion.\n\nOn day two, the issue had been subscribed only 0.49 times, so most of the demand came at the end.",
+      "simple_explanation": "Mahanadi Coalfields digs coal, mostly in Odisha, and is owned by government-run Coal India. Coal India decided to sell a small part of it to the public by listing it on the stock market.\n\nAn IPO is like a big sale where people place orders before the shop opens. Overall, people asked for about one and a half times as many shares as were on offer. But nearly all of that demand came from big professional investors. Ordinary people applied for fewer than half of the shares kept aside for them.\n\nBecause retail demand was weak, most retail applicants should get the shares they applied for.",
+      "analogy": "Imagine a shop that keeps one shelf for wholesale buyers and another for walk-in customers. The wholesale shelf was swamped with orders, five times what it held. The walk-in shelf was still more than half full when the shop closed. Overall the shop 'sold out', but almost all the enthusiasm came from the bulk buyers.",
+      "why": "Big institutions often bid heavily in large government-backed IPOs, and Mahanadi Coalfields is a major coal producer, mining about a fifth of India's coal. Bloomberg said institutional demand drove the result.\n\nReports did not give a clear reason for weak retail interest. The issue closed on a day when the wider market fell sharply, which may have made some ordinary investors cautious.",
+      "implications": {
+        "you": "If you applied in the retail category, you are likely to receive shares, because that portion was not fully taken up. Check your allotment status on the registrar's website or your broker's app once it is announced.",
+        "markets": "The weak retail response and a falling market may mean a quiet listing, but nobody can know in advance. Investors will watch the listing price closely.",
+        "economy": "The sale raises money for Coal India and, through its ownership, indirectly for the government. It does not change how much coal is mined or how much electricity costs.",
+        "prices": "No effect on electricity or other prices."
+      },
+      "watch": "The allotment and listing dates, and how the shares trade on their first day.",
+      "terms": [
+        "IPO",
+        "Coal India",
+        "Subsidiary",
+        "Offer for sale",
+        "Subscription",
+        "QIB",
+        "Non-institutional investor",
+        "Retail investor",
+        "Anchor investor",
+        "Valuation",
+        "Allotment",
+        "Listing"
+      ],
+      "explainers": {
+        "like12": "Mahanadi Coalfields is a company that digs up coal, which power stations burn to make electricity. Its parent company, Coal India, decided to sell a small piece of it to the public.\n\nWhen a company sells shares to the public for the first time, it's called an IPO. People get a few days to ask for shares. This IPO ended today.\n\nBig investors like mutual funds asked for about five times the shares kept for them. But ordinary people asked for fewer than half of the shares saved for them. It's like a school fair where the teachers bought up all the cakes on their table, but the students' table still had lots of cakes left.",
+        "real_life": "Imran, 27, is a bank clerk in Bhubaneswar earning ₹38,000 a month. He applied for one lot of Mahanadi Coalfields shares through his broker's app, using money from his savings account.\n\nThe amount was blocked in his account through UPI, not taken. Because retail investors applied for only about 46% of the shares kept for them, he has a good chance of getting his full lot.\n\nIf he gets the shares, they will appear in his demat account before listing day. Their price on the first day could be higher or lower than he paid. Either way, the amount is small enough that it does not affect his monthly budget or his SIPs."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Open offer",
+    "explanation": "When someone buys a big chunk of a listed company, control of that company can change hands. The new owner may change its plans, its managers or its direction. Ordinary shareholders did not choose this, and they may not want to stay.\n\nSo SEBI's takeover rules give them a way out. Once a buyer's holding crosses a set level, currently 25% of the company, the buyer must make an open offer: a public offer to buy more shares, usually at least another 26% of the company, from anyone who wants to sell. The rules also set a minimum price, so small shareholders are not offered less than is fair.\n\nShareholders can accept the offer or ignore it. If more shares are offered than the buyer has promised to take, the buyer accepts them in proportion, so each seller may sell only part of their holding.",
+    "example": "Today Tata Steel agreed to buy the 26.6% stake held by APL Apollo Tubes' promoters at ₹2,100 a share. Because that crosses the takeover threshold, it must also make an open offer for another 26% of APL Apollo at ₹2,301.40 a share, which would cost about ₹16,756 crore if fully taken up.",
+    "takeaway": "An open offer is a public offer to buy shares from ordinary shareholders when control of a company changes, so they get a fair chance to exit. Accepting is a choice, not a requirement."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex end on Monday?",
+      "options": [
+        "Up 1,483.72 points",
+        "Down 1,483.72 points, or 1.77%",
+        "Down 450.95 points",
+        "Flat"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 1,483.72 points, or 1.77%, to 82,435.99. The Nifty 50 fell 450.95 points to 25,349.65."
+    },
+    {
+      "q": "Why did bank shares fall the most today?",
+      "options": [
+        "The RBI raised interest rates",
+        "Investors booked profits after banks had led a four-week rally to record highs",
+        "Banks reported losses",
+        "Banks were closed"
+      ],
+      "answer": 1,
+      "why": "The Nifty Bank index had hit records last week. When shares have risen a lot, many investors sell to lock in gains, which is called profit booking."
+    },
+    {
+      "q": "Tata Steel must make an 'open offer' to APL Apollo's shareholders. What does that mean?",
+      "options": [
+        "APL Apollo's shareholders must sell their shares",
+        "Tata Steel must offer to buy more shares from ordinary shareholders at a set price, and they can choose whether to sell",
+        "The deal is open to any company",
+        "APL Apollo will list on a new exchange"
+      ],
+      "answer": 1,
+      "why": "Under SEBI's takeover rules, a buyer who crosses a set ownership level must offer to buy more shares from the public. Tata Steel's offer is for 26% at ₹2,301.40 a share."
+    },
+    {
+      "q": "The rupee moved from 92.62 to 92.92 per dollar. What does that mean?",
+      "options": [
+        "The rupee became stronger",
+        "The rupee became weaker, so a dollar costs 30 paise more",
+        "Petrol prices rose by 30 paise",
+        "Nothing changed"
+      ],
+      "answer": 1,
+      "why": "A higher number of rupees per dollar means the rupee is weaker. The stock market fall was the main reason."
+    },
+    {
+      "q": "In the Mahanadi Coalfields IPO, big institutions bid for about five times their share but retail investors only 46% of theirs. What does that suggest for retail applicants?",
+      "options": [
+        "None will get shares",
+        "They are likely to get the shares they applied for, because their portion was not fully taken",
+        "They must pay five times the price",
+        "The IPO was cancelled"
+      ],
+      "answer": 1,
+      "why": "When a category is undersubscribed, there are more shares than applications, so most applicants in it should receive their full lot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Daily Excelsior (PTI): Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts",
+      "url": "https://www.dailyexcelsior.com/markets-take-heavy-drubbing-dragged-by-banks-sensex-plunges-1484-pts-nifty-dives-to-25349-65"
+    },
+    {
+      "title": "Business Today: BT Closing Bell, Sensex tumbles 1,484 points, Nifty slips below 25,350",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-tumbles-1484-points-nifty-slips-below-25350-investors-lose-rs-5-24-lakh-crore-569088-2026-11-23"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 23 November 2026",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-as-banking-stocks-weigh-on-markets/"
+    },
+    {
+      "title": "Zee Business: Sensex drops 1,800 points from day's high",
+      "url": "https://www.zeebiz.com/market-news/news-dalal-street-under-pressure-sensex-drops-1800-points-from-days-high-nifty-bank-crashes-218-405892"
+    },
+    {
+      "title": "Trendlyne: Market closes lower amid weakness in banking and metal stocks",
+      "url": "https://trendlyne.com/posts/5962428/market-closes-lower-amid-weakness-in-banking-and-metal-stocks"
+    },
+    {
+      "title": "AP via KMBC: US futures climb and world shares are mixed as big tech stocks fall in Asia",
+      "url": "https://www.kmbc.com/article/us-futures-climb-world-shares-big-tech-stocks-fall-asia/74505628"
+    },
+    {
+      "title": "Business Today: APL Apollo Tubes crashes 22% to 52-week low; Tata Steel slumps 10%",
+      "url": "https://businesstoday.in/markets/stocks/story/apl-apollo-tubes-crashes-22-to-52-week-low-tata-steel-slumps-10-after-major-business-restructuring-569078-2026-11-23"
+    },
+    {
+      "title": "Kotak Neo: Tata Steel to acquire controlling stake in APL Apollo in ₹32,266 crore deal",
+      "url": "https://www.kotakneo.com/news/stocks/tata-steel-to-acquire-266-percent-stake-in-apl-apollo-through-32266-crore-deal-and-open-offer/"
+    },
+    {
+      "title": "Daily Excelsior (PTI): Rupee snaps 5-day rally; tumbles 30 paise to settle at 92.92",
+      "url": "https://www.dailyexcelsior.com/rupee-snaps-5-day-rally-tumbles-30-paise-to-settle-at-92-92-against-us-dollar"
+    },
+    {
+      "title": "Upstox: Gold snaps 5-day losing streak, MCX gold rises 2.5%",
+      "url": "https://upstox.com/news/market-news/commodities/gold-snaps-5-day-losing-streak-mcx-gold-rises-2-5-to-1-24-lakh-silver-jumps-key-factors-explained/article-203850/"
+    },
+    {
+      "title": "Analytics Insight: MCX gold rises 2.24% as it recovers from its 14-month low",
+      "url": "https://www.analyticsinsight.net/business/gold/mcx-gold-rises-224-to-rs-124504-as-it-recovers-from-its-14-month-low-brent-at-usd-9205"
+    },
+    {
+      "title": "Bloomberg: Mahanadi Coalfields' $953 million India IPO subscribed 1.5 times",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-23/mahanadi-coalfields-953-million-india-ipo-subscribed-1-5-times"
+    },
+    {
+      "title": "Finimize: Mahanadi Coalfields' IPO wrapped up fully subscribed",
+      "url": "https://finimize.com/content/mahanadi-coalfields-ipo-wrapped-up-fully-subscribed"
+    },
+    {
+      "title": "Groww: FII and DII trading activity",
+      "url": "https://groww.in/fii-dii-data"
+    },
+    {
+      "title": "PIB (MoSPI): Release calendar for quarterly GDP estimates",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2304949"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Gap-up opening",
+      "definition": "When a share or index starts the day noticeably higher than where it closed the previous day.",
+      "more": "Shares can open at a very different price from the previous close, because news arrives overnight and buyers and sellers place orders before trading begins. If the first price is clearly above yesterday's close, traders call it a 'gap-up'; if below, a 'gap-down'. It's like a vegetable seller who hears overnight that supplies are short and starts the morning at a higher price. A gap-up does not promise a good day. Today the Sensex opened higher and then fell more than 2,200 points from its high."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening at 9:15 am and closing at 3:30 pm.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday swing shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing price is the final score. Wide intraday swings, like Wednesday's, usually signal uncertainty."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Nifty Metal",
+      "definition": "An index that tracks India's big metal and mining companies, such as steel, aluminium and copper makers.",
+      "more": "The Nifty Metal index follows companies like Tata Steel, JSW Steel, Hindalco and Vedanta. Metal prices are set on world markets, so these shares often move with global demand, especially from China, and with the dollar. Think of a vegetable seller whose earnings depend on the wholesale mandi price that day: when global metal prices rise, these companies tend to earn more, and when prices fall, they earn less. In the news you will see it called 'metal stocks' or 'metals', and it is often one of the most up-and-down sectors."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Market capitalisation",
+      "definition": "The total value of all of a company's shares at today's price. Added up across companies, it shows the value of the whole market.",
+      "more": "Market capitalisation, or market cap, is the share price multiplied by the number of shares a company has issued. Add up the market cap of every company on the BSE and you get the value of the whole exchange. When headlines say 'investors lost ₹6 lakh crore', they mean this total fell by that much during the day. It's like the estimated value of every house in your colony falling because prices nearby dropped: nobody paid anyone, and the loss is only on paper unless people sell."
+    },
+    {
+      "term": "Index weight",
+      "definition": "How much influence one company has on an index such as the Sensex or Nifty, based mostly on its size.",
+      "more": "The Sensex and Nifty don't treat all their companies equally. Bigger companies, measured by the value of shares freely available to trade, get a bigger weight, so a 1% move in a giant like HDFC Bank or Infosys shifts the index far more than a 1% move in a smaller member. That is why the Nifty can barely move while thousands of smaller shares fall sharply. It's like a family's average monthly spending being driven mostly by rent, not by the newspaper bill. News reports say 'heavyweights' when they mean high-weight shares."
+    },
+    {
+      "term": "Large-cap",
+      "definition": "A very big listed company, usually one of the 100 largest in India by market value.",
+      "more": "Shares are often grouped by company size. Large-caps are the biggest, best-known companies, such as HDFC Bank, Reliance or Infosys. In India, SEBI's rules treat the top 100 companies by market value as large-caps, the next 150 as midcaps and the rest as smallcaps. Large-caps tend to move less wildly than small ones and are favoured by foreign investors, who need to buy in big amounts. Think of them as the big department stores on a busy road. When reports say a rally was 'concentrated in large-caps', the biggest names rose while smaller ones lagged."
+    },
+    {
+      "term": "Correction",
+      "definition": "A fall of 10% or more in a share or index from its most recent peak.",
+      "more": "Market watchers use 'correction' as a label for a meaningful fall: at least 10% below the latest high, but less than the 20% that is usually called a 'bear market'. The word suggests prices had run up too far and are 'correcting'. It's like a vegetable price that shot up during a shortage and then drops back once supply returns. Corrections are common, and many happen without any recession. In the news you'll read that an index has 'entered correction territory' on the day it closes 10% below its peak."
+    },
+    {
+      "term": "GDP",
+      "definition": "Gross domestic product: the total value of all goods and services produced in a country in a period.",
+      "more": "GDP is the broadest measure of the size of an economy. When news says 'GDP grew 7.8%', it means the economy produced 7.8% more, after adjusting for price rises, than in the same period a year earlier. Faster growth usually means more jobs, profits and tax income. Think of it as a household's total yearly earnings from every member's work. The RBI forecasts GDP growth at each policy meeting, and a strong forecast gives it more room to raise rates without worrying too much about slowing the economy."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Trading holiday",
+      "definition": "A weekday on which the stock exchanges are closed, usually for a festival or national holiday.",
+      "more": "NSE and BSE publish a list of trading holidays at the start of each year. On these days no shares are bought or sold, and related markets such as currency trading usually shut too. Tuesday 24 November 2026 is a holiday for Guru Nanak Jayanti. A holiday can make traders cautious the day before, because news can pile up while they cannot act on it. It is like a shop closing for a festival: orders simply wait until it reopens. SIP instalments due on a holiday are usually processed on the next working day."
+    },
+    {
+      "term": "FPI",
+      "definition": "Foreign portfolio investor: a foreign fund or investor that buys Indian shares, bonds or similar investments, registered with SEBI.",
+      "more": "FPI is the official term SEBI uses for foreign investors who buy financial investments in India, such as shares and bonds, without taking control of a company. In everyday market news, 'FII' and 'FPI' are often used to mean the same group. Before they can invest, FPIs must register and complete checks, which can take time and paperwork. Think of it as the entry process at a big exhibition: the quicker and simpler the gate, the easier it is for visitors to come in. Their buying and selling can move the Sensex and the rupee."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Dow Jones",
+      "definition": "A US stock index of 30 large American companies, one of the world's most watched market numbers.",
+      "more": "The Dow Jones Industrial Average, usually just 'the Dow', tracks 30 big US companies such as Apple, JPMorgan and Coca-Cola. It is one of the oldest stock indices in the world. Indian news reports mention it because what happens on Wall Street overnight often sets the mood for Asian and Indian markets the next morning. It is like checking the weather in a big neighbouring city before you step out. The S&P 500, which covers 500 companies, and the tech-heavy Nasdaq are the other two US indices you will often see quoted."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Nvidia",
+      "definition": "A US company that designs the computer chips most widely used to build and run artificial intelligence (AI) systems.",
+      "more": "Nvidia began by making graphics chips for video games. Its chips turned out to be very good at the huge number of calculations AI needs, so tech giants have bought them in vast quantities. That made Nvidia one of the most valuable companies in the world. Its suppliers, such as chipmakers in Taiwan and memory makers in South Korea, rise and fall with it. So news about Nvidia, such as its quarterly earnings or a change in its leadership, can move share markets across Asia and the US within hours."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it with Japan's Nikkei."
+    },
+    {
+      "term": "Bear market",
+      "definition": "A fall of 20% or more in an index or share from its recent peak.",
+      "more": "Market watchers use 'bear market' for a deep and usually lasting fall: at least 20% below the latest high. A smaller fall of 10% to 20% is called a correction. The opposite, a long rise, is a 'bull market'. A bear is said to swipe its paws downward, a bull to toss its horns upward. Bear markets often come with gloom about the economy, but they do end. News reports say an index has 'entered bear territory' on the day it closes 20% below its peak."
+    },
+    {
+      "term": "Taiex",
+      "definition": "The main share index of Taiwan's stock exchange.",
+      "more": "The Taiex tracks shares listed in Taiwan, much as the Sensex does for India. Taiwan is home to TSMC, the world's biggest contract chipmaker, which makes chips for companies such as Nvidia and Apple. TSMC alone is a very large part of the index, so the Taiex is heavily tied to the global chip and AI business. When news hits chip stocks, the Taiex often moves far more than other Asian indices. That is why it is watched as a signal of how investors feel about the AI boom."
+    },
+    {
+      "term": "Short selling",
+      "definition": "Selling shares you have borrowed, hoping to buy them back later at a lower price and pocket the difference.",
+      "more": "Normally you buy first and sell later. A short seller does it the other way round: they borrow shares, sell them now, and later buy them back to return them. If the price has fallen in between, they make money; if it has risen, they lose. It's like selling a borrowed bicycle for ₹5,000 and hoping to buy an identical one for ₹4,000 before the owner asks for it back. In a crash, regulators sometimes restrict short selling to stop it adding to the fall, as Taiwan did today."
+    },
+    {
+      "term": "Hang Seng",
+      "definition": "Hong Kong's main stock market index, which tracks large companies listed there, including many big Chinese firms.",
+      "more": "The Hang Seng is to Hong Kong what the Sensex is to India. Because it includes many large Chinese technology and property companies, it is often read as a gauge of investor mood about China. Indian market reports list it with Japan's Nikkei and South Korea's Kospi under 'Asian cues', since a big fall across Asia in the morning often makes Indian investors cautious too. Like any index, its percentage change matters more than its points."
+    },
+    {
+      "term": "Shanghai Composite",
+      "definition": "The main index of the Shanghai Stock Exchange in mainland China.",
+      "more": "The Shanghai Composite tracks shares listed on China's biggest stock exchange, much as the Sensex does for the BSE. Because foreign investors face limits on buying mainland Chinese shares, it is driven mostly by Chinese investors and government policy, and it often moves differently from other Asian markets. It's like a large local market with its own regular customers. Indian reports list it with Hong Kong's Hang Seng, Japan's Nikkei and South Korea's Kospi under 'Asian markets'."
+    },
+    {
+      "term": "Futures",
+      "definition": "Contracts to buy or sell something, such as gold or shares, at a fixed price on a future date.",
+      "more": "A futures contract locks in a price today for a deal that settles later, for example gold for December delivery. Traders use futures to protect themselves against price swings or to bet on where prices will go. On MCX, gold and silver futures are traded every day, and their prices are a quick guide to where the metal is heading. It's like booking a wedding hall today at today's rate for a date months away. News reports about 'MCX gold' usually mean the price of the nearest futures contract."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "CME FedWatch",
+      "definition": "A widely quoted tool that uses traders' bets in the futures market to estimate the chance that the US Federal Reserve will change interest rates.",
+      "more": "CME Group runs one of the world's biggest futures exchanges. Its FedWatch tool turns the prices of interest-rate futures into percentages, such as '93.5% chance of a rate hike in December'. It does not predict what the Fed will do; it shows what traders are betting. It's like a betting market on a cricket match: it reflects the crowd's view, which can change quickly. Market reports quote it to explain why shares, gold or currencies moved on expectations about US interest rates."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Acquisition",
+      "definition": "When one company buys all of another company, a controlling stake in it, or one of its businesses.",
+      "more": "An acquisition is a company purchase. The buyer may pay in cash, in its own shares, or both. Companies buy others to grow faster, enter new markets or gain products and customers. Large deals need approval from regulators such as SEBI and the Competition Commission of India, and can take months to complete. Investors often worry about the price paid, how the deal will be funded and whether the two businesses will fit together. It's like a family buying the shop next door: it can make sense, but only if the price is right."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "Open offer",
+      "definition": "An offer that a buyer of a big stake in a listed company must make to buy more shares from ordinary shareholders, at a set price.",
+      "more": "Under SEBI's takeover rules, a buyer who crosses a set ownership level in a listed company must also offer to buy more shares from the public. Ordinary shareholders can choose to sell into the offer or keep their shares. The idea is fairness: if control of the company is changing hands, small shareholders should get a chance to exit at a fair price too. It's like a new owner buying a housing society's biggest flat and being required to offer to buy other flats as well. News reports give the offer price and how much it would cost if every eligible share were tendered."
+    },
+    {
+      "term": "Downstream",
+      "definition": "The later stages of a business, closer to the final customer, such as turning raw steel into pipes or roofing sheets.",
+      "more": "Industries are often described like a river. 'Upstream' is the start: mining iron ore or making basic steel. 'Downstream' is the end: shaping that steel into tubes, coated sheets and other finished products that builders and carmakers buy. Downstream products often sell for higher prices and steadier profits than plain steel. It's like a farmer who grows wheat versus a bakery that sells bread: the bakery is downstream. Companies talk about 'expanding downstream' when they want to make more finished, higher-value products themselves."
+    },
+    {
+      "term": "Colour-coated steel",
+      "definition": "Steel sheets with a layer of paint or coating, used for roofing, wall panels and appliances.",
+      "more": "Plain steel sheets rust and look dull. Coating them with zinc and paint protects them and lets them come in many colours. These sheets are widely used for factory and warehouse roofs, building walls, and the outer bodies of fridges and washing machines. Because more work goes into them, they sell for more than plain steel. It's like plain cloth versus a dyed, finished shirt. Reports also call them 'surface-coated' products. Companies count this capacity separately from steel tubes."
+    },
+    {
+      "term": "MTPA",
+      "definition": "Million tonnes per annum: how many million tonnes of a product a factory can make in a year.",
+      "more": "MTPA is the standard way to describe the size of steel, cement or coal operations. A plant with 5 MTPA of capacity can produce up to 5 million tonnes a year if it runs fully. Capacity is the maximum, not what is actually produced. It's like a restaurant with 100 seats: it can serve that many at once, but on a slow night fewer people come. Companies announce plans to 'add 3 MTPA' when they build new plants. You may also see KTPA, which means thousand tonnes per annum."
+    },
+    {
+      "term": "Subsidiary",
+      "definition": "A company that is owned or controlled by another company, called its parent.",
+      "more": "Big Indian groups often run different businesses through separate companies. Jio Platforms is a subsidiary of Reliance Industries, and Reliance Jio Infocomm, the telecom company, is in turn a subsidiary of Jio Platforms. It's like a joint family where each son runs his own shop, but the head of the family still has the final say. When a subsidiary is listed through an IPO, outsiders can buy a piece of it directly, while the parent usually keeps control. News reports often discuss whether listing a subsidiary 'unlocks value' for the parent's shareholders."
+    },
+    {
+      "term": "Regulatory approval",
+      "definition": "Permission from government bodies or regulators, such as SEBI or the Competition Commission of India, that a deal needs before it can be completed.",
+      "more": "Big company deals cannot simply be signed and finished. Regulators check that the deal follows the rules, treats small shareholders fairly and does not give one company too much power over a market. In India this can involve SEBI, the Competition Commission of India, stock exchanges and shareholder votes. It's like needing a building plan approved by the municipality before construction starts. News reports say a deal is 'subject to regulatory approvals', meaning it is agreed but not yet final."
+    },
+    {
+      "term": "52-week low",
+      "definition": "The lowest price a share or index has traded at over the past year.",
+      "more": "Investors track the highest and lowest prices of the past 52 weeks to see where today's price sits within its recent range. When a share hits a 52-week low, it is cheaper than at any point in the last year. That can mean bad news or worry about the company, but not always. It's like a mobile phone that has dropped to its lowest price in a year: it could be a bargain, or a sign a newer model is coming. News reports flag stocks hitting 52-week highs or lows each day."
+    },
+    {
+      "term": "Target price",
+      "definition": "The price an analyst expects a share to reach, usually within about a year.",
+      "more": "Brokerage firms study companies and publish a target price along with a rating like 'buy', 'outperform' or 'sell'. A target is an educated guess, not a promise, and analysts often change targets as news changes. Different firms can have very different targets for the same share. It's like a weather forecast: useful to know, but it can be wrong. News reports quote target prices often, for example 'Macquarie sees the stock reaching ₹1,965'. Market Primer reports these views but never recommends buying or selling."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency in terms of another, such as how many rupees buy one US dollar.",
+      "more": "The exchange rate tells you how much of your currency you need to buy foreign money. At 94.92, one US dollar costs ₹94.92. If it moves to 94.50, the rupee has strengthened; if to 95.50, it has weakened. The rate affects the cost of imports like oil and electronics, foreign travel and studying abroad, and the earnings of exporters. It's like the price of onions at the mandi: it changes daily with supply and demand. News reports quote it most evenings."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "Winning streak",
+      "definition": "A run of consecutive days, weeks or matches in which something keeps going up or winning.",
+      "more": "In market news, a winning streak means an index such as the Sensex has closed higher than the day before for several sessions in a row. Reporters count the days because long streaks are fairly rare: on most stretches, up days and down days mix. It is like a batsman scoring fifties in five matches in a row. A streak says nothing about what happens next. It can end the following day, and a long run of gains often tempts some investors to sell and lock in profits, which is called profit booking."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "MCX",
+      "definition": "The Multi Commodity Exchange of India, where gold, silver, oil and other commodities are traded.",
+      "more": "MCX is India's main exchange for trading commodities such as gold, silver, crude oil, natural gas and metals. Most trading is in futures contracts, which are agreements on a price for a future date. MCX gold prices are a common guide to what jewellers charge, though shop prices also include GST and making charges. It's like a big wholesale mandi for metals and energy. News reports quote MCX gold per 10 grams."
+    },
+    {
+      "term": "Silver",
+      "definition": "A precious metal used in jewellery and coins and also in industry, for example in solar panels and electronics.",
+      "more": "Silver is often grouped with gold as a precious metal, and Indian families buy it for jewellery, utensils and gifts. Unlike gold, a large share of silver is used by industry, in solar panels, electronics and car parts. So its price moves with both fear in markets and the health of factories. It tends to swing more sharply than gold. On MCX, silver futures are quoted in rupees per kilogram. News reports usually mention silver right after gold in daily commodity updates."
+    },
+    {
+      "term": "Safe haven",
+      "definition": "An investment people buy in uncertain times because they expect it to hold its value, such as gold.",
+      "more": "When people are worried, about war, inflation or a crisis, they often move money into things they trust to keep their value. Gold is the classic safe haven, especially in India, where families have kept gold for generations. US government bonds and the US dollar are also seen as safe havens. But a safe haven can still fall in price. When interest rates rise, for example, investors can earn a good return on safe bonds instead, and gold, which pays no interest, can become less attractive."
+    },
+    {
+      "term": "Losing streak",
+      "definition": "A run of trading days in a row on which an index or share closed lower.",
+      "more": "News reports count how many sessions in a row the Sensex or Nifty has fallen, and say a streak is 'snapped' or 'broken' when the index finally closes higher. A streak tells you about mood rather than size: four small falls can add up to less than one big one. Think of a cricket team that loses four matches in a row. The fifth win lifts spirits, but it doesn't erase the earlier losses from the points table. When you read that a losing run ended, check how much ground was actually recovered."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Coal India",
+      "definition": "A government-owned company that is India's biggest coal producer, working through several subsidiaries.",
+      "more": "Coal India is listed on the stock market, but the central government owns most of it. It mines most of India's coal through subsidiaries such as Mahanadi Coalfields, which operate mines in different regions. That coal mostly goes to power stations, so it matters for India's electricity supply. When the government or Coal India wants to raise money, it can sell part of a subsidiary to the public through an IPO. It's like a parent company selling a slice of a successful branch business."
+    },
+    {
+      "term": "Offer for sale",
+      "definition": "The part of an IPO where existing shareholders sell some of their own shares to the public. The company itself gets no money from this part.",
+      "more": "An IPO can have two parts. In the 'fresh issue', the company creates new shares and keeps the money to spend on its business. In the 'offer for sale' (OFS), existing owners, such as founders or early investors, sell shares they already hold, and the money goes to them. Investors read this split closely: a large OFS can mean early backers want to cash out. It's like the difference between a shop owner raising money to open a new branch, and a partner selling their stake in the existing shop."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "QIB",
+      "definition": "Qualified institutional buyer: a large professional investor, such as a mutual fund, bank or insurer, that gets a separate share of an IPO.",
+      "more": "In an Indian IPO, the shares on offer are divided into portions for different kinds of investors. QIBs are big, regulated institutions like mutual funds, insurance companies, banks and foreign funds. Retail investors, who apply for smaller amounts, get their own portion, and wealthy individuals (NIIs or HNIs) get another. Reports on IPO demand usually break down subscription by category. It's like a cinema holding separate queues for bulk bookings, families and single tickets. Strong QIB demand is often read as a sign that professionals like the issue."
+    },
+    {
+      "term": "Non-institutional investor",
+      "definition": "In an IPO, wealthier individuals and companies who apply for shares worth more than ₹2 lakh. Also called NIIs or HNIs.",
+      "more": "When a company sells shares in an IPO, it splits them into separate quotas for different kinds of buyers. The non-institutional investor (NII) quota is for individuals, family trusts and companies who apply for more than ₹2 lakh worth of shares but are not big institutions such as mutual funds. They are often called high-net-worth individuals, or HNIs. Think of it as the 'bulk buyer' queue at a sale, separate from both the shopkeepers (institutions) and ordinary shoppers (retail). News reports give subscription figures for each queue, for example 'the NII portion was booked 1.32 times'."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Anchor investor",
+      "definition": "A large investor, such as a mutual fund or insurer, that commits to buy shares in an IPO a day before it opens to the public.",
+      "more": "Anchor investors are big institutions that agree to buy part of an IPO at a fixed price before ordinary investors can bid. They must hold the shares for a set period before selling. Their participation is meant to show confidence and give the IPO a steady start. It's like a few well-known guests confirming for a wedding early, which reassures others that the event will be good. News reports mention how much a company raised from anchors, but anchor interest doesn't guarantee a good listing."
+    },
+    {
+      "term": "Valuation",
+      "definition": "How expensive a share or market is compared with what the company earns or owns.",
+      "more": "A share's price alone doesn't tell you if it is cheap or costly. Valuation compares the price with measures like profit, often using the price-to-earnings or P/E ratio. When prices rise much faster than profits, investors say valuations are 'stretched'. It's like a flat in your city whose price has doubled while rents stayed the same: buyers start to wonder if it's worth it. Worries about stretched valuations of AI-related companies have recently led to sharp falls in US and Asian tech shares."
+    },
+    {
+      "term": "Allotment",
+      "definition": "The step after an IPO closes, when the company decides who gets shares and how many.",
+      "more": "If an IPO receives more bids than shares, not everyone gets what they asked for. Retail investors are usually given shares by a computerised lottery, with each lucky applicant getting at least one lot. If an IPO is not fully subscribed, everyone who applied gets shares. Money for unsuccessful bids, which was only blocked, is released back to the bank account. It's like a housing lottery for flats: you apply, wait for the draw and then learn if you got one. News reports give the allotment date so applicants know when to check."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    }
+  ]
+}
