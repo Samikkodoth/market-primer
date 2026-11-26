@@ -1,0 +1,864 @@
+{
+  "date": "2026-11-26",
+  "session_label": "Thursday 26 November 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex rose 390 points to 84,328 and the Nifty edged up to 25,884, close to 10-month highs, as IT shares jumped 3.66% and foreign money kept coming; the US proposed tariffs of up to 25% on Indian goods, cut to 17% with a trade deal, and the rupee slipped 24 paise to 92.44 as oil rose after a claimed attack on a Saudi refinery.",
+  "mood": "Steady",
+  "mood_note": "A quieter day after Wednesday's big jump. The market rose for a second session, led by IT companies, but gave back some early gains late in the day as oil prices climbed. The new US tariff plan was serious news, but investors around the world said it was not as bad as feared.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Provisional exchange data showed foreign investors bought ₹4,479 crore of Indian shares, net, on Wednesday, and domestic institutions also bought ₹4,019 crore.",
+    "The rupee's final close on Wednesday was 92.20 per dollar, a 65-paise gain, slightly different from the provisional 92.16 we reported. Today it slipped to 92.44.",
+    "The US tariff plan we flagged on Wednesday has now been published: up to 25% for India, or 17% if a trade deal is signed. Business Standard counts 14 economies in the proposal, fewer than the 16 Reuters had named earlier."
+  ],
+  "one_minute": [
+    "The Sensex rose 390.31 points (0.46%) to 84,328.59 and the Nifty 50 rose 65.25 points (0.25%) to 25,884.50, a second day of gains, though both gave up part of their early rise late in the day.",
+    "IT companies led: the Nifty IT index jumped 3.66%, HCLTech about 6% and TCS 4.24%. Wipro rose about 4% after agreeing to run oil giant BP's finance operations. Consumer goods shares fell.",
+    "The US proposed tariffs of up to 25% on Indian goods after a probe into 'excess capacity', which would drop to 17% if India and the US sign a trade deal. India says it has no such excess capacity.",
+    "Oil rose for a second day after Yemen's Houthis claimed an attack on Saudi Arabia's largest refinery. The rupee fell 24 paise to 92.44 per dollar and gold rose 1% on MCX.",
+    "Shares of the National Stock Exchange hit a new high of ₹2,400, making it the world's third most valuable listed stock exchange, Kotak Neo reported."
+  ],
+  "big_picture": "Indian shares are having a strong month. The Sensex and Nifty have risen about 12% and 13% in November, Moneycontrol reported, and are now near their highest levels in about 10 months. The main fuel is foreign money: overseas investors have put a record amount into Indian shares this month.\n\nToday's move was smaller and led by IT companies, which earn much of their money from American and European clients. One analyst said foreign funds are moving money out of crowded AI bets in South Korea and Taiwan and into markets like India.\n\nTwo clouds are on the horizon. The US has formally proposed new tariffs on Indian goods, and oil prices are rising again on fresh attacks in West Asia. India's growth figures for July to September, due on 30 November, are the next big test.",
+  "chain": [
+    {
+      "label": "Foreign money keeps arriving",
+      "note": "Foreign investors bought a net ₹4,479 crore of shares on Wednesday, and November inflows are at a record."
+    },
+    {
+      "label": "IT shares rally",
+      "note": "The Nifty IT index jumped 3.66%, helped by Wipro's deal with BP and buying in HCLTech and TCS."
+    },
+    {
+      "label": "Sensex rises 390 points",
+      "note": "The index climbed for a second day to 84,328.59, near a 10-month high."
+    },
+    {
+      "label": "Oil climbs again",
+      "note": "A claimed Houthi attack on Saudi Arabia's Ras Tanura refinery pushed oil higher for a second day."
+    },
+    {
+      "label": "Rupee slips, gains trimmed",
+      "note": "Costlier oil and the US tariff plan pulled the rupee 24 paise lower, and shares gave up some early gains."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,328.59",
+      "change": "+390.31 (+0.46%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It rose for a second day and is near a 10-month high."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,884.50",
+      "change": "+65.25 (+0.25%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. Analysts see 26,000 as the next hurdle."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "+3.66%",
+      "direction": "up",
+      "what_it_is": "This tracks India's biggest software and IT services companies. It was the best sector today."
+    },
+    {
+      "name": "Nifty FMCG",
+      "value": "",
+      "change": "-0.94%",
+      "direction": "down",
+      "what_it_is": "This tracks makers of everyday goods like soap, tea and biscuits. It was the weakest sector after jumping 3.79% on Wednesday."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "+0.32%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.74%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 smaller companies. They did better than the big indices today."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.44",
+      "change": "-24 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs (provisional close). A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90–95",
+      "change": "up for a second day",
+      "direction": "up",
+      "what_it_is": "The international price of a barrel of oil. Quotes differed by contract: CNBC reported a $94.61 settle on Wednesday, while Kotak Neo put February futures at $90.18 this afternoon."
+    },
+    {
+      "name": "Gold (MCX)",
+      "value": "₹1,22,350",
+      "change": "+1%",
+      "direction": "up",
+      "what_it_is": "December gold futures per 10 grams on MCX, as reported by Kotak Neo in the afternoon."
+    },
+    {
+      "name": "Silver (MCX)",
+      "value": "₹1,47,124",
+      "change": "+3.23%",
+      "direction": "up",
+      "what_it_is": "December silver futures per kilogram on MCX, as reported by Kotak Neo."
+    },
+    {
+      "name": "FII net buying (Wednesday)",
+      "value": "₹4,479 crore",
+      "change": "net bought",
+      "direction": "up",
+      "what_it_is": "How much more foreign investors bought than sold in Indian shares on Wednesday (provisional). Domestic institutions also bought ₹4,019 crore."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-rises-390-nifty-25884-second-day-of-gains",
+      "category": "Stock market",
+      "title": "Sensex rises 390 points to 84,328 and Nifty edges up to 25,884 for a second day of gains, near 10-month highs",
+      "tldr": "The Sensex rose 390.31 points, or 0.46%, to 84,328.59 and the Nifty 50 rose 65.25 points, or 0.25%, to 25,884.50. IT shares led and smaller companies did well, but the indices gave up part of their early gains late in the day as oil prices rose.",
+      "what_happened": "The Sensex closed 390.31 points, or 0.46%, higher at 84,328.59, and the Nifty 50 rose 65.25 points, or 0.25%, to 25,884.50, Moneycontrol and Kotak Neo reported. It was the second day of gains in a row, and both indices ended near their highest levels in about 10 months, CNBC-TV18 said.\n\nThe indices rose strongly in the morning but gave back part of the rise in a late pullback, Kotak Neo reported.\n\nThe Nifty IT index was the best sector, up 3.66%. HCLTech, BSE, TCS, Infosys and Tech Mahindra were the top gainers in the Nifty 50. The Nifty FMCG index, which tracks consumer goods makers, fell 0.94%. Asian Paints, Bajaj Finance, Shriram Finance, Nestle India and Bajaj Finserv were the biggest losers.\n\nSmaller companies did better than on Wednesday. The Nifty Midcap 100 rose 0.32% and the Nifty Smallcap 100 rose 0.74%.",
+      "simple_explanation": "The market's two main scoreboards went up a little today, after a big jump on Wednesday.\n\nThe winners were India's software companies, like TCS and HCLTech. They sell services to big companies in America and Europe. The losers included paint maker Asian Paints and consumer goods makers like Nestle, which had risen sharply the day before.\n\nThe market started the day higher than where it ended. Rising oil prices made investors a bit nervous in the afternoon. Still, this month has been very good for Indian shares, mostly because foreign investors keep buying.",
+      "analogy": "Think of a cricket team on a winning streak. After a big win on Wednesday, they won again on Thursday, but by a smaller margin, and they let the opposition back into the game in the last few overs. A win is a win, but the captain will notice the late wobble.",
+      "why": "Foreign money is the main support. Foreign portfolio investors have put about ₹1.31 lakh crore into Indian shares in November, Moneycontrol reported, and they bought a net ₹4,479 crore on Wednesday alone. Asian markets also recovered after a sharp fall the day before.\n\nV K Vijayakumar of Geojit Investments said foreign investors are avoiding the risk of having too much money in AI shares in South Korea and Taiwan, and that a revival in Indian company earnings is also helping.\n\nThe late pullback came as oil prices rose and tensions grew in West Asia, Kotak Neo said.\n\nPonmudi R of Enrich Money said the Nifty faces resistance near 26,000, with support at 25,800 and then 25,600. He noted the Nifty's RSI was 71.94, a reading often seen as overbought that can lead to some profit booking.",
+      "implications": {
+        "you": "If you have a Nifty 50 index fund or a large-company SIP, it rose slightly today. Over November it has done very well. Big monthly gains can be followed by pauses, so this is a good time to stay with your plan rather than react to the excitement.",
+        "markets": "Traders are watching whether the Nifty can close above 26,000. The Sensex and Nifty have cut their losses for 2026 to under 1.5%, Moneycontrol said. Foreign flows remain the main driver.",
+        "economy": "Share prices do not change the real economy directly. Steady foreign buying brings dollars into India, which supports the rupee. The GDP figures due on 30 November will show how the economy actually grew.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Whether the Nifty can close above 26,000, today's foreign and domestic investor flows (published this evening), and India's GDP figures for July to September, due on 30 November.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Winning streak",
+        "Nifty IT",
+        "Nifty FMCG",
+        "Midcap",
+        "Smallcap",
+        "FII",
+        "Net buyer",
+        "DII",
+        "Psychological level",
+        "Support and resistance",
+        "Relative Strength Index (RSI)",
+        "Overbought",
+        "Profit booking",
+        "Year-to-date",
+        "Concentration risk",
+        "Index fund",
+        "SIP",
+        "GDP"
+      ],
+      "explainers": {
+        "like12": "Imagine a scoreboard that adds up the share prices of India's biggest companies. That is the Sensex. Today its score went up a little, for the second day in a row.\n\nThe stars today were computer services companies, like TCS. They write software and run computer systems for big firms in America and Europe. One of them, Wipro, won a big new job from a British oil company.\n\nIn the morning the scoreboard was even higher, but in the afternoon oil got more expensive, and some people sold. So it ended up only a little higher.\n\nThe big story this month is that people from other countries keep buying Indian shares. That has pushed the scoreboard close to its highest level in about 10 months.",
+        "real_life": "Meera, 29, is a teacher in Pune earning ₹45,000 a month. She started a ₹3,000 monthly SIP in a Nifty 50 index fund last year. Her fund is now worth about ₹45,000.\n\nThe fund rose only about 0.25% today, roughly ₹110 on paper. But over November it has gained much more, because the Nifty is up about 13% this month.\n\nIt is tempting to put in a big lump sum after a strong month, or to take money out in case it falls. Neither is needed. Her SIP will keep buying a fixed amount each month, sometimes at higher prices and sometimes at lower ones. One good month does not change her long-term plan."
+      }
+    },
+    {
+      "id": "it-shares-jump-nifty-it-3-66-wipro-bp-deal",
+      "category": "Sectors",
+      "title": "IT shares lead the market: Nifty IT jumps 3.66%, HCLTech gains about 6% and Wipro rises 4% on a deal to run BP's finance work",
+      "tldr": "India's software and IT services companies had their best day in a while. The Nifty IT index rose 3.66%, HCLTech about 6% and TCS 4.24%. Wipro rose about 4% after agreeing to take over oil company BP's finance operations, with about 3,000 BP staff moving to Wipro.",
+      "what_happened": "The Nifty IT index rose 3.66%, Kotak Neo reported, the best of all sectors. Eight of its ten companies gained, and it has now risen for four sessions in a row, up about 7% over that time, Moneycontrol said. HCLTech rose about 6% and TCS 4.24%, PTI reported. Infosys and Tech Mahindra also gained.\n\nWipro rose about 4%. Its shares touched ₹197.40 on the NSE during the day, up 4.4%, Business Standard reported. On Wednesday Wipro announced a partnership with BP, the British oil company, to run BP's core finance functions using AI and automation. Around 3,000 BP employees who support finance work in India, Hungary and Malaysia will move to Wipro.\n\nThe arrangement is expected to start in 2027, subject to conditions. Neither company has disclosed the deal's value or length, Equitypandit reported; figures quoted in some reports differ widely.",
+      "simple_explanation": "India's IT companies, like TCS, Infosys and Wipro, do computer and back-office work for big foreign companies. When they win large contracts or when foreign investors feel good about them, their shares rise.\n\nToday Wipro won a big job: running the accounts and finance work of BP, one of the world's biggest oil companies. About 3,000 people who do that work for BP will become Wipro employees.\n\nOther IT shares also rose. Part of the reason may be that foreign investors are moving money away from crowded AI-chip markets elsewhere in Asia and into India.",
+      "analogy": "Imagine a large housing society that has always kept its own accounts with a team of clerks. It decides to hand the whole job to a professional accounting firm, and the clerks join that firm. The firm now has a steady new client for years. That is what BP is doing with Wipro.",
+      "why": "Wipro's rise came directly from the BP deal. Large outsourcing contracts bring years of steady revenue, which investors value.\n\nFor the wider IT sector, reports pointed to a few things. Indian IT shares have held up even while global AI shares have been weak, Moneycontrol said. Expectations of a larger US interest rate rise have eased somewhat, which offers a slightly better backdrop, one report said. Geojit's V K Vijayakumar said foreign investors are avoiding concentration in AI trades in Korea and Taiwan.\n\nNot everyone is upbeat. Brokerage Jefferies, in a note reported on Wednesday, pointed to weak revenue growth, pricing pressure and limited room to improve margins, with 'underperform' ratings on several large IT names.",
+      "implications": {
+        "you": "If you work in IT or back-office services, deals like this show global firms are still sending work to Indian companies, though often with more automation. If your mutual fund holds IT shares, it got a lift today. One day's rally says little about the long term.",
+        "markets": "IT companies are a big part of the Nifty, so their moves matter for the whole index. Investors will watch for more large deal wins and for US interest rate signals.",
+        "economy": "IT services are one of India's biggest sources of dollar earnings and white-collar jobs. Big new contracts support both, though AI may mean fewer people are needed per contract over time.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "More large deal announcements from IT companies, whether the Nifty IT rally lasts beyond four days, and US interest rate signals in December.",
+      "terms": [
+        "Nifty IT",
+        "IT services",
+        "Outsourcing",
+        "AI trade",
+        "Concentration risk",
+        "Brokerage",
+        "Analyst rating",
+        "Interest rate",
+        "Federal Reserve",
+        "Mutual fund"
+      ],
+      "explainers": {
+        "like12": "Some Indian companies are like super-helpful assistants for big companies abroad. They look after computer systems, accounts and paperwork, so the foreign company can focus on its main job.\n\nBP is a giant oil company from Britain. It has about 3,000 people in India, Hungary and Malaysia who handle its money matters, like paying bills and keeping accounts. Now BP has asked Wipro, an Indian company, to take over all that work, and those 3,000 people will start working for Wipro.\n\nThat is a big new customer for Wipro, so its shares went up. Other similar Indian companies like TCS and HCLTech also went up today, making them the stars of the market.",
+        "real_life": "Karthik, 31, is a finance executive in Bengaluru earning ₹60,000 a month at a shared services centre run by a foreign company. News like the BP–Wipro deal makes him wonder whether his own team could be moved to an Indian IT firm.\n\nIn deals like this, staff usually move to the new employer rather than lose their jobs, though pay, benefits and long-term roles can change. The bigger trend is that more of this work uses AI and automation.\n\nFor Karthik, the practical step is to keep learning tools like automation software and data analysis. That makes him more valuable, whoever his employer is. His ₹4,000 SIP in a flexi-cap fund that holds some IT shares rose a little today, but that is a side detail."
+      }
+    },
+    {
+      "id": "us-proposes-25-percent-tariff-india-17-with-deal",
+      "category": "Trade",
+      "title": "US proposes tariffs of up to 25% on Indian goods after its 'excess capacity' probe, falling to 17% if a trade deal is signed",
+      "tldr": "The US trade office proposed new import taxes of up to 25% on goods from India, part of a plan covering about 14 economies. The rate would drop to 17% if India and the US sign a trade deal. India rejected the US claim and said it wants to settle the issue through talks. Public hearings start on 25 January 2027.",
+      "what_happened": "On Wednesday the office of the US Trade Representative (USTR) proposed tariffs of up to 25% on Indian goods, Business Standard reported. The rate would fall to 17% if the two countries sign a trade deal. The proposal covers 14 economies in total, according to Business Standard; CNBC described it as more than a dozen partners, including China and the European Union.\n\nThe proposal follows an investigation under Section 301 of a US trade law into what the US calls structural excess capacity, meaning countries making far more goods than they need. The probe began in March, after the US Supreme Court struck down earlier tariffs.\n\nIndia rejected the claim. It said it had engaged constructively throughout the investigation and does not have structural excess capacity in any sector. It said trade concerns should be handled in the ongoing bilateral talks, and that it remains committed to concluding a trade deal early.\n\nPublic hearings on the proposal begin on 25 January 2027, so the tariffs are not yet final.",
+      "simple_explanation": "A tariff is a tax a country charges on goods coming in from abroad. If the US puts a 25% tariff on an Indian product, an American buyer pays 25% extra in tax, which makes Indian goods less attractive.\n\nThe US says some countries, including India, have built too many factories in some industries and sell the extra goods cheaply abroad. India says this is not true.\n\nThe important part is the offer: if India and the US sign a trade deal, the rate would be 17% instead of 25%. Nothing is final yet. There will be hearings in January, and talks are continuing.",
+      "analogy": "Imagine a big apartment complex that says it will charge outside vendors a 25% gate fee, but only 17% for vendors who sign a regular supply agreement with the residents' association. The vendors now have a strong reason to sign, but they are also arguing that the fee is unfair in the first place.",
+      "why": "The US argues that excess production in some countries floods world markets with cheap goods and hurts American factories. Section 301 lets it respond with tariffs. The new duties also partly replace earlier worldwide tariffs that the US Supreme Court struck down.\n\nThe lower 17% rate gives India a clear reason to finish the trade deal. India's commerce secretary Rajesh Agrawal had said signing would depend on the US finalising its new tariff framework and giving clarity on the Section 301 probes, Business Standard reported. This proposal provides some of that clarity.\n\nMarkets took the news calmly. Russ Mould of AJ Bell told CNBC the new round of tariffs was not as bad as feared, while warning that countries could retaliate.",
+      "implications": {
+        "you": "If you work for a company that exports to the US, such as in textiles, engineering goods or chemicals, your employer may face tougher competition if the 25% rate applies. For most salaried people there is no immediate effect. Nothing changes until the tariffs are finalised.",
+        "markets": "The news weighed slightly on the rupee today. Investors will watch the trade talks closely, because the gap between 25% and 17% matters for export-focused companies.",
+        "economy": "The US is one of India's biggest export markets. Higher tariffs could reduce some exports and jobs in export industries. A trade deal at 17% would soften the blow.",
+        "prices": "No direct effect on prices in India. Tariffs mainly raise prices for American buyers of Indian goods."
+      },
+      "watch": "Progress in India–US trade talks, any list of which goods are covered, and the public hearings that begin on 25 January 2027.",
+      "terms": [
+        "Tariff",
+        "USTR",
+        "Section 301",
+        "Excess capacity",
+        "Trade deal"
+      ],
+      "explainers": {
+        "like12": "Imagine you sell homemade pickles to families in another city. One day, that city says it will charge a 25% tax on every jar coming in from outside. Your pickles now cost more there, so fewer people might buy them.\n\nThat is a tariff. America has said it may charge up to 25% extra on goods coming from India, because it thinks India makes too much of some things and sells the extra cheaply. India says that is not true.\n\nBut America has also said: if we sign a friendship agreement about trade, the tax will be only 17%. So both countries are now talking. Nothing is final yet, and there will be meetings about it in January.",
+        "real_life": "Sanjay, 38, works in the accounts department of a garment exporter in Tiruppur and earns ₹40,000 a month. About half his company's sales go to American stores.\n\nIf the US applies a 25% tariff, American buyers may ask his company to cut prices, or shift some orders to other countries. That could squeeze profits and, over time, bonuses or hiring. If a trade deal brings the rate down to 17%, the pressure would be smaller.\n\nFor now, nothing has changed. Hearings begin in January. A sensible step for Sanjay is to keep a few months of expenses in an emergency fund, which is good advice in any job, especially one tied to exports."
+      }
+    },
+    {
+      "id": "oil-rises-houthi-ras-tanura-rupee-falls-24-paise-to-92-44",
+      "category": "Rupee & oil",
+      "title": "Oil rises for a second day after a claimed Houthi attack on Saudi Arabia's largest refinery; rupee falls 24 paise to 92.44 and gold gains 1%",
+      "tldr": "Yemen's Houthis said they attacked Saudi Arabia's Ras Tanura refinery, and oil prices rose for a second day. Costlier oil and the US tariff plan pushed the rupee down 24 paise to 92.44 per dollar. Gold rose 1% and silver more than 3% on MCX.",
+      "what_happened": "Yemen's Houthis, a group aligned with Iran, said on Wednesday they had attacked Saudi Arabia's Ras Tanura refinery and Riyadh's financial district. A Saudi-led coalition spokesman said air defences destroyed four drones over Ras Tanura, with no injuries in an initial assessment. Ras Tanura is Saudi Arabia's largest refinery and part of a major oil export complex, CNBC reported. There was no confirmation of lost oil exports.\n\nBrent crude rose 3.5% to settle at $94.61 a barrel on Wednesday, CNBC reported. Price quotes differed by contract: Kotak Neo put February Brent futures at $90.18 at about 3:36 pm India time today, up for a second day.\n\nThe rupee fell 24 paise to 92.44 per dollar (provisional), PTI reported. It opened at 92.50 and moved between 92.31 and 92.66. Higher crude prices and worries about the US tariffs weighed on it, while foreign inflows offered support.\n\nOn MCX, December gold futures rose 1% to ₹1,22,350 per 10 grams and silver rose 3.23% to ₹1,47,124 per kg, Kotak Neo reported.",
+      "simple_explanation": "Saudi Arabia is one of the world's biggest oil sellers. A rebel group from neighbouring Yemen said it attacked Saudi Arabia's biggest oil refinery. Saudi Arabia said it shot down the drones. Even so, oil traders worried that supply could be hit, so they pushed prices up.\n\nIndia buys most of its oil from abroad, and pays in dollars. When oil gets costlier, India needs more dollars, so the rupee tends to weaken. Today a dollar cost 24 paise more.\n\nGold and silver went up too. People often buy them when the world feels risky.",
+      "analogy": "Imagine there is a rumour of trouble at the biggest wholesale vegetable market in your city. Even if the trucks keep arriving, shopkeepers raise prices a little, just in case. The worry alone moves prices. That is what an attack claim near a major oil site does to oil prices.",
+      "why": "Analysts tied the oil rise to a higher geopolitical risk premium after the Houthi claim, CNBC reported. Attacks on ships in the Strait of Hormuz have also continued.\n\nThere are forces pulling the other way too. US crude stocks rose by 1.1 million barrels in the week to 20 November, and many analysts expect a global surplus of oil. OPEC+, the group of big oil producers, meets on 29 November to decide its output plans for 2027.\n\nFor the rupee, PTI said foreign fund inflows supported it, but crude prices reversed their recent fall and the US tariff plan added to worries. The rupee is still nearly 5% stronger than its record closing low of 96.88 on 8 October.",
+      "implications": {
+        "you": "Petrol and diesel prices in India are not changed daily in line with world oil, so there is no immediate change at the pump. A weaker rupee makes foreign travel, overseas fees and imported gadgets slightly costlier. If you hold gold through jewellery, ETFs or gold bonds, its value rose today.",
+        "markets": "Oil marketing companies and airlines are sensitive to oil prices. Traders will watch the OPEC+ meeting on 29 November and any further attacks in West Asia.",
+        "economy": "India imports most of its oil, so costlier crude raises the import bill and can push up inflation over time. The effect of one or two days of higher prices is small.",
+        "prices": "No immediate effect at the pump. If oil stays high for weeks, transport and some goods could get costlier."
+      },
+      "watch": "Whether Brent stays above $90, the OPEC+ meeting on 29 November, and any new attacks in Saudi Arabia or the Strait of Hormuz.",
+      "terms": [
+        "Houthis",
+        "Refinery",
+        "Brent crude",
+        "Barrel",
+        "Futures",
+        "Geopolitical risk",
+        "Risk premium",
+        "Strait of Hormuz",
+        "OPEC+",
+        "Exchange rate",
+        "Paise",
+        "Provisional",
+        "Rupee depreciation",
+        "Record low",
+        "MCX",
+        "Silver",
+        "Safe haven",
+        "Import bill",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "Oil is like the food that keeps cars, buses, trucks and planes running. India does not have enough of its own, so we buy most of it from other countries, including Saudi Arabia.\n\nYesterday, a rebel group said it attacked Saudi Arabia's biggest oil factory, called a refinery. Saudi Arabia said it shot down the drones and nobody was hurt. But people who buy and sell oil got nervous and pushed the price up.\n\nWhen oil costs more, India has to spend more dollars to buy it. That makes the rupee a little weaker. Today, one dollar cost ₹92.44, a bit more than yesterday. Gold also went up, because people like to keep gold when the world feels scary.",
+        "real_life": "Priya, 35, works in HR in Kolkata and earns ₹55,000 a month. She is saving for a family trip to Dubai next year and budgets in dollars for hotels.\n\nWith the rupee at 92.44 instead of 92.20, every $1,000 she spends abroad costs about ₹240 more. That is small, but these moves add up over weeks.\n\nAt home, today's oil rise will not change the price she pays for petrol right away, because fuel prices are not reset daily. Her mother's gold bangles, though, are worth a bit more on paper. Priya does not need to do anything. She can simply keep an eye on the rupee as her trip gets closer."
+      }
+    },
+    {
+      "id": "nse-shares-hit-2400-third-largest-exchange",
+      "category": "Companies",
+      "title": "NSE shares hit a record ₹2,400, making it the world's third most valuable listed stock exchange; Mahanadi Coalfields lists on Friday",
+      "tldr": "Shares of the National Stock Exchange rose 3.55% to a new high of ₹2,400, taking its market value to about ₹6 lakh crore. Kotak Neo said that makes it the world's third-largest listed exchange. Separately, Mahanadi Coalfields is due to list on Friday after its IPO.",
+      "what_happened": "Shares of the National Stock Exchange of India (NSE), which itself listed on the stock market in September, rose for a second day and hit ₹2,400, their highest since listing. That was a rise of 3.55%, Business Today reported. The stock has risen nearly 9% in two days.\n\nThe rise took NSE's market value to about ₹6 lakh crore, or roughly $64.1 billion, Kotak Neo reported. That puts it ahead of Germany's Deutsche Boerse ($63.4 billion) and the London Stock Exchange ($62.4 billion), behind only America's CME Group and Intercontinental Exchange.\n\nNSE listed on 24 September at ₹1,800, just above its IPO price of ₹1,785. It later fell as low as ₹1,640 before recovering. It is up about 34% in November, Kotak Neo said. HSBC recently began covering NSE with a 'Hold' rating and rival BSE with a 'Buy' rating, Moneycontrol reported. BSE shares were also among today's top Nifty gainers.\n\nSeparately, Mahanadi Coalfields, a Coal India company, is due to list on Friday 27 November. Its IPO price was ₹136, and the issue was subscribed 1.52 times, IPO Guru reported.",
+      "simple_explanation": "The NSE is the main place where Indian shares are bought and sold. In September, the NSE itself became a company whose shares anyone can buy.\n\nThe more people trade shares, the more fees the NSE earns. With so much trading in India, investors see the NSE as a strong business. Its shares have risen a lot this month.\n\nToday, the total value of all NSE shares reached about ₹6 lakh crore. That makes it more valuable than the famous London Stock Exchange.\n\nIn other IPO news, Mahanadi Coalfields, a coal mining company, will start trading on Friday.",
+      "analogy": "Think of a busy railway station that charges a small fee for every passenger. The more people travel, the more it earns. Now imagine the station itself sells shares to the public. If passenger numbers keep rising, people will pay more for a piece of that station. NSE is that station, and the passengers are traders.",
+      "why": "Exchanges earn fees on every trade, and India's markets have become some of the busiest in the world. The record foreign inflows and rising markets this month mean more trading, which supports exchange earnings.\n\nBrokerage coverage also matters. HSBC recently started coverage on NSE and BSE, and ICICI Securities has a 'Buy' rating on NSE with a target of ₹2,650, Business Today reported.\n\nNSE's rise also reflects a recovery from its weak start. After listing in September, it fell below its IPO price, and it has since bounced back nearly 50% from that low, Kotak Neo said.",
+      "implications": {
+        "you": "Many people now own NSE shares through mutual funds or directly. Its rise is a reminder that shares bought at IPO can fall below the issue price before recovering, and the reverse can happen too. If you applied for the Mahanadi Coalfields IPO, allotment results should be in your broker app.",
+        "markets": "NSE and BSE shares tend to move with trading activity. A busy, rising market helps them; a quiet or falling market could slow their earnings.",
+        "economy": "A valuable national exchange reflects how much Indians and foreigners now invest in Indian companies. It does not directly change jobs or growth.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Mahanadi Coalfields' listing on Friday, and whether NSE shares hold near their new high.",
+      "terms": [
+        "Stock exchange",
+        "Listing",
+        "IPO",
+        "Issue price",
+        "Post-listing high",
+        "Market capitalisation",
+        "Analyst rating",
+        "Target price"
+      ],
+      "explainers": {
+        "like12": "Think of a giant online marketplace where people buy and sell tiny pieces of companies. In India, the biggest such marketplace is the NSE. Every time someone buys or sells, the NSE earns a small fee.\n\nA few months ago, the NSE did something interesting: it started selling pieces of itself. So now you can own a tiny piece of the marketplace too.\n\nSo many people are buying and selling shares this month that the NSE looks like a very successful business. Its own share price reached a record ₹2,400 today. All its pieces together are now worth about ₹6 lakh crore, more than the famous London Stock Exchange in England. Only two marketplaces in the world, both American, are worth more.",
+        "real_life": "Rohit, 27, is a software tester in Hyderabad earning ₹50,000 a month. He applied for NSE's IPO in September and got 8 shares at ₹1,785, about ₹14,280. When the price fell to ₹1,640, he was worried he had made a mistake.\n\nAt ₹2,400, his shares are now worth ₹19,200 on paper, a gain of about ₹4,900. He has not sold, so it is not real money yet.\n\nRohit's experience shows that IPO shares can swing a lot in their first months. A sensible approach is to invest only money he will not need soon, and to treat any single share as a small part of his savings, with most of it in diversified funds."
+      }
+    },
+    {
+      "id": "us-closed-thanksgiving-inflation-fed-asia-europe-rebound",
+      "category": "Global",
+      "title": "World shares bounce back from the AI selloff while US markets close for Thanksgiving; hotter US inflation raises bets on a Fed rate rise",
+      "tldr": "Asian and European shares rose as investors bought tech shares after this week's AI selloff. US markets were closed for Thanksgiving. On Wednesday, US inflation data came in hotter, raising expectations that the US Federal Reserve could raise interest rates in December and January.",
+      "what_happened": "US stock markets were closed on Thursday for Thanksgiving and will open for a shortened session on Friday. On Wednesday, the S&P 500 fell as much as 3.2% during the day before ending 0.25% lower, while the Nasdaq fell 0.62% and the Dow rose 0.33%, CNBC and AP reported. Nvidia fell 3.9% after S&P Global Ratings placed its credit rating on negative watch.\n\nUS data showed the PCE price index, an inflation measure the Federal Reserve watches, rose 3.8% in October from a year earlier, up from 3.7% in September. Core inflation, which leaves out food and energy, was 3.3%. That raised expectations of Fed rate rises in December and January, UPI reported.\n\nOn Thursday, Japan's Nikkei 225 rose 0.86% and South Korea's Kospi 0.29%, CNBC reported. Europe's Stoxx 600 was up 1.6% by midday in London and Germany's DAX 1.9%, led by chip companies. South Korea's central bank raised its main interest rate to a two-year high, CNBC said.",
+      "simple_explanation": "Earlier this week, shares of AI and computer-chip companies fell sharply around the world. Today, many investors came back to buy them, thinking they had become cheaper. So Asian and European markets went up.\n\nAmerica's markets were shut for Thanksgiving, a big US holiday.\n\nThere is a worry in the background. Prices in America are rising faster than hoped. To slow that down, America's central bank, the Federal Reserve, may raise interest rates. Higher US rates can pull foreign money towards America and away from countries like India.",
+      "analogy": "Think of a big sale after a shop's prices crash. On the first day, people are scared. By the next day, bargain hunters arrive, thinking the deals are too good to miss. Meanwhile, the shop next door, America, is closed for a holiday, so nobody knows what its prices will do until it reopens.",
+      "why": "Investors were looking for bargains after the tech selloff, AJ Bell's Russ Mould told CNBC. They also looked past the new US tariffs, which he called not as bad as feared.\n\nThe US inflation figures matter because the Fed raises interest rates to cool rising prices. Core inflation at 3.3% is well above the Fed's 2% goal, so traders now expect rate rises rather than cuts.\n\nFor India, higher US rates can make American bonds more attractive to global investors, which could slow the flow of foreign money into Indian shares. So far this month, that flow has been at a record.",
+      "implications": {
+        "you": "If you have an international fund that invests in US technology shares, it was not affected today because US markets were shut. Higher US interest rates do not directly change your home loan EMI, which depends on the RBI. They can, however, affect the rupee and foreign flows.",
+        "markets": "Indian markets will take cues from Friday's short US session and from whether the AI selloff has ended. Foreign investors' appetite for India could cool if US rates rise.",
+        "economy": "Higher US rates can strengthen the dollar and put pressure on the rupee, which makes imports costlier. The effect depends on how much the Fed actually raises rates.",
+        "prices": "No direct effect on everyday prices in India."
+      },
+      "watch": "Friday's shortened US session, the Federal Reserve's December meeting, and whether chip and AI shares keep recovering.",
+      "terms": [
+        "Thanksgiving",
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Nvidia",
+        "PCE inflation",
+        "Core inflation",
+        "Federal Reserve",
+        "Rate hike",
+        "Interest rate",
+        "Central bank",
+        "Nikkei 225",
+        "Kospi",
+        "Stoxx 600",
+        "Semiconductor",
+        "Bargain hunting"
+      ],
+      "explainers": {
+        "like12": "Earlier this week, shares of companies that make computer chips for artificial intelligence fell a lot. Today, many people around the world bought them back, like shoppers rushing to a sale. So markets in Japan, Korea and Europe went up.\n\nAmerica's markets were closed because it was Thanksgiving, a big American holiday where families get together.\n\nThere is something else to watch. Prices for things in America are going up faster than people want. When that happens, America's central bank may raise interest rates, which makes borrowing money more expensive. That can make some investors move their money to America instead of countries like India. So India keeps an eye on it.",
+        "real_life": "Anita, 42, is a bank officer in Ahmedabad earning ₹85,000 a month. Her son plans to study in the US in two years, so she is saving in dollars and following US news.\n\nIf the US Federal Reserve raises interest rates, the dollar could get stronger against the rupee. That would make her son's fees more expensive in rupees. On the other hand, the rupee has been strong this month because of foreign inflows.\n\nAnita cannot control any of this. What she can do is save steadily and, if she wishes, convert some money into dollars in small amounts over time, rather than all at once. That way she is not betting on one exchange rate."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Relative Strength Index (RSI)",
+    "explanation": "Share prices go up and down every day. Some people try to judge whether a share or an index has moved too far, too fast. One popular tool for this is the Relative Strength Index, or RSI.\n\nThe RSI looks at the past 14 trading days, usually, and compares the size of the up days with the size of the down days. It turns that into a single number between 0 and 100. If prices have mostly risen, the RSI is high. If they have mostly fallen, it is low.\n\nMany traders read an RSI above 70 as 'overbought', meaning the rise may be running out of steam. Below 30 is called 'oversold'. But these are only signals, not rules. In a strong rally, the RSI can stay above 70 for weeks while prices keep climbing. It describes recent speed, not what will happen next.",
+    "example": "Today, Ponmudi R of Enrich Money noted that the Nifty's RSI stood at 71.94, a level that signals an overbought condition. That is because the Nifty has risen about 13% in November. He said this could lead to some profit booking, even as he named 26,000 as the next level to watch.",
+    "takeaway": "The RSI is a 0–100 score of how fast prices have risen or fallen recently. Above 70 suggests a market has run up quickly; it is a warning light, not a prediction."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex end on Thursday?",
+      "options": [
+        "Down 390.31 points",
+        "Up 390.31 points, or 0.46%",
+        "Up 1,502 points",
+        "Flat"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 390.31 points, or 0.46%, to 84,328.59. It was the second day of gains in a row."
+    },
+    {
+      "q": "Which sector led the market today?",
+      "options": [
+        "FMCG (consumer goods)",
+        "IT (software and services)",
+        "Media",
+        "Banks"
+      ],
+      "answer": 1,
+      "why": "The Nifty IT index jumped 3.66%, led by HCLTech, TCS and Wipro. The Nifty FMCG index was the weakest, falling 0.94%."
+    },
+    {
+      "q": "What did Wipro agree to do for BP?",
+      "options": [
+        "Buy BP's oil fields",
+        "Take over BP's finance operations, with about 3,000 staff moving to Wipro",
+        "Sell petrol in India",
+        "Lend money to BP"
+      ],
+      "answer": 1,
+      "why": "Wipro will run BP's core finance functions using AI and automation. About 3,000 BP employees in India, Hungary and Malaysia will move to Wipro, starting in 2027."
+    },
+    {
+      "q": "Under the US proposal, what happens to the tariff on Indian goods if India and the US sign a trade deal?",
+      "options": [
+        "It rises to 50%",
+        "It falls from up to 25% to 17%",
+        "It is removed completely",
+        "Nothing changes"
+      ],
+      "answer": 1,
+      "why": "USTR proposed tariffs of up to 25% on Indian goods, falling to 17% if a trade deal is signed. Public hearings begin on 25 January 2027."
+    },
+    {
+      "q": "Why did the rupee weaken to 92.44 per dollar today?",
+      "options": [
+        "The RBI cut interest rates",
+        "Oil prices rose and the US tariff plan added to worries",
+        "Foreign investors sold all their shares",
+        "Gold prices fell"
+      ],
+      "answer": 1,
+      "why": "India buys most of its oil from abroad in dollars, so costlier oil weakens the rupee. Worries about US tariffs also weighed on it, though foreign inflows offered support."
+    },
+    {
+      "q": "The Nifty's RSI was 71.94 today. What does an RSI above 70 usually suggest?",
+      "options": [
+        "The market is closed",
+        "Prices have risen very fast recently and the rally may pause",
+        "The market will definitely crash tomorrow",
+        "Interest rates have gone up"
+      ],
+      "answer": 1,
+      "why": "Traders often read an RSI above 70 as 'overbought'. It is a warning sign about recent speed, not a forecast; prices can keep rising for a while."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Moneycontrol (via TradingView): Sensex settles 400 pts higher, Nifty ends near 25,900: persistent FII buying among key factors",
+      "url": "https://www.tradingview.com/news/moneycontrol:25beacc95094b:0-sensex-settles-400-pts-higher-nifty-ends-near-25-900-persistent-fii-buying-among-key-factors-behind-market-gain/"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 26 November 2026: Sensex and Nifty manage to end higher after giving up early gains",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-manage-to-close-higher-despite-paring-early-gains/"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends volatile session 390 pts up, Nifty at 25,885; realty, IT shine",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-26-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112600049_1.html"
+    },
+    {
+      "title": "NewsDrum (PTI): Sensex, Nifty close near 10-month highs; IT stocks lead rally, HCLTech surges 6%",
+      "url": "https://www.newsdrum.in/business/sensex-nifty-close-near-10-month-highs-it-stocks-lead-rally-hcltech-surges-6-12843490"
+    },
+    {
+      "title": "CNBC-TV18 on TradingView, 26 November 2026",
+      "url": "https://www.tradingview.com/news/cnbctv:9b34bc0db094b:0/"
+    },
+    {
+      "title": "Business Standard: Wipro shares jump 4% on partnership with BP, emerges top Nifty IT gainer",
+      "url": "https://www.business-standard.com/markets/news/wipro-share-price-jump-4-percent-on-partnership-with-bp-emerges-top-nifty-it-gainer-126112600489_1.html"
+    },
+    {
+      "title": "Equitypandit: Wipro shares rally 4% after bp hands over finance work",
+      "url": "https://www.equitypandit.com/wipro-shares-rally-4-after-bp-hands-over-finance-work/"
+    },
+    {
+      "title": "Univest: IT stocks rally, TCS, Infosys, Wipro, HCL Tech, analyst views, 26 November 2026",
+      "url": "https://univest.in/blogs/it-stocks-rally-nifty-it-gains-tcs-infosys-wipro-hcl-tech-valuation-analyst-views-key-levels-26-november-2026"
+    },
+    {
+      "title": "Business Standard: US proposes up to 25% tariff on India, offers 17% upon trade deal",
+      "url": "https://www.business-standard.com/economy/news/us-proposes-up-to-25-tariff-on-india-offers-17-upon-trade-deal-126112501255_1.html"
+    },
+    {
+      "title": "Deccan Herald (PTI): Rupee settles 24 paise lower at 92.44 against US dollar",
+      "url": "https://www.deccanherald.com/business/markets/rupee-weakens-24-paise-to-settle-at-9244-against-us-dollar-4232087"
+    },
+    {
+      "title": "Telangana Today: Rupee retreats after 65-paise rally, settles at 92.44 against dollar",
+      "url": "https://telanganatoday.com/rupee-retreats-after-65-paise-rally-settles-at-92-44-against-dollar"
+    },
+    {
+      "title": "CNBC: Oil prices rise after Houthis say they attacked Saudi refinery",
+      "url": "https://www.cnbc.com/2026/11/25/oil-wti-brent-hormuz-middle-east.html"
+    },
+    {
+      "title": "Piq Markets: Oil rises over 2% after Houthis claim Ras Tanura strike, Saudi says drones downed",
+      "url": "https://piqmarkets.com/story/oil-rises-over-2-after-houthis-claim-ras-tanura-strike-saudi-says-drones-downed"
+    },
+    {
+      "title": "Quantsapp: FII DII data, 25 November",
+      "url": "https://www.quantsapp.com/fii-dii"
+    },
+    {
+      "title": "Kotak Neo: NSE extends rally to become world's third-largest exchange by market value",
+      "url": "https://www.kotakneo.com/news/stocks/nse-becomes-world-third-largest-exchange-with-market-cap-6-lakh-crore/"
+    },
+    {
+      "title": "Business Today: NSE shares hit Rs 2,400; stock gains 38% in a month",
+      "url": "https://businesstoday.in/markets/stocks/story/nse-shares-hit-rs-2400-stock-gains-38-in-a-month-check-targets-outlook-569594-2026-11-26"
+    },
+    {
+      "title": "IPO Guru: Mahanadi Coalfields IPO lists 27 Nov after 1.52x book",
+      "url": "https://www.ipoguru.in/news/mahanadi-coalfields-ipo-listing-date-gmp"
+    },
+    {
+      "title": "CNBC: Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
+      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html"
+    },
+    {
+      "title": "UPI: Stocks slide as inflation, Nvidia losses fuel Wall Street sell-off",
+      "url": "https://www.upi.com/Top_News/US/2026/11/25/nasdaq-AI-thanksgiving/8261795629057"
+    },
+    {
+      "title": "BigGo Finance: US stocks swing wildly before Thanksgiving; Nvidia placed on negative watch by S&P",
+      "url": "https://finance.biggo.com/news/30542728-f3f2-43b3-a743-cadd611c27b1"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Winning streak",
+      "definition": "A run of consecutive days, weeks or matches in which something keeps going up or winning.",
+      "more": "In market news, a winning streak means an index such as the Sensex has closed higher than the day before for several sessions in a row. Reporters count the days because long streaks are fairly rare: on most stretches, up days and down days mix. It is like a batsman scoring fifties in five matches in a row. A streak says nothing about what happens next. It can end the following day, and a long run of gains often tempts some investors to sell and lock in profits, which is called profit booking."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty FMCG",
+      "definition": "An NSE index that tracks the biggest listed makers of everyday consumer goods, such as Hindustan Unilever, ITC and Nestle India.",
+      "more": "FMCG stands for fast-moving consumer goods: soap, shampoo, biscuits, tea, noodles and other things households buy every week. The Nifty FMCG index adds up the share prices of the biggest companies that make them. Because people keep buying these items even in hard times, investors often treat this index as a steady, defensive part of the market. It is like the kirana shop on your street: business rarely booms, but it rarely collapses either. News reports mention it when consumer shares move sharply or when companies report sales in towns and villages."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Psychological level",
+      "definition": "A round number, like 93 rupees to the dollar or 26,000 on the Nifty, that traders and reporters pay extra attention to.",
+      "more": "There is nothing special about round numbers in maths, but people notice them. When the rupee moves from 93.05 to 92.95 per dollar, the change is tiny, yet headlines say it 'broke the 93 level'. Traders often place orders near these round figures, which can make prices pause or speed up there. It is like a runner's weight dropping below 70 kg: the change from 70.1 to 69.9 is small, but it feels like a milestone. Treat these levels as useful markers, not as magic lines."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Relative Strength Index (RSI)",
+      "definition": "A chart tool that scores recent price rises against recent falls on a scale of 0 to 100. Above 70 is often read as 'overbought'.",
+      "more": "The Relative Strength Index, or RSI, looks at how strongly a share or index has risen compared with how much it has fallen over a recent period, usually 14 days. It turns that into one number between 0 and 100. Readings above 70 suggest prices have risen very fast and may pause; below 30 suggests they have fallen very fast. Think of a runner's heart rate: a very high reading does not mean the runner will stop, only that they are working hard. Market commentators quote RSI in daily outlooks, but it is a rough guide, not a forecast."
+    },
+    {
+      "term": "Overbought",
+      "definition": "A chart-reading term for a share or index that has risen so fast that some analysts expect a pause or small fall.",
+      "more": "Technical analysts study price charts and use indicators that measure how quickly prices have moved. When an index rises sharply for many days, these indicators flash 'overbought'. It does not mean the market must fall; it means the rise has been unusually steep, and some buyers may stop to take profits. Think of a runner who has sprinted the first lap of a race: they may need to slow down for a bit, even if they finish strongly. Reports often say an index is 'in the overbought zone' and that a 'mild pullback cannot be ruled out'. Markets can stay overbought for a long time."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Year-to-date",
+      "definition": "The period from 1 January of this year up to today. A 'year-to-date loss' compares today's level with the start of the year.",
+      "more": "Year-to-date, often written YTD, measures change from the first trading day of the calendar year to now. If the Nifty is down 1.5% year-to-date, it means it is 1.5% lower than where it began in January. It is like checking how much your weight has changed since New Year's Day, rather than since last week. News reports use it to give a longer view than daily moves. Note that India's financial year starts in April, so 'year-to-date' in market news usually means the calendar year unless stated otherwise."
+    },
+    {
+      "term": "Concentration risk",
+      "definition": "The danger of having too much money tied up in one company, sector or country, so a single shock hurts a lot.",
+      "more": "Concentration risk is the opposite of spreading your eggs across many baskets. If most of an investor's money sits in one area, a bad turn there can cause big losses. Some Asian markets, such as South Korea and Taiwan, are heavily weighted towards a few chip companies that depend on the artificial intelligence boom. When AI shares fall, those whole markets fall hard. A household that keeps all its savings in one cooperative bank faces the same kind of risk. Global funds reduce this risk by spreading money across countries, which can mean more money flowing to India."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "GDP",
+      "definition": "Gross domestic product: the total value of all goods and services produced in a country in a period.",
+      "more": "GDP is the broadest measure of the size of an economy. When news says 'GDP grew 7.8%', it means the economy produced 7.8% more, after adjusting for price rises, than in the same period a year earlier. Faster growth usually means more jobs, profits and tax income. Think of it as a household's total yearly earnings from every member's work. The RBI forecasts GDP growth at each policy meeting, and a strong forecast gives it more room to raise rates without worrying too much about slowing the economy."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Outsourcing",
+      "definition": "When a company pays another firm to do some of its work, such as accounts, IT or customer support, instead of doing it itself.",
+      "more": "Outsourcing means handing a job to a specialist outside firm. Big global companies often outsource their IT systems, payroll, accounting or call centres to Indian firms such as TCS, Infosys and Wipro, because those firms can do the work well and at lower cost. It is like a busy family hiring a tiffin service instead of cooking every meal. For India, outsourcing is a huge source of jobs and dollar earnings. In the news, a large outsourcing contract is called a 'deal win', and investors watch these closely because they bring years of steady revenue."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "Analyst rating",
+      "definition": "A recommendation from a brokerage's research team, such as 'Buy', 'Hold' or 'Sell', on a company's shares.",
+      "more": "Brokerages and banks employ analysts who study companies and publish views on their shares. A 'Buy' rating means they expect the price to rise, 'Hold' means they expect little change, and 'Sell' means they expect it to fall. They often add a target price for the next 12 months. When a firm starts covering a company for the first time, it is called 'initiating coverage'. These are opinions, not guarantees, and analysts are often wrong. Treat them like a film critic's star rating: useful information, but not a reason on its own to act."
+    },
+    {
+      "term": "Interest rate",
+      "definition": "The price of borrowing money, shown as a percentage per year. Borrowers pay it; savers earn it.",
+      "more": "An interest rate is what a lender charges for a loan, or what a bank pays you for keeping money with it. If you borrow ₹1 lakh at 10% a year, you pay about ₹10,000 a year in interest. Central banks such as the RBI and the US Federal Reserve set a key rate that guides all others. When they raise it, loans and EMIs tend to get costlier and FDs pay more. When they cut it, the opposite happens. Higher US rates can also pull global money towards America and away from countries like India."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "Mutual fund",
+      "definition": "A pool of money from many investors that a professional manager invests in shares, bonds or both.",
+      "more": "A mutual fund collects money from thousands of people and invests it on their behalf. Each investor owns 'units' whose value rises or falls with the fund's investments. It's like a group of friends pooling money to buy a big box of sweets and sharing them in proportion to what each paid. Most Indian SIPs go into mutual funds. Funds charge a small yearly fee. When you move money from one fund to another, the tax system usually treats it as selling one investment and buying another, which can create a tax bill."
+    },
+    {
+      "term": "Tariff",
+      "definition": "A tax a country charges on goods brought in from another country.",
+      "more": "A tariff makes imported goods more expensive, which can protect local makers but raises prices for buyers. If the US puts a 25% tariff on Indian shirts, a $10 shirt costs American shops $12.50 at the border, so they may buy fewer of them. That hurts Indian exporters and their workers. Over the past two years, US tariff decisions have moved stock markets worldwide. When analysts say a political change could bring a 'more measured approach to tariffs', they mean fewer sudden or very large new taxes on trade."
+    },
+    {
+      "term": "USTR",
+      "definition": "The Office of the US Trade Representative, the US government agency that negotiates trade deals and runs trade investigations.",
+      "more": "The USTR advises the US President on trade, negotiates trade agreements with other countries and carries out investigations under US trade laws such as Section 301. Its head, the US Trade Representative, is a senior member of the government. For India, the USTR is the main office on the other side of the table in trade talks. It is a bit like the person a housing society sends to negotiate with the builder. News reports mention it whenever the US announces tariffs, opens trade probes or holds talks on a trade deal."
+    },
+    {
+      "term": "Section 301",
+      "definition": "A US trade law that lets the US government investigate other countries' trade practices and put tariffs on their goods if it finds them unfair.",
+      "more": "Section 301 is part of a 1974 US trade law. It allows the office of the US Trade Representative (USTR) to investigate whether another country's policies hurt American businesses. If it decides they do, the US can respond with tariffs, which are extra taxes on imports from that country. The US used it heavily against China from 2018. Think of a housing society committee that investigates a neighbour's complaint and then decides on a fine. News reports about Section 301 usually discuss which countries and goods could face new US tariffs, and how high they might be."
+    },
+    {
+      "term": "Excess capacity",
+      "definition": "When a country's factories can make far more of something than its own people buy, so the extra is sold abroad, often cheaply.",
+      "more": "Capacity is how much a factory can produce. Excess capacity, or overcapacity, means a country can make much more steel, solar panels or chemicals than its home market needs. The extra goods are exported, and if they are sold cheaply they can hurt factories in other countries. Imagine a village with so many mango orchards that it floods the next town's market with cheap mangoes, and local growers there struggle to compete. The US is investigating 16 economies, including India, for excess capacity, and says it may respond with tariffs."
+    },
+    {
+      "term": "Trade deal",
+      "definition": "An agreement between two countries on the taxes and rules for goods and services they sell to each other.",
+      "more": "A trade deal sets the import taxes (tariffs) and rules that two or more countries apply to each other's goods and services. Lower tariffs make it cheaper to sell abroad, which can help exporters and their workers. For India, a deal with the US matters because the US is one of its biggest customers, especially for IT services, medicines, textiles and gems. It is like two neighbouring shopkeepers agreeing not to charge each other an entry fee. News about trade talks often moves exporters' shares even before anything is signed."
+    },
+    {
+      "term": "Houthis",
+      "definition": "An armed group that controls much of Yemen and has attacked ships and Saudi targets.",
+      "more": "The Houthis are an armed movement that controls large parts of Yemen, including its capital. They are opposed to Saudi Arabia and are widely reported to be backed by Iran. Over the years they have fired missiles and drones at Saudi oil sites and at ships in the Red Sea. Because Saudi Arabia is one of the world's largest oil exporters, any attack on its facilities can push oil prices up, even if supply is not actually cut. For India, which imports most of its oil, such news matters for fuel prices and the rupee."
+    },
+    {
+      "term": "Refinery",
+      "definition": "A large plant that turns crude oil into usable fuels such as petrol, diesel and jet fuel.",
+      "more": "Crude oil straight from the ground cannot go into a car. A refinery heats and separates it into products such as petrol, diesel, LPG, kerosene and jet fuel. Big refineries can process hundreds of thousands of barrels a day. It is similar to a dairy that takes raw milk and turns it into packaged milk, curd, butter and ghee. India has some of the world's largest refineries, such as Reliance's in Jamnagar. When a refinery in a big oil-exporting country is attacked or shut, traders worry about supply, and oil prices can jump."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Futures",
+      "definition": "Contracts to buy or sell something, such as gold or shares, at a fixed price on a future date.",
+      "more": "A futures contract locks in a price today for a deal that settles later, for example gold for December delivery. Traders use futures to protect themselves against price swings or to bet on where prices will go. On MCX, gold and silver futures are traded every day, and their prices are a quick guide to where the metal is heading. It's like booking a wedding hall today at today's rate for a date months away. News reports about 'MCX gold' usually mean the price of the nearest futures contract."
+    },
+    {
+      "term": "Geopolitical risk",
+      "definition": "The danger that wars, attacks or tensions between countries disrupt trade, oil supplies or markets.",
+      "more": "Geopolitical risk covers events like wars, terror attacks, sanctions or diplomatic fights that can hurt economies. Markets react because such events can cut supplies of oil, food or goods, or scare investors into selling. When fighting flares up in West Asia, which produces much of the world's oil, traders often add a 'risk premium' to the oil price, meaning they pay extra in case supply is lost. Think of how vegetable prices can rise in a city on rumours of a truckers' strike, even before any trucks actually stop. The worry alone moves prices."
+    },
+    {
+      "term": "Risk premium",
+      "definition": "The extra amount buyers pay, or sellers demand, because of the fear that something bad might happen, even before it actually does.",
+      "more": "A risk premium is the part of a price that comes from worry rather than from today's facts. In oil, if attacks threaten supply, traders bid prices up in case barrels go missing later, even when every barrel is still flowing. It is like vegetable prices rising in a market when people hear a truckers' strike might start: nothing has run out yet, but buyers pay extra to be safe. News reports say the premium 'eases' when the fear fades, and prices can then drop quickly."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "OPEC+",
+      "definition": "A group of major oil-producing countries, led by Saudi Arabia and Russia, that meets to agree how much oil to pump.",
+      "more": "OPEC is the Organization of the Petroleum Exporting Countries, a club of oil producers such as Saudi Arabia, Iraq and Kuwait. OPEC+ adds other big producers, most importantly Russia. Together they pump a large share of the world's oil, so when they agree to produce more or less, global prices can move. It is a bit like a group of big vegetable wholesalers in a mandi deciding together how many trucks to send to market each week. India buys most of its oil from abroad, so OPEC+ decisions matter for our fuel costs and the rupee."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency in terms of another, such as how many rupees buy one US dollar.",
+      "more": "The exchange rate tells you how much of your currency you need to buy foreign money. At 94.92, one US dollar costs ₹94.92. If it moves to 94.50, the rupee has strengthened; if to 95.50, it has weakened. The rate affects the cost of imports like oil and electronics, foreign travel and studying abroad, and the earnings of exporters. It's like the price of onions at the mandi: it changes daily with supply and demand. News reports quote it most evenings."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "Record low",
+      "definition": "The weakest level a price or currency has ever reached.",
+      "more": "For the rupee, a record low means the most rupees ever needed to buy one US dollar. News reports often compare the day's level with the record, saying the rupee is 'near' or 'at' its all-time low. Breaking a record low can grab headlines and sometimes prompts the RBI to step in by selling dollars. It's like a team's lowest-ever score: the number matters mostly because of what it says about the trend. For you, a weaker rupee mainly means imports, foreign travel and overseas fees cost more."
+    },
+    {
+      "term": "MCX",
+      "definition": "The Multi Commodity Exchange of India, where gold, silver, oil and other commodities are traded.",
+      "more": "MCX is India's main exchange for trading commodities such as gold, silver, crude oil, natural gas and metals. Most trading is in futures contracts, which are agreements on a price for a future date. MCX gold prices are a common guide to what jewellers charge, though shop prices also include GST and making charges. It's like a big wholesale mandi for metals and energy. News reports quote MCX gold per 10 grams."
+    },
+    {
+      "term": "Silver",
+      "definition": "A precious metal used in jewellery and coins and also in industry, for example in solar panels and electronics.",
+      "more": "Silver is often grouped with gold as a precious metal, and Indian families buy it for jewellery, utensils and gifts. Unlike gold, a large share of silver is used by industry, in solar panels, electronics and car parts. So its price moves with both fear in markets and the health of factories. It tends to swing more sharply than gold. On MCX, silver futures are quoted in rupees per kilogram. News reports usually mention silver right after gold in daily commodity updates."
+    },
+    {
+      "term": "Safe haven",
+      "definition": "An investment people buy in uncertain times because they expect it to hold its value, such as gold.",
+      "more": "When people are worried, about war, inflation or a crisis, they often move money into things they trust to keep their value. Gold is the classic safe haven, especially in India, where families have kept gold for generations. US government bonds and the US dollar are also seen as safe havens. But a safe haven can still fall in price. When interest rates rise, for example, investors can earn a good return on safe bonds instead, and gold, which pays no interest, can become less attractive."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Stock exchange",
+      "definition": "An organised marketplace where shares are bought and sold. India's main ones are the NSE and the BSE.",
+      "more": "A stock exchange brings buyers and sellers together electronically, matches their orders, and makes sure trades are settled so money and shares change hands safely. You reach it through a broker such as a trading app. It's like a well-run mandi with fixed rules, weighing scales and inspectors, so strangers can trade with trust. The NSE handles most Indian share trading. Exchanges earn fees from each trade, which is why a busy market is good business for them."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Issue price",
+      "definition": "The price per share at which a company sold its shares to investors in its IPO.",
+      "more": "In most Indian IPOs, the company announces a price band, say ₹30 to ₹32, and investors bid within it. The final price, usually the top of the band, is the issue price. Everyone who gets shares pays that price. On listing day, the share's trading price is compared with the issue price to see whether IPO investors gained or lost. Think of it as the MRP printed on a new product at launch: once it hits the open market, what people are willing to pay can be higher or lower."
+    },
+    {
+      "term": "Post-listing high",
+      "definition": "The highest price a share has reached since it started trading on the stock exchange.",
+      "more": "When a company lists on the stock market through an IPO, its trading history begins that day. A post-listing high is the highest level it has touched since then. It is different from a 52-week high only when the company has been listed for less than a year. Think of a new restaurant's busiest day since it opened: it is a record, but only for a short history. News reports use the phrase for newly listed companies to show how far the share has come since its debut."
+    },
+    {
+      "term": "Market capitalisation",
+      "definition": "The total value of all of a company's shares at today's price. Added up across companies, it shows the value of the whole market.",
+      "more": "Market capitalisation, or market cap, is the share price multiplied by the number of shares a company has issued. Add up the market cap of every company on the BSE and you get the value of the whole exchange. When headlines say 'investors lost ₹6 lakh crore', they mean this total fell by that much during the day. It's like the estimated value of every house in your colony falling because prices nearby dropped: nobody paid anyone, and the loss is only on paper unless people sell."
+    },
+    {
+      "term": "Target price",
+      "definition": "The price an analyst expects a share to reach, usually within about a year.",
+      "more": "Brokerage firms study companies and publish a target price along with a rating like 'buy', 'outperform' or 'sell'. A target is an educated guess, not a promise, and analysts often change targets as news changes. Different firms can have very different targets for the same share. It's like a weather forecast: useful to know, but it can be wrong. News reports quote target prices often, for example 'Macquarie sees the stock reaching ₹1,965'. Market Primer reports these views but never recommends buying or selling."
+    },
+    {
+      "term": "Thanksgiving",
+      "definition": "A national holiday in the US, on the fourth Thursday of November, when American stock markets are closed.",
+      "more": "Thanksgiving is one of the biggest holidays in the United States, a bit like Diwali in how families gather. US stock exchanges close for the day, and the next day, called Black Friday, has a shorter session that ends early. Because US markets set the mood for much of the world, a US holiday often means thinner, quieter trading elsewhere, including India, the next morning. Indian investors who follow global cues will find no fresh US market moves for Thursday, so attention shifts to other news such as oil prices and Asian markets."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Dow Jones",
+      "definition": "A US stock index of 30 large American companies, one of the world's most watched market numbers.",
+      "more": "The Dow Jones Industrial Average, usually just 'the Dow', tracks 30 big US companies such as Apple, JPMorgan and Coca-Cola. It is one of the oldest stock indices in the world. Indian news reports mention it because what happens on Wall Street overnight often sets the mood for Asian and Indian markets the next morning. It is like checking the weather in a big neighbouring city before you step out. The S&P 500, which covers 500 companies, and the tech-heavy Nasdaq are the other two US indices you will often see quoted."
+    },
+    {
+      "term": "Nvidia",
+      "definition": "A US company that designs the computer chips most widely used to build and run artificial intelligence (AI) systems.",
+      "more": "Nvidia began by making graphics chips for video games. Its chips turned out to be very good at the huge number of calculations AI needs, so tech giants have bought them in vast quantities. That made Nvidia one of the most valuable companies in the world. Its suppliers, such as chipmakers in Taiwan and memory makers in South Korea, rise and fall with it. So news about Nvidia, such as its quarterly earnings or a change in its leadership, can move share markets across Asia and the US within hours."
+    },
+    {
+      "term": "PCE inflation",
+      "definition": "A US measure of how fast the prices of the things American households buy are rising; it is the US central bank's preferred inflation gauge.",
+      "more": "PCE stands for personal consumption expenditures, which means everything people spend money on, from food to doctor's visits. The PCE price index tracks how fast those prices are rising. The US Federal Reserve uses it as its main inflation guide, with a goal of about 2% a year. If PCE inflation comes in higher than expected, investors worry the Fed will keep interest rates high for longer, which can hurt share prices around the world. It is like India's consumer price inflation figure, but for America. News reports watch it closely before Fed meetings."
+    },
+    {
+      "term": "Core inflation",
+      "definition": "Inflation measured without food and fuel prices, which jump around a lot, to show the underlying trend in prices.",
+      "more": "Food and fuel prices can swing sharply because of weather, wars or oil supply. Core inflation leaves them out to show whether price rises are spreading to everything else, like clothes, rent, haircuts and services. It's like judging a cricketer by their average over many matches rather than one lucky or unlucky innings. Central banks such as the RBI and the US Federal Reserve watch core inflation closely. If core inflation is rising, they worry that high prices are becoming widespread and may keep interest rates high for longer."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Central bank",
+      "definition": "A country's top money authority, which sets key interest rates and manages the currency. India's is the RBI.",
+      "more": "A central bank manages a country's money supply and is the 'bank for banks'. The Reserve Bank of India sets the repo rate, regulates banks and manages the rupee. In the US it is the Federal Reserve; in South Korea, the Bank of Korea. Central banks raise interest rates to cool inflation and cut them to support growth. Think of it as the thermostat of the economy: turn it up or down to keep things from getting too hot or too cold. Their decisions move loan rates, currencies and share prices around the world."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when describing 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it with Japan's Nikkei."
+    },
+    {
+      "term": "Stoxx 600",
+      "definition": "An index of 600 large and mid-sized companies across Europe, used as a scoreboard for European shares.",
+      "more": "The Stoxx Europe 600 tracks 600 companies from about 17 European countries, including Britain, Germany, France and Switzerland. It is Europe's version of a broad market scoreboard, much like the Nifty is for India. Germany's own main index is the DAX, which tracks 40 big German companies. When Indian news mentions 'European markets', it is usually referring to these indices. Because European markets open in the afternoon India time, their early moves can affect how Indian shares trade in the last hours of the day."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A computer chip, the tiny electronic part that powers phones, computers, cars and AI systems.",
+      "more": "Semiconductors, or chips, are made from materials like silicon that can control electricity very precisely. Memory chips store data, and processors do the calculations. AI data centres need huge numbers of advanced chips, so chip makers in South Korea, Taiwan, Japan and the US have boomed. Think of chips as the engines of the digital world. India mostly imports chips but is building its own factories. When investors worry that AI spending will slow, chip-maker shares are among the first to fall."
+    },
+    {
+      "term": "Bargain hunting",
+      "definition": "Buying shares after a sharp fall, in the hope that prices have become cheap.",
+      "more": "Bargain hunting happens when investors step in after a big drop, believing good companies are now selling at a discount. It is like shoppers rushing to a sale after prices have been slashed. It can help markets bounce back after a bad day. But a share that has fallen is not automatically cheap; sometimes the fall reflects real problems. News reports use the phrase to explain a rebound that follows a selloff, especially when no fresh good news has arrived."
+    }
+  ]
+}
