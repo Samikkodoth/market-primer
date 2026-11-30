@@ -1,0 +1,563 @@
+{
+  "date": "2026-11-30",
+  "session_label": "Monday 30 November 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex surged 1,682 points to 85,021 and the Nifty ended at 26,151, its high for the day, as global tech shares rebounded and foreign money flowed in; ICICI Bank led a bank rally, the rupee jumped 65 paise to 92.35, and data after the close showed the economy grew 7.9% in July–September.",
+  "mood": "Upbeat",
+  "mood_note": "A strong, broad day. Almost every sector rose, big companies led, and the Nifty is now within 1% of its record high. A rebound in tech shares across Asia and steady foreign buying lifted the mood, while the RBI's decision on Friday, with a rate hike expected, is the next test.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "On Friday, foreign investors bought a net ₹1,634.33 crore of Indian shares, provisional exchange data showed. Over the four-day week to Friday, they bought about ₹17,630 crore, and domestic institutions about ₹6,333 crore.",
+    "We reported Friday's rupee close as 92.98 (provisional). Reports today said it ended Friday at around 93, after a fall of about 62 paise. Today it recovered all of that and more.",
+    "On Friday we said economists expected GDP growth of about 7.6% for July–September. The actual figure, out this evening, was 7.9%."
+  ],
+  "one_minute": [
+    "The Sensex rose 1,681.76 points (2.02%) to 85,021.02 and the Nifty 50 rose 543.35 points (2.12%) to 26,150.55, closing at the day's high and 0.84% below its record.",
+    "Banks led the rally, with the Nifty Bank up 2.77% and ICICI Bank up 5.75%. IT, pharma and realty also rose more than 2%. Smallcaps gained less, about 0.6%.",
+    "India's GDP grew 7.9% in July–September, above forecasts, with factories and builders strong but farming slowing to 2.1%. The figure came out after the market closed.",
+    "MSCI's index changes took effect, adding LIC, Adani Green, Coforge and Meesho, with about $2 billion of inflows expected. The rupee rose 65 paise to 92.35 per dollar.",
+    "Chip shares rebounded across Asia: South Korea's Kospi jumped 6.21%. Brent crude rose about 1% to $96.49. The RBI's rate decision is due on Friday."
+  ],
+  "big_picture": "November has been a remarkable month for Indian shares. Foreign investors have bought at a record pace, and the Nifty is now within 1% of its all-time high of 26,373.20. Today's jump reversed Friday's dip in one go.\n\nThe economy is giving that rally some support. Growth of 7.9% in July–September beat expectations, with factories, builders and services all strong. Farming is the weak spot after bad weather.\n\nBut the week ahead carries real risks. Inflation is running high, and markets expect the RBI to raise interest rates on Friday, which would make loans costlier. Oil is still near $96 a barrel because of attacks on ships and oil sites in West Asia. And the tech rebound in Asia comes after weeks of sharp swings, so it may not last.",
+  "chain": [
+    {
+      "label": "Asian tech rebounds",
+      "note": "Chip shares bounced back, and South Korea's Kospi jumped 6.21%."
+    },
+    {
+      "label": "Risk appetite returns",
+      "note": "Global investors became more willing to buy shares in markets like India."
+    },
+    {
+      "label": "Foreign money flows in",
+      "note": "Steady foreign buying plus MSCI index changes brought fresh demand for Indian shares."
+    },
+    {
+      "label": "Rupee strengthens",
+      "note": "Foreign buying lifted the rupee 65 paise to 92.35 per dollar."
+    },
+    {
+      "label": "Sensex jumps 1,682 points",
+      "note": "Banks led, and the Nifty closed at the day's high, 0.84% below its record."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "85,021.02",
+      "change": "+1,681.76 (+2.02%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It more than reversed Friday's fall."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "26,150.55",
+      "change": "+543.35 (+2.12%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It closed at the day's high, 0.84% below its record."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "64,787.15",
+      "change": "+2.77%",
+      "direction": "up",
+      "what_it_is": "This tracks India's biggest bank shares. Banks led today's rally."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "33,443.70",
+      "change": "+2.09%",
+      "direction": "up",
+      "what_it_is": "This tracks India's biggest software and IT services companies. It rose with tech shares across Asia."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "62,976.70",
+      "change": "+1.83%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 medium-sized companies. They nearly kept pace with the big indices."
+    },
+    {
+      "name": "Nifty Smallcap 250",
+      "value": "17,943.45",
+      "change": "+0.64%",
+      "direction": "up",
+      "what_it_is": "This tracks 250 smaller companies. They gained much less than the big companies today."
+    },
+    {
+      "name": "India VIX",
+      "value": "16.23",
+      "change": "-1.91%",
+      "direction": "down",
+      "what_it_is": "A gauge of how much traders expect the Nifty to swing. It eased as markets rose."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.35",
+      "change": "+65 paise",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs (provisional close). A lower number means a stronger rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$96.49",
+      "change": "+1.10%",
+      "direction": "up",
+      "what_it_is": "The international price of a barrel of oil, as reported by HDFC Sky. It remains below $100."
+    },
+    {
+      "name": "GDP growth (Jul–Sep)",
+      "value": "7.9%",
+      "change": "vs 7.8% in Apr–Jun",
+      "direction": "up",
+      "what_it_is": "How much more India produced than a year earlier, after removing price rises. Released after the market closed."
+    },
+    {
+      "name": "FII net buying (Friday)",
+      "value": "₹1,634 crore",
+      "change": "net bought",
+      "direction": "up",
+      "what_it_is": "How much more foreign investors bought than sold in Indian shares on Friday (provisional)."
+    },
+    {
+      "name": "Kospi (South Korea)",
+      "value": "5,221.17",
+      "change": "+6.21%",
+      "direction": "up",
+      "what_it_is": "South Korea's main share index, heavy with chipmakers. Its jump led Asia's rally."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-jumps-1682-nifty-26150-banks-lead",
+      "category": "Stock market",
+      "title": "Sensex jumps 1,682 points to 85,021 and Nifty ends at 26,151, its high for the day, as banks lead a broad rally",
+      "tldr": "The Sensex rose 1,681.76 points, or 2.02%, to 85,021.02, and the Nifty 50 rose 543.35 points, or 2.12%, to 26,150.55. It was the opposite of Friday: big companies led, with banks, IT and pharma all up more than 2%, and the Nifty is now less than 1% below its record high.",
+      "what_happened": "The Sensex closed 1,681.76 points, or 2.02%, higher at 85,021.02, and the Nifty 50 rose 543.35 points, or 2.12%, to 26,150.55, HDFC Sky and Business Standard reported. The Nifty opened at 25,785.70 and finished at the highest point of the day. It is now 222.65 points, or 0.84%, below its record high of 26,373.20.\n\nNearly every sector rose. The Nifty Bank index gained 2.77% to 64,787.15, realty rose 2.73%, PSU banks 2.70%, pharma 2.56% and IT 2.09%. Only media and consumer durables slipped.\n\nICICI Bank was the best performer in the Nifty 50, up 5.75%, followed by Eternal (up 5.18%), NTPC (4.88%), Tech Mahindra and Power Grid. Tata Consumer Products fell most, down 3.71%, with Adani Ports, Dr Reddy's, Max Healthcare and ONGC also lower.\n\nMidsized companies kept pace, with the Nifty Midcap 100 up 1.83%, but smaller companies gained less: the Nifty Smallcap 250 rose 0.64%. The India VIX, a gauge of expected swings, eased 1.91% to 16.23.",
+      "simple_explanation": "The market's two main scoreboards jumped by about 2% today. That is a big move for a single day. On Friday they had fallen about 1%, so today more than made up for it.\n\nThis time the biggest companies did the heavy lifting, especially banks like ICICI Bank and HDFC Bank. Because big companies count the most in the Sensex and Nifty, their rise pushed the headline numbers sharply higher.\n\nThe Nifty is now very close to the highest level it has ever reached.",
+      "analogy": "On Friday the class toppers had a bad test and dragged the class average down. Today they bounced back with top marks, and because their scores count extra, the average jumped. Most of the other students also did a bit better, though not as dramatically.",
+      "why": "Reports pointed to several reasons working together. Technology shares around the world bounced back, with markets in South Korea and Taiwan jumping, which improved the mood everywhere, HDFC Sky said. Foreign investors kept buying Indian shares, and money linked to MSCI's index changes, which took effect today, added to the demand. Oil prices stayed below $100 a barrel, and the rupee strengthened, which also helped.\n\nBanks gained most. They are the heaviest part of the Nifty, so their 2.77% rise mattered a lot for the index.\n\nIndia's GDP figures came out only after the market closed, so they did not drive today's move.",
+      "implications": {
+        "you": "If you hold a Nifty 50 index fund or a large-company fund, it rose about 2% today, more than reversing Friday's fall. Smallcap funds probably rose less. One strong day says little about the long term, and your SIPs carry on regardless.",
+        "markets": "With the Nifty within 1% of its record high, traders will watch whether it can break above 26,373. The RBI's interest rate decision on Friday is the next big event, and markets expect a rate hike.",
+        "economy": "A share rally has no direct effect on the real economy. But rising share prices can make companies more confident about raising money and investing.",
+        "prices": "No direct effect on everyday prices from the share market rally itself."
+      },
+      "watch": "Whether the Nifty can close above its record of 26,373.20, how markets react on Tuesday to the 7.9% GDP figure, and the RBI's policy decision on Friday, 4 December.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Nifty Bank",
+        "Midcap",
+        "Smallcap",
+        "India VIX",
+        "Record high",
+        "MSCI",
+        "Index fund"
+      ],
+      "explainers": {
+        "like12": "Imagine the Sensex as a scoreboard that adds up the share prices of India's 30 biggest companies. Today it jumped by about 2%, which is a lot for one day.\n\nWhy? On Friday, people had been nervous and sold shares. Over the weekend, the mood changed. Big technology companies around the world, especially those making computer chips in Korea and Taiwan, bounced back strongly. When markets elsewhere cheer, Indian investors often feel braver too.\n\nForeign investors also kept buying Indian shares. Banks, which are the heaviest players on the scoreboard, rose the most. ICICI Bank alone went up almost 6%.\n\nNow the Nifty is very close to its best score ever. Everyone is watching to see whether it can beat that record.",
+        "real_life": "Sneha, 29, is a nurse in Pune earning ₹45,000 a month. She puts ₹3,000 a month into a Nifty 50 index fund through an SIP and has about ₹1.5 lakh in it.\n\nOn Friday her fund fell about 1%, roughly ₹1,500 on paper. Today it rose about 2%, roughly ₹3,000, so she is ahead of where she was last Thursday.\n\nNone of this money is real until she sells, and she does not plan to for many years. Days like Friday and today are a good reminder that markets swing up and down. Her SIP simply buys more units when prices are low and fewer when they are high, so she does not need to react to either day."
+      }
+    },
+    {
+      "id": "india-gdp-grows-7-9-percent-july-september",
+      "category": "Economy",
+      "title": "India's economy grew 7.9% in July–September, faster than expected, as factories and builders powered ahead",
+      "tldr": "India's GDP grew 7.9% in July–September 2026 compared with a year earlier, the government said after the market closed. That beat the 7.6% economists expected in a Reuters poll. Manufacturing, construction and services grew strongly, but farming slowed to 2.1% after bad weather.",
+      "what_happened": "India's real GDP grew 7.9% in the July–September quarter, the second quarter of the 2026-27 financial year, the Ministry of Statistics said on Monday evening, ANI and Business Standard reported. That is slightly faster than the 7.8% recorded in April–June, and above the 7.6% median forecast in a Reuters poll of economists. Growth for April–September as a whole was 7.9%.\n\nNominal GDP, which includes price rises, grew 12.5%.\n\nBy sector, manufacturing grew 9.3%, construction 9.8% and services about 8.8%, led by finance, real estate, IT and professional services, Business Standard, Outlook and others reported. Agriculture was the weak spot: it slowed to 2.1% from 3.6% in the previous quarter, after bad weather hit crops.\n\nPrime Minister Narendra Modi welcomed the data, calling India a global bright spot.",
+      "simple_explanation": "GDP is the total value of everything a country produces in a period: crops, cars, haircuts, software and so on. It is the biggest single report card for an economy.\n\nToday's report card says India produced 7.9% more in July–September than in the same months last year. That is fast. Most large economies grow by 1% to 3% a year.\n\nThe growth came mainly from factories, construction and services. Farming, which employs many people in villages, grew much more slowly because of bad weather.",
+      "analogy": "Think of a family shop that sold 7.9% more goods this festive season than last year. The owner is happy. But if one counter, say the vegetable section, barely grew because the supplier's crop failed, that tells you something about where the strength is and where it is not.",
+      "why": "Economists had expected growth of around 7.6%, so the faster figure was a pleasant surprise. Strong manufacturing and construction suggest companies and the government are still building and investing.\n\nThe weak farm figure matters because many households in rural India depend on agriculture, and poor harvests can push up food prices.\n\nThe timing is also important. The RBI decides on interest rates on Friday, and markets expect a rate hike to fight inflation. Strong growth makes it easier for the RBI to raise rates, because the economy looks able to cope with costlier loans.",
+      "implications": {
+        "you": "Fast growth usually means steadier hiring and better pay rises over time, especially in manufacturing, construction and services. The effect on any one person is slow and indirect.",
+        "markets": "Investors will react to the figure on Tuesday, since it came out after trading ended. A strong economy supports company profits, which is good for shares over time.",
+        "economy": "Growth near 8% keeps India among the fastest-growing big economies. The slowdown in farming is the main worry, as it affects rural incomes and food supply.",
+        "prices": "Strong growth with high oil prices could keep inflation pressure up, and weak farm output could push food prices higher. That is one reason the RBI may raise interest rates on Friday."
+      },
+      "watch": "How shares react on Tuesday, and whether the RBI mentions the strong growth figure when it announces its interest rate decision on Friday.",
+      "terms": [
+        "GDP",
+        "Real GDP",
+        "Nominal GDP",
+        "Gross value added (GVA)",
+        "Rate hike",
+        "Repo rate",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "Imagine adding up the value of everything made and every service done in India in three months: every rice harvest, every car, every haircut, every app built. That total is called GDP.\n\nToday the government said India's total for July to September was 7.9% bigger than the same three months last year. That is like a school that ran 100 events last year running about 108 this year.\n\nFactories and builders did especially well. They made a lot more things and built a lot more buildings and roads.\n\nFarmers had a tougher time. Bad weather damaged some crops, so farming grew only a little. That shows even a fast-growing country can have parts that struggle.",
+        "real_life": "Imran, 38, works as a site supervisor for a construction company in Hyderabad and earns ₹55,000 a month. He also has a home loan with an EMI of ₹22,000.\n\nToday's report says construction grew 9.8%, one of the fastest parts of the economy. For Imran, that suggests his company is likely to stay busy, which supports his job.\n\nBut there is a flip side. With the economy strong and prices rising, the RBI is expected to raise interest rates on Friday. If it does, banks may raise rates on floating home loans, and Imran's EMI or loan tenure could go up after his bank resets the rate. Strong growth is good news for his job, but it may make his loan a little costlier."
+      }
+    },
+    {
+      "id": "msci-rejig-lic-adani-green-coforge-meesho-inflows",
+      "category": "Foreign money",
+      "title": "MSCI's index changes take effect, with about $2 billion expected to flow into Indian shares",
+      "tldr": "Changes to MSCI's global indices took effect at Monday's close, adding LIC, Adani Green Energy, Coforge and Meesho to the MSCI India index and dropping PI Industries. India's share of MSCI's emerging markets index rises to 11.7%, and analysts estimated this could bring in about $2 billion from funds that copy the index.",
+      "what_happened": "MSCI, a company whose stock market indices are followed by huge global funds, announced on 11 November that it would add Life Insurance Corporation of India (LIC), Adani Green Energy, Coforge and Meesho to its MSCI India index and remove PI Industries, Business Standard reported. The changes took effect at the close of trading on Monday, BusinessToday said.\n\nIndia's weight in the MSCI Emerging Markets index rises from 11.5% to 11.7%, Kotak Neo and others reported. Analysts estimated this could bring around $2 billion into Indian shares from passive funds, with Nuvama giving a range of $1.5 billion to $2 billion.\n\nCoforge was expected to receive the most, roughly $616 million to $630 million by different estimates, followed by LIC at about $470 million. Some existing members, including NTPC, Grasim, Eicher Motors and Cipla, were expected to see some selling as their weights shrink.",
+      "simple_explanation": "MSCI makes lists of companies, called indices. Huge funds around the world promise to own exactly the companies on those lists.\n\nA few times a year, MSCI updates its lists. This time it added four Indian companies and dropped one. It also gave India a slightly bigger slice of its list of emerging market countries.\n\nWhen the list changes, the funds that copy it must buy the new companies and adjust everything else. That means a lot of buying of Indian shares, all on one day.",
+      "analogy": "Imagine a popular food guide that lists the best restaurants in each city. Thousands of tourists only eat where the guide says. When the guide adds four new restaurants in Mumbai, those places suddenly get a rush of customers, even though the food did not change overnight.",
+      "why": "Passive funds must follow the index exactly, so they buy at the closing price on the day the change takes effect. This creates a predictable wave of foreign buying. Reports cited MSCI-related inflows as one reason for today's rally.\n\nIt also adds to a record month. Foreign investors have bought Indian shares heavily in November, and a bigger weight for India in MSCI's index means more global money is automatically pointed at Indian companies over time.",
+      "implications": {
+        "you": "If you own LIC, Coforge, Adani Green or Meesho shares, or a fund that holds them, you may have seen extra trading in them recently. For most people, the effect is indirect: steady foreign buying has helped lift the whole market this month.",
+        "markets": "Shares often rise before an index inclusion and can cool off afterwards once the forced buying is done. Traders will watch whether the newly added stocks hold their gains in the coming days.",
+        "economy": "Foreign money coming into Indian shares supports the rupee, because foreign investors must buy rupees to invest here.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "How the newly added stocks trade on Tuesday after the forced buying is done, and the final figures for foreign investor buying in November.",
+      "terms": [
+        "MSCI",
+        "Index rebalancing",
+        "Passive fund",
+        "Index weight",
+        "FII",
+        "Emerging market"
+      ],
+      "explainers": {
+        "like12": "Imagine there is a famous 'best players' list that many sports coaches around the world copy. If a player is on the list, every coach must pick him for their team.\n\nMSCI makes lists like that, but for companies. Giant investment funds around the world copy MSCI's lists exactly.\n\nToday, MSCI added four Indian companies to its list: LIC, Adani Green Energy, Coforge and Meesho. It also gave India a slightly bigger share of the list.\n\nSo all those coaches, the global funds, had to go out and buy these Indian companies' shares at once. Experts guessed they would spend about $2 billion. That is a lot of buying, and it helped push Indian shares up today.",
+        "real_life": "Priya, 31, is a software tester in Bengaluru earning ₹70,000 a month. She owns a few LIC shares she bought during its IPO and invests ₹5,000 a month in a flexi-cap mutual fund.\n\nToday LIC joined a global MSCI index. That means big foreign funds that copy the index had to buy LIC shares. Priya does not need to do anything. The inclusion does not change LIC's business, its profits or its dividends.\n\nWhat it does change is who owns the shares. More foreign funds will now hold LIC, which can lead to more trading. Priya's mutual fund may also benefit indirectly, because steady foreign buying has helped the overall market rise this month. But index changes do not guarantee that a share keeps rising afterwards."
+      }
+    },
+    {
+      "id": "rupee-jumps-65-paise-92-35-oil-96",
+      "category": "Rupee and oil",
+      "title": "Rupee jumps 65 paise to 92.35 per dollar, wiping out Friday's fall, as oil holds near $96",
+      "tldr": "The rupee rose 65 paise to 92.35 per dollar (provisional), fully recovering Friday's loss, helped by foreign money flowing into Indian shares. Brent crude rose about 1% to $96.49 a barrel as ships kept facing attacks near the Strait of Hormuz, but oil stayed below $100.",
+      "what_happened": "The rupee rose 65 paise to end at 92.35 against the US dollar on a provisional basis, Telangana Today and AIR News reported. It opened at 92.91 and touched 92.30 at its strongest. That more than reversed Friday's fall of about 62 paise to around 93. Dilip Parmar of HSL Prime Research said the rupee led Asian currencies higher, HDFC Sky reported.\n\nTraders credited foreign money flowing into Indian shares. Foreign investors bought a net ₹1,634.33 crore of Indian shares on Friday, according to provisional exchange data, and have been heavy buyers all month.\n\nBrent crude, the international oil benchmark, rose 1.10% to $96.49 a barrel, HDFC Sky said. A third tanker was reported to have hit a naval mine in the Strait of Hormuz, and fewer ships than usual are crossing it.",
+      "simple_explanation": "The rupee's price is how many rupees you need to buy one US dollar. Today you needed 92.35, down from about 93 on Friday. Fewer rupees per dollar means the rupee got stronger.\n\nThe main reason is foreign investors. When they buy Indian shares, they first have to swap dollars for rupees. Lots of buying means lots of demand for rupees.\n\nOil is the main thing pulling the other way. India buys most of its oil from abroad and pays in dollars, so costly oil means India needs more dollars.",
+      "analogy": "Think of the rupee like tickets to a popular concert. When many foreign fans want tickets (rupees) to see the show (Indian shares), the ticket price goes up. When India has to buy a lot of oil, it is like many Indians wanting dollars to travel abroad, which pushes the other way.",
+      "why": "Foreign investors have been buying Indian shares at a record pace in November, and today's MSCI index changes were expected to bring more. Each purchase needs rupees, which supports the currency. Reports also mentioned that companies' usual month-end need for dollars eased.\n\nOil matters because India imports most of the oil it uses. Every rise in the oil price increases India's import bill, which raises demand for dollars and weakens the rupee. Attacks on ships and oil sites in West Asia keep that risk alive, even though prices are well below their peak earlier in the year.",
+      "implications": {
+        "you": "A stronger rupee makes things priced in dollars slightly cheaper: foreign travel, overseas university fees, imported gadgets and money sent to family abroad. A 65-paise move is under 1%, so the effect on any single bill is small.",
+        "markets": "A firmer rupee tends to encourage more foreign investment, because foreign investors earn more in dollars when the rupee rises. Exporters such as IT companies earn slightly fewer rupees for each dollar.",
+        "economy": "If oil stays below $100, India's import bill is easier to manage. A sudden jump in oil from more attacks in the Gulf remains the biggest risk.",
+        "prices": "Petrol and diesel prices in India are not changed daily in line with global oil, so there is no immediate effect at the pump. A stronger rupee slightly lowers the rupee cost of imported goods."
+      },
+      "watch": "Whether foreign buying continues in December, the final rupee close published later by PTI, and any further attacks on ships near the Strait of Hormuz.",
+      "terms": [
+        "Paise",
+        "Rupee appreciation",
+        "FII",
+        "Brent crude",
+        "Strait of Hormuz",
+        "Import bill"
+      ],
+      "explainers": {
+        "like12": "Imagine you want to buy a toy from America that costs 1 dollar. Today you would need ₹92.35 to get that dollar. On Friday you needed about ₹93. So today the rupee is a little stronger: you need fewer rupees for the same dollar.\n\nWhy? Lots of people from other countries want to buy shares of Indian companies. To do that, they have to swap their dollars for rupees. When lots of people want rupees, the rupee becomes more valuable.\n\nBut India also buys lots of oil from other countries and pays in dollars. When oil is expensive, India needs more dollars, which makes the rupee weaker. Today, the foreign buyers won the tug-of-war.",
+        "real_life": "Ravi, 45, is a schoolteacher in Kochi earning ₹50,000 a month. His daughter is studying in the US, and he sends her $500 every month for living costs.\n\nAt Friday's rate of about ₹93 per dollar, $500 cost him about ₹46,500. At today's 92.35, the same $500 would cost about ₹46,175, around ₹325 less, before bank charges.\n\nThat is a small saving, and the rate moves every day. If the rupee weakens again because oil prices rise, his next transfer could cost more. For families like Ravi's who pay in dollars, the rupee's daily moves add up over a year, but no single day decides much."
+      }
+    },
+    {
+      "id": "asia-chip-stocks-rebound-kospi-6-percent",
+      "category": "Global",
+      "title": "Asian markets surge as chip shares rebound, with South Korea's Kospi up more than 6%",
+      "tldr": "Stock markets across Asia rose sharply as technology and chip shares bounced back. South Korea's Kospi jumped 6.21% to 5,221.17, led by SK Hynix and Samsung Electronics, Taiwan rose about 4.6%, and Japan's Nikkei rose about 2% to around 60,000.",
+      "what_happened": "South Korea's Kospi index jumped 305.49 points, or 6.21%, to 5,221.17, IBTimes and HDFC Sky reported. Chipmakers SK Hynix and Samsung Electronics rose 11.4% and 7.1%. Korean officials were also reported to be planning a bigger fund that buys shares to steady the market.\n\nTaiwan's market rose 4.61% and Japan's Nikkei 225 rose about 2% to around 60,000, HDFC Sky said. China's Shanghai index rose 1.89% and Hong Kong's Hang Seng 0.92%.\n\nThe gains followed a rebound in technology shares, after weeks of heavy selling of shares linked to artificial intelligence (AI). Reports said renewed optimism about the AI trade and heavy foreign buying drove the bounce.",
+      "simple_explanation": "Over the past few weeks, many investors around the world sold shares of companies linked to AI and computer chips, worried that prices had run too high. Today, they came back.\n\nSouth Korea and Taiwan are home to some of the world's biggest chipmakers, so their markets moved the most. Korea's main index rose more than 6% in a single day, which is a very big jump.\n\nWhen big markets nearby rise strongly, Indian investors often feel more confident too.",
+      "analogy": "Imagine the most popular stall at a mela had a bad week, and people stopped queuing. Then one morning a rumour spreads that its sweets are still the best, and the queue is suddenly back. The stalls next door get more visitors too, simply because the whole mela feels busy again.",
+      "why": "India does not have many big chip or AI companies, but global moods spread. When technology shares rise, foreign investors feel more willing to take risks in emerging markets, including India. HDFC Sky cited the global tech rebound as a key reason for India's rally today, and Indian IT shares rose 2.09%.\n\nThe risks have not gone away. Markets still expect central banks, including the RBI on Friday, to raise interest rates to fight inflation, and high interest rates tend to weigh on share prices.",
+      "implications": {
+        "you": "If you hold an international fund or a fund with Indian IT shares, it probably did well today. For most Indian savers, the effect comes through the general mood of the market.",
+        "markets": "Big one-day swings in Asia, both up and down, have become common in recent weeks. A single strong day does not mean the AI-related selling is over.",
+        "economy": "No direct effect on India's economy.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether Asian chip shares hold their gains, and interest rate decisions this month, starting with the RBI on Friday.",
+      "terms": [
+        "Kospi",
+        "Semiconductor",
+        "AI trade",
+        "Emerging market",
+        "Rate hike"
+      ],
+      "explainers": {
+        "like12": "Some of the most valuable companies in the world make tiny computer chips, the 'brains' inside phones, laptops and AI systems. Many of these chipmakers are in South Korea and Taiwan.\n\nFor a few weeks, people had been worried that these companies' shares had become too expensive, so they sold them. Today they changed their minds and bought them back in a big way.\n\nSouth Korea's main share scoreboard, called the Kospi, jumped more than 6% in one day. That is huge, like a cricket team scoring 300 in a T20 match.\n\nWhen neighbours in Asia celebrate, Indian investors often join in, and that helped Indian shares rise today too.",
+        "real_life": "Arjun, 27, is a marketing executive in Gurugram earning ₹65,000 a month. Besides his Nifty SIP, he puts ₹2,000 a month into an international fund that owns big global technology companies.\n\nOver the past few weeks, his international fund fell as AI and chip shares were sold around the world. Today those shares bounced back strongly in Asia, so his fund is likely to recover a bit, depending on how US markets do tonight.\n\nFunds like this can swing a lot because they are concentrated in one theme. Arjun has kept them to a small part of his savings, so a sharp fall or a sharp jump does not change his overall plans much."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Real vs nominal GDP",
+    "explanation": "Today's GDP report had two growth numbers: 7.9% and 12.5%. Both are correct. They just measure different things.\n\nNominal GDP adds up everything India produced, valued at this year's prices. Because prices usually rise, part of nominal growth is simply things getting more expensive, not the economy making more.\n\nReal GDP removes that price effect. Statisticians value this year's output at a fixed set of older prices, so the growth rate shows only the extra goods and services produced. That is the 7.9% you see in headlines.\n\nThe gap between the two, roughly 4.6 percentage points this time, gives a rough idea of how much prices across the economy rose. Economists call this measure the GDP deflator.\n\nBoth numbers matter. Real growth tells you whether the economy is truly expanding. Nominal growth matters for things counted in today's rupees: company sales, salaries and the government's tax collections.",
+    "example": "Imagine a dosa stall that sold 1,000 dosas last year at ₹50 each, earning ₹50,000. This year it sells 1,080 dosas at ₹52 each, earning ₹56,160. Its sales in rupees (nominal) grew about 12%, but it made only 8% more dosas (real). India's 12.5% nominal and 7.9% real growth work the same way.",
+    "takeaway": "Real GDP growth shows how much more the economy produced; nominal growth also includes price rises. The headline figure is usually the real one."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex end on Monday?",
+      "options": [
+        "Down 1,682 points",
+        "Up 1,681.76 points, or 2.02%",
+        "Up 168 points",
+        "Flat"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 1,681.76 points, or 2.02%, to 85,021.02, more than reversing Friday's fall."
+    },
+    {
+      "q": "How fast did India's economy grow in July–September 2026?",
+      "options": [
+        "5.2%",
+        "6.4%",
+        "7.9%",
+        "12.5%, after removing price rises"
+      ],
+      "answer": 2,
+      "why": "Real GDP grew 7.9%, above the 7.6% economists expected. 12.5% was nominal growth, which includes price rises."
+    },
+    {
+      "q": "What is the difference between real and nominal GDP?",
+      "options": [
+        "Real GDP counts only farms",
+        "Nominal GDP removes price rises",
+        "Real GDP removes the effect of price rises",
+        "There is no difference"
+      ],
+      "answer": 2,
+      "why": "Real GDP values output at fixed older prices, so it shows how much more was actually produced. Nominal GDP uses today's prices."
+    },
+    {
+      "q": "Why do passive funds have to buy a company's shares when MSCI adds it to an index?",
+      "options": [
+        "The government orders them to",
+        "They promise to copy the index exactly",
+        "The company pays them to",
+        "They expect a dividend"
+      ],
+      "answer": 1,
+      "why": "Passive funds hold exactly what the index holds, so any company added must be bought."
+    },
+    {
+      "q": "The rupee moved from about 93 to 92.35 per dollar. What does that mean?",
+      "options": [
+        "The rupee got weaker",
+        "The rupee got stronger",
+        "Oil got cheaper",
+        "Nothing changed"
+      ],
+      "answer": 1,
+      "why": "You now need fewer rupees to buy one dollar, so the rupee strengthened."
+    },
+    {
+      "q": "Which sector of India's economy slowed most in July–September?",
+      "options": [
+        "Manufacturing",
+        "Construction",
+        "Services",
+        "Agriculture"
+      ],
+      "answer": 3,
+      "why": "Agriculture grew just 2.1%, down from 3.6% in the previous quarter, after bad weather hit crops."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Sensex Soars 1,682 Points; Nifty Jumps to 26,150",
+      "url": "https://hdfcsky.com/news/sensex-rallies-1682-pts-nifty-closes-at-26150-as-global-tech-rebound-foreign-inflows-banks-lead-charge"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-november-30-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-lg-electronics-share-price-tata-capital-stock-price-today-ipo-today-126113000082_1.html"
+    },
+    {
+      "title": "ANI: India's GDP grows 7.9% in Q2 FY27, nominal GDP expands 12.5%",
+      "url": "https://www.aninews.in/news/business/indias-gdp-grows-79-in-q2-fy27-nominal-gdp-expands-12520261130161922/"
+    },
+    {
+      "title": "Business Standard: 7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM",
+      "url": "https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html"
+    },
+    {
+      "title": "Outlook: India's GDP Grows 7.9% In Q2 As Manufacturing, Services Power Expansion",
+      "url": "https://www.outlookindia.com/national/indias-gdp-grows-79-in-q2-as-manufacturing-services-power-expansion"
+    },
+    {
+      "title": "Investing.com: India's GDP grows 7.9% in Q2, led by industry",
+      "url": "https://za.investing.com/news/stock-market-news/indias-gdp-grows-79-in-q2-led-by-industry-93CH-4600765"
+    },
+    {
+      "title": "BusinessToday: Coforge, Meesho, LIC, Adani Green shares in focus amid MSCI rebalancing today; $2 bn inflows expected",
+      "url": "https://www.businesstoday.in/markets/stocks/story/coforge-meesho-lic-adani-green-shares-in-focus-amid-msci-rebalancing-today-2-bn-inflows-expected-570248-2026-11-30"
+    },
+    {
+      "title": "Business Standard: MSCI Nov rejig: LIC, Adani Green, Meesho among 4 additions; PI Inds exits",
+      "url": "https://www.business-standard.com/amp/markets/news/msci-november-2026-rejig-lic-adani-green-meesho-among-4-additions-pi-inds-exits-126111200074_1.html"
+    },
+    {
+      "title": "Kotak Neo: MSCI November Rejig: Coforge, LIC, Meesho Set For Inflows As India's Index Weight Rises To 11.7%",
+      "url": "https://www.kotakneo.com/news/market-news/msci-index-changes-standard-and-smallcap-stocks/"
+    },
+    {
+      "title": "Telangana Today: Rupee rebounds to 92.35 as FIIs return to Indian equities",
+      "url": "https://telanganatoday.com/rupee-rebounds-to-92-35-as-fiis-return-to-indian-equities"
+    },
+    {
+      "title": "AIR News: Rupee Surges 65 Paise to ₹92.35 Against Dollar as Foreign Inflows Fuel Market Rally",
+      "url": "https://www.airnews.in/articles/38bb5a3d75-rupee-surges-65-paise-to-92-35-against-dollar-as-foreign-inflows-fuel-market-rally"
+    },
+    {
+      "title": "Stockpil: FII vs DII this week (23–27 Nov)",
+      "url": "https://stockpil.com/fii-vs-dii-this-week-2026-11-27"
+    },
+    {
+      "title": "PiQ Markets: Brent heads for first monthly drop since June as Gulf exports continue",
+      "url": "https://piqmarkets.com/story/brent-heads-for-first-monthly-drop-since-june-as-gulf-exports-continue"
+    },
+    {
+      "title": "IBTimes: KOSPI Soars 6.2% To 5,221 As Foreign Investors Pour In Trillions And SK Hynix Jumps 11%",
+      "url": "https://www.ibtimes.com.au/south-korea-kospi-surges-chip-stocks-foreign-buying-1879572"
+    },
+    {
+      "title": "Khaleej Times: Markets bet on Reserve Bank of India rate hike as inflation pressure builds",
+      "url": "https://www.khaleejtimes.com/business/markets-bet-on-reserve-bank-of-india-rate-hike-as-inflation-pressure-builds"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Record high",
+      "definition": "The highest level a share price or index has ever reached, also called an all-time high.",
+      "more": "When reports say an index hit a record high, it means its number has never been higher since it was created. A 'record closing high' means the highest level at the end of a trading day, while an 'intraday record' means the highest point touched during trading, even if it slipped back before the close. It's like a batsman's highest-ever score. A record high shows how far prices have come, but it does not tell you whether they will keep rising. Markets often pause or fall back after records as some investors take profits."
+    },
+    {
+      "term": "MSCI",
+      "definition": "A company that creates stock market indices used by global funds to decide where to invest.",
+      "more": "MSCI builds widely followed indices that group countries into categories such as 'developed', 'emerging' and 'frontier'. Trillions of dollars in global funds track these indices, so a country's category decides how much of that money flows in automatically. If MSCI moves a country down, funds following it may have to sell that country's shares. It's like a popular travel guide downgrading a town: fewer tourists may come. India is in MSCI's emerging markets index."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "GDP",
+      "definition": "Gross domestic product: the total value of all goods and services produced in a country in a period.",
+      "more": "GDP is the broadest measure of the size of an economy. When news says 'GDP grew 7.8%', it means the economy produced 7.8% more, after adjusting for price rises, than in the same period a year earlier. Faster growth usually means more jobs, profits and tax income. Think of it as a household's total yearly earnings from every member's work. The RBI forecasts GDP growth at each policy meeting, and a strong forecast gives it more room to raise rates without worrying too much about slowing the economy."
+    },
+    {
+      "term": "Real GDP",
+      "definition": "GDP measured after removing the effect of price rises, so it shows how much more the economy actually produced.",
+      "more": "If a bakery sells the same 100 loaves this year but charges 10% more, its sales rise 10% even though it baked nothing extra. Real GDP strips out that price effect. It values this year's output at a fixed set of older prices, so the growth figure shows only the extra goods and services produced. That is why the headline 'India grew 7.9%' is a real GDP number. Economists, the RBI and the news focus on it because it tells you whether the economy is genuinely getting bigger, not just more expensive."
+    },
+    {
+      "term": "Nominal GDP",
+      "definition": "GDP measured at today's prices, including the effect of inflation.",
+      "more": "Nominal GDP adds up everything the economy produced at the prices actually charged this year. Because prices usually rise, nominal growth is normally higher than real growth. Think of your salary: a 12% raise sounds great, but if prices rose 5%, your real gain is smaller. Nominal GDP matters too, because company sales, salaries and the government's tax collections are all earned in today's rupees. When nominal growth is strong, tax revenue tends to be strong, which helps the government's budget. In the news it often appears next to the real figure."
+    },
+    {
+      "term": "Gross value added (GVA)",
+      "definition": "A measure of economic output by sector, such as farming, factories and services, before product taxes and subsidies.",
+      "more": "GVA looks at the economy from the supply side: how much value each industry added. A tailor who buys cloth for ₹500 and sells a shirt for ₹800 has added ₹300 of value. Add up that kind of figure across farms, factories, builders, shops, banks and software firms, and you get GVA. Adding product taxes and taking away subsidies turns GVA into GDP. News reports use GVA to say which parts of the economy are growing fast, for example 'manufacturing GVA rose 9.3%', and which are lagging, like farming in a bad-weather season."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Index rebalancing",
+      "definition": "A scheduled update in which an index provider adds or removes companies, or changes how much weight each one gets.",
+      "more": "Indices like the Nifty 50 or MSCI's indices are lists of companies. A few times a year, the companies that run them review those lists. Companies that have grown may be added, smaller ones may be dropped, and weights may change. It is like a school updating its cricket team: some players are picked, some are left out. Because many funds simply copy an index, every change forces them to buy the new names and sell the dropped ones, usually on one fixed day. That can cause big trading volumes and sharp price moves on that date."
+    },
+    {
+      "term": "Passive fund",
+      "definition": "A fund that simply copies an index instead of having a manager pick shares.",
+      "more": "A passive fund, such as an index fund or an exchange-traded fund (ETF), holds the same companies as an index, in the same proportions. If the index adds a company, the fund must buy it; if a company is dropped, the fund must sell. There is no manager deciding what looks attractive, so costs are usually low. Think of a cook who follows a recipe exactly rather than improvising. Many Indians own passive funds through Nifty 50 index funds. Huge global passive funds track MSCI indices, which is why MSCI changes can bring billions of dollars into Indian shares."
+    },
+    {
+      "term": "Index weight",
+      "definition": "How much influence one company has on an index such as the Sensex or Nifty, based mostly on its size.",
+      "more": "The Sensex and Nifty don't treat all their companies equally. Bigger companies, measured by the value of shares freely available to trade, get a bigger weight, so a 1% move in a giant like HDFC Bank or Infosys shifts the index far more than a 1% move in a smaller member. That is why the Nifty can barely move while thousands of smaller shares fall sharply. It's like a family's average monthly spending being driven mostly by rent, not by the newspaper bill. News reports say 'heavyweights' when they mean high-weight shares."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Emerging market",
+      "definition": "A country whose economy and financial markets are growing but not yet considered fully developed.",
+      "more": "Emerging markets include countries like India, China, Brazil and Indonesia. Their economies often grow faster than rich countries, but their markets can be riskier and swing more. Global funds often have a set amount for 'emerging markets', so being in that group brings steady foreign investment. Losing that status can mean big outflows, as Indonesia feared on Friday. It's like a school being listed among 'top schools' in a guide; parents pay more attention to those."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Rupee appreciation",
+      "definition": "When the rupee gets stronger against another currency, so fewer rupees are needed to buy one dollar.",
+      "more": "If the rate moves from 94.19 to 93.92 rupees per dollar, the rupee has appreciated: one dollar now costs 27 paise less. This happens when more dollars flow into India, for example when foreign investors buy Indian shares, or when India needs fewer dollars, for example when oil gets cheaper. A stronger rupee makes imports, foreign travel and overseas education slightly cheaper. It earns IT and other exporters slightly fewer rupees for each dollar. Daily moves are usually small, and the RBI steps in when moves become sharp."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it with Japan's Nikkei."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A computer chip, the tiny electronic part that powers phones, computers, cars and AI systems.",
+      "more": "Semiconductors, or chips, are made from materials like silicon that can control electricity very precisely. Memory chips store data, and processors do the calculations. AI data centres need huge numbers of advanced chips, so chip makers in South Korea, Taiwan, Japan and the US have boomed. Think of chips as the engines of the digital world. India mostly imports chips but is building its own factories. When investors worry that AI spending will slow, chip-maker shares are among the first to fall."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    }
+  ]
+}
