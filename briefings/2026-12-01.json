@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-01",
+  "session_label": "Tuesday 1 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 538 points to 84,483 and the Nifty slipped to 25,893 as investors booked profits after Monday's jump, with auto shares down nearly 2% after November sales missed forecasts; oil rose on tanker attacks near Hormuz, the rupee held at 92.40, and a factory survey hit a nine-month high ahead of Friday's RBI rate decision.",
+  "mood": "Pausing",
+  "mood_note": "A breather after Monday's big rally rather than a scare. Big companies, especially carmakers and banks, slipped as investors locked in gains, while smaller companies rose. Rising oil and Friday's expected RBI rate hike kept people careful, even as fresh data showed the economy in good shape.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "On Monday, foreign investors bought a net ₹6,305.37 crore of Indian shares and domestic institutions sold a net ₹2,305.55 crore, provisional exchange data showed. PTI said it was foreign investors' 14th straight day of buying. Tuesday's figures were not out when we wrote this.",
+    "We reported Monday's rupee close as 92.35 (provisional). PTI now puts Monday's close at 92.40, a rise of 60 paise, and the rupee ended Tuesday unchanged at that level.",
+    "Yesterday we gave Brent crude as $96.49. Today's quotes, around $91.6, are for the February contract, which has become the main one. The January contract, which expired at the end of November, traded about $5 higher than February on Monday, so much of the gap appears to reflect the switch rather than a fall in oil."
+  ],
+  "one_minute": [
+    "The Sensex fell 537.94 points (0.63%) to 84,483.08 and the Nifty 50 fell 257.30 points (0.98%) to 25,893.25, as investors booked profits after Monday's 2% rally.",
+    "Auto shares fell most: the Nifty Auto dropped 1.96% after seven of eight November sales figures missed forecasts. Realty and banks also fell, but the Nifty Smallcap 100 rose 0.79%.",
+    "Factory activity hit a nine-month high, with the manufacturing PMI at 55.7, and gross GST collections rose 27.2% to ₹2,16,548 crore in November.",
+    "The RBI announces its rate decision on Friday. Most economists polled by Reuters expect a 0.25 percentage point rise in the repo rate to 5.75%; some expect more.",
+    "Brent crude rose about 1.3% to around $91.6 after tanker attacks near the Strait of Hormuz, and the rupee ended unchanged at 92.40 per dollar."
+  ],
+  "big_picture": "Today was a pause after a very strong November for Indian shares. Investors sold some of their winners, especially carmakers, whose monthly sales were good but not as good as hoped. The bigger story this week is the tug between a strong economy and rising interest rates. Fresh data keep showing growth: 7.9% GDP growth, a nine-month high in the factory survey, and much higher tax collections. But oil near $92, conflict around the Strait of Hormuz and inflation worries mean the RBI is widely expected to raise interest rates on Friday. For ordinary families, that means loans may get slightly costlier even as jobs and incomes look well supported.",
+  "chain": [
+    {
+      "label": "Monday's 2% rally",
+      "note": "The Sensex and Nifty jumped more than 2% after a strong November."
+    },
+    {
+      "label": "Investors book profits",
+      "note": "Some sold to lock in gains, especially in big companies."
+    },
+    {
+      "label": "Auto sales miss forecasts",
+      "note": "Seven of eight November sales figures fell short, and the Nifty Auto dropped 1.96%."
+    },
+    {
+      "label": "Oil and RBI worries",
+      "note": "Tanker attacks lifted oil, and a rate hike is expected on Friday."
+    },
+    {
+      "label": "Sensex falls 538 points",
+      "note": "The Nifty fell 0.98% to 25,893, though smaller companies rose."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,483.08",
+      "change": "-537.94 (-0.63%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It gave back about a third of Monday's gain."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,893.25",
+      "change": "-257.30 (-0.98%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It closed back below 26,000."
+    },
+    {
+      "name": "Nifty Auto",
+      "value": "",
+      "change": "-1.96%",
+      "direction": "down",
+      "what_it_is": "This tracks India's biggest vehicle makers. It was the worst sector after November sales missed forecasts."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "",
+      "change": "-0.96%",
+      "direction": "down",
+      "what_it_is": "This tracks India's biggest bank shares. Banks slipped before Friday's RBI decision."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "-0.40%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 medium-sized companies. They fell less than the big indices."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.79%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 smaller companies. They rose even as big companies fell."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.40",
+      "change": "unchanged",
+      "direction": "flat",
+      "what_it_is": "How many rupees one US dollar costs (provisional close). It gave up early gains to end where it started."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$91.64",
+      "change": "+1.33%",
+      "direction": "up",
+      "what_it_is": "The international price of a barrel of oil (February futures, as reported by PTI). It rose on tanker attacks near Hormuz."
+    },
+    {
+      "name": "Manufacturing PMI (Nov)",
+      "value": "55.7",
+      "change": "vs 54.7 in October",
+      "direction": "up",
+      "what_it_is": "A survey of about 400 factories. Above 50 means growth; this was a nine-month high."
+    },
+    {
+      "name": "Gross GST (Nov)",
+      "value": "₹2,16,548 crore",
+      "change": "+27.2% vs a year ago",
+      "direction": "up",
+      "what_it_is": "Total GST collected in November before refunds (provisional)."
+    },
+    {
+      "name": "FII net buying (Monday)",
+      "value": "₹6,305 crore",
+      "change": "net bought",
+      "direction": "up",
+      "what_it_is": "How much more foreign investors bought than sold in Indian shares on Monday (provisional)."
+    },
+    {
+      "name": "Kospi (South Korea)",
+      "value": "5,284.58",
+      "change": "+1.21%",
+      "direction": "up",
+      "what_it_is": "South Korea's main share index. It rose for a fourth day as chip exports surged."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-538-nifty-25893-profit-booking",
+      "category": "Stock market",
+      "title": "Sensex falls 538 points to 84,483 and Nifty slips to 25,893 as investors book profits after Monday's jump",
+      "tldr": "The Sensex fell 537.94 points, or 0.63%, to 84,483.08, and the Nifty 50 fell 257.30 points, or 0.98%, to 25,893.25. Investors sold to lock in gains after Monday's 2% rally and a strong November. Auto, realty and bank shares fell most, but smaller companies rose.",
+      "what_happened": "The Sensex closed 537.94 points, or 0.63%, lower at 84,483.08, and the Nifty 50 fell 257.30 points, or 0.98%, to 25,893.25, PTI, Kotak Neo and Ventura Securities reported. Both indices had gained more than 2% on Monday.\n\nAmong sectors, the Nifty Auto index fell 1.96%, realty 1.67%, PSU banks 1.26% and the Nifty Bank 0.96%, Ventura reported. IT slipped 0.45%. Media rose 0.70%, and consumer durables also held up.\n\nIn the Nifty 50, Bajaj Auto fell most, down 3.00%, followed by Power Grid (down 2.93%), Sun Pharma (2.87%), Tech Mahindra (2.74%) and Grasim (2.64%). Tata Motors Passenger Vehicles rose most, up 3.45%, followed by Bharat Electronics (2.17%), Tata Consumer (1.91%), Kotak Mahindra Bank (1.59%) and Asian Paints (1.58%).\n\nThe wider market was mixed: the Nifty Midcap 100 fell 0.40%, while the Nifty Smallcap 100 rose 0.79%.",
+      "simple_explanation": "After a big jump on Monday, the market's two main scoreboards gave back part of it today. The Sensex fell about 0.6% and the Nifty about 1%.\n\nThis was mostly people cashing in. When prices have risen fast, some investors sell to turn their gains into money in hand. That selling pushes prices down a little, even when there is no bad news.\n\nNot everything fell. Smaller companies actually rose, and a few big names like Tata Motors' car business and Bharat Electronics went up.",
+      "analogy": "Think of a vegetable seller whose tomatoes doubled in price over a month. On a day when prices are high, she sells a bigger share of her stock to lock in the good rate. If many sellers do the same on the same morning, the price at the mandi slips a little, even though nothing is wrong with the tomatoes.",
+      "why": "Analysts mainly described today as profit booking after a strong November and Monday's 2% rally, PTI and Ventura reported. Auto shares fell after several carmakers' November sales came in below forecasts (see the next story).\n\nOther worries added to the selling. Oil prices rose after attacks on tankers near the Strait of Hormuz, and investors were cautious before the RBI's interest rate decision on Friday, when a rate hike is widely expected. Tuesday is also the weekly expiry day for Nifty derivative contracts, which can make swings bigger.\n\nThe Nifty fell more than the Sensex in percentage terms. The two indices hold different sets of companies with different weights, so they rarely move by exactly the same percentage.",
+      "implications": {
+        "you": "A Nifty 50 index fund fell about 1% today, giving back roughly half of Monday's gain. Smallcap funds may have risen a little. One day's move says very little about the long term, and SIPs carry on as usual.",
+        "markets": "Analysts quoted by PTI said the key question is whether the Nifty can hold above 26,000 after its recent breakout. It closed below that level today. The RBI's decision on Friday is the next big event.",
+        "economy": "A small fall in share prices after a strong month has no direct effect on the real economy.",
+        "prices": "No direct effect on everyday prices from today's share market move."
+      },
+      "watch": "Whether foreign investors, who bought for 14 sessions in a row up to Monday, kept buying today (data due later), and how markets position before Friday's RBI decision.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Profit booking",
+        "Sectoral index",
+        "Midcap",
+        "Smallcap",
+        "Weekly expiry",
+        "Index fund"
+      ],
+      "explainers": {
+        "like12": "Imagine the Sensex as a scoreboard that adds up the share prices of India's 30 biggest companies. Yesterday it jumped a lot. Today it slipped back a bit, by less than 1%.\n\nWhy? Think of kids who collected lots of cricket cards when they were cheap. When the cards suddenly became more valuable, some kids decided to swap a few for cash while the price was good. When lots of kids sell at once, the price drops a little.\n\nThat is what happened today. Investors sold some shares to lock in their gains from the past month. Car company shares fell the most, because their monthly sales were weaker than people expected.\n\nBut smaller companies' shares actually went up today, so not everyone was selling.",
+        "real_life": "Ramesh, 41, is an accountant in Coimbatore earning ₹60,000 a month. He has ₹3 lakh in a Nifty 50 index fund and adds ₹5,000 every month through an SIP.\n\nOn Monday his fund rose about 2%, roughly ₹6,000 on paper. Today it fell about 1%, roughly ₹3,000. So across the two days he is still about ₹3,000 ahead.\n\nNone of this changes his plan. His SIP date is later in the month, and if prices are a little lower then, his ₹5,000 simply buys a few more units. Days like today are a normal part of investing in shares. What matters for Ramesh is where his fund is after many years, not after one Tuesday."
+      }
+    },
+    {
+      "id": "auto-shares-fall-november-sales-miss-forecasts",
+      "category": "Companies",
+      "title": "Auto shares fall nearly 2% as most carmakers' November sales come in below forecasts",
+      "tldr": "The Nifty Auto index fell 1.96%, the worst sector today, after seven of eight November sales figures from vehicle makers fell short of analysts' forecasts, Business Upturn reported. Most companies still sold more than a year ago. Bajaj Auto fell 3.00% and Maruti Suzuki 1.40%.",
+      "what_happened": "Vehicle makers released their November sales figures on Monday and Tuesday. Seven of the eight numbers tracked by Business Upturn, using forecasts from Nirmal Bang Retail Research, came in below expectations.\n\nMahindra & Mahindra sold 1,05,624 vehicles, up 14% from a year earlier but about 9.7% below the forecast. Tata Motors' passenger vehicle arm sold 62,158 cars and SUVs, up 5%, also about 9% short. TVS Motor sold 5,81,063 vehicles, up 11.8%, and Maruti Suzuki 2,35,478, up 2.8%; both missed forecasts. Tata Motors' commercial vehicle arm was the only one to beat expectations, selling 42,028 trucks and buses, up 18.3%.\n\nThe Nifty Auto index fell 1.96%, Ventura Securities reported. Bajaj Auto fell 3.00% and Maruti Suzuki 1.40%, and Mahindra & Mahindra, TVS Motor and Hero MotoCorp were also among the losers, Zee Business reported. Tata Motors Passenger Vehicles bucked the trend and rose 3.45%.",
+      "simple_explanation": "Every month, vehicle companies tell everyone how many cars, scooters and trucks they sold. Before that, experts make guesses.\n\nThis month, most companies sold more than last November, which is good. But they sold fewer than the experts had guessed. Share prices had already gone up expecting stronger numbers, so when the real figures came in lower, the shares fell.\n\nAuto shares had also risen a lot in November, Zee Business noted, so some investors were ready to sell anyway.",
+      "analogy": "Imagine a student who usually scores 85 tells everyone she expects 95 this time. She scores 90. That is better than her usual mark, but her friends are a little disappointed because they were expecting 95. Share prices react to the gap between what was expected and what actually happened.",
+      "why": "Share prices usually already include what analysts expect. When results fall short, investors adjust their view downwards and some sell. M&M missed by about 9.7% and Tata Motors' car arm by about 9.3%, which are large gaps.\n\nThe Nifty Auto index had rallied more than 10% in November, Zee Business reported, which left room for profit booking. Interest rates matter too: most cars and two-wheelers are bought with loans, and a widely expected RBI rate hike on Friday could make those loans a little costlier.\n\nWhy Tata Motors' car arm rose despite missing estimates was not explained in the reports we found.",
+      "implications": {
+        "you": "If you are planning to buy a car or scooter, this news does not change prices or loan rates directly. Car sales growing at all is a sign demand is holding up.",
+        "markets": "Investors will watch December sales and festive and year-end discounts. Auto shares are also rate-sensitive, so Friday's RBI decision matters for them.",
+        "economy": "Vehicle sales still grew from a year earlier for most companies, and truck sales rose 18% at Tata Motors, a sign goods transport and business activity are healthy. The miss is against forecasts, not a fall in sales.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Remaining November sales figures from other makers, December sales data in early January, and whether higher interest rates slow loan-funded vehicle buying.",
+      "terms": [
+        "Nifty Auto",
+        "Street estimates",
+        "Passenger vehicles",
+        "Commercial vehicles",
+        "Two-wheeler",
+        "Rate-sensitive sectors"
+      ],
+      "explainers": {
+        "like12": "Every month, companies that make cars, scooters and trucks count how many they sold and tell everyone.\n\nBefore they do, experts guess the number. This month, most companies did sell more than last November. That is good news. But they sold fewer than the experts had guessed.\n\nImagine your cricket team scores 180 runs, which is more than last match. But everyone had been expecting 200. People feel a little let down, even though 180 is a decent score.\n\nThat is why car company shares fell today. Investors had already paid higher prices expecting bigger sales, so when the sales came in smaller, some of them sold. One company, Tata's truck business, did better than expected.",
+        "real_life": "Divya, 33, works in HR in Gurugram and earns ₹80,000 a month. She is planning to buy a compact SUV early next year with a car loan.\n\nToday's news about carmakers' share prices does not change the price of the car she wants. Car prices are set by the company and dealers, not by the stock market.\n\nWhat could matter more for her is Friday's RBI decision. If the RBI raises interest rates, banks may raise car loan rates. On a ₹6 lakh five-year loan, a 0.25 percentage point rise would add well under ₹100 to her monthly EMI, so the effect is small. Slower sales than expected could also mean dealers offer bigger year-end discounts, though that is not certain."
+      }
+    },
+    {
+      "id": "factory-pmi-nine-month-high-gst-jumps-27-percent",
+      "category": "Economy",
+      "title": "Factory activity hits a nine-month high and GST collections jump 27% in November",
+      "tldr": "India's manufacturing PMI rose to 55.7 in November from 54.7 in October, its highest in nine months. Gross GST collections rose 27.2% from a year earlier to ₹2,16,548 crore. Data released on Monday evening also showed industrial output grew 13.2% in October.",
+      "what_happened": "The HSBC India Manufacturing PMI, a monthly survey of about 400 factories compiled by S&P Global, rose to 55.7 in November from 54.7 in October, Business Standard and others reported. It was the highest reading since February, though slightly below an early estimate of 56.0. New orders grew at the fastest pace since February, output at the fastest in six months, and factory hiring at a seven-month high. HSBC's Pranjul Bhandari said cost pressures had eased significantly.\n\nGross GST collections for November were ₹2,16,548 crore, up 27.2% from ₹1,70,276 crore a year earlier, according to provisional government data reported by Forbes India and Kotak Neo. GST on imports rose 40.7%. After refunds, net collections were about ₹1.78 lakh crore, up 16.8%.\n\nSeparately, government data released on Monday showed the Index of Industrial Production grew 13.2% in October, led by manufacturing up 14.3% and electricity up 21%, Business Standard and Forbes India reported. Mining shrank 0.6%.",
+      "simple_explanation": "Three different report cards on the economy all looked strong.\n\nThe PMI is a survey asking factory managers whether business got better or worse this month. Any score above 50 means growth, and 55.7 is a solid reading.\n\nGST is the tax added to most things we buy. More GST collected usually means more buying and selling is happening.\n\nThe IIP measures how much factories, mines and power plants actually produced. It grew 13.2% in October from a year earlier, which is unusually fast.",
+      "analogy": "Think of a busy wedding season for a caterer. The phone keeps ringing with new bookings (the PMI's new orders), the kitchen is cooking more than last year (industrial output), and the caterer is paying more GST because the bills are bigger (tax collections). All three point the same way: business is good.",
+      "why": "These figures matter because they add to Monday's 7.9% GDP growth figure and suggest the economy kept its pace into October and November.\n\nSome caution is needed. An economist quoted by Forbes India said October's 13.2% jump in industrial output was partly because the festival season fell at a different time from last year, and expected it to slow in November. GST collections can also be lifted by one-off factors, and refunds more than doubled.\n\nStrong growth also has a downside for borrowers. Analysts say it makes it easier for the RBI to raise interest rates to fight inflation, since the economy looks able to cope.",
+      "implications": {
+        "you": "Busy factories that are hiring faster are good for jobs, especially in manufacturing towns. The effect on any one person is slow and indirect.",
+        "markets": "Strong economic data supports company profits over time. Geojit's V K Vijayakumar said the economy's momentum continues to be strong, PTI reported.",
+        "economy": "Higher tax collections give the government more room to spend on roads, schemes and other plans without borrowing as much.",
+        "prices": "Factories reported that their own costs rose more slowly, which could ease pressure on product prices over time. But strong demand can also keep prices firm."
+      },
+      "watch": "The services PMI later this week, the RBI's comments on growth on Friday, and November's industrial output figure, due on 28 December.",
+      "terms": [
+        "Purchasing Managers' Index (PMI)",
+        "GST",
+        "Index of Industrial Production (IIP)",
+        "GDP"
+      ],
+      "explainers": {
+        "like12": "Imagine checking on a school canteen in three ways.\n\nFirst, you ask the canteen manager: 'Was this month busier than last month?' That is like the PMI. Factory managers answered, and most said business got better.\n\nSecond, you count how much the canteen actually cooked compared with last year. That is like the IIP. Factories made 13.2% more in October than a year ago.\n\nThird, you check how much tax the canteen paid on its sales. That is like GST. The government collected 27% more GST in November than last year.\n\nWhen all three checks look good, you can be fairly confident the canteen is doing well. That is what today's numbers say about India's economy.",
+        "real_life": "Arjun, 27, is a machine operator at an auto-parts factory near Pune, earning ₹28,000 a month. Today's survey said factory hiring rose at its fastest pace in seven months and new orders grew strongly.\n\nFor Arjun, busy order books mean more overtime shifts and a steadier job. If his employer keeps winning orders, his chances of a decent raise next year also improve.\n\nThe bigger tax collections are less visible to him, but they give the government more money for things like roads, railways and welfare schemes. None of this changes his pay tomorrow. It is a sign that the economy around him is in good shape right now."
+      }
+    },
+    {
+      "id": "rbi-rate-decision-friday-hike-expected",
+      "category": "RBI and policy",
+      "title": "The RBI's interest rate decision is due on Friday, and most economists expect a rise in the repo rate",
+      "tldr": "The RBI's Monetary Policy Committee announces its decision on Friday, 4 December. More than 90% of economists in a Reuters poll expect it to raise the repo rate by 0.25 percentage point to 5.75%, while some, including HSBC, expect a bigger rise. A rate hike would make many loans costlier.",
+      "what_happened": "The RBI's six-member Monetary Policy Committee is meeting this week and will announce its decision on Friday, 4 December. The repo rate, the rate at which the RBI lends to banks, is currently 5.50%, after a rise in October.\n\nIn a Reuters poll taken on 13–20 November, 56 of 61 economists expected a 25-basis-point rise to 5.75%, SME Futures reported. Two expected 50 basis points and three expected no change. Since then, some forecasters have raised their expectations: HSBC economists said they expect a 50-basis-point increase to 6%, Nation Press reported.\n\nMirae Asset Sharekhan's Anuj Choudhary said strong economic data raised the odds of a hike, PTI reported.",
+      "simple_explanation": "The RBI is India's central bank. One of its main jobs is to keep price rises, called inflation, under control.\n\nIts main tool is the repo rate. When the RBI raises it, banks usually raise the interest they charge on loans and pay on deposits. That makes borrowing costlier and saving more attractive, which slows spending and helps cool prices.\n\nMost experts expect the RBI to raise the rate on Friday by a small step, 0.25 percentage point. A few expect a bigger step.",
+      "analogy": "Think of the repo rate like the main water tap for a housing society. When the society is using too much water and the tank is running low, the secretary turns the main tap down a little. Every flat gets a bit less pressure. The RBI turns its 'money tap' down to slow spending when prices are rising too fast.",
+      "why": "Economists point to rising inflation pressures, helped by high oil prices, as the main reason to expect a hike. Strong growth figures, such as Monday's 7.9% GDP number and today's factory survey, make a hike easier, because the economy looks able to cope with higher interest rates.\n\nThe size of the move matters. A bigger-than-expected hike could hurt rate-sensitive sectors such as banks, cars and property, analysts warned, and was one reason for caution in today's market.",
+      "implications": {
+        "you": "If you have a floating-rate home or car loan linked to the repo rate, a hike would usually raise your EMI or lengthen your loan after the bank's next reset. Fixed deposit rates may rise a little, which helps savers.",
+        "markets": "Shares of banks, carmakers and property developers often react strongly on RBI day. Markets look closely at the vote split and any hints about further hikes. Economists in the Reuters poll mostly expected another hike in February.",
+        "economy": "Higher rates are meant to slow price rises, but they can also slow borrowing and spending a little.",
+        "prices": "A rate hike does not cut prices straight away. Its aim is to slow price rises over the coming months."
+      },
+      "watch": "The RBI announcement on Friday morning: the size of any hike, how many members voted for it, and the RBI's new forecasts for growth and inflation.",
+      "terms": [
+        "Repo rate",
+        "Rate hike",
+        "MPC",
+        "Basis point",
+        "Inflation",
+        "Floating rate",
+        "EMI"
+      ],
+      "explainers": {
+        "like12": "Imagine a school where the principal is worried the canteen prices keep going up because everyone is buying too many snacks at once.\n\nThe principal could make the snack-loan system a little stricter. If kids borrow pocket money from the class fund to buy snacks, they now have to pay back a bit extra. So fewer kids borrow, fewer snacks get bought, and prices calm down.\n\nThe RBI is like that principal for the whole country. Its main tool is the repo rate. On Friday, it is expected to raise that rate a little. That makes loans slightly more expensive for everyone, which should slow down spending and stop prices rising too fast.\n\nIt is a balancing act: too strict and people stop spending, which can hurt businesses.",
+        "real_life": "Kavita, 36, is a bank clerk in Lucknow earning ₹50,000 a month. She has a ₹25 lakh floating-rate home loan with about 18 years left and an EMI of roughly ₹22,000.\n\nIf the RBI raises the repo rate by 0.25 percentage point and her bank passes it on, her loan rate rises by about the same. That could add roughly ₹400 a month to her EMI, or her bank may lengthen her loan instead. The exact amount depends on her bank and loan terms.\n\nThere is a small upside. Kavita also keeps ₹2 lakh in fixed deposits. If banks raise FD rates after the hike, new deposits could earn a little more interest."
+      }
+    },
+    {
+      "id": "rupee-flat-92-40-oil-rises-hormuz-tanker-attacks",
+      "category": "Rupee and oil",
+      "title": "The rupee ends unchanged at 92.40 per dollar as oil rises on tanker attacks near the Strait of Hormuz",
+      "tldr": "The rupee rose as far as 91.45 per dollar in the morning but gave up all its gains to end unchanged at 92.40 (provisional), PTI reported. Rising oil prices and the fall in shares weighed on it. Brent crude rose about 1.3% to around $91.6 a barrel after attacks on tankers near the Strait of Hormuz.",
+      "what_happened": "The rupee opened at 92.08 against the US dollar and climbed to 91.45 during the day, helped by strong economic data, PTI reported. It then weakened to as low as 92.54 before settling at 92.40 (provisional), the same as Monday's close. The dollar index, which measures the dollar against six major currencies, was down 0.21% at 104.12.\n\nBrent crude futures were up 1.33% at $91.64 a barrel, PTI reported. Oil rose after Iran's Revolutionary Guards navy said two tankers hit naval mines in the Strait of Hormuz on Sunday, according to reports. Concerns about plentiful global supply limited the rise: US oil output is near record levels, and November was oil's worst month since the Iran war began, Business Standard and others reported.\n\nForeign investors bought a net ₹6,305.37 crore of Indian shares on Monday, provisional exchange data showed.",
+      "simple_explanation": "The rupee's value is shown as how many rupees one US dollar costs. A lower number means a stronger rupee.\n\nThis morning the rupee got stronger, so a dollar cost less. But by the afternoon it had slipped back, and it ended exactly where it started.\n\nOil is a big reason. India buys most of its oil from abroad and pays in dollars. When oil gets dearer, Indian companies need more dollars, which pushes the rupee down.",
+      "analogy": "Think of a tug of war. On one side, foreign investors buying Indian shares and strong economic data pull the rupee up. On the other side, costlier oil and a falling stock market pull it down. Today both sides pulled equally hard by the end, so the rope finished where it started.",
+      "why": "In the morning, the rupee gained on strong data about the economy. Later, rising oil prices and the fall in Indian shares pulled it back, Mirae Asset Sharekhan's Anuj Choudhary told PTI. He expects the rupee to trade between 92.10 and 92.70 in the near term, with foreign inflows possibly giving support.\n\nThe Strait of Hormuz is a narrow sea route through which a large share of the world's oil passes. Attacks on ships there raise fears that supplies could be disrupted, which pushes prices up. But oil remains well below its peak this year of about $114, and some analysts expect Brent to stay between $87 and $97.",
+      "implications": {
+        "you": "No change in the rupee means no immediate effect on the cost of foreign travel, studying abroad or imported gadgets compared with yesterday.",
+        "markets": "Oil company and airline shares are sensitive to crude prices. Foreign investors have been big buyers, which has supported the rupee this month.",
+        "economy": "Every rise in oil prices increases India's import bill and can push up inflation. That is one reason the RBI is expected to raise rates.",
+        "prices": "Petrol and diesel prices did not change today. A small rise in crude for one day has little direct effect, but if oil stays high for long, it can feed into transport and food costs."
+      },
+      "watch": "Further incidents in the Strait of Hormuz, whether the rupee holds below 92.70, and foreign investors' buying after their long run of purchases.",
+      "terms": [
+        "Paise",
+        "Provisional",
+        "Dollar index",
+        "Brent crude",
+        "Strait of Hormuz",
+        "Futures",
+        "Import bill"
+      ],
+      "explainers": {
+        "like12": "Imagine the rupee and the dollar are two kinds of trading cards. Today, one dollar card cost 92 rupee cards and 40 paise.\n\nIn the morning, the rupee was popular and you needed fewer rupee cards to get a dollar. But by afternoon, things changed and it went back to exactly where it was yesterday.\n\nWhy? India buys a lot of oil from other countries and pays in dollars. Today oil became a bit more expensive because some ships carrying oil were attacked in a narrow stretch of sea called the Strait of Hormuz. When oil costs more, India needs more dollars, so the dollar card becomes more valuable.\n\nForeign investors buying Indian shares pulled the other way, so it all evened out.",
+        "real_life": "Faisal, 45, runs a small travel agency in Kochi and earns about ₹70,000 a month. Many of his customers book trips to Dubai and Singapore, paying for hotels in foreign currency.\n\nWith the rupee unchanged at 92.40, the rupee cost of the packages he quotes today is the same as yesterday. If the rupee had weakened by ₹1, a ₹1 lakh package priced in dollars would have cost about ₹1,100 more.\n\nFaisal also watches oil prices, because costlier oil can push up airfares. Today's rise in crude is small, but if tension near the Strait of Hormuz continues and oil keeps climbing, airlines may raise fares and some of his customers could postpone trips."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Purchasing Managers' Index (PMI)",
+    "explanation": "Official economic data, such as GDP or industrial output, takes weeks or months to compile. The PMI is a faster, simpler way to check on the economy.\n\nEvery month, S&P Global sends a short questionnaire to purchasing managers at about 400 Indian factories. These are the people who buy raw materials, so they know quickly whether business is picking up. They answer questions like: are your new orders higher, the same or lower than last month? What about output, hiring, stocks and the prices you pay?\n\nThe answers are combined into one score between 0 and 100. The key number is 50. Above 50 means more firms reported improvement than decline, so activity is growing. Below 50 means it is shrinking. The further from 50, the stronger the trend.\n\nThe PMI does not tell you by how much output grew in rupees. It tells you how widespread the improvement is. Because it comes out on the first working day of each month, markets treat it as an early warning system. There is a separate PMI for services, released a couple of days later.",
+    "example": "Today's November reading was 55.7, up from 54.7 in October. Imagine asking 100 shopkeepers whether business improved this month. If 60 say better, 30 the same and 10 worse, you get a score well above 50. That is roughly what a 55.7 means: clearly more factories are growing than shrinking.",
+    "takeaway": "The PMI is a monthly survey of factory managers. Above 50 means activity is growing, below 50 means shrinking, and it gives an early read on the economy."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex end on Tuesday?",
+      "options": [
+        "Up 538 points",
+        "Down 537.94 points, or 0.63%",
+        "Down 1,682 points",
+        "Unchanged"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 537.94 points, or 0.63%, to 84,483.08, giving back part of Monday's 1,682-point jump."
+    },
+    {
+      "q": "Why did auto shares fall the most today?",
+      "options": [
+        "Car sales fell sharply from last year",
+        "The government raised taxes on cars",
+        "Most November sales figures came in below analysts' forecasts",
+        "Petrol prices were raised"
+      ],
+      "answer": 2,
+      "why": "Seven of eight November sales numbers missed forecasts, even though most companies still sold more than a year earlier."
+    },
+    {
+      "q": "What does a PMI reading above 50 mean?",
+      "options": [
+        "Factory activity is growing",
+        "Inflation is above 5%",
+        "Factories are shrinking",
+        "Half of factories closed"
+      ],
+      "answer": 0,
+      "why": "Above 50 means more factories reported improvement than decline. November's 55.7 was a nine-month high."
+    },
+    {
+      "q": "What do most economists expect the RBI to do on Friday?",
+      "options": [
+        "Cut the repo rate",
+        "Keep rates unchanged",
+        "Raise the repo rate by 0.25 percentage point to 5.75%",
+        "Raise it to 8%"
+      ],
+      "answer": 2,
+      "why": "More than 90% of economists in a Reuters poll expected a 25-basis-point rise to 5.75%; some, including HSBC, expect a bigger rise."
+    },
+    {
+      "q": "Where did the rupee end on Tuesday?",
+      "options": [
+        "91.45, its strongest of the day",
+        "Unchanged at 92.40 per dollar",
+        "93.50 per dollar",
+        "88.00 per dollar"
+      ],
+      "answer": 1,
+      "why": "It reached 91.45 in the morning but gave up its gains to end unchanged at 92.40 (provisional)."
+    },
+    {
+      "q": "Why did oil prices rise today?",
+      "options": [
+        "OPEC announced big production cuts",
+        "US oil output fell sharply",
+        "India raised import duties",
+        "Attacks on tankers near the Strait of Hormuz raised supply fears"
+      ],
+      "answer": 3,
+      "why": "Reports of tankers hitting mines near the Strait of Hormuz raised fears of supply disruption, lifting Brent about 1.3%."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Argus English: Sensex falls 538 points, Nifty slips below 25,900 amid selling in auto and banking stocks",
+      "url": "https://argusenglish.in/national/stock-market-today-sensex-falls-538-points-nifty-slips-below-25900-amid-selling-in-auto-and-banking-stocks"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex falls 538 pts, Nifty ends at 25,893; realty, auto decline",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    },
+    {
+      "title": "Kotak Neo: Market Wrap, 1 December 2026",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    },
+    {
+      "title": "Ventura Securities: Why did the stock market fall today, December 1?",
+      "url": "https://www.venturasecurities.com/news/indian-markets/why-did-the-stock-market-fall-today-december-1-nifty-drops-257-points-sensex-falls-538/"
+    },
+    {
+      "title": "ETV Bharat (PTI): Stock market closing: why did Sensex, Nifty fall today?",
+      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-1-2026-bse-sensex-nifty-top-stocks-fii-buying-enn26120101098"
+    },
+    {
+      "title": "ETV Bharat (PTI): Rupee settles unchanged at 92.40 against US dollar",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-1-2026-enn26120101044"
+    },
+    {
+      "title": "Business Upturn: November auto sales: M&M, Tata Motors PV, TVS and Maruti miss estimates",
+      "url": "https://businessupturn.com/finance/stock-market/november-2026-auto-sales-miss-estimates-mahindra-tata-motors-tvs-maruti/"
+    },
+    {
+      "title": "Zee Business: Auto stocks fall up to 4%",
+      "url": "https://www.zeebiz.com/market-news/news-auto-stocks-fall-up-to-4-nearly-rs-45000-crore-mcap-wiped-out-why-are-maruti-suzuki-mm-tvs-motor-others-falling-406250"
+    },
+    {
+      "title": "Business Standard: Manufacturing PMI rises to 9-month high of 55.7 in November",
+      "url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html"
+    },
+    {
+      "title": "Forbes India: Gross GST collections rise 27 percent in November",
+      "url": "https://www.forbesindia.com/business/economy/gross-gst-collections-rise-27-percent-in-november-net-collections-16-8-percent-article/3001178"
+    },
+    {
+      "title": "Business Standard: India's industrial output grows 13.2% in October",
+      "url": "https://www.business-standard.com/amp/economy/news/india-s-industrial-output-grows-13-2-in-october-manufacturing-up-14-3-126113000726_1.html"
+    },
+    {
+      "title": "Forbes India: India's industrial output hits a series high of 13.2 percent in October",
+      "url": "https://www.forbesindia.com/business/economy/indias-industrial-output-hits-a-series-high-of-13-2-percent-in-october-article/3001168"
+    },
+    {
+      "title": "SME Futures: RBI MPC December 2026: 25 bps repo rate hike expected",
+      "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/"
+    },
+    {
+      "title": "Nation Press: HSBC sees 50 bps RBI hike, repo at 6%",
+      "url": "https://www.nationpress.com/sciencetech/hsbc-sees-50-bps-rbi-hike-repo-at-6percent"
+    },
+    {
+      "title": "Business Standard: Oil edges higher as Strait of Hormuz attacks fuel supply disruption fears",
+      "url": "https://www.business-standard.com/world-news/oil-edges-higher-as-strait-of-hormuz-attacks-fuel-supply-disruption-fears-126120100088_1.html"
+    },
+    {
+      "title": "Aktualita: Global oil prices strengthen, Brent hits $96 but falls through November",
+      "url": "https://aktualita.co/en/economy/global-oil-prices-strengthen-november-2026"
+    },
+    {
+      "title": "TradingView: Asia market close: Kospi extends rally to fourth day as Hong Kong tech slides",
+      "url": "https://www.tradingview.com/news/binance_news:dd00dd3be094b:0-asia-market-close-kospi-extends-rally-to-fourth-day-as-hong-kong-tech-slides/"
+    },
+    {
+      "title": "Quantsapp: FII DII data (30 Nov)",
+      "url": "https://www.quantsapp.com/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Weekly expiry",
+      "definition": "The day each week when certain Nifty derivative contracts end, which can make trading busier and swings bigger.",
+      "more": "Derivatives are contracts whose value depends on something else, such as the Nifty 50. Some of these contracts run for just a week and end on a fixed weekday, which is currently Tuesday for Nifty contracts on the NSE. On that day traders close out or settle their positions, so trading volumes rise and prices can jump around more than usual. It's like the last day to return books to a library: there's always a rush at the counter. Most ordinary investors in mutual funds don't need to worry about it."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Nifty Auto",
+      "definition": "An index that tracks India's biggest vehicle and vehicle-parts makers.",
+      "more": "The Nifty Auto index includes carmakers like Maruti Suzuki, Mahindra & Mahindra and Tata Motors, two-wheeler makers like Bajaj Auto and Hero MotoCorp, and parts suppliers. These shares are sensitive to fuel prices, interest rates on vehicle loans, festive demand and monthly sales figures. Cheaper oil helps them twice: it can make running a vehicle cheaper, and it lowers the cost of some raw materials. It's like a barometer for how keen Indians are to buy scooters, cars and trucks. News reports quote it when vehicle shares lead or drag the market."
+    },
+    {
+      "term": "Street estimates",
+      "definition": "What analysts, taken together, expected a company or economic figure to be before it was announced.",
+      "more": "'The Street' is market slang for professional investors and analysts, after Wall Street in New York. Before sales or profit numbers come out, brokerages publish their forecasts. Share prices usually already reflect these expectations. So when the actual number arrives, investors compare it with the forecast, not with zero. A company can report growth and still see its shares fall if the growth is smaller than expected. It's like a student who usually scores 90 getting 80: still a good mark, but parents react to the drop."
+    },
+    {
+      "term": "Passenger vehicles",
+      "definition": "Cars, SUVs and vans that carry people, as opposed to trucks and buses used for business.",
+      "more": "In sales reports, carmakers split their numbers into passenger vehicles (PVs), commercial vehicles (CVs), two-wheelers and tractors. Passenger vehicles are what most families buy: hatchbacks, sedans and SUVs. Their sales are watched as a sign of how confident middle-class households feel, because a car is usually the biggest purchase after a home. Think of it as the 'family car' column in the industry's monthly scorecard. News reports often compare PV sales with a year earlier and with analysts' forecasts."
+    },
+    {
+      "term": "Commercial vehicles",
+      "definition": "Trucks, buses, tippers and delivery vans used to carry goods or passengers for business.",
+      "more": "Commercial vehicles (CVs) are bought by transport companies, builders, logistics firms and fleet owners, not by families for personal use. When the economy is busy, with more goods to move and more construction, CV sales usually rise. That is why economists watch them as a sign of business activity. It is like counting how many new delivery tempos appear in your market: more of them usually means more trade. Tata Motors' CV arm is one of India's biggest truck makers."
+    },
+    {
+      "term": "Two-wheeler",
+      "definition": "A motorcycle, scooter or moped. Two-wheelers are the most common vehicles bought by Indian families.",
+      "more": "India is one of the world's largest markets for motorcycles and scooters. Makers include Hero MotoCorp, Bajaj Auto, TVS Motor, Honda and Royal Enfield, which belongs to Eicher Motors. Because a two-wheeler is often the first vehicle a family buys, especially in small towns and villages, investors watch two-wheeler sales as a sign of how comfortable ordinary households feel about spending. A fall in domestic two-wheeler sales can hint at stretched budgets, while strong sales often follow a good harvest or the festival season."
+    },
+    {
+      "term": "Rate-sensitive sectors",
+      "definition": "Industries whose sales or profits depend heavily on interest rates, such as cars, property and banks.",
+      "more": "Many people buy cars and homes with loans. When interest rates rise, EMIs go up, and some buyers delay or cancel their plans. That can hurt carmakers and property developers, so their shares often fall when the RBI raises rates. Banks are also linked to rates, though in more mixed ways. It's like an ice-cream seller watching the weather forecast: the business depends on one outside factor. News reports often say 'rate-sensitive stocks fell' on the day of an RBI decision."
+    },
+    {
+      "term": "Purchasing Managers' Index (PMI)",
+      "definition": "A monthly survey score showing whether factory activity is growing or shrinking. Above 50 means growth.",
+      "more": "Each month, S&P Global asks purchasing managers at about 400 Indian manufacturers simple questions: are your orders, output, hiring and costs higher or lower than last month? The answers are turned into one number. Above 50 means more firms say things improved than say they got worse; below 50 means shrinking. It is like asking 400 shopkeepers 'was business better this month?' and counting the yes votes. Because it comes out on the first working day of the month, well before official data, news reports treat it as an early health check on factories."
+    },
+    {
+      "term": "GST",
+      "definition": "Goods and Services Tax: the tax added to the price of most things you buy in India, collected by the central and state governments.",
+      "more": "GST replaced many older taxes in 2017. When you pay a restaurant bill or buy a phone, part of the price is GST, and the shop passes it on to the government. Every month the government reports how much GST it collected. 'Gross' is the total; 'net' is what remains after refunds to businesses. Higher collections usually mean more buying and selling in the economy, and give the government more money for roads, schemes and salaries. GST rates differ by product and are changed from time to time by the GST Council."
+    },
+    {
+      "term": "Index of Industrial Production (IIP)",
+      "definition": "A government index that measures how much India's factories, mines and power plants produced in a month.",
+      "more": "The IIP is published by the statistics ministry and compares each month's industrial output with the same month a year earlier. It has three parts: manufacturing (the biggest), mining, and electricity. A 13% rise means industry produced 13% more than a year ago. It is like comparing this Diwali's sweet-shop output with last Diwali's. Because festival dates shift from year to year, a single month can look unusually strong or weak, so economists often look at several months together. The first estimate is usually revised later."
+    },
+    {
+      "term": "GDP",
+      "definition": "Gross domestic product: the total value of all goods and services produced in a country in a period.",
+      "more": "GDP is the broadest measure of the size of an economy. When news says 'GDP grew 7.8%', it means the economy produced 7.8% more, after adjusting for price rises, than in the same period a year earlier. Faster growth usually means more jobs, profits and tax income. Think of it as a household's total yearly earnings from every member's work. The RBI forecasts GDP growth at each policy meeting, and a strong forecast gives it more room to raise rates without worrying too much about slowing the economy."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "MPC",
+      "definition": "The Monetary Policy Committee: the six-member RBI panel that decides the repo rate.",
+      "more": "The MPC includes RBI officials and outside experts, and meets several times a year to decide interest rates, mainly to keep inflation near the government's target. Members vote, and the decision and its reasons are announced publicly. It's like a family meeting that decides the household budget after looking at rising grocery bills. News before a meeting is full of economists' predictions, and afterwards reports focus on the decision, the vote split and hints about the next move."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Floating rate",
+      "definition": "A loan interest rate that changes over time, usually in line with a benchmark such as the RBI's repo rate.",
+      "more": "Most home loans in India have floating rates. Many are linked to the repo rate, so when the RBI raises it, the bank raises your loan rate too, usually at the next reset date. A fixed rate, by contrast, stays the same for an agreed period. It's like a mobile plan whose price can change with the operator's tariffs, versus one locked in for a year. When news says 'EMIs will rise', it mostly means borrowers on floating rates."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Futures",
+      "definition": "Contracts to buy or sell something, such as gold or shares, at a fixed price on a future date.",
+      "more": "A futures contract locks in a price today for a deal that settles later, for example gold for December delivery. Traders use futures to protect themselves against price swings or to bet on where prices will go. On MCX, gold and silver futures are traded every day, and their prices are a quick guide to where the metal is heading. It's like booking a wedding hall today at today's rate for a date months away. News reports about 'MCX gold' usually mean the price of the nearest futures contract."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    }
+  ]
+}
