@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-02",
+  "session_label": "Wednesday 2 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 852 points to 83,631 and the Nifty slipped to 25,670 as IT shares slid on rising US bond yields and oil climbed to about $96 after more tanker attacks near Hormuz; the rupee fell 55 paise to 92.97 after the RBI asked state oil firms to buy dollars in the market again, and bank unions strike on Thursday.",
+  "mood": "Nervous",
+  "mood_note": "A second day of falls, this time with more worry behind it than simple profit-taking. IT companies were hit hardest as US interest rates rose, oil kept climbing on attacks near the Strait of Hormuz, and the rupee weakened. With the RBI's rate decision two days away, investors were in no mood to take risks.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Oil jumped after we wrote last night. Brent crude settled at $94.79 a barrel on Tuesday, up nearly 5%, after Iran's Revolutionary Guards navy said a third tanker had hit a mine near the Strait of Hormuz. Yesterday we quoted about $91.6, taken during Indian trading hours.",
+    "On Tuesday, foreign investors bought a net ₹604.06 crore of Indian shares, much less than Monday's ₹6,305.37 crore, while domestic institutions sold a net ₹119.36 crore, provisional NSE data showed. Wednesday's figures were not out when we wrote this.",
+    "We reported Tuesday's rupee close as unchanged at 92.40 (provisional). PTI now puts it at 92.42, down 2 paise. Separately, Tata Steel announced on Tuesday that it was scaling back its APL Apollo Tubes deal, which we first covered on 23 November (see today's story)."
+  ],
+  "one_minute": [
+    "The Sensex fell 852.39 points (1.01%) to 83,630.69 and the Nifty 50 fell 223.25 points (0.86%) to 25,670.00, a second day of losses ahead of Friday's RBI rate decision.",
+    "IT shares fell most: the Nifty IT index dropped 2.24% and TCS lost nearly 4%, as the US 10-year bond yield rose back above 5% on bets that the US Federal Reserve will raise rates next week.",
+    "Brent crude rose about 1.6% to around $96 a barrel after reports of more tankers hitting mines near the Strait of Hormuz, and IndiGo fell about 3%.",
+    "The rupee fell 55 paise to 92.97 per dollar (provisional) after the RBI asked state-run oil companies to buy half their dollars in the open market again.",
+    "Bank unions have called a nationwide strike on Thursday, 3 December, against the sale of IDBI Bank. Branches of many government banks may be disrupted, but UPI, ATMs and net banking are expected to work."
+  ],
+  "big_picture": "Two outside forces weighed on India today: the price of money in America and the price of oil. US government bond yields rose back above 5% after strong US data, which makes investors expect the US Federal Reserve to raise interest rates next week. That tends to pull global money towards the US and hurts Indian IT companies, which earn much of their income there. At the same time, more attacks on tankers near the Strait of Hormuz pushed oil to around $96. Costlier oil means India needs more dollars, and the RBI's decision to make state oil companies buy more of their dollars in the market added to the pressure on the rupee. All of this feeds into Friday, when the RBI is widely expected to raise its own interest rate. For families, that points to slightly costlier loans and possibly better FD rates, and for anyone planning a branch visit tomorrow, a bank strike to work around.",
+  "chain": [
+    {
+      "label": "Strong US data",
+      "note": "US factories stayed busy, so investors expect the Fed to raise rates next week."
+    },
+    {
+      "label": "US bond yields top 5%",
+      "note": "Higher US returns make riskier markets like India less tempting."
+    },
+    {
+      "label": "IT shares slide",
+      "note": "The Nifty IT fell 2.24% and TCS nearly 4%."
+    },
+    {
+      "label": "Oil and rupee pressure",
+      "note": "Brent near $96 and new RBI rules for oil firms pushed the rupee to 92.97."
+    },
+    {
+      "label": "Sensex falls 852 points",
+      "note": "The Nifty fell 0.86% to 25,670 as investors waited for Friday's RBI decision."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,630.69",
+      "change": "-852.39 (-1.01%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It fell for a second day and closed below 84,000."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,670.00",
+      "change": "-223.25 (-0.86%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It closed below 25,700."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "-2.24%",
+      "direction": "down",
+      "what_it_is": "This tracks India's biggest software companies. It was the worst sector as US bond yields rose."
+    },
+    {
+      "name": "Nifty FMCG",
+      "value": "",
+      "change": "-1.45%",
+      "direction": "down",
+      "what_it_is": "This tracks makers of everyday goods like soap and biscuits. It was the second-worst sector."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "63,785.55",
+      "change": "-0.60%",
+      "direction": "down",
+      "what_it_is": "This tracks India's biggest bank shares. Banks slipped ahead of Friday's RBI decision."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "62,070.10",
+      "change": "-1.04%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 medium-sized companies. They fell slightly more than the Nifty 50."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "19,729.50",
+      "change": "-0.44%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 smaller companies. They fell less than the big indices."
+    },
+    {
+      "name": "India VIX",
+      "value": "16.10",
+      "change": "+2.09%",
+      "direction": "up",
+      "what_it_is": "The market's 'fear gauge'. A small rise shows traders expect slightly bigger swings ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.97",
+      "change": "-55 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs (provisional close, PTI). A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $96.3",
+      "change": "about +1.6%",
+      "direction": "up",
+      "what_it_is": "The international price of a barrel of oil, during Indian trading hours. It rose on tanker attacks near Hormuz."
+    },
+    {
+      "name": "US 10-year bond yield",
+      "value": "about 5.06%",
+      "change": "back above 5%",
+      "direction": "up",
+      "what_it_is": "The interest rate on US government 10-year bonds, as of Tuesday in the US. A key global benchmark."
+    },
+    {
+      "name": "FII net buying (Tuesday)",
+      "value": "₹604 crore",
+      "change": "net bought",
+      "direction": "up",
+      "what_it_is": "How much more foreign investors bought than sold in Indian shares on Tuesday (provisional)."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-852-nifty-25670-it-shares-slide",
+      "category": "Stock market",
+      "title": "Sensex falls 852 points to 83,631 and Nifty slips to 25,670 as IT shares slide on rising US bond yields",
+      "tldr": "The Sensex fell 852.39 points, or 1.01%, to 83,630.69, and the Nifty 50 fell 223.25 points, or 0.86%, to 25,670. IT shares fell most, with the Nifty IT down 2.24% and TCS down nearly 4%. Rising oil prices, higher US bond yields and caution before Friday's RBI decision all weighed on the market.",
+      "what_happened": "The Sensex closed 852.39 points, or 1.01%, lower at 83,630.69, and the Nifty 50 fell 223.25 points, or 0.86%, to 25,670, the Daily Pioneer (PTI) and others reported. At its lowest point in the day, the Sensex was down 1,268.02 points at 83,215.06. It was the second straight day of losses.\n\nThe Nifty IT index fell 2.24%, the worst sector, followed by FMCG (down 1.45%), consumer durables and realty (both down about 1%) and energy (down 0.86%), Liquide and Marketcalls reported. Auto, pharma and media ended roughly flat or slightly up.\n\nTCS fell most among Nifty 50 shares, down nearly 4%, followed by IndiGo, which lost about 3%, and HCLTech, which fell nearly 3%. Trent rose most, by more than 3%, and Adani Ports gained nearly 2%.\n\nAmong smaller companies, the Nifty Midcap 100 fell 1.04% and the Nifty Smallcap 100 fell 0.44%. The India VIX rose 2.09% to 16.10.",
+      "simple_explanation": "The market's two main scoreboards fell for a second day. The Sensex lost about 1% and the Nifty a little less.\n\nThe biggest drag was India's software companies, such as TCS and HCLTech. They earn much of their money from American clients, so news from the US matters a lot to them. Today that news was rising US interest rates.\n\nCostlier oil and nervousness before Friday's RBI decision added to the selling. A few companies, like Trent, which runs Westside and Zudio stores, still went up.",
+      "analogy": "Think of a cricket team losing wickets on a tricky pitch. Today the pitch had three problems at once: costlier oil, higher US interest rates and an upcoming RBI decision. The top-order batters from IT got out cheaply, and the rest of the team scored too slowly to make up for it.",
+      "why": "Geojit's Vinod Nair said Indian shares extended their fall on profit-booking amid mixed global signals and rising Brent crude prices, PTI reported. He added that India's stronger-than-expected September-quarter GDP growth had raised expectations of an RBI rate hike, which put pressure on banks and other rate-sensitive shares.\n\nIT shares had their own reasons. US 10-year bond yields rose back above 5% after strong US factory data, raising bets on a US Federal Reserve rate hike next week, Kotak Neo reported. Higher US borrowing costs could make American companies delay technology projects, and higher US returns can draw money away from emerging markets like India.\n\nIndiGo's fall was linked to higher oil prices, because fuel is one of an airline's biggest costs.",
+      "implications": {
+        "you": "A Nifty 50 index fund fell slightly under 1% today, and IT-heavy funds more. Two days of falls have taken back most of Monday's jump. SIPs carry on as usual, and one day's move says little about the long term.",
+        "markets": "Investors are now focused on Friday's RBI decision and next week's US Federal Reserve meeting. Analysts are also watching whether foreign investors keep buying after slowing sharply on Tuesday.",
+        "economy": "A fall in share prices over two days has no direct effect on the real economy.",
+        "prices": "No direct effect on everyday prices from today's share market move. Oil is the bigger concern for prices (see the rupee and oil story)."
+      },
+      "watch": "Friday's RBI decision, foreign investors' buying and selling, and whether US bond yields keep rising before the Fed meeting on 9 December.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Profit booking",
+        "Sectoral index",
+        "Nifty IT",
+        "FMCG",
+        "Midcap",
+        "Smallcap",
+        "India VIX",
+        "US Treasury yield",
+        "Emerging markets"
+      ],
+      "explainers": {
+        "like12": "The Sensex is like a scoreboard that adds up the share prices of India's 30 biggest companies. Today it dropped by about 1%, the second fall in a row.\n\nThe companies that fell the most were software companies like TCS. They write computer programs for big firms in America. Today, interest rates in America went up. That can make American companies more careful about spending on new projects, and it also makes some investors prefer to keep their money in America.\n\nOil also became more expensive, which worried people about airline tickets and prices.\n\nNot every company fell, though. Trent, which runs Zudio and Westside clothes shops, went up. Markets always have some winners, even on a bad day.",
+        "real_life": "Sneha, 29, is a software tester at an IT company in Hyderabad, earning ₹65,000 a month. She also puts ₹4,000 a month into a Nifty 50 index fund through an SIP.\n\nToday her fund fell slightly under 1%. On her ₹1.5 lakh holding, that is roughly ₹1,300 on paper. Since Monday's rise, most of that gain has now gone.\n\nShe also hears that her own company's share price fell. That does not mean her job is at risk. Share prices react to news about interest rates every day, while hiring depends on orders from clients over months. If US companies delay technology projects for a long time, that could slow pay rises in the industry, but one day's fall tells her nothing about that yet."
+      }
+    },
+    {
+      "id": "rupee-falls-55-paise-92-97-rbi-oil-firms-dollars",
+      "category": "Rupee and oil",
+      "title": "The rupee falls 55 paise to 92.97 after the RBI asks state oil firms to buy dollars in the market, and oil nears $96",
+      "tldr": "The rupee fell 55 paise to 92.97 per dollar (provisional), PTI reported, after the RBI asked state-run oil companies to buy half their dollars in the open market again instead of getting them all directly from the RBI. Brent crude rose to around $96 a barrel after Iran's Revolutionary Guards said more tankers hit mines near the Strait of Hormuz.",
+      "what_happened": "The rupee settled at 92.97 against the US dollar (provisional), down 55 paise from Tuesday's 92.42, PTI reported. Reuters put the close at 92.98, down 0.5%, with a low of 93.19 during the day, its weakest since 20 November. On Tuesday it had touched an eight-month high of 91.56.\n\nIn October, when the rupee was near record lows, the RBI opened a special window that supplied state-run oil companies with dollars directly from its reserves, keeping that demand out of the market. Reuters reported on Tuesday that the RBI has now asked these companies to buy half of their daily dollar needs in the market again. Market estimates cited by The Hindu put the oil companies' dollar demand at about $10–12 billion a month.\n\nBrent crude settled at $94.79 on Tuesday, up nearly 5%, and was around $96.3 on Wednesday, up about 1.6%. Iran's Revolutionary Guards navy said three tankers hit mines near the Strait of Hormuz; this has not been independently confirmed. Marketcalls reported that Qatar said it is in talks to revive US-Iran negotiations.",
+      "simple_explanation": "The rupee's value is shown as how many rupees one dollar costs. Today a dollar cost about 55 paise more, so the rupee got weaker.\n\nThe main reason is that India's government oil companies are big buyers of dollars, because they pay for imported oil in dollars. Since October, the RBI had been handing them dollars directly, so their buying did not push the rupee down. Now the RBI wants them to buy half in the open market again. More buyers of dollars means a dearer dollar.\n\nOil also became costlier, after more ships were reportedly damaged by mines near a key sea route.",
+      "analogy": "Imagine a big wedding caterer who usually buys onions at the mandi. For a few weeks, a relative supplied them privately, so mandi prices stayed calm. Now the caterer is back at the mandi buying half his onions there. With such a large buyer back in the queue, prices tick up, even though nothing else changed.",
+      "why": "Traders told Reuters that enquiries from oil refiners, strong dollar buying by foreign banks and a broadly stronger dollar against Asian currencies all weighed on the rupee. Some dollar demand also came from an equity index rebalancing, Reuters said. Rising oil prices and the fall in Indian shares added pressure, PTI reported.\n\nThe RBI's special window was opened to help at a difficult time for the rupee, which this week had recovered to its strongest level in eight months. The RBI did not explain its reasons for the change in the reports we found.\n\nOil rose because the Strait of Hormuz carries a large share of the world's seaborne oil, and attacks there raise fears of supply disruption. Some forecasters, such as Rystad Energy, still expect plentiful global supply next year.",
+      "implications": {
+        "you": "A weaker rupee makes foreign travel, studying abroad and imported gadgets slightly costlier. A 55-paise fall adds about ₹550 to a $1,000 expense compared with Tuesday.",
+        "markets": "Oil companies and airlines are sensitive to crude prices; IndiGo fell about 3% today. Foreign investors watch the rupee, because a weaker rupee reduces their returns in dollars.",
+        "economy": "Costlier oil raises India's import bill and can feed inflation, one reason the RBI is expected to raise rates on Friday. The RBI's forex reserves are spared some strain if oil firms buy part of their dollars in the market.",
+        "prices": "Petrol and diesel prices did not change today. If oil stays near $96 for long and the rupee stays weak, fuel, transport and some imported goods could get costlier over time."
+      },
+      "watch": "Whether the rupee holds below 93, further incidents near Hormuz, any US-Iran talks, and whether the RBI says more about its dollar support on Friday.",
+      "terms": [
+        "Paise",
+        "Provisional",
+        "Oil marketing companies",
+        "Forex reserves",
+        "Brent crude",
+        "Strait of Hormuz",
+        "Index rebalancing"
+      ],
+      "explainers": {
+        "like12": "Imagine dollars are like a popular sticker that everyone wants. Today one dollar sticker cost 92 rupees and 97 paise, which is 55 paise more than yesterday. So the rupee got a little weaker.\n\nWhy? India buys lots of oil from other countries and pays in dollars. The government's oil companies need huge piles of dollar stickers. For the last two months, the RBI, which is like India's money manager, was quietly handing them dollars from its own big box. Now it has told them to buy half from the market again.\n\nWhen a big buyer comes back to the shop, the sticker price goes up. That is what happened to the dollar today. Oil also became more expensive because some ships were damaged near a busy sea route.",
+        "real_life": "Pooja, 47, is a schoolteacher in Jaipur earning ₹55,000 a month. Her son is starting a master's course in Germany next year, and she is saving to send him about $15,000 for the first year's costs.\n\nWhen the rupee falls, she needs more rupees for the same dollars. At 92.42, $15,000 would have cost about ₹13.86 lakh. At 92.97, it costs about ₹13.95 lakh, roughly ₹8,000 more, from one day's move.\n\nOne day does not decide what she will actually pay, because the rupee will keep moving until she sends the money. Some families in her position send money in parts over several months, so that no single day's rate decides the whole cost."
+      }
+    },
+    {
+      "id": "bank-strike-december-3-idbi-bank-sale",
+      "category": "Banking",
+      "title": "Bank unions call a nationwide strike on Thursday against the sale of IDBI Bank; branches may be disrupted but UPI and ATMs should work",
+      "tldr": "Three major bank unions have called a nationwide strike on Thursday, 3 December, to oppose the government-approved sale of a controlling stake in IDBI Bank to a company linked to the Fairfax group. Branch services at many government banks may be disrupted. Digital services such as UPI, ATMs and net banking are expected to work.",
+      "what_happened": "The All India Bank Employees Association (AIBEA), the All India Bank Officers' Association (AIBOA) and the Bank Employees Federation of India (BEFI) have called a one-day nationwide strike on Thursday, 3 December. Indian Overseas Bank told the stock exchanges that operations may be affected, and Bank of Baroda issued a similar advisory, Goodreturns reported.\n\nThe unions oppose the government's decision on 14 October to sell a controlling stake in IDBI Bank to a company linked to Canada-based Fairfax. The government and LIC together own about 94% of IDBI Bank and are selling 60.72% at ₹81 a share, about ₹52,878 crore in total, according to Goodreturns. Unions say IDBI Bank is profitable and should stay in public hands, and want a parliamentary committee to examine the deal. We did not find a government response to the strike call in today's reports.\n\nThe RBI has not declared a holiday, so banks will open. Goodreturns reported that unions with a majority at SBI and Indian Overseas Bank are not joining, so disruption there may be lower.",
+      "simple_explanation": "Tomorrow, many bank employees, mostly at government-owned banks, plan to stay away from work for a day in protest.\n\nThey are unhappy that the government is selling most of its share in IDBI Bank to a private company linked to a Canadian investment group. The unions want the bank to stay government-owned.\n\nFor ordinary customers, branch work like depositing cash, clearing cheques or updating a passbook might be slow or unavailable at some branches. Phone payments through UPI, ATMs and internet banking run on computers, so they should work normally.",
+      "analogy": "Think of a big housing society deciding to hand over its clubhouse to a private operator. The staff who work there go on a one-day protest. Residents can still use the gate pass and the online booking system, but anything that needs a person at the counter has to wait a day.",
+      "why": "Selling government stakes in companies, called disinvestment, raises money for the government's budget. A sale of a majority stake in a bank is rare, which is why unions see the IDBI deal as an important test.\n\nBank unions are strongest in public sector banks, so those branches are most likely to be affected. Goodreturns listed Bank of Baroda, Punjab National Bank, Canara Bank, Union Bank of India and others as likely to see disruption, and said staff at some older private banks could also take part. Large private banks such as HDFC Bank and ICICI Bank were not on Goodreturns' list.",
+      "implications": {
+        "you": "If you need a branch for cash, cheques, a demand draft or loan papers, consider whether it can wait a day or be done online. UPI, ATMs and mobile banking are expected to work, though ATMs at some locations may run low on cash.",
+        "markets": "A one-day strike usually has little lasting effect on bank shares. The bigger question for investors is whether the IDBI Bank sale goes ahead on time.",
+        "economy": "A single-day strike can delay cheque clearing and some payments, but it is not expected to have a lasting effect on the economy.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether the strike goes ahead in full, how many branches are affected, and any statement from the government on the IDBI Bank sale.",
+      "terms": [
+        "Public sector bank",
+        "Disinvestment",
+        "Stake",
+        "UPI"
+      ],
+      "explainers": {
+        "like12": "Imagine your school is owned by the government. One day, the government decides to sell most of it to a private company. Some teachers are unhappy and decide not to come to school for one day to show they disagree.\n\nThat is like what is happening tomorrow. The government is selling most of its share in a bank called IDBI Bank to a private company. Many bank workers, mainly at government banks, are protesting by not working on Thursday.\n\nSo if your parents need to go to a bank branch to deposit cash or a cheque, it might be closed or slow tomorrow. But paying with a phone using UPI, or taking money from an ATM, should still work, because computers do that, not people at the counter.",
+        "real_life": "Mohan, 58, runs a small hardware shop in Nagpur and earns about ₹40,000 a month. Every Thursday he deposits the week's cash takings, usually around ₹60,000, at his local Bank of India branch.\n\nTomorrow that branch may be shut or short-staffed. He can keep the cash safely at the shop and deposit it on Friday, or use a cash deposit machine if his branch has one.\n\nMost of his customers now pay by UPI, and those payments go straight into his account whatever happens at the branch. If he has a cheque to clear for a supplier, it may take a day longer. Planning around one day is usually enough; there is no need to withdraw extra cash in a panic."
+      }
+    },
+    {
+      "id": "us-bond-yields-above-5-fed-hike-bets-rbi-friday",
+      "category": "Global and RBI",
+      "title": "US bond yields climb back above 5% on bets of a Fed rate hike, as the RBI begins its meeting before Friday's decision",
+      "tldr": "The US 10-year government bond yield rose back above 5% on Tuesday after strong US factory data, as markets bet heavily on a US Federal Reserve rate hike on 9 December. In India, the RBI's rate-setting committee began its meeting today. Reuters said markets have fully priced in a 0.50 percentage point rise in the repo rate on Friday, though most economists expect 0.25.",
+      "what_happened": "The yield on the US 10-year Treasury bond rose to about 5.06% on Tuesday, back above 5%, its highest level since around 20 November, several reports said. A survey of US factories, the ISM manufacturing index, stayed strong at 55.4 in November. One report said markets put the chance of a 0.25 percentage point Fed rate hike at its 9 December meeting at around 94%.\n\nUS shares still rose on Tuesday: the S&P 500 gained 0.81% and the Nasdaq 1.31%, led by chip companies, Marketcalls reported. In Asia on Wednesday, Japan's Nikkei and South Korea's Kospi rose, while Hong Kong's Hang Seng fell.\n\nIn India, the RBI's Monetary Policy Committee began its three-day meeting. Reuters reported that markets have fully priced in a 50-basis-point rise in the repo rate on Friday, while a majority of economists it polled expect a 25-basis-point rise. Indian government bond prices fell on fears of a bigger hike, Kotak Neo reported.",
+      "simple_explanation": "A bond is a loan to a government or company, and its yield is the yearly return a lender earns. US government bonds are seen as among the safest in the world, so their yield acts like a global benchmark for interest rates.\n\nWhen that yield rises above 5%, investors can earn a good, safe return in America. Some of them then move money out of riskier places like India.\n\nThe US central bank, the Fed, is expected to raise rates next week. India's RBI decides on Friday, and many expect it to raise rates too, possibly by more than economists first thought.",
+      "analogy": "Imagine the biggest, safest bank in town suddenly offers 5% on fixed deposits. Some people who had lent money to a riskier local business decide to move their savings to that bank instead. The local business has to work harder to keep investors. India is like that local business when US rates rise.",
+      "why": "Strong US data suggests the US economy can cope with higher rates and that inflation pressure remains, so markets expect the Fed to keep raising them. That pushed bond yields up.\n\nFor India, higher US yields matter in three ways: foreign investors may move money back to the US, the dollar tends to strengthen and the rupee to weaken, and Indian IT companies worry that their US clients will spend less.\n\nAt home, the RBI faces rising oil prices and a weaker rupee, which can push up inflation, alongside strong growth figures such as last week's 7.9% GDP number. That combination is why many expect a rate hike on Friday and why some now expect a bigger one.",
+      "implications": {
+        "you": "If the RBI raises the repo rate on Friday, floating-rate home and car loans linked to it will usually get costlier at the next reset. A 0.50 percentage point rise would hurt borrowers roughly twice as much as 0.25. FD rates may rise a little, which helps savers.",
+        "markets": "Banks, carmakers and property developers often swing sharply on RBI day. Investors will watch the size of any hike, the committee's vote and its comments on the rupee.",
+        "economy": "Higher interest rates in the US and India are meant to cool inflation but can slow borrowing and spending.",
+        "prices": "Rate hikes do not cut prices immediately; they aim to slow price rises over the coming months."
+      },
+      "watch": "The RBI announcement on Friday morning, US jobs data on Friday, and the Fed's decision on 9 December.",
+      "terms": [
+        "US Treasury yield",
+        "Federal Reserve",
+        "MPC",
+        "Repo rate",
+        "Rate hike",
+        "Basis point",
+        "Bond yield"
+      ],
+      "explainers": {
+        "like12": "Imagine you lend your friend ₹100, and he promises to give you ₹5 extra every year. That ₹5 is like a 5% 'yield'.\n\nThe American government borrows money in the same way, by selling bonds. Right now it is paying lenders about 5% a year, which is a lot for such a safe borrower. So some investors think, 'Why take risks in other countries when I can get 5% safely in America?' They may move money out of India, which can make Indian share prices and the rupee fall.\n\nIndia's own money manager, the RBI, decides on Friday whether to raise its interest rate. Many people think it will, to stop prices of things like petrol and groceries from rising too fast.",
+        "real_life": "Ritu, 34, is a marketing executive in Bengaluru earning ₹1.1 lakh a month. She has a ₹40 lakh floating-rate home loan with about 20 years left, with an EMI of roughly ₹35,000.\n\nIf the RBI raises the repo rate by 0.25 percentage point on Friday and her bank passes it on, her EMI could rise by roughly ₹600 a month. If the rise is 0.50, it could be roughly ₹1,250 a month. Her bank may instead lengthen her loan and keep the EMI the same. The exact figure depends on her bank and loan terms.\n\nOn the plus side, Ritu keeps ₹3 lakh in FDs. If banks raise deposit rates after a hike, her new FDs could earn a little more."
+      }
+    },
+    {
+      "id": "tata-steel-scales-back-apl-apollo-deal",
+      "category": "Companies",
+      "title": "Tata Steel scales back its ₹28,000 crore APL Apollo deal, and APL Apollo shares rise",
+      "tldr": "Tata Steel's board on Tuesday dropped its plan to move its colour-coated steel and tubes businesses, valued at up to ₹28,000 crore, into APL Apollo Tubes, and cut the stake it will buy from APL Apollo's promoters. Its open offer to APL Apollo's public shareholders at ₹2,301.40 a share goes ahead. APL Apollo shares rose as much as 5.10% today, and Tata Steel slipped.",
+      "what_happened": "On 22 November, Tata Steel announced a plan to buy a large stake in APL Apollo Tubes and transfer two of its businesses to it: Tata Steel Colors, valued at ₹16,300 crore, and its tubes business, valued at up to ₹11,700 crore. After APL Apollo's shares fell sharply, Tata Steel said on 29 November that it had heard concerns from a range of stakeholders.\n\nOn Tuesday, Tata Steel's board dropped both business transfers. It will now buy an additional 6.57% of APL Apollo from its promoters, taking its holding to 16.47%, Business Standard reported. The open offer to APL Apollo's public shareholders at ₹2,301.40 per share continues. Moneycontrol, via TradingView, reported that promoter Sanjay Gupta will not sell his shares in the open offer.\n\nAPL Apollo shares rose as much as 5.10% to ₹1,670 on the BSE, after losing about 25% over the previous six sessions, and were up about 2% in the afternoon. Tata Steel fell as much as 1.5% to ₹160.75 on concerns its net debt could rise, Business Standard reported.",
+      "simple_explanation": "Last month, Tata Steel announced a complicated deal with APL Apollo, a big maker of steel pipes. Tata Steel would buy part of APL Apollo and also hand over two of its own businesses to it.\n\nMany investors disliked the plan, and APL Apollo's share price fell a lot. Now Tata Steel has simplified it. It will not hand over its businesses, and it will buy a smaller piece of APL Apollo from its founders.\n\nAPL Apollo's shares went up today because investors felt the new plan was clearer and less risky for them.",
+      "analogy": "Imagine two neighbours planning to merge their shops, with one also moving his entire stock into the other's store. The other shop's regular customers worry the store will become crowded and confusing, so they stop coming. The neighbours then agree on something simpler: one just buys a small share of the other's shop, and both keep their own stock.",
+      "why": "Investors in APL Apollo had worried about how the original deal was structured and what it would mean for them. Business Standard reported that analysts said the revised plan removes a major concern hanging over APL Apollo's shares, though the company still faces risks during the change of ownership. Some brokerages raised their ratings on the stock, Lapaas Voice reported.\n\nTata Steel shares slipped because buying shares still costs money, and some investors worry its borrowings could rise.\n\nThe open offer price of ₹2,301.40 is well above APL Apollo's current share price of around ₹1,620–1,670. How many shares are accepted in an open offer depends on its size and how many shareholders choose to sell.",
+      "implications": {
+        "you": "If you own APL Apollo shares directly or through a fund, today's rise recovered a small part of the recent fall. Steel pipe and roofing sheet prices are not directly affected.",
+        "markets": "The episode showed how strongly shareholders can push back on a deal. Investors will watch the open offer timeline and Tata Steel's debt levels.",
+        "economy": "No meaningful effect on the wider economy.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "The open offer schedule, any further changes to the deal, and Tata Steel's next comments on its borrowings.",
+      "terms": [
+        "Stake",
+        "Promoter",
+        "Open offer",
+        "Net debt"
+      ],
+      "explainers": {
+        "like12": "Imagine a big sweet shop wants to team up with a smaller shop that makes great samosas. First, the big shop says, 'I'll buy a big part of your shop and also move my own snack counters into it.' The samosa shop's customers get worried: 'Will our favourite shop become messy and confusing?' Fewer people want to be part of it.\n\nSo the big shop changes its plan: 'Okay, I'll just buy a smaller part of your shop, and keep my counters at home.'\n\nThat is what Tata Steel did with APL Apollo, a company that makes steel pipes. Its first plan worried investors. Now it has made the plan simpler, and APL Apollo's share price went up today because people felt better about it.",
+        "real_life": "Venkat, 39, is a civil engineer in Chennai earning ₹90,000 a month. He bought 50 APL Apollo shares two years ago and was alarmed when they fell about 25% in a week after Tata Steel's original deal.\n\nToday's rise of a few percent recovered only a small part of that fall. He has also heard about the open offer at ₹2,301.40, much higher than today's price, but he understands that in an open offer the buyer may not accept all the shares people offer, so he cannot count on selling everything at that price.\n\nFor most salaried people who do not own these shares, the news has no direct effect. Steel pipe prices for home building are set by demand and raw material costs, not by this deal."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Bond yield",
+    "explanation": "A bond is a loan in the form of a certificate. When you buy a government bond, you lend money to the government, and it promises to pay you a fixed amount of interest every year and return your money on a set date.\n\nThe yield is the yearly return you actually earn, as a percentage of what you paid. Here is the key idea: bonds are bought and sold every day, so their prices change. But the interest the bond pays is fixed. So when a bond's price falls, the fixed interest is a bigger share of the price, and the yield rises. When the price rises, the yield falls. Price and yield always move in opposite directions.\n\nWhy do bond prices fall? Often because investors expect interest rates to rise. If new bonds will soon pay more, old bonds paying less become less attractive, so their price drops until their yield matches.\n\nGovernment bond yields matter far beyond bond markets. They set a floor for interest rates on home loans, company borrowing and FDs. And because US government bonds are seen as very safe, a high US yield pulls money from riskier markets like India, as happened today.",
+    "example": "Say a bond costs ₹1,000 and pays ₹50 a year. Its yield is 5%. If worried investors push its price down to ₹950, the bond still pays ₹50, but now that is about 5.3% of the price. Today the US 10-year yield rose back above 5% as investors expected the Fed to raise rates.",
+    "takeaway": "A bond yield is the yearly return on a loan to a government or company. When yields rise, borrowing gets costlier and safe bonds compete harder with shares for investors' money."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex end on Wednesday?",
+      "options": [
+        "Up 852 points",
+        "Unchanged",
+        "Down 852.39 points, or 1.01%",
+        "Down 1,268 points"
+      ],
+      "answer": 2,
+      "why": "The Sensex fell 852.39 points to 83,630.69. It was down as much as 1,268.02 points during the day but recovered part of the loss by the close."
+    },
+    {
+      "q": "Which sector fell the most today?",
+      "options": [
+        "IT, down 2.24%",
+        "Auto",
+        "Pharma",
+        "Media"
+      ],
+      "answer": 0,
+      "why": "The Nifty IT index fell 2.24% as US bond yields rose above 5%, which worries investors about US tech spending. Auto, pharma and media ended roughly flat."
+    },
+    {
+      "q": "Why did the rupee weaken today?",
+      "options": [
+        "The RBI cut interest rates",
+        "Foreign investors sold ₹10,000 crore of shares",
+        "The government devalued the rupee",
+        "The RBI asked state oil firms to buy half their dollars in the market again, and oil rose"
+      ],
+      "answer": 3,
+      "why": "Oil companies are big buyers of dollars. With them back in the market and oil near $96, the rupee fell 55 paise to 92.97."
+    },
+    {
+      "q": "Which of these is expected to keep working during Thursday's bank strike?",
+      "options": [
+        "Cheque clearing at all branches",
+        "UPI payments",
+        "Cash counters at all government banks",
+        "Passbook updates"
+      ],
+      "answer": 1,
+      "why": "UPI, ATMs and net banking run on computer systems and are expected to work. Branch services at many government banks may be disrupted."
+    },
+    {
+      "q": "If a bond's price falls while its interest payment stays the same, what happens to its yield?",
+      "options": [
+        "It rises",
+        "It falls",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "answer": 0,
+      "why": "The same fixed interest is now a bigger share of a lower price, so the yield goes up. Prices and yields move in opposite directions."
+    },
+    {
+      "q": "What did Tata Steel change in its APL Apollo deal?",
+      "options": [
+        "It bought all of APL Apollo",
+        "It sold its whole steel business",
+        "It dropped plans to move two of its businesses into APL Apollo and cut the stake it will buy",
+        "It cancelled the open offer"
+      ],
+      "answer": 2,
+      "why": "Tata Steel dropped the business transfers and will hold 16.47% after its purchases from promoters. The open offer at ₹2,301.40 continues."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Daily Pioneer: Sensex tumbles 852 points, Nifty ends at 25,670 as market decline continues",
+      "url": "https://dailypioneer.com/business/sensex-tumbles-852-points-nifty-ends-at-25670-as-market-decline-continues"
+    },
+    {
+      "title": "Marketcalls: Post-Market Report, 2 December 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"
+    },
+    {
+      "title": "Liquide: Nifty falls 223 points to 25,670, Sensex drops 852 points as IT, FMCG and energy stocks drag",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-223-points-to-25-670-sensex-drops-852-points-as-it-fmcg-and-energy-stocks-drag-markets/"
+    },
+    {
+      "title": "Zee Business: Closing Bell: Sensex falls 852 points, Nifty slips below 25,700; IT stocks drag",
+      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+    },
+    {
+      "title": "Kotak Neo: Nifty IT index falls nearly 3% despite global AI rally",
+      "url": "https://www.kotakneo.com/news/sectors/nifty-it-index-falls-nearly-3-percent-despite-global-ai-rally-as-tcs-infosys-and-tech-mahindra-decline/"
+    },
+    {
+      "title": "Business Recorder (Reuters): Indian rupee hits near two-week low on index rebalancing outflows, oil firms return",
+      "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
+    },
+    {
+      "title": "The Sen Times (PTI): Rupee drops 55 paise to settle at 92.97 against US dollar",
+      "url": "https://thesentimes.com/rupee-drops-55-paise-to-settle-at-92-97-against-us-dollar/"
+    },
+    {
+      "title": "Free Press Journal: Rupee slides 38 paise to 92.80 against US dollar in early trade",
+      "url": "https://freepressjournal.in/business/rupee-slides-38-paise-to-9280-against-us-dollar-crude-oil-rally-rbi-rate-jitters-fuel-pressure"
+    },
+    {
+      "title": "EnergyNow: Oil prices extend rally as Strait of Hormuz shipping attacks push Brent above $96",
+      "url": "https://energynow.com/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96"
+    },
+    {
+      "title": "BigGo Finance: Oil prices surge 5% after tankers hit mines in Strait of Hormuz; Brent settles at $94.79",
+      "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
+    },
+    {
+      "title": "Goodreturns: Bank strike December 3: IDBI-Fairfax deal protest; list of banks likely to be affected",
+      "url": "https://www.goodreturns.in/news/bank-strike-december-3-idbi-bank-strike-full-list-of-affected-banks-what-is-open-closed-bob-advisory-1550661.html"
+    },
+    {
+      "title": "Goodreturns: Nationwide bank strike on December 3: why unions oppose IDBI-Fairfax deal",
+      "url": "https://www.goodreturns.in/news/nationwide-bank-strike-on-december-3-why-unions-oppose-idbi-fairfax-deal-will-banks-remain-closed-1548797.html"
+    },
+    {
+      "title": "Investing.com: Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+      "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
+    },
+    {
+      "title": "Marketcalls: Pre-Market Report, 2 December 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-2-december-2026.html"
+    },
+    {
+      "title": "Business Standard: Tata Steel drops sale of business to APL Apollo Tubes, trims stake buy",
+      "url": "https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html"
+    },
+    {
+      "title": "Business Standard: APL Apollo zooms 5% as Tata Steel revises deal",
+      "url": "https://www.business-standard.com/markets/news/apl-apollo-share-price-zooms-5-as-tata-steel-revises-deal-what-s-driving-the-stock-126120200197_1.html"
+    },
+    {
+      "title": "TradingView (Moneycontrol): Sanjay Gupta won't tender stake in Tata Steel open offer",
+      "url": "https://www.tradingview.com/news/moneycontrol:1786124e2094b:0-sanjay-gupta-won-t-tender-stake-in-tata-steel-open-offer-apl-apollo-admits-mistake-in-earlier-deal-structure/"
+    },
+    {
+      "title": "Quantsapp: FII DII data (1 Dec)",
+      "url": "https://www.quantsapp.com/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "FMCG",
+      "definition": "Fast-moving consumer goods: everyday items like soap, biscuits, tea, toothpaste and cigarettes.",
+      "more": "FMCG companies sell things families buy again and again, often every week. In India, big FMCG names include ITC, Hindustan Unilever, Nestle India and Britannia. Their sales tend to be steady because people keep buying soap and tea even when times are hard, so investors often treat these shares as 'defensive'. It's a bit like the corner kirana shop that keeps doing business in every season. The Nifty FMCG index tracks these companies, and news reports often mention it when worried investors move money into safer-feeling shares."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Forex reserves",
+      "definition": "The foreign currencies, gold and similar assets held by the RBI, which it can use to steady the rupee and pay for imports.",
+      "more": "Foreign exchange reserves are India's national savings in other currencies, mostly US dollars, plus gold and some IMF holdings. The RBI publishes the total every Friday, usually with a one-week delay. When the rupee is falling quickly, the RBI can sell some dollars from the reserves to slow the fall, so the total can drop. Think of it as a household's emergency fund kept in a safe: the bigger it is, the more confident everyone feels. News reports often say how many months of imports the reserves could cover."
+    },
+    {
+      "term": "Index rebalancing",
+      "definition": "A scheduled update in which an index provider adds or removes companies, or changes how much weight each one gets.",
+      "more": "Indices like the Nifty 50 or MSCI's indices are lists of companies. A few times a year, the companies that run them review those lists. Companies that have grown may be added, smaller ones may be dropped, and weights may change. It is like a school updating its cricket team: some players are picked, some are left out. Because many funds simply copy an index, every change forces them to buy the new names and sell the dropped ones, usually on one fixed day. That can cause big trading volumes and sharp price moves on that date."
+    },
+    {
+      "term": "Disinvestment",
+      "definition": "When the government sells part or all of its stake in a company it owns.",
+      "more": "The Indian government owns large stakes in many companies, including banks, oil firms and insurers. Selling some of these shares raises money for the government's budget and can bring private owners in to run the business. Selling a majority, as with IDBI Bank, is called a strategic sale, because control changes hands. It's like a family selling its ancestral shop to an outside businessman while keeping a small share. Disinvestment news often moves the share price, depending on whether the sale price is above or below the market price, and it can be politically debated."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "MPC",
+      "definition": "The Monetary Policy Committee: the six-member RBI panel that decides the repo rate.",
+      "more": "The MPC includes RBI officials and outside experts, and meets several times a year to decide interest rates, mainly to keep inflation near the government's target. Members vote, and the decision and its reasons are announced publicly. It's like a family meeting that decides the household budget after looking at rising grocery bills. News before a meeting is full of economists' predictions, and afterwards reports focus on the decision, the vote split and hints about the next move."
+    },
+    {
+      "term": "Bond yield",
+      "definition": "The yearly return you'd earn from buying a bond at today's price. Yields rise when bond prices fall, and vice versa.",
+      "more": "A bond is a loan to a government or company that pays fixed interest. If the bond's market price falls, the same interest becomes a bigger percentage of what you pay, so the yield rises. They move like a seesaw. Think of a flat earning ₹20,000 rent a month: buy it cheaper and your rental 'yield' is higher. Government bond yields act as a base rate for the whole economy, so when news says 'the 10-year yield rose', loans and FD rates often follow."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "Open offer",
+      "definition": "An offer that a buyer of a big stake in a listed company must make to buy more shares from ordinary shareholders, at a set price.",
+      "more": "Under SEBI's takeover rules, a buyer who crosses a set ownership level in a listed company must also offer to buy more shares from the public. Ordinary shareholders can choose to sell into the offer or keep their shares. The idea is fairness: if control of the company is changing hands, small shareholders should get a chance to exit at a fair price too. It's like a new owner buying a housing society's biggest flat and being required to offer to buy other flats as well. News reports give the offer price and how much it would cost if every eligible share were tendered."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "UPI",
+      "definition": "Unified Payments Interface: India's system for instant phone-to-phone payments, used by apps like PhonePe, Google Pay and Paytm.",
+      "more": "UPI lets you send money from your bank account in seconds by scanning a QR code or entering a phone number or UPI ID. It runs on computers, not branch staff, so it usually keeps working on bank holidays and strike days. It is run by the National Payments Corporation of India. Think of it as a digital counter that never closes, unlike the cashier's window at a branch. News reports often say 'UPI, ATMs and net banking will work as usual' when a bank strike or holiday is announced."
+    },
+    {
+      "term": "Net debt",
+      "definition": "A company's total borrowings minus the cash it has in hand. It shows how much it really owes.",
+      "more": "A company might have borrowed ₹1,000 crore but also hold ₹200 crore in the bank. Its net debt is ₹800 crore, because it could use that cash to repay part of the loans today. Investors watch net debt because high borrowing means big interest payments, which eat into profits, especially when interest rates rise. It's like a family with a ₹20 lakh home loan and ₹5 lakh in savings: what they truly owe is ₹15 lakh. News reports often say a deal could 'raise net debt' when a company spends borrowed money on a purchase."
+    },
+    {
+      "term": "Emerging markets",
+      "definition": "Fast-growing, middle-income economies such as India, Brazil, Indonesia and South Africa, whose markets are seen as riskier than rich countries'.",
+      "more": "Global investors sort countries into groups. Rich countries like the US, Japan and Germany are 'developed markets'. Growing ones like India are 'emerging markets'. These usually offer faster growth but bigger swings, so money flows in when investors feel bold and out when they feel cautious. Higher US interest rates often pull money out of emerging markets, because investors can earn a good return in the US with less risk. It's like a saver choosing between a safe FD and a new local business: when FD rates rise, the business looks less tempting."
+    },
+    {
+      "term": "Oil marketing companies",
+      "definition": "The government-owned firms, such as Indian Oil, BPCL and HPCL, that buy crude oil, refine it and sell petrol, diesel and cooking gas.",
+      "more": "Oil marketing companies, often shortened to OMCs, run most of India's refineries and petrol pumps. Because India imports most of its crude oil, they are among the country's biggest buyers of US dollars. When they buy dollars in the currency market, that demand can push the rupee down; when the RBI supplies them dollars directly, the pressure eases. Think of them as the biggest customer at a money changer's counter: when they show up, the rate moves. News reports on the rupee often mention 'dollar demand from oil importers'."
+    }
+  ]
+}
