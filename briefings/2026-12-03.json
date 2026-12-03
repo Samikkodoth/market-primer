@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-03",
+  "session_label": "Thursday 3 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 263 points to 83,367 and the Nifty edged down to 25,648 in a third day of losses before Friday's RBI rate decision, as PSU banks slid on strike day while hospital shares rallied; the rupee slipped to 92.97 and oil eased to about $94.",
+  "mood": "Cautious",
+  "mood_note": "A quieter, waiting kind of day. Shares jumped in the morning, slid by early afternoon and recovered most of the loss by the close. With the RBI's decision due on Friday morning, few investors wanted to take big bets either way.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "On Wednesday, foreign investors bought a net ₹1,288.40 crore of Indian shares and domestic institutions bought a net ₹2,268.03 crore, provisional exchange data showed. Both groups were buyers despite the market's fall.",
+    "Yesterday we reported Wednesday's rupee close as 92.97 (provisional), down 55 paise. PTI now puts Wednesday's close at 92.95, down 53 paise. Today's 92.97 is therefore 2 paise weaker than that.",
+    "The bank strike we previewed went ahead on Thursday. Branch services were hit at several government banks, while SBI was largely unaffected (see today's story)."
+  ],
+  "one_minute": [
+    "The Sensex fell 263.32 points (0.31%) to 83,367.37 and the Nifty 50 slipped 21.50 points (0.08%) to 25,648.50, a third day of losses after a strong start faded.",
+    "PSU banks fell most (the Nifty PSU Bank index lost 1.76%), on the day of a nationwide bank strike against the sale of IDBI Bank; cash and cheque services were hit at several government bank branches.",
+    "Hospital shares rallied after a positive HSBC report: Max Healthcare rose 5.92% and Apollo Hospitals 3.03%, and Fortis jumped after announcing a fundraising board meeting.",
+    "The RBI announces its rate decision on Friday morning; nearly 90% of economists in a Reuters poll expect a 0.25 point rise in the repo rate to 5.75%. The rupee slipped 2 paise to 92.97.",
+    "The RBI proposed raising the threshold for labelling borrowers 'wilful defaulters' from ₹25 lakh to ₹50 lakh, from April 2027."
+  ],
+  "big_picture": "Today was mostly about waiting. On Friday morning, the RBI announces whether it will raise interest rates again, and most economists expect a small rise. Investors did not want to commit before then, so shares swung up and down and ended almost where they began. Government-owned banks fell most, on a day when many of their staff were on strike against the sale of IDBI Bank and just before a decision that matters a great deal for banks. Hospital companies shone after a positive report from HSBC. Outside India, the forces of the past few days are still there: US interest rates are high and expected to rise next week, oil is in the mid-$90s because of attacks near the Strait of Hormuz, and the rupee is stuck near 93 per dollar. For families, Friday's RBI decision matters more than anything that happened in the market today, because it can change loan EMIs and FD rates over the coming weeks.",
+  "chain": [
+    {
+      "label": "RBI decision on Friday",
+      "note": "Most economists expect a 0.25 point repo rate hike to 5.75%."
+    },
+    {
+      "label": "Investors wait",
+      "note": "Shares rose early, then fell, as few wanted big bets before the decision."
+    },
+    {
+      "label": "PSU banks slide",
+      "note": "The PSU Bank index fell 1.76% on strike day, ahead of a rate call that matters for banks."
+    },
+    {
+      "label": "Hospitals cushion the fall",
+      "note": "Max Healthcare and Apollo rose after a positive HSBC report."
+    },
+    {
+      "label": "Nifty ends nearly flat",
+      "note": "Down 0.08% at 25,648.50; Sensex down 263 points."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,367.37",
+      "change": "-263.32 (-0.31%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It fell for a third day."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,648.50",
+      "change": "-21.50 (-0.08%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It recovered most of a bigger fall during the day."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "63,275.70",
+      "change": "-0.80%",
+      "direction": "down",
+      "what_it_is": "This tracks India's biggest bank shares. Banks fell ahead of Friday's RBI decision."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "9,413.80",
+      "change": "-1.76%",
+      "direction": "down",
+      "what_it_is": "This tracks government-owned banks such as SBI. It was the worst sector, on the day of a bank strike."
+    },
+    {
+      "name": "Nifty Healthcare",
+      "value": "18,314.75",
+      "change": "+1.70%",
+      "direction": "up",
+      "what_it_is": "This tracks hospital, pharma and diagnostics companies. It was the best sector, led by hospitals."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "32,296.95",
+      "change": "-0.77%",
+      "direction": "down",
+      "what_it_is": "This tracks India's biggest software companies. It fell for a third day after a weak outlook from US firm Salesforce."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "19,758",
+      "change": "+0.13%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 smaller companies. They edged up while the big indices fell."
+    },
+    {
+      "name": "India VIX",
+      "value": "15.33",
+      "change": "-4.73%",
+      "direction": "down",
+      "what_it_is": "The market's 'fear gauge'. It fell, suggesting traders expect slightly calmer moves ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.97",
+      "change": "-2 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs (provisional close, PTI). A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $93.8",
+      "change": "about -1.6%",
+      "direction": "down",
+      "what_it_is": "The international price of a barrel of oil, during Indian trading hours. It eased but stays in the mid-$90s."
+    },
+    {
+      "name": "Gold (MCX futures)",
+      "value": "₹1,28,702",
+      "change": "+1.27%",
+      "direction": "up",
+      "what_it_is": "The price of 10 grams of gold in Indian futures trading, as of about 3:37 pm."
+    },
+    {
+      "name": "FII net buying (Wednesday)",
+      "value": "₹1,288 crore",
+      "change": "net bought",
+      "direction": "up",
+      "what_it_is": "How much more foreign investors bought than sold in Indian shares on Wednesday (provisional)."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-263-nifty-25648-third-day-rbi-caution",
+      "category": "Stock market",
+      "title": "Sensex falls 263 points to 83,367 and Nifty ends at 25,648 in a third day of losses before Friday's RBI decision",
+      "tldr": "The Sensex fell 263.32 points, or 0.31%, to 83,367.37, and the Nifty 50 slipped 21.50 points, or 0.08%, to 25,648.50. Shares opened higher but gave up their gains as investors waited for Friday's RBI rate decision. Government-owned banks, cement and IT companies fell most, while hospital and pharma shares rose.",
+      "what_happened": "The Sensex closed 263.32 points, or 0.31%, lower at 83,367.37, and the Nifty 50 fell 21.50 points, or 0.08%, to 25,648.50, Business Today and HDFC Sky reported. It was the third straight day of losses.\n\nThe day started well. The Sensex rose more than 600 points in early trade, ETV Bharat reported, and the Nifty touched 25,820. Then selling set in, and the Nifty fell as low as 25,480.75 before buying in healthcare and pharma shares pulled it back near Wednesday's level.\n\nThe Nifty PSU Bank index fell 1.76%, the worst sector, followed by cement (down 1.40%) and IT (down 0.77%), according to HDFC Sky. The Nifty Bank fell 0.80%. On the other side, the Nifty Healthcare index rose 1.70% and pharma 0.94%.\n\nAmong Nifty 50 shares, Grasim fell most (down 2.38%), followed by HDFC Life and SBI. Max Healthcare rose most (up 5.92%), followed by Apollo Hospitals and Dr Reddy's. Smaller companies held up: the Nifty Smallcap 100 rose 0.13%. The India VIX fell 4.73% to 15.33.",
+      "simple_explanation": "The market's two main scoreboards fell for a third day, but only slightly. The Nifty barely moved by the end.\n\nThe day was a rollercoaster. Prices jumped in the morning, slid sharply by early afternoon, and then mostly recovered.\n\nGovernment-owned banks like SBI fell the most. That was on a day when many of their employees were on strike, and just before the RBI decides on interest rates, which matter a lot for banks. Hospital and medicine companies went up and stopped the market from falling further.",
+      "analogy": "Think of a family waiting for exam results due tomorrow. In the morning everyone is cheerful, by lunch they are nervous, and by evening they are just quietly waiting. Today the market behaved the same way before the RBI's 'result' on Friday.",
+      "why": "Caution before the RBI's decision on Friday kept many investors on the sidelines, Kotak Neo reported. Geojit's Vinod Nair said the weakness largely reflected investors adjusting for risks before the policy and profit-booking after November's rally, Business Today reported.\n\nReligare Broking's Ajit Mishra said oil prices around $95 a barrel and a stronger US dollar continued to weigh on sentiment, and that selling was broad, with banks, realty and IT shares leading the falls.\n\nIT shares also had news from America. Salesforce, a large US software company, gave a weaker-than-expected sales forecast for its next quarter, and its shares fell about 10% in after-hours trading. Investors watch Salesforce as one sign of how much US companies will spend on technology, Kotak Neo reported.",
+      "implications": {
+        "you": "A Nifty 50 index fund was almost unchanged today. Over the last three days, it has given back almost all of Monday's big jump. SIPs carry on as usual, and three days say little about the long term.",
+        "markets": "Analysts at LKP Securities see 25,500 as a level where the Nifty may find buyers and 25,800 as a level where it may meet sellers. Friday's RBI decision is the next big event.",
+        "economy": "A small fall in share prices has no direct effect on the real economy.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "The RBI decision on Friday morning, whether foreign investors keep buying, and US jobs data on Friday evening India time.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Losing streak",
+        "Intraday",
+        "PSU bank",
+        "Sectoral index",
+        "Nifty Healthcare",
+        "Nifty IT",
+        "Profit booking",
+        "Smallcap",
+        "India VIX",
+        "Guidance",
+        "Support and resistance"
+      ],
+      "explainers": {
+        "like12": "The Sensex is a scoreboard that adds up the share prices of 30 of India's biggest companies. Today it went down a little, for the third day in a row.\n\nIt was a funny day. In the morning, the scoreboard went up a lot. By lunchtime it had fallen a lot. By the end, it was only slightly lower than yesterday.\n\nWhy so jumpy? Tomorrow, the RBI, which is like India's money manager, will decide whether loans should get more expensive. Many people didn't want to buy or sell much until they knew.\n\nBanks owned by the government fell the most. Hospital companies like Max Healthcare and Apollo Hospitals went up, because a big research firm said good things about them.",
+        "real_life": "Arjun, 31, is an accountant in Pune earning ₹70,000 a month. He puts ₹5,000 a month into a Nifty 50 index fund through an SIP and has about ₹2 lakh in it.\n\nToday the Nifty fell just 0.08%, so his fund lost roughly ₹160 on paper. Over the past three days, the fall adds up to about 1.9%, or roughly ₹3,800.\n\nHis SIP date is next week. He does not need to change anything because of three weak days. What matters more to his monthly budget is tomorrow's RBI decision, because he is planning to take a car loan early next year, and a rate hike could make that loan's EMI slightly higher."
+      }
+    },
+    {
+      "id": "hospital-shares-rally-max-healthcare-apollo-fortis-hsbc",
+      "category": "Companies",
+      "title": "Hospital shares rally: Max Healthcare jumps about 6% and Apollo 3% after HSBC turns positive, and Fortis plans to raise money",
+      "tldr": "Hospital shares were the day's bright spot. Max Healthcare rose 5.92% and Apollo Hospitals 3.03%, the two best Nifty 50 performers, after a positive HSBC report on hospital companies. Fortis Healthcare jumped as much as 8% during the day after saying its board will meet on 7 December to consider raising money. The Nifty Healthcare index rose 1.70%.",
+      "what_happened": "Max Healthcare rose 5.92% to ₹1,110 and Apollo Hospitals rose 3.03% to ₹9,384, the top two gainers in the Nifty 50, HDFC Sky reported. The Nifty Healthcare index rose 1.70%, the best sector of the day.\n\nZee Business reported that the buying came after HSBC published a positive report on hospital stocks. HSBC highlighted hospitals adding beds, better day-to-day performance and easing worries about government caps on drug prices. HSBC expects the hospitals it covers to add around 30% of their planned new beds by FY27, the financial year ending March 2027.\n\nFortis Healthcare rose as much as about 8% during the day, Business Standard reported, after telling the stock exchanges that its board will meet on Monday, 7 December, to consider raising funds. The company listed several possible routes, including bonds, debentures, a QIP, a preferential issue or a rights issue. It has not said how much it wants to raise. Reports differed on where Fortis shares closed, so we have left out its closing move.",
+      "simple_explanation": "Hospital companies had a very good day on the stock market.\n\nHSBC, a big international bank, publishes research on companies. It put out a report saying India's hospital chains look good: they are building more beds, running their hospitals better, and worries about price limits on medicines are fading. Many investors read such reports, and they bought hospital shares.\n\nSeparately, Fortis, another hospital chain, said it is thinking about raising money, perhaps to grow. Its shares also rose.",
+      "analogy": "Imagine a well-known food critic writes that the city's biryani restaurants are expanding and getting better. The next day, people queue at those restaurants. That is roughly what HSBC's report did for hospital shares today. But critics can be wrong, and queues can shorten.",
+      "why": "Hospitals have been expanding fast, adding beds in big cities and smaller towns. Investors like that, because more beds can mean more patients and more revenue in future years, as long as the beds get filled.\n\nThe point about drug price caps matters because hospitals earn part of their money from medicines and medical supplies. If the government limits those prices, hospital profits can fall. HSBC's view that this worry is easing made investors more comfortable.\n\nFortis has not said why it wants to raise money. Companies usually raise funds to expand, buy other businesses or repay debt. If new shares are sold, existing shareholders own a slightly smaller slice, which is why investors watch the details.",
+      "implications": {
+        "you": "Healthcare and pharma funds would have done better than the wider market today. One brokerage's report is an opinion, not a guarantee, and it says nothing about hospital bills for patients.",
+        "markets": "Investors will watch Fortis's board meeting on 7 December for the amount and method of any fundraising.",
+        "economy": "More hospital beds, if built, would add healthcare capacity and jobs, especially in cities where beds are scarce. This happens over years, not days.",
+        "prices": "No direct effect on hospital or medicine prices from today's share rally."
+      },
+      "watch": "Fortis's board meeting on 7 December, and whether other brokerages agree with HSBC's positive view of hospitals.",
+      "terms": [
+        "Brokerage report",
+        "Nifty Healthcare",
+        "Drug price control",
+        "Fundraising",
+        "QIP",
+        "Preferential allotment",
+        "Financial year",
+        "Dilution"
+      ],
+      "explainers": {
+        "like12": "Hospitals are businesses too, and some of them sell shares on the stock market. Today, shares of hospital companies like Max Healthcare and Apollo Hospitals went up a lot.\n\nWhy? A big bank called HSBC wrote a report, a bit like a school report card, about hospital companies. It said they are building more beds, working well, and might not face strict limits on what they charge for medicines. When investors read that, many wanted to own those shares, so the prices went up.\n\nAnother hospital company, Fortis, said it may raise money soon, maybe to grow bigger. Its shares rose too.\n\nThis doesn't change how much a hospital charges you when you are sick. It only changes what people pay to own a tiny piece of the hospital company.",
+        "real_life": "Kavita, 41, is a nurse at a private hospital in Gurugram, earning ₹48,000 a month. Her brother tells her that hospital shares jumped today and asks if that means she will get a raise.\n\nNot directly. A share price rising for one day changes what investors are willing to pay for the company, not its salary budget. But if hospital chains really do add many beds over the next few years, as HSBC expects, they will need more nurses, technicians and doctors. That could make jobs like hers easier to find and help pay over time.\n\nAs for patients, today's news does not change what a hospital stay costs. Hospital bills depend on the hospital's own pricing and on insurance, not on its share price."
+      }
+    },
+    {
+      "id": "bank-strike-idbi-sale-branches-hit-sbi-largely-unaffected",
+      "category": "Banking",
+      "title": "Bank strike against IDBI Bank sale hits cash and cheque services at several government bank branches; SBI largely unaffected",
+      "tldr": "Three bank unions held a one-day nationwide strike on Thursday against the sale of a majority stake in IDBI Bank to Canada's Fairfax. Cash and cheque services were hit at several government bank branches, Upstox reported. SBI was expected to be largely unaffected because the striking unions have little presence there. SBI shares fell 1.54% and the PSU bank index fell 1.76%.",
+      "what_happened": "The All India Bank Employees' Association (AIBEA), the All India Bank Officers' Association (AIBOA) and the Bank Employees Federation of India (BEFI) went on a one-day nationwide strike on Thursday. Upstox reported that about 2.5 lakh employees and officers were taking part, and that cash transactions and cheque clearing were hit at several IDBI Bank branches and other public sector bank branches.\n\nBank of Baroda, Bank of India, Union Bank of India, IDBI Bank and Bank of Maharashtra had told the stock exchanges about the strike notice, Business Standard reported. SBI was expected to be largely unaffected because the three unions have very little presence there, Upstox said.\n\nThe unions oppose the government's decision on 14 October to sell a 60.72% stake in IDBI Bank to Fairfax Financial Holdings for about ₹53,000 crore, at ₹81 a share. The stake comes from the government (30.48%) and LIC (30.24%). The unions have asked the RBI to put the sale on hold and want a Joint Parliamentary Committee to examine it. The deal is expected to close by the end of this financial year, subject to approvals including the RBI's, Upstox reported. We did not find a government response to the strike in today's reports.",
+      "simple_explanation": "Yesterday we told you about this strike. Today it happened.\n\nMany employees at government-owned banks stayed away from work for one day. They were protesting against the government's plan to sell most of IDBI Bank to a private company from Canada.\n\nSome branches could not handle cash deposits or cheques properly today. SBI, India's biggest bank, was mostly working normally, because the unions on strike have few members there. Phone payments like UPI run on computers, so they are not normally affected by such strikes.",
+      "analogy": "It is like a one-day protest by staff at a government school that is being handed to a private trust. Classes in that school and a few others were disrupted, but most schools ran normally, and online homework portals kept working.",
+      "why": "Selling government stakes in companies, called disinvestment, raises money for the government. The IDBI Bank sale is one of the biggest such deals in banking, so unions see it as an important test. They argue that IDBI Bank is profitable and should stay in public hands.\n\nThe government has said that existing IDBI employees' service conditions will be protected under the sale agreement, according to earlier reports of a statement by DIPAM, the department that handles disinvestment.\n\nIn the share market, PSU bank shares fell most today. Reports did not directly link this to the strike; caution before Friday's RBI decision was also a factor.",
+      "implications": {
+        "you": "If your branch work was delayed today, it should be possible on Friday. Cheques deposited today may take an extra day to clear. UPI, ATMs and net banking are generally not affected by such strikes.",
+        "markets": "A one-day strike usually has little lasting effect on bank shares. Investors are more focused on whether the IDBI Bank sale goes through on time.",
+        "economy": "A single-day strike can delay cheque clearing and some payments, but is not expected to have a lasting effect.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether unions plan further protests, any government response, and the RBI's approval of the IDBI Bank deal.",
+      "terms": [
+        "Public sector bank",
+        "Disinvestment",
+        "Stake",
+        "UPI",
+        "Financial year"
+      ],
+      "explainers": {
+        "like12": "Imagine the government owns a big bank called IDBI Bank and decides to sell most of it to a company from Canada. Many people who work in government banks don't like this idea.\n\nSo today, lots of them didn't go to work, to show they disagree. That is called a strike. In some bank branches, people couldn't deposit cash or cheques properly.\n\nBut India's biggest bank, SBI, was mostly open as usual, because most of its workers are in different unions. And paying with a phone using UPI kept working, because computers do that.\n\nTomorrow, the bank workers are back, so things should return to normal.",
+        "real_life": "Farhan, 36, runs a small catering business in Lucknow and banks with Union Bank of India. He earns about ₹60,000 a month. Today he went to deposit a ₹45,000 cheque from a client, but the counter at his branch was not working because of the strike.\n\nThe delay costs him a day or so. He can deposit the cheque on Friday, and it will probably clear a day later than he expected. If he had a payment to a supplier due today, he could still have paid it by UPI or net banking from his balance.\n\nThe strike's bigger question, whether IDBI Bank is sold, does not change anything about his own account or his deposits at Union Bank."
+      }
+    },
+    {
+      "id": "rbi-decision-friday-rate-hike-expected-rupee-92-97",
+      "category": "RBI and rupee",
+      "title": "RBI announces its rate decision on Friday, with most economists expecting a 0.25 point hike; the rupee slips to 92.97 and oil eases",
+      "tldr": "The RBI will announce its interest rate decision on Friday morning. In a Reuters poll, nearly 90% of 61 economists expect it to raise the repo rate by 0.25 percentage point, from 5.50% to 5.75%. The rupee fell 2 paise to 92.97 per dollar (provisional), PTI reported, while Brent crude eased about 1.6% to around $93.8 a barrel.",
+      "what_happened": "RBI Governor Sanjay Malhotra will announce the Monetary Policy Committee's decision on Friday, 4 December. The RBI raised the repo rate by 0.25 percentage point in October, its first hike in nearly four years, taking it to 5.50%. In a Reuters poll, nearly 90% of 61 economists expect another 0.25-point rise, to 5.75%, Equitypandit reported. In a businessline poll, nine of 11 bank economists expect 0.25 and two expect 0.50.\n\nThe rupee settled at 92.97 against the US dollar (provisional), down 2 paise, PTI reported. Traders said state-run oil companies, which have returned to the market to buy half their daily dollar needs, added to dollar demand. HSL Prime Research's Dilip Parmar expects the rupee to trade between 92.70 and 93.45 per dollar before the RBI decision.\n\nBrent crude fell to about $93.8 a barrel during Indian trading hours, down about 1.6%, according to Kotak Neo and HDFC Sky. Tensions near the Strait of Hormuz continue: at least 18 tankers were attacked there in November.\n\nIn the US, the 10-year government bond yield rose to about 5.09% on Wednesday, and markets put about a 92% chance on a US Federal Reserve rate hike on 9 December.",
+      "simple_explanation": "Tomorrow, the RBI decides whether to change the repo rate. That is the interest rate at which it lends to banks, and it affects the rates you pay on loans and earn on FDs.\n\nMost experts expect the RBI to raise it a little, by 0.25 percentage point. The aim is to slow down rising prices, which have been pushed up partly by costly oil and a weak rupee.\n\nThe rupee hardly moved today. Oil became a little cheaper. In America, interest rates are also expected to go up next week, which keeps pressure on currencies like the rupee.",
+      "analogy": "Think of the repo rate like the price a wholesaler charges shopkeepers for rice. If the wholesaler raises it, shopkeepers soon charge customers a bit more. When the RBI raises the repo rate, banks usually pass it on to borrowers over the following weeks.",
+      "why": "The RBI raises rates when it worries that prices are rising too fast. Costly oil, partly caused by attacks on ships near the Strait of Hormuz, and a weak rupee both push up the cost of imports, which can feed into everyday prices. Strong economic growth, such as last week's GDP figure, also gives the RBI room to raise rates without too much fear of hurting the economy.\n\nThe rupee is under pressure for several reasons: oil companies buying more dollars in the market, a firm US dollar and high US interest rates. CR Forex Advisors' Amit Pabari said a stronger dollar and rising US yields pose a fresh challenge, because they can pull foreign money towards US assets, Daily Pioneer reported.\n\nOil eased today, but ING analysts said the Hormuz incidents add a 'risk premium' to oil prices without necessarily causing a much larger lasting rise.",
+      "implications": {
+        "you": "If the RBI raises the repo rate on Friday, floating-rate home loans linked to it usually get costlier at the next reset. On a ₹30 lakh, 20-year loan, a 0.25-point rise adds very roughly ₹450 to ₹500 a month. FD rates may rise a little, which helps savers.",
+        "markets": "Banks, carmakers and property shares often move sharply on RBI day. Investors will watch the size of any hike, how the committee votes and what the RBI says about the rupee.",
+        "economy": "Higher interest rates aim to cool price rises but can slow borrowing and spending by families and businesses.",
+        "prices": "Petrol and diesel prices did not change today. Rate hikes do not cut prices immediately; they aim to slow price rises over the coming months."
+      },
+      "watch": "The RBI announcement on Friday morning, US jobs data on Friday, and the US Federal Reserve decision on 9 December.",
+      "terms": [
+        "Repo rate",
+        "MPC",
+        "Rate hike",
+        "Paise",
+        "Provisional",
+        "Oil marketing companies",
+        "Brent crude",
+        "Strait of Hormuz",
+        "US Treasury yield",
+        "Federal Reserve",
+        "Floating rate",
+        "EMI",
+        "Risk premium"
+      ],
+      "explainers": {
+        "like12": "The RBI is like India's money manager. One of its jobs is to stop prices of things, like vegetables, petrol and school books, from rising too fast.\n\nOne tool it uses is the 'repo rate', the interest it charges banks to borrow money. If it raises this rate, banks charge people more for loans. Then people borrow and spend a bit less, which helps prices rise more slowly.\n\nTomorrow the RBI will announce whether it is raising this rate. Most experts think it will, by a small amount.\n\nToday, the rupee stayed about the same against the dollar, at almost 93 rupees for one dollar. Oil became slightly cheaper.",
+        "real_life": "Deepa, 38, is a bank clerk in Chennai earning ₹75,000 a month. She has a ₹30 lakh floating-rate home loan with 20 years left, and also keeps ₹4 lakh in FDs.\n\nIf the RBI raises the repo rate by 0.25 percentage point and her bank passes it on, her EMI could go up by very roughly ₹450 to ₹500 a month. Her bank may instead keep the EMI the same and add a few months to her loan. The exact effect depends on her bank and loan terms.\n\nOn the other side, banks often raise FD rates after a hike. If her new FDs earn 0.25 percentage point more, ₹4 lakh would earn about ₹1,000 more a year. For her, the loan effect is bigger than the FD effect."
+      }
+    },
+    {
+      "id": "rbi-proposes-wilful-defaulter-threshold-50-lakh",
+      "category": "Regulation",
+      "title": "RBI proposes doubling the wilful defaulter threshold to ₹50 lakh from ₹25 lakh, from April 2027",
+      "tldr": "The RBI has published draft rules that would raise the minimum unpaid amount for a borrower to be labelled a 'wilful defaulter' from ₹25 lakh to ₹50 lakh. The ₹25 lakh limit has not changed since 1999. If made final, the change would apply from 1 April 2027. The RBI is taking public comments until 28 December.",
+      "what_happened": "The RBI released draft rules proposing to raise the threshold for classifying a borrower as a wilful defaulter from ₹25 lakh to ₹50 lakh, Business Standard reported. The change would apply from 1 April 2027 and only to future cases. Comments are invited until 28 December.\n\nAccording to RBI data cited in reports, wilful defaulters owing less than ₹50 lakh make up about 30% of cases by number but only about 0.6% of the money owed. The RBI also cited the practical difficulty banks face in reviewing a large number of loan accounts.\n\nThe draft would replace the current two-stage process for identifying wilful defaulters with a single stage. It keeps the six-month timeline for deciding on a classification after a loan turns bad, and keeps protections for guarantors and directors who are not involved in day-to-day running of a company.\n\nSeparately, SEBI approved BSE's plan to launch derivatives based on the MSCI BSE India Index, Kotak Neo reported. BSE shares rose 2.74%.",
+      "simple_explanation": "When someone can repay a bank loan but deliberately doesn't, banks can label them a 'wilful defaulter'. That label is serious: it makes it very hard to borrow again.\n\nRight now, the label applies only to unpaid loans of ₹25 lakh or more. That limit was set in 1999, when ₹25 lakh was worth much more than today.\n\nThe RBI now proposes raising it to ₹50 lakh. Its own numbers show that small cases are many in number but a tiny share of the money owed. So banks can spend their effort on bigger cases.",
+      "analogy": "Think of a cooperative society that formally blacklists anyone who deliberately skips paying dues above a certain amount. If that amount was set 25 years ago, the committee ends up spending hours on small cases. Raising the limit lets it focus on the people who owe the most.",
+      "why": "Prices and loan sizes have grown a lot since 1999, so a ₹25 lakh limit now catches many smaller borrowers. Each case takes bank staff time, because the process involves reviews and giving the borrower a chance to respond.\n\nThe RBI's figures suggest that the cases below ₹50 lakh involve only about 0.6% of the total money owed by wilful defaulters. Raising the limit would let banks focus on large defaulters, where most of the money is.\n\nThe change does not mean small borrowers can skip repayments. Banks can still recover the money, report the default to credit bureaus and take legal action. It only affects who gets this particular label.",
+      "implications": {
+        "you": "For ordinary borrowers, nothing changes in what you owe or how missed EMIs affect your credit score. This is a draft, and the final rules could differ.",
+        "markets": "Little direct effect on bank shares. The proposal mainly reduces paperwork for banks.",
+        "economy": "It could let banks spend more effort chasing large defaulters, where most of the unpaid money is.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Comments on the draft until 28 December and the final rules before April 2027.",
+      "terms": [
+        "Wilful defaulter",
+        "Draft rules",
+        "NPA",
+        "Derivatives"
+      ],
+      "explainers": {
+        "like12": "When a person or a company borrows money from a bank, they promise to pay it back. Sometimes they can't, because things go badly. But sometimes they have the money and just refuse to pay. Banks call those people 'wilful defaulters'. Once you get that label, it is very hard to borrow money again.\n\nToday, the label is used only if someone owes ₹25 lakh or more. That rule was made in 1999, before you were born, when ₹25 lakh was worth a lot more.\n\nThe RBI, which makes rules for banks, now wants to raise the limit to ₹50 lakh. That way, banks can spend their time chasing the people who owe really big amounts. Anyone who owes money still has to pay it back.",
+        "real_life": "Rakesh, 45, owns a small garment unit in Tiruppur and earns about ₹1 lakh a month. He has a ₹35 lakh business loan and has fallen behind on payments because an export order was cancelled.\n\nUnder today's rules, if his bank decided he could pay but was deliberately not paying, it could label him a wilful defaulter, because he owes more than ₹25 lakh. If the proposed ₹50 lakh limit applies from April 2027, a case of his size would fall below it.\n\nThat does not let him off. His bank can still report missed payments to credit bureaus, which hurts his credit score, and can take legal steps to recover the loan. For him, the honest route is still to talk to his bank about restructuring the loan."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Wilful defaulter",
+    "explanation": "When a borrower stops repaying a loan, banks first ask why. Many defaults are honest failures: a business loses customers, a crop fails, or someone loses a job. Those borrowers still owe the money, but they are ordinary defaulters.\n\nA wilful defaulter is different. It is a borrower who has the ability to repay but deliberately does not, or who uses the loan for something other than what it was meant for, or moves the money or assets out of reach of the bank. Banks follow an RBI process to decide this, which includes reviewing the account and giving the borrower a chance to explain.\n\nThe label has serious consequences. Under RBI rules, wilful defaulters find it very hard to get new loans from banks and other lenders, and companies run by them face limits on raising money. That is why the RBI keeps the label for clear cases and above a minimum amount owed.\n\nToday the RBI proposed raising that minimum from ₹25 lakh, set in 1999, to ₹50 lakh, so that banks can focus on larger cases.",
+    "example": "Suppose a company borrows ₹2 crore to build a factory, but instead uses the money to buy land in the owner's name and then stops repaying while still earning well. A bank could classify it as a wilful defaulter. A shopkeeper who stops paying because floods destroyed the shop would usually not be.",
+    "takeaway": "A wilful defaulter is someone who can repay a loan but chooses not to. The label is serious, which is why the RBI applies it only above a minimum amount, which it now proposes to double to ₹50 lakh."
+  },
+  "quiz": [
+    {
+      "q": "How did the Nifty 50 end on Thursday?",
+      "options": [
+        "Up 600 points",
+        "Down 21.50 points, or 0.08%, at 25,648.50",
+        "Down 852 points",
+        "Unchanged at 25,820"
+      ],
+      "answer": 1,
+      "why": "The Nifty slipped 21.50 points to 25,648.50. It touched 25,820 early in the day and fell as low as 25,480.75 before recovering most of the loss."
+    },
+    {
+      "q": "Which sector rose the most today?",
+      "options": [
+        "PSU banks",
+        "Cement",
+        "Healthcare",
+        "IT"
+      ],
+      "answer": 2,
+      "why": "The Nifty Healthcare index rose 1.70%, led by hospitals such as Max Healthcare and Apollo after a positive HSBC report. PSU banks fell most."
+    },
+    {
+      "q": "Why was SBI expected to be largely unaffected by Thursday's bank strike?",
+      "options": [
+        "It was a bank holiday for SBI",
+        "The striking unions have very little presence at SBI",
+        "SBI is a private bank",
+        "SBI was closed for the RBI meeting"
+      ],
+      "answer": 1,
+      "why": "The three unions that called the strike, AIBEA, AIBOA and BEFI, have very few members at SBI, so its branches were expected to work mostly as normal."
+    },
+    {
+      "q": "What do most economists in a Reuters poll expect the RBI to do on Friday?",
+      "options": [
+        "Cut the repo rate",
+        "Keep it at 5.50%",
+        "Raise it by 0.25 point to 5.75%",
+        "Raise it by 1 point"
+      ],
+      "answer": 2,
+      "why": "Nearly 90% of 61 economists polled by Reuters expect a 0.25 percentage point hike, to 5.75%."
+    },
+    {
+      "q": "What has the RBI proposed for wilful defaulters?",
+      "options": [
+        "Abolishing the label",
+        "Raising the minimum amount from ₹25 lakh to ₹50 lakh",
+        "Cutting the minimum amount to ₹10 lakh",
+        "Applying it to all missed EMIs"
+      ],
+      "answer": 1,
+      "why": "The RBI's draft would double the threshold to ₹50 lakh from April 2027. The ₹25 lakh limit has not changed since 1999."
+    },
+    {
+      "q": "Who is a wilful defaulter?",
+      "options": [
+        "Anyone who misses one EMI",
+        "A borrower whose business fails despite trying",
+        "A borrower who can repay but deliberately does not",
+        "A bank that loses money"
+      ],
+      "answer": 2,
+      "why": "The label is for borrowers who have the ability to pay but choose not to, or misuse the loan. Honest failures are ordinary defaults."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Business Today: BT Closing Bell: Sensex, Nifty fall for third straight session; RBI policy in focus",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-fall-for-third-straight-session-rbi-policy-in-focus-571033-2026-12-03"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 3 December 2026: Sensex falls 263 points, Nifty slips below 25,650 ahead of RBI policy",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"
+    },
+    {
+      "title": "HDFC Sky: Sensex falls 263 pts, Nifty ends at 25,648 as investors await RBI policy decision",
+      "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026"
+    },
+    {
+      "title": "ETV Bharat: Stock market today: why did Sensex, Nifty fall?",
+      "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
+    },
+    {
+      "title": "Upstox: Stock market highlights, 3 December 2026",
+      "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/"
+    },
+    {
+      "title": "Zee Business: Hospital stocks rally up to 8.28%: Fortis leads gains as HSBC turns bullish on sector",
+      "url": "https://www.zeebiz.com/market-news/news-hospital-stocks-rally-up-to-828-fortis-leads-gains-as-hsbc-turns-bullish-on-sector-406391"
+    },
+    {
+      "title": "Business Standard: Fortis Healthcare shares rally 8% as board to consider fundraising on Dec 7",
+      "url": "https://www.business-standard.com/markets/news/fortis-healthcare-shares-rally-8-as-board-to-consider-fundraise-next-week-126120300675_1.html"
+    },
+    {
+      "title": "Upstox: Bank strike today: cash, cheque services hit at several PSB branches; is SBI affected?",
+      "url": "https://upstox.com/news/business-news/latest-updates/bank-strike-today-cash-cheque-services-hit-at-several-psb-branches-is-sbi-affected/article-204407/"
+    },
+    {
+      "title": "Business Standard: Bank strike on December 3: BoB, Union Bank and others may face disruptions",
+      "url": "https://www.business-standard.com/industry/banking/bank-strike-december-3-2026-idbi-privatisation-bob-union-bank-disruption-126120300233_1.html"
+    },
+    {
+      "title": "Daily Pioneer (PTI): Rupee ends 2 paise lower at 92.97 against US dollar",
+      "url": "https://dailypioneer.com/business/rupee-settles-2-paise-lower-at-9297-against-us-dollar-amid-rising-dollar-demand"
+    },
+    {
+      "title": "Deccan Herald (PTI): Rupee falls 2 paise to close at 92.97 against US dollar",
+      "url": "https://www.deccanherald.com/business/markets/rupee-slips-2-paise-to-close-at-9297-against-us-dollar-amid-oil-demand-4240546"
+    },
+    {
+      "title": "Equitypandit: RBI repo rate hike December 2026: economist predictions",
+      "url": "https://www.equitypandit.com/rbi-repo-rate-hike-december-2026-economist-predictions/"
+    },
+    {
+      "title": "SME Futures: RBI MPC December 2026: 25 bps repo rate hike expected",
+      "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/"
+    },
+    {
+      "title": "Business Standard: RBI proposes raising wilful defaulter threshold to ₹50 lakh from ₹25 lakh",
+      "url": "https://www.business-standard.com/finance/news/rbi-proposes-raising-wilful-defaulter-threshold-to-50-lakh-from-25-lakh-126120201399_1.html"
+    },
+    {
+      "title": "Kotak Neo: Salesforce earnings beat estimates but weak Q4 outlook raises concerns for Indian IT stocks",
+      "url": "https://www.kotakneo.com/news/stocks/salesforce-q4-revenue-outlook-puts-indian-it-stocks-in-focus/"
+    },
+    {
+      "title": "PiQ Markets: Brent crude trades at $94.72 as Hormuz tanker attacks continue",
+      "url": "https://piqmarkets.com/story/brent-crude-trades-at-94-72-as-hormuz-tanker-attacks-continue"
+    },
+    {
+      "title": "KuCoin News: US markets mixed on Dec 2; Salesforce plunges 10% after hours",
+      "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+    },
+    {
+      "title": "Quantsapp: FII DII data, 2 December",
+      "url": "https://www.quantsapp.com/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Losing streak",
+      "definition": "A run of trading days in a row on which an index or share closed lower.",
+      "more": "News reports count how many sessions in a row the Sensex or Nifty has fallen, and say a streak is 'snapped' or 'broken' when the index finally closes higher. A streak tells you about mood rather than size: four small falls can add up to less than one big one. Think of a cricket team that loses four matches in a row. The fifth win lifts spirits, but it doesn't erase the earlier losses from the points table. When you read that a losing run ended, check how much ground was actually recovered."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening at 9:15 am and closing at 3:30 pm.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday swing shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing price is the final score. Wide intraday swings, like Wednesday's, usually signal uncertainty."
+    },
+    {
+      "term": "PSU bank",
+      "definition": "A public sector bank: a bank in which the government owns the majority stake, such as SBI, Bank of Baroda or Punjab National Bank.",
+      "more": "PSU stands for public sector undertaking, meaning a company mostly owned by the government. PSU banks like SBI, Canara Bank and Union Bank of India are listed on the stock exchange, so the public owns the rest of their shares. The Nifty PSU Bank index tracks 12 of them. Their shares can swing more than private banks' because investors react to government policy, interest rates and loan quality. It's like a big government-run cooperative that also has outside shareholders. On days of heavy selling, PSU bank shares are often among the biggest fallers."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Nifty Healthcare",
+      "definition": "An index tracking listed healthcare companies, including hospital chains, drug makers and diagnostic labs.",
+      "more": "The Nifty Healthcare index brings together companies that earn their money from health: hospital chains like Apollo Hospitals and Max Healthcare, drug makers like Sun Pharma, and testing labs. These businesses often hold up better when the economy slows, because people still need treatment. It is a bit like the chemist's shop in your market, which stays busy whatever the season. When this index rises on a weak day, it is often a sign that investors are looking for steadier businesses."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Guidance",
+      "definition": "A company's own forecast for its future sales or profit growth.",
+      "more": "Many companies, especially IT firms, tell investors roughly how much they expect to grow over the year, for example 'revenue growth of 2.5% to 4%'. This is called guidance. Investors watch it closely because it shows how confident the management is. If a company raises guidance, it signals business is better than expected; if it cuts guidance, shares often fall even when the latest quarter looks good. It's like a shopkeeper telling a lender how much sales they expect this Diwali season. Guidance is a forecast, not a promise."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Brokerage report",
+      "definition": "A research note from a stockbroking or investment firm giving its view on a company or sector.",
+      "more": "Large brokerages such as HSBC, Nomura or Kotak employ analysts who study companies and write reports with ratings like 'buy' or 'sell' and a target price. Big investors read these, so a strongly positive or negative report can move share prices on the day it comes out. Think of it like a well-known food critic's review: it can bring crowds to a restaurant, but critics can be wrong. News reports often say 'shares rose after X turned bullish on the sector'. These reports are opinions, not guarantees."
+    },
+    {
+      "term": "Drug price control",
+      "definition": "Government rules that cap the prices, or the margins, of certain medicines so they stay affordable.",
+      "more": "In India, the Drugs (Prices Control) Order, 2013, known as the DPCO, sets ceiling prices for medicines on an official list of essential drugs, known as scheduled drugs. The National Pharmaceutical Pricing Authority enforces it. For scheduled drugs, the retailer's margin is capped at 16%, according to reports on Tuesday's Supreme Court hearing. Many other medicines are not covered in the same way, so their prices are largely set by companies. Price control is a balance: it helps patients, but companies and hospitals argue it can squeeze their earnings. The rules are revised from time to time."
+    },
+    {
+      "term": "Fundraising",
+      "definition": "When a company raises money from investors or lenders, by selling new shares or by borrowing through bonds.",
+      "more": "Companies need money to build factories, open hospitals or pay off debt. They can borrow it, for example by issuing bonds or debentures, or they can sell new shares through routes such as a QIP, a rights issue or a preferential allotment. Selling new shares brings in money that never has to be repaid, but it means existing shareholders own a slightly smaller slice of the company. It is like a family business either taking a bank loan or bringing in a new partner. News reports usually mention fundraising when a company's board meets to approve a plan."
+    },
+    {
+      "term": "QIP",
+      "definition": "Qualified institutional placement: a quick way for a listed company to raise money by selling new shares only to large institutional investors.",
+      "more": "A QIP lets a company that is already listed raise fresh money without the long process of a public offer. It sells brand-new shares to qualified institutional buyers, such as mutual funds, insurers, banks and foreign funds. Ordinary investors cannot apply. SEBI sets a minimum price based on recent trading, and the company can offer a small discount to that. Think of a popular sweet shop opening a bulk-order counter for big caterers only. The shop gets cash fast, and everyday customers still buy at the normal counter, that is, on the stock exchange. News reports usually mention the size, floor price and any discount."
+    },
+    {
+      "term": "Preferential allotment",
+      "definition": "When a company sells new shares directly to chosen investors at a set price, instead of to the public.",
+      "more": "A preferential allotment, or preferential issue, lets a listed company raise money by issuing fresh shares to a few selected investors, such as a large fund or its own promoters. SEBI sets rules on the minimum price, shareholder approval and lock-in. Think of a family business inviting one rich relative to put in money in return for a share of the shop, rather than selling shares to the whole town. Existing shareholders own a slightly smaller slice afterwards. In the news, it often appears when a big investor such as a private equity fund buys into a company."
+    },
+    {
+      "term": "Financial year",
+      "definition": "The 12-month period used for accounts and budgets; in India it runs from 1 April to 31 March.",
+      "more": "Companies, the government and taxpayers in India keep their accounts for a financial year, also called a fiscal year, that starts on 1 April and ends on 31 March. So the current financial year, written as FY27 or 2026-27, ends on 31 March 2027. Your income tax return is filed for a financial year too. It is a bit like a school's academic year, which does not match the calendar year. News reports use it for things like 'the rupee's fall this financial year' or 'company profits in the first half of the financial year'."
+    },
+    {
+      "term": "Dilution",
+      "definition": "When a company issues new shares, each existing share becomes a slightly smaller slice of the company.",
+      "more": "Imagine a pizza cut into 8 slices and you own one. If the cook makes the pizza a bit bigger but cuts it into 10 slices, your one slice is now a smaller share of the whole. That is dilution. When a company sells new shares through a QIP, preferential issue or rights issue, existing shareholders own a smaller percentage, though the company has more cash. Whether that is bad depends on how well the money is used. If it helps the company earn much more, each smaller slice can still end up worth more. News reports often say a fundraise will 'dilute' shareholders by a certain percentage."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "Disinvestment",
+      "definition": "When the government sells part or all of its stake in a company it owns.",
+      "more": "The Indian government owns large stakes in many companies, including banks, oil firms and insurers. Selling some of these shares raises money for the government's budget and can bring private owners in to run the business. Selling a majority, as with IDBI Bank, is called a strategic sale, because control changes hands. It's like a family selling its ancestral shop to an outside businessman while keeping a small share. Disinvestment news often moves the share price, depending on whether the sale price is above or below the market price, and it can be politically debated."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "UPI",
+      "definition": "Unified Payments Interface: India's system for instant phone-to-phone payments, used by apps like PhonePe, Google Pay and Paytm.",
+      "more": "UPI lets you send money from your bank account in seconds by scanning a QR code or entering a phone number or UPI ID. It runs on computers, not branch staff, so it usually keeps working on bank holidays and strike days. It is run by the National Payments Corporation of India. Think of it as a digital counter that never closes, unlike the cashier's window at a branch. News reports often say 'UPI, ATMs and net banking will work as usual' when a bank strike or holiday is announced."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "MPC",
+      "definition": "The Monetary Policy Committee: the six-member RBI panel that decides the repo rate.",
+      "more": "The MPC includes RBI officials and outside experts, and meets several times a year to decide interest rates, mainly to keep inflation near the government's target. Members vote, and the decision and its reasons are announced publicly. It's like a family meeting that decides the household budget after looking at rising grocery bills. News before a meeting is full of economists' predictions, and afterwards reports focus on the decision, the vote split and hints about the next move."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Oil marketing companies",
+      "definition": "The government-owned firms, such as Indian Oil, BPCL and HPCL, that buy crude oil, refine it and sell petrol, diesel and cooking gas.",
+      "more": "Oil marketing companies, often shortened to OMCs, run most of India's refineries and petrol pumps. Because India imports most of its crude oil, they are among the country's biggest buyers of US dollars. When they buy dollars in the currency market, that demand can push the rupee down; when the RBI supplies them dollars directly, the pressure eases. Think of them as the biggest customer at a money changer's counter: when they show up, the rate moves. News reports on the rupee often mention 'dollar demand from oil importers'."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "Floating rate",
+      "definition": "A loan interest rate that changes over time, usually in line with a benchmark such as the RBI's repo rate.",
+      "more": "Most home loans in India have floating rates. Many are linked to the repo rate, so when the RBI raises it, the bank raises your loan rate too, usually at the next reset date. A fixed rate, by contrast, stays the same for an agreed period. It's like a mobile plan whose price can change with the operator's tariffs, versus one locked in for a year. When news says 'EMIs will rise', it mostly means borrowers on floating rates."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Risk premium",
+      "definition": "The extra amount buyers pay, or sellers demand, because of the fear that something bad might happen, even before it actually does.",
+      "more": "A risk premium is the part of a price that comes from worry rather than from today's facts. In oil, if attacks threaten supply, traders bid prices up in case barrels go missing later, even when every barrel is still flowing. It is like vegetable prices rising in a market when people hear a truckers' strike might start: nothing has run out yet, but buyers pay extra to be safe. News reports say the premium 'eases' when the fear fades, and prices can then drop quickly."
+    },
+    {
+      "term": "Wilful defaulter",
+      "definition": "A borrower who has the ability to repay a bank loan but deliberately does not, or misuses the money.",
+      "more": "Not everyone who misses loan payments is a wilful defaulter. A business that fails because sales collapsed is an ordinary defaulter. A wilful defaulter is one that could pay but chooses not to, or diverts the loan to other uses. Once a bank labels a borrower this way, under RBI rules, it becomes very hard for them to get new loans or raise money. It is like a shopkeeper who keeps buying on credit from the kirana store, has the cash, and still refuses to settle the khata. The news usually mentions it when banks name large defaulters or when the RBI changes the rules."
+    },
+    {
+      "term": "Draft rules",
+      "definition": "Proposed rules published by a regulator for public comment before they are made final.",
+      "more": "Regulators such as the RBI and SEBI often publish a draft first, so that banks, companies and ordinary people can send comments by a deadline. The final rules can be changed after that feedback, or occasionally dropped. It is like a housing society circulating a proposed rule on parking before the general meeting votes on it. When the news says 'the RBI proposed' or 'draft directions', nothing has changed yet; the important dates are the comment deadline and the date the final rules take effect."
+    },
+    {
+      "term": "NPA",
+      "definition": "A non-performing asset: a loan on which the borrower has stopped paying interest or principal, usually for 90 days.",
+      "more": "Banks count loans as assets because they expect to earn interest on them. When a borrower stops paying for about three months, the loan is classed as a non-performing asset, or bad loan. The bank must then set money aside to cover the possible loss, which cuts its profit. Think of lending ₹5,000 to a neighbour who has not returned a single rupee in three months: you start to doubt you will get it back. News reports often track a bank's NPA ratio to judge how healthy its lending is."
+    },
+    {
+      "term": "Derivatives",
+      "definition": "Contracts, such as futures and options, whose value depends on the price of something else.",
+      "more": "A derivative is a contract based on an underlying asset, like a share, an index or gold. Futures are agreements to buy or sell at a set price on a future date; options give the right, but not the obligation, to do so. They are used to protect against price swings, and also for speculation. SEBI has warned that most individual traders lose money in futures and options. It's like booking a wedding hall's price today for a date months away."
+    }
+  ]
+}
