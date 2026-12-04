@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-04",
+  "session_label": "Friday 4 December 2026",
+  "prepared_for": "Read tonight or over the weekend",
+  "headline": "The RBI raised the repo rate by 0.50 point to 6%, a bigger hike than expected, and the Sensex rose 430 points to 83,797 as bank shares rallied; IT shares gained even as an OpenAI report hit tech stocks across Asia, and the rupee ended at 93.",
+  "mood": "Relieved",
+  "mood_note": "The big event of the week has passed. The RBI raised rates more than expected, and shares wobbled at first, but banks and IT companies pulled the market up to end a three-day losing run. Underneath, the mood was mixed: more shares fell than rose.",
+  "reading_minutes": 13,
+  "since_yesterday": [
+    "Yesterday we said most economists expected a 0.25 point hike to 5.75%. The RBI instead raised the repo rate by 0.50 point, to 6% (see today's top story).",
+    "On Thursday, foreign investors sold a net ₹1,096.08 crore of Indian shares, after buying on Wednesday, while domestic institutions bought a net ₹18.03 crore, provisional exchange data showed.",
+    "The rupee, which closed at 92.97 on Thursday, ended Friday 3 paise weaker at 93.00 (provisional)."
+  ],
+  "one_minute": [
+    "The RBI raised the repo rate by 50 basis points to 6%, twice the hike most economists expected, to fight inflation, which hit 6.1% in October. Floating-rate EMIs are likely to rise.",
+    "The Sensex rose 429.57 points (0.52%) to 83,796.94 and the Nifty 50 gained 50.40 points (0.20%) to 25,698.90, ending a three-day fall. Bank and IT shares led, while cement, car and property shares fell.",
+    "A report that OpenAI is short of its revenue target sent South Korea's Kospi down 5.01% and Japan's Nikkei down 2.70%. Indian IT shares rose instead; HCLTech gained 4.37%.",
+    "The rupee slipped 3 paise to 93.00 per dollar, and Brent crude eased to about $91–92. The RBI let NRIs and OCIs invest in company bonds without limits.",
+    "SpiceJet shares hit their 5% lower limit after reports it ran no scheduled flights on Thursday; IDFC First Bank plans to raise ₹7,500 crore."
+  ],
+  "big_picture": "Today was all about the RBI. Prices in India are rising faster than the RBI is comfortable with, so it made borrowing more expensive again, and by more than most people expected. For families, this is the most important news of the week: home and car loans on floating rates are likely to cost a little more in the coming months, while savers may slowly see better FD rates. Economists disagree about whether more hikes will follow, but the RBI has said rate cuts are off the table for now. The share market took the news calmly. Banks, which can earn more when rates rise, led a modest rally, while companies selling cars, homes and appliances on loans fell. Abroad, worries about whether AI companies will earn enough to justify their huge spending knocked markets in Korea and Japan, but that actually helped Indian IT companies. Cheaper oil was a small piece of good news.",
+  "chain": [
+    {
+      "label": "Inflation above 6%",
+      "note": "Retail inflation hit 6.1% in October, above the RBI's upper limit."
+    },
+    {
+      "label": "RBI hikes by 0.50 point",
+      "note": "The repo rate rises to 6%, more than the 0.25 point most expected."
+    },
+    {
+      "label": "Loans get costlier",
+      "note": "Floating-rate EMIs are likely to rise; banks can charge more on loans."
+    },
+    {
+      "label": "Banks up, car and property shares down",
+      "note": "Nifty PSU Bank +1.94%; auto -0.62%; cement -1.79%."
+    },
+    {
+      "label": "Sensex ends three-day fall",
+      "note": "Up 429.57 points to 83,796.94, helped by IT shares too."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,796.94",
+      "change": "+429.57 (+0.52%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It ended a three-day losing run."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,698.90",
+      "change": "+50.40 (+0.20%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It swung between 25,457 and 25,803 during the day."
+    },
+    {
+      "name": "Repo rate",
+      "value": "6.00%",
+      "change": "+0.50 point",
+      "direction": "up",
+      "what_it_is": "The rate at which the RBI lends to banks. It was raised from 5.50%, the second hike in a row."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "64,118.75",
+      "change": "+1.33%",
+      "direction": "up",
+      "what_it_is": "This tracks India's biggest bank shares. Banks rallied after the rate hike."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "32,923.90",
+      "change": "+1.94%",
+      "direction": "up",
+      "what_it_is": "This tracks India's biggest software companies. It rose even as AI shares fell across Asia."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "19,718.60",
+      "change": "-0.2%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 smaller companies. They slipped while the big indices rose."
+    },
+    {
+      "name": "India VIX",
+      "value": "14.99",
+      "change": "-2.12%",
+      "direction": "down",
+      "what_it_is": "The market's 'fear gauge'. It fell, suggesting traders expect slightly calmer moves ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "93.00",
+      "change": "-3 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs (provisional close, PTI). A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $91–92",
+      "change": "lower",
+      "direction": "down",
+      "what_it_is": "The international price of a barrel of oil, during Indian trading hours. It eased on signs of plentiful supply."
+    },
+    {
+      "name": "FII net selling (Thursday)",
+      "value": "₹1,096 crore",
+      "change": "net sold",
+      "direction": "down",
+      "what_it_is": "How much more foreign investors sold than bought in Indian shares on Thursday (provisional)."
+    }
+  ],
+  "stories": [
+    {
+      "id": "rbi-hikes-repo-rate-50-basis-points-to-6-percent",
+      "category": "RBI and rates",
+      "title": "RBI raises the repo rate by 0.50 point to 6%, a bigger hike than most expected, as inflation stays above its 6% limit",
+      "tldr": "The RBI raised its key lending rate, the repo rate, by 50 basis points (0.50 percentage point) to 6% from 5.50%. Most economists had expected half that. It is the second hike in a row, and the RBI said rate cuts are off the table for now. Home loan EMIs on floating rates are likely to rise over the coming months.",
+      "what_happened": "On Friday morning, RBI Governor Sanjay Malhotra announced that the Monetary Policy Committee (MPC) had raised the repo rate by 50 basis points to 6%. That is the rate at which the RBI lends money to banks. It follows a 25 basis point hike in October, so rates have gone up by 0.75 percentage point across two meetings, Business Today reported.\n\nMost economists had expected a smaller hike of 25 basis points. In a Reuters poll reported on Thursday, nearly 90% of economists had forecast a rise to 5.75%.\n\nThe RBI kept its stance at 'calibrated tightening'. Malhotra said this means rate cuts are off the table at the moment.\n\nThe RBI also raised its forecast for economic growth this financial year (2026-27) to 7.5%, and its inflation forecast to 5.3%. It expects inflation to stay above or close to 6% for the next three quarters, with projections of 6.3% for October–December and 6.1% for January–March, Trendlyne and Upstox reported.",
+      "simple_explanation": "The RBI is India's central bank. One of its main jobs is to keep prices from rising too fast. Its main tool is the repo rate: the interest rate it charges banks for short-term loans.\n\nWhen the RBI raises this rate, banks' own borrowing costs go up, and they pass that on to people and companies who take loans. Loans get more expensive, so people and businesses borrow and spend a bit less, which slowly cools rising prices.\n\nPrices in India have been rising faster than the RBI is comfortable with. Retail inflation hit 6.1% in October, a two-year high and just above the RBI's upper limit of 6%. So the RBI raised rates again, and by more than expected, to show it is serious.",
+      "analogy": "Think of a pressure cooker getting too hot. Turning the flame down a little did not cool it enough, so this time the cook turned it down twice as much. The RBI is doing the same with interest rates to cool rising prices.",
+      "why": "The RBI's main reason was inflation. Retail inflation crossed the upper end of the RBI's 2–6% target band in October, Business Today reported, and the RBI now expects it to stay near or above 6% for several months. Malhotra said headline inflation had exceeded the upper tolerance level.\n\nThe economy is also growing strongly, which gave the RBI room to act. GDP grew 7.9% in July–September, and Malhotra said he did not expect the hike to have a significant effect on growth.\n\nEconomists are split on what comes next, Business Today reported. Economists at CareEdge Ratings, SBI Funds Management, Morgan Stanley and JM Financial expect one or two more hikes, with the repo rate peaking at 6.25% to 6.5%. HSBC's economists expect no more hikes and a long pause, pointing out that more than half of current inflation comes from food prices.",
+      "implications": {
+        "you": "If you have a home or car loan with a floating rate linked to the repo rate, your interest rate is likely to rise at its next reset, often within three months. If a bank passes on the full 0.50 point, a 20-year ₹30 lakh home loan at 8.5% would go to about 9%, and the EMI would rise by roughly ₹950 a month (our calculation). Fixed-rate loans are not affected. FD rates do not rise automatically, but banks may raise them over time.",
+        "markets": "Bank shares rose after the decision, while property and car shares fell (see the market story). Several economists expect more hikes, so loan costs may keep rising into 2027.",
+        "economy": "Higher rates are meant to slow spending a little so that prices rise more slowly. The RBI still expects strong growth of 7.5% this year, so it believes the economy can handle the hike.",
+        "prices": "The effect on prices is slow. Rate hikes usually take many months to cool inflation, and they cannot do much about food prices driven by weather or supply."
+      },
+      "watch": "Banks announcing new loan and deposit rates over the coming days, November inflation data due later this month, and the RBI's next meeting in February 2027.",
+      "terms": [
+        "Repo rate",
+        "Basis point",
+        "MPC",
+        "Calibrated tightening",
+        "Retail inflation",
+        "GDP",
+        "Rate hike",
+        "Terminal rate",
+        "Floating rate",
+        "EMI",
+        "Fixed deposit"
+      ],
+      "explainers": {
+        "like12": "Imagine the RBI is the bank for all other banks. When banks need money, they borrow from the RBI and pay interest. That interest rate is called the repo rate.\n\nToday the RBI made that rate higher, from 5.5% to 6%. Most experts thought it would go up only half as much.\n\nWhy? Prices of everyday things, like vegetables and school fees, have been rising too fast. When borrowing costs more, people and companies borrow and spend a bit less. When people spend less, shops cannot raise prices so easily, and price rises slow down.\n\nThe catch is that families with loans, like a home loan, may now have to pay a bit more every month. The RBI thinks that is worth it to stop prices rising so fast.",
+        "real_life": "Priya, 36, is a schoolteacher in Kochi. She and her husband have a ₹30 lakh home loan with 20 years left, at a floating rate of about 8.5%. Their EMI is about ₹26,000.\n\nIf their bank passes on the full 0.50 point rise, their rate becomes about 9%, and their EMI could rise by roughly ₹950 a month, or about ₹11,500 a year. Sometimes banks extend the loan's length instead of raising the EMI, so they should check the letter from their bank.\n\nPriya also has ₹2 lakh in an FD that renews in March. Banks may offer slightly higher FD rates by then, but that is not guaranteed. Her husband's car loan is on a fixed rate, so its EMI will not change."
+      }
+    },
+    {
+      "id": "sensex-rises-430-nifty-25699-banks-it-lead-after-rbi-hike",
+      "category": "Stock market",
+      "title": "Sensex rises 430 points to 83,797 and the Nifty ends at 25,699, snapping a three-day fall as banks and IT shares lead",
+      "tldr": "The Sensex rose 429.57 points, or 0.52%, to 83,796.94, and the Nifty 50 gained 50.40 points, or 0.20%, to 25,698.90. Bank shares rallied after the RBI's rate hike, and IT shares rose too. Cement, consumer durables, car and property shares fell, and more shares fell than rose overall.",
+      "what_happened": "The Sensex closed 429.57 points, or 0.52%, higher at 83,796.94, and the Nifty 50 rose 50.40 points, or 0.20%, to 25,698.90, HDFC Sky and Upstox reported. That ended a run of three days of losses.\n\nThe day was bumpy. The Nifty swung between 25,457.15 and 25,802.65 as investors reacted to the RBI's bigger-than-expected rate hike, before ending near the middle of that range.\n\nThe Nifty PSU Bank and Nifty IT indices both rose 1.94%, and the Nifty Private Bank index gained 1.44%. The Nifty Bank rose 1.33% to 64,118.75. Cement fell most (down 1.79%), followed by consumer durables (down 1.20%) and auto (down 0.62%).\n\nAmong Nifty 50 shares, HCL Technologies rose most (up 4.37%), followed by Axis Bank (up 2.52%) and Kotak Mahindra Bank (up 2.44%). UltraTech Cement fell most (down 2.90%), followed by Bajaj Finance (down 2.80%) and Trent (down 2.63%).\n\nSmaller companies lagged: the Nifty Midcap 100 slipped 0.02% and the Nifty Smallcap 100 fell 0.2%. On the NSE, 1,945 shares fell and 1,673 rose. The India VIX fell 2.12% to 14.99.",
+      "simple_explanation": "The market's two main scoreboards went up today, after falling for three days.\n\nBanks did best. When the RBI raises interest rates, banks can usually charge more on loans fairly quickly, which can help their earnings. IT companies also rose (see the next story).\n\nCompanies that depend on people taking loans fell: carmakers, property developers and makers of products like fridges and ACs, which are often bought on EMI. Cement companies fell too.\n\nThe big indices rose mainly because a few large banks and IT companies did well. More shares actually fell than rose, so it was not a broad-based rally.",
+      "analogy": "Think of a class where the average mark goes up because three toppers scored very well, even though more than half the students did slightly worse. Today the Nifty rose because a few big banks and IT firms did well, while most smaller shares slipped.",
+      "why": "Bank shares rallied after the RBI's 50 basis point hike, which is expected to support banks' margins through higher lending rates, Trendlyne reported. Many bank loans are linked to the repo rate and reprice quickly, so a rate hike can help banks' earnings in the short term.\n\nFalling crude oil prices also supported the mood, Upstox reported. IT shares rose for their own reasons (see the next story).\n\nOn the other side, realty and auto shares fell by up to 2% after the decision, Business Standard reported. These are rate-sensitive sectors: higher interest rates can make buyers delay purchases made on loans.\n\nAnalysts quoted by DD News said the Nifty faces resistance at 25,800 and 26,000, with 25,500 as an important support level, and that a technical warning signal stays in place unless the index holds above 25,800.",
+      "implications": {
+        "you": "A Nifty 50 index fund rose about 0.2% today, a small move. If you hold a midcap or smallcap fund, it probably slipped slightly. SIPs carry on as usual.",
+        "markets": "Analysts see 25,500 as a level where the Nifty may find buyers and 25,800 to 26,000 as levels where it may meet sellers. Next week, the US Federal Reserve's decision on 9 December is the big event.",
+        "economy": "A one-day rise in share prices has no direct effect on the real economy.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "Whether bank shares keep rising after the rate hike, US jobs data on Friday evening India time, and the US Federal Reserve's decision on 9 December.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Losing streak",
+        "Sectoral index",
+        "PSU bank",
+        "Nifty Bank",
+        "Net interest margin",
+        "Rate-sensitive sectors",
+        "Midcap",
+        "Smallcap",
+        "Market breadth",
+        "India VIX",
+        "Support and resistance",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "The Sensex and Nifty are like scoreboards that add up the share prices of India's biggest companies. Today both went up, after going down for three days.\n\nBanks were the stars. The RBI made loans more expensive today, and banks usually earn a bit more when interest rates rise, because they charge borrowers more quickly than they pay savers more.\n\nCompanies that sell cars, flats and fridges went down. Many people buy those things with loans, and if loans cost more, some people may wait before buying.\n\nHere is a twist. More companies went down than up today. The scoreboard rose because a few very big companies, like HCL Technologies and Axis Bank, did really well.",
+        "real_life": "Rahul, 29, works in sales in Gurugram and earns ₹55,000 a month. He has ₹1.5 lakh in a Nifty 50 index fund and ₹50,000 in a smallcap fund, both through SIPs.\n\nToday his index fund rose about 0.2%, roughly ₹300 on paper. His smallcap fund dipped slightly, by about ₹100.\n\nRahul was also planning to buy a two-wheeler on a loan in January. Car and two-wheeler shares fell today partly because loans are getting costlier. For Rahul, that means his vehicle loan may carry a slightly higher interest rate than he expected, so it's worth comparing offers from a few lenders before he signs."
+      }
+    },
+    {
+      "id": "it-shares-rise-as-ai-worries-hit-asia-kospi-nikkei",
+      "category": "Global markets",
+      "title": "Indian IT shares rise, led by HCLTech, even as an OpenAI revenue report knocks AI stocks across Asia and US futures",
+      "tldr": "South Korea's Kospi fell 5.01% and Japan's Nikkei 225 fell 2.70% after a report that OpenAI, the maker of ChatGPT, is short of its revenue target. US Nasdaq futures fell more than 2%. Indian IT shares went the other way: the Nifty IT index rose 1.94%, led by HCL Technologies, up 4.37%.",
+      "what_happened": "Shares of companies tied to artificial intelligence fell sharply across Asia on Friday after a Wall Street Journal report said OpenAI was short of its internal revenue target for the October–December quarter, according to several reports.\n\nSouth Korea's Kospi fell 5.01% to 5,241.55 and Japan's Nikkei 225 fell 2.70% to 59,944.73, HDFC Sky reported. Chipmakers and tech investors such as Samsung, SK Hynix and SoftBank were among the hardest hit. Futures on the US Nasdaq 100 index, which is full of technology companies, fell more than 2% during Asian hours, Trendlyne reported.\n\nIndian IT shares rose instead. The Nifty IT index gained 1.94%. HCL Technologies rose 4.37% to ₹1,438.80, the best performer in the Nifty 50, and Tech Mahindra rose 2% and TCS 1.84%. Even after today, the Nifty IT index is about 14% lower than a year ago, HDFC Sky reported.",
+      "simple_explanation": "For most of this year, investors around the world have poured money into companies building artificial intelligence, such as chipmakers. Today a news report suggested one of the most famous AI firms, OpenAI, is earning less than it planned. That made investors worry they had paid too much for AI-related shares, and those shares fell in Korea, Japan and US futures trading.\n\nIndian IT companies are different. They mostly sell software and tech services to businesses abroad. Many investors have worried that AI tools would replace some of that work, so Indian IT shares had fallen. A sign that the AI boom might be cooling was read by some as less of a threat to Indian IT firms, so their shares rose.",
+      "analogy": "Think of a town where everyone rushed to buy shares in a new fancy restaurant, and stopped visiting the old dhaba. When news came that the fancy place was earning less than promised, its value dropped, and some people decided the old dhaba wasn't so badly off after all.",
+      "why": "Business Today described the rise in Indian IT shares as a 'reverse AI trade'. Investors had been selling Indian IT firms on fears that AI would shrink demand for their services, while buying global AI companies. The OpenAI report reversed that pattern for a day.\n\nNomura said its conversations with the industry suggested that the drag on Indian IT firms from AI could start fading over the next two to three quarters, Business Today reported.\n\nThe Asian sell-off was linked to how much money has been invested in AI on the hope of future profits. Analysts at Hana Securities said it would be excessive to read OpenAI's difficulties as a fall in demand across the whole AI industry, according to one report.",
+      "implications": {
+        "you": "If you own a technology or IT sector mutual fund, it probably rose today. If you own an international fund that holds US or Korean tech shares, its value may fall when those markets trade. Diversified Indian funds were barely affected.",
+        "markets": "Investors will watch how US tech shares close on Friday night India time. A big US tech fall could affect Asian and Indian markets on Monday.",
+        "economy": "IT services is one of India's biggest employers and earners of foreign currency. One day of share price moves does not change jobs or orders, but a lasting change in AI spending could matter.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "How the US Nasdaq closes on Friday, any response from OpenAI, and whether the rise in Indian IT shares lasts beyond one day.",
+      "terms": [
+        "AI trade",
+        "Kospi",
+        "Nikkei 225",
+        "Futures",
+        "Nasdaq",
+        "Nifty IT",
+        "IT services",
+        "Sectoral index"
+      ],
+      "explainers": {
+        "like12": "Lots of people around the world have been excited about AI, like the chatbots you may have used. They bought shares in AI companies, hoping these firms would make huge profits.\n\nToday a newspaper reported that OpenAI, the company behind ChatGPT, is earning less money than it had planned. People got worried that AI companies might not be as valuable as they thought, so they sold those shares. Markets in South Korea and Japan fell a lot.\n\nIn India, something different happened. Companies like HCL Technologies and TCS write software for businesses. Some people feared AI would take away their work. Today's news made that fear a bit smaller, so their shares went up.",
+        "real_life": "Sneha, 33, is a software tester at an IT services company in Hyderabad, earning ₹80,000 a month. She also has ₹1 lakh in an international fund that invests in US technology companies, and ₹3 lakh in a Nifty 50 index fund.\n\nToday her company's share price rose, and her index fund rose a little. But her US tech fund may lose value when US markets trade on Friday night, if the AI worries spread there.\n\nFor her job, one day's news changes nothing. What matters more is whether clients keep spending on IT projects, which analysts at Nomura think may slowly improve over the next few quarters."
+      }
+    },
+    {
+      "id": "rupee-93-oil-eases-fiis-sell-rbi-opens-bond-market-nri",
+      "category": "Rupee and flows",
+      "title": "Rupee ends at 93 per dollar as oil eases; foreign investors turn sellers, and the RBI lets NRIs and OCIs buy company bonds without limits",
+      "tldr": "The rupee slipped 3 paise to 93.00 per dollar (provisional), as a stronger US dollar outweighed the rate hike. Brent crude fell to about $91–92 a barrel. Foreign investors sold a net ₹1,096 crore of Indian shares on Thursday. The RBI also announced steps to make it easier for foreigners, NRIs and OCIs to invest in Indian company bonds.",
+      "what_happened": "The rupee closed 3 paise weaker at 93.00 (provisional) against the US dollar on Friday, PTI reported. It opened at 92.95 and strengthened to 92.76 during the day before slipping back.\n\nBrent crude, the international oil price, fell to about $91–92 a barrel during Indian trading hours, down from about $93 on Thursday, according to HDFC Sky and The National. A report that global oil supply had outpaced demand weighed on prices, even as attacks on ships near the Strait of Hormuz continued.\n\nForeign institutional investors (FIIs) sold a net ₹1,096.08 crore of Indian shares on Thursday, while domestic institutions bought a net ₹18.03 crore, provisional exchange data showed.\n\nAlongside its rate decision, the RBI announced measures to attract foreign money into Indian debt. NRIs and OCIs can now invest in all company bonds that foreign portfolio investors are allowed to buy, without any investment limits, and a new single route will replace two existing routes for foreign investors in company bonds.",
+      "simple_explanation": "The rupee's value against the dollar barely moved. One US dollar now costs about ₹93, compared with about ₹92.35 on Monday.\n\nNormally, higher interest rates in India can attract foreign money and support the rupee. But today the US dollar was strong against most currencies, and Indian importers needed dollars to pay for goods, so the rupee slipped slightly anyway.\n\nThe RBI also wants more dollars to flow into India. One way is to let Indians living abroad, and foreigners of Indian origin, lend more easily to Indian companies by buying their bonds. More dollars coming in can help support the rupee over time.",
+      "analogy": "Think of the rupee as a boat on a river. The RBI's rate hike was like a gust of wind pushing it forward, but the current, a strong US dollar, was pushing it back. Today the two roughly cancelled out.",
+      "why": "Traders cited broad strength in the US dollar and steady dollar demand from importers for the rupee's slight fall, PTI reported. Positive domestic share markets and lower crude oil prices limited the damage.\n\nThe RBI repeated that it will step in to curb excessive swings in the rupee, while letting it move in line with the economy's fundamentals.\n\nThe RBI said the new investment measures are meant to widen the pool of investors in Indian company bonds. Making it simpler for foreign investors, NRIs and OCIs to buy these bonds can bring in more dollars, which helps when the rupee is under pressure.",
+      "implications": {
+        "you": "A weaker rupee makes things priced in dollars costlier: foreign trips, overseas college fees, and imported phones and laptops. If you have family who are NRIs, they now have more choice in Indian company bonds, though these carry more risk than bank deposits.",
+        "markets": "Foreign investors turned sellers on Thursday after buying earlier in the week. Whether they return as buyers will matter for the market and the rupee.",
+        "economy": "Cheaper oil helps India, which imports most of its crude. It lowers the import bill and eases pressure on the rupee and on inflation.",
+        "prices": "Lower oil prices, if they last, could ease pressure on transport and fuel costs over time. Pump prices of petrol and diesel did not change because of today's move."
+      },
+      "watch": "Friday's FII data, the rupee's move after the US jobs report, and whether oil stays below $95.",
+      "terms": [
+        "Paise",
+        "Provisional",
+        "Rupee depreciation",
+        "Brent crude",
+        "FII",
+        "DII",
+        "FPI",
+        "NRI",
+        "OCI",
+        "Corporate bond"
+      ],
+      "explainers": {
+        "like12": "Countries use different money. India uses rupees and America uses dollars. When India buys oil or phones from abroad, it usually pays in dollars, so we need to swap rupees for dollars.\n\nToday one dollar cost about 93 rupees, almost the same as yesterday. A few months ago it cost less, which means the rupee has become weaker.\n\nThe RBI wants more dollars to come into India to help the rupee. So it changed a rule: Indians who live abroad, and people of Indian origin with other passports, can now lend money to Indian companies more freely by buying their 'bonds', which are like IOU notes that pay interest.\n\nOil also got a little cheaper today, which is good news for India.",
+        "real_life": "Farhan, 40, runs a small electronics shop in Lucknow and earns about ₹60,000 a month. He imports phone accessories from abroad, paying in dollars.\n\nWhen the rupee weakens from 92 to 93 per dollar, an order worth $1,000 costs him about ₹1,000 more. Today's 3 paise move is tiny, adding only about ₹30 to such an order, but the slide over recent months has added up.\n\nHis brother, who works in Dubai, is an NRI. Under the RBI's new rules, he can invest in a wider range of Indian company bonds. That is more choice, not a recommendation: company bonds can pay more than FDs but carry the risk that the company fails to repay."
+      }
+    },
+    {
+      "id": "spicejet-lower-circuit-idfc-first-bank-7500-crore",
+      "category": "Companies",
+      "title": "SpiceJet shares hit their lower limit after reports of no scheduled flights; IDFC First Bank plans to raise ₹7,500 crore",
+      "tldr": "SpiceJet shares fell 5%, their maximum allowed for the day, to ₹8.46 after reports that the airline ran no scheduled flights on Thursday. Separately, IDFC First Bank's board approved raising up to ₹7,500 crore from investors including ADIA, Warburg Pincus and LIC.",
+      "what_happened": "SpiceJet's shares hit their 5% lower circuit at ₹8.46 on the BSE on Friday, after sources told PTI that the airline had not operated any scheduled flights on Thursday, though it ran some charter flights. Airline sources said it was struggling to make payments to airport operators and oil companies, according to reports.\n\nThe aviation regulator, the DGCA, had earlier cut SpiceJet's permitted daily schedule from 66 flights to 20 and plans to review its operations every 15 days, reports said. SpiceJet said it was engaging regularly with the DGCA and taking steps to address its concerns.\n\nIn a separate development, IDFC First Bank's board approved raising up to ₹7,500 crore through a preferential issue of shares and warrants to five institutional investors: ADIA (the Abu Dhabi Investment Authority), Canada's CPPIB, Warburg Pincus, LIC and SBI Pension Funds, Business Standard and Kotak Neo reported. About ₹3,600 crore will come through shares and ₹3,900 crore through warrants. The deal still needs shareholder and stock exchange approval.",
+      "simple_explanation": "SpiceJet is a low-cost Indian airline that has been short of money and planes for a long time. Reports said it did not fly any of its regular scheduled flights on Thursday. When an airline can't fly, it can't earn, so investors rushed to sell its shares. The shares fell as far as the exchange allows in one day.\n\nIDFC First Bank is a private bank that wants to lend more. To grow safely, banks need enough of their own money as a cushion. The bank is raising fresh money from big investors, including foreign funds and LIC. Part of the money comes now, and the rest later.",
+      "analogy": "SpiceJet is like a bus company whose buses are mostly parked because it can't pay for diesel: passengers and investors lose faith. IDFC First Bank is like a shop owner bringing in new partners with fresh money, so the shop can stock more goods.",
+      "why": "SpiceJet's troubles have built up over months. Most of its fleet is grounded, the DGCA issued it a show-cause notice in November over cancellations and violations, and the regulator then cut its permitted flights, according to Upstox and other reports. The BSE has also reportedly warned that trading in its shares could be suspended from 10 December if it does not file required results by 7 December.\n\nFor IDFC First Bank, the extra money would raise its capital adequacy ratio, a measure of its safety cushion, to 16.68% on a pro forma basis, according to reports of its filing. About 61% of the money arrives when the shares and warrants are first issued, and the rest when the warrants are converted into shares later.",
+      "implications": {
+        "you": "If you have a SpiceJet ticket booked, check its status with the airline before travelling and keep an eye on refund options. Fewer SpiceJet flights can also mean slightly higher fares on some routes. IDFC First Bank's depositors are not affected by the fundraise; more capital makes a bank stronger, not weaker.",
+        "markets": "SpiceJet's results filing deadline of 7 December is the next test. For IDFC First Bank, existing shareholders will own a slightly smaller slice once the new shares are issued.",
+        "economy": "SpiceJet is a small part of India's air travel market, so the wider economy effect is small, though staff, lessors and suppliers are affected. Banks raising capital helps them keep lending to people and businesses.",
+        "prices": "Air fares on routes that SpiceJet served could rise slightly if fewer seats are available. No other effect on everyday prices."
+      },
+      "watch": "Whether SpiceJet resumes scheduled flights and files its results by 7 December, and IDFC First Bank's shareholder vote on the fundraise.",
+      "terms": [
+        "Lower circuit",
+        "DGCA",
+        "Preferential allotment",
+        "Warrants",
+        "Capital adequacy ratio",
+        "Fundraising"
+      ],
+      "explainers": {
+        "like12": "SpiceJet is an airline. Airlines need lots of money for fuel, airport fees and planes. SpiceJet has been short of money, and on Thursday, reports said, it did not fly any of its normal flights.\n\nPeople who owned SpiceJet shares got worried and rushed to sell. The stock exchange has a rule that a share can only fall a certain amount in one day, here 5%. SpiceJet's shares hit that limit and stopped falling for the day.\n\nIDFC First Bank had happier news. It is getting ₹7,500 crore from big investors, including LIC and a fund from Abu Dhabi. Banks need their own money as a safety cushion before they lend more, a bit like keeping some savings aside before lending money to friends.",
+        "real_life": "Kavita, 45, a nurse in Jaipur earning ₹50,000 a month, has booked a SpiceJet flight to Bengaluru for her daughter's college admission in January.\n\nAfter today's news, she should check her booking on the airline's website or app regularly. If the flight is cancelled, she is usually entitled to a refund or an alternative, and she may want a backup plan. Fares on other airlines for the same route may rise if SpiceJet flies less.\n\nKavita also has a savings account with IDFC First Bank. The bank raising money does not affect her account. A bigger capital cushion means the bank is better placed to absorb any losses on its loans."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Basis point",
+    "explanation": "When the RBI changes interest rates, news reports almost always talk in 'basis points', often shortened to 'bps' and said as 'bips'. One basis point is one-hundredth of one percentage point, or 0.01%. So 25 basis points is 0.25 percentage point, 50 basis points is 0.50 percentage point, and 100 basis points is one full percentage point.\n\nWhy not just say 'half a percent'? Because 'percent' can be confusing. If a rate goes from 5.50% to 6%, it rose by 0.50 percentage point. But you could also say it rose by about 9%, because 0.50 is about 9% of 5.50. Basis points remove that confusion: everyone knows '50 basis points' means the rate itself went up by 0.50.\n\nBasis points are also handy for small changes. Bond yields, loan rates and FD rates often move by just a few hundredths of a percent, and saying 'up 7 basis points' is clearer than 'up 0.07 percentage point'.\n\nToday the RBI raised the repo rate by 50 basis points, from 5.50% to 6%.",
+    "example": "Suppose your home loan rate is 8.50% and your bank raises it by 50 basis points. Your new rate is 9.00%, not 8.50% plus 50%. On a ₹30 lakh, 20-year loan, that 50 basis point rise adds roughly ₹950 to the monthly EMI.",
+    "takeaway": "One basis point is 0.01%. A 50 basis point hike means the rate goes up by half a percentage point, for example from 5.50% to 6%."
+  },
+  "quiz": [
+    {
+      "q": "What did the RBI do to the repo rate on Friday?",
+      "options": [
+        "Cut it to 5.25%",
+        "Kept it at 5.50%",
+        "Raised it by 25 basis points to 5.75%",
+        "Raised it by 50 basis points to 6%"
+      ],
+      "answer": 3,
+      "why": "The RBI raised the repo rate by 50 basis points, or 0.50 percentage point, from 5.50% to 6%. Most economists had expected a smaller rise to 5.75%."
+    },
+    {
+      "q": "How much is 50 basis points?",
+      "options": [
+        "50%",
+        "5%",
+        "0.50 percentage point",
+        "0.05 percentage point"
+      ],
+      "answer": 2,
+      "why": "One basis point is 0.01 percentage point, so 50 basis points is 0.50 percentage point."
+    },
+    {
+      "q": "Why did the RBI raise rates?",
+      "options": [
+        "Because growth was too weak",
+        "Because retail inflation rose above its 6% upper limit",
+        "Because the rupee strengthened too much",
+        "Because the US asked it to"
+      ],
+      "answer": 1,
+      "why": "Retail inflation hit 6.1% in October, above the top of the RBI's 2–6% target band, and the RBI expects it to stay near or above 6% for the next three quarters."
+    },
+    {
+      "q": "Which shares led the market higher today?",
+      "options": [
+        "Cement and car companies",
+        "Banks and IT companies",
+        "Property developers",
+        "Consumer durables makers"
+      ],
+      "answer": 1,
+      "why": "The Nifty PSU Bank and Nifty IT indices both rose 1.94%. Cement, consumer durables and auto shares fell."
+    },
+    {
+      "q": "Why did shares fall sharply in South Korea and Japan?",
+      "options": [
+        "An RBI rate hike",
+        "A report that OpenAI is short of its revenue target, which hit AI-related shares",
+        "A rise in oil prices",
+        "A bank strike"
+      ],
+      "answer": 1,
+      "why": "A Wall Street Journal report that OpenAI is short of its revenue target hurt AI-linked shares. The Kospi fell 5.01% and the Nikkei 225 fell 2.70%."
+    },
+    {
+      "q": "What does it mean that SpiceJet's shares hit their 'lower circuit'?",
+      "options": [
+        "They fell by the maximum allowed in one day",
+        "Trading in them was banned permanently",
+        "They rose by the maximum allowed in one day",
+        "The company bought back its shares"
+      ],
+      "answer": 0,
+      "why": "A lower circuit is the most a share can fall in a day. SpiceJet's limit was 5%, and its shares stopped at ₹8.46."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Sensex, Nifty end 3-day losing run as RBI hikes repo rate by 50 bps to 6%",
+      "url": "https://hdfcsky.com/news/sensex-nifty-end-3-day-losing-run-as-rbi-hikes-repo-rate-by-50-bps-to-6percent-december-4-2026"
+    },
+    {
+      "title": "Upstox: Market wrap, Dec 4: Sensex rises 430 pts, Nifty 50 near 25,700 as bank stocks rally",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+    },
+    {
+      "title": "DD News: Sensex rebounds 430 points, Nifty tops 25,650 as RBI's rate hike boosts sentiment",
+      "url": "https://ddnews.gov.in/en/sensex-rebounds-430-points-nifty-tops-25650-as-rbis-rate-hike-boosts-sentiment/"
+    },
+    {
+      "title": "Trendlyne: Market closes higher as banking stocks rally after RBI's 50 bps rate hike",
+      "url": "https://trendlyne.com/posts/5973762/market-closes-higher-as-banking-stocks-rally-after-rbis-50-bps-rate-hike"
+    },
+    {
+      "title": "Liquide: Nifty gains 50 points to 25,699, Sensex rises 430 points as banking and IT stocks lead",
+      "url": "https://blog.liquide.life/share-market-today-nifty-gains-50-points-to-25-699-sensex-rises-430-points-as-banking-and-it-stocks-lead-market-recovery/"
+    },
+    {
+      "title": "Upstox: RBI MPC December meeting 2026 highlights: repo rate hiked by 50 bps to 6%",
+      "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+    },
+    {
+      "title": "Business Today: Borrowers beware: RBI just raised repo rate by 50 bps and there could be more coming",
+      "url": "https://www.businesstoday.in/latest/economy/story/borrowers-beware-rbi-just-raised-repo-rate-by-50-bps-and-there-could-be-more-coming-571369-2026-12-04"
+    },
+    {
+      "title": "Business Standard: RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+      "url": "https://www.business-standard.com/markets/news/rbi-rate-hike-impact-nifty-bank-jumps-1-realty-auto-skid-up-to-2-126120400235_1.html"
+    },
+    {
+      "title": "Outlook Money: RBI repo rate hike and home loan EMIs: what homebuyers should expect",
+      "url": "https://www.outlookmoney.com/banking/rbi-repo-rate-hike-and-home-loan-emis-what-homebuyers-should-expect"
+    },
+    {
+      "title": "Deccan Herald (PTI): Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
+      "url": "https://www.deccanherald.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision-4241991"
+    },
+    {
+      "title": "The National: Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+    },
+    {
+      "title": "Kotak Neo: FII selling returns on 3 December as foreign investors offload ₹1,096 crore",
+      "url": "https://www.kotakneo.com/news/market-news/fiis-sell-rs-1096-crore-indian-equities-3-december/"
+    },
+    {
+      "title": "Zee Business: RBI announces 4 measures to ease foreign investment",
+      "url": "https://www.zeebiz.com/market-news/news-rbi-announces-4-measures-to-ease-foreign-investment-check-key-changes-406489"
+    },
+    {
+      "title": "Business Today: Nasdaq futures tumble! HCL Tech, Coforge shares rally up to 4%",
+      "url": "https://www.businesstoday.in/markets/stocks/story/nasdaq-futures-tumble-will-domestic-it-stocks-gain-hcl-tech-coforge-shares-rally-up-to-4-571311-2026-12-04"
+    },
+    {
+      "title": "Forbes: AI stocks slide and Nasdaq futures fall after report of OpenAI's revenue woes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/"
+    },
+    {
+      "title": "Upstox: SpiceJet shares hit 5% lower circuit amid reports of no scheduled flights on Thursday",
+      "url": "https://upstox.com/news/market-news/stocks/spice-jet-shares-hit-5-lower-circuit-at-8-46-amid-reports-of-no-scheduled-flights-on-thursday/article-204467/"
+    },
+    {
+      "title": "Business Standard: IDFC FIRST Bank to raise ₹7,500 crore from institutional investors",
+      "url": "https://www.business-standard.com/companies/news/idfc-first-bank-7500-crore-fundraise-adia-cppib-warburg-lic-126120400148_1.html"
+    },
+    {
+      "title": "Kotak Neo: IDFC First Bank to raise ₹7,500 crore through preferential issue",
+      "url": "https://www.kotakneo.com/news/stocks/idfc-first-bank-to-raise-rs-7500-crore-via-preferential-issue/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "MPC",
+      "definition": "The Monetary Policy Committee: the six-member RBI panel that decides the repo rate.",
+      "more": "The MPC includes RBI officials and outside experts, and meets several times a year to decide interest rates, mainly to keep inflation near the government's target. Members vote, and the decision and its reasons are announced publicly. It's like a family meeting that decides the household budget after looking at rising grocery bills. News before a meeting is full of economists' predictions, and afterwards reports focus on the decision, the vote split and hints about the next move."
+    },
+    {
+      "term": "Calibrated tightening",
+      "definition": "An RBI stance meaning its next moves on rates will be either a hike or a pause, not a cut.",
+      "more": "'Tightening' means making money costlier to borrow, to cool inflation. 'Calibrated' means doing it carefully, step by step, depending on new data. On October 7, 2026, the RBI's Governor said that under this stance the next action can only be a hike or a pause. It's like a parent who has started cutting pocket money: they may cut it again or leave it as it is, but they won't raise it soon. News reports read this stance as a sign that loan rates are unlikely to fall in the near term."
+    },
+    {
+      "term": "Retail inflation",
+      "definition": "How fast the prices of everyday goods and services bought by households are rising, measured by the Consumer Price Index (CPI).",
+      "more": "Every month the government collects prices of hundreds of items, from vegetables and milk to rent, school fees and bus fares, and works out how much more they cost than a year earlier. That figure is retail inflation. The RBI aims to keep it around 4%, within a band of 2% to 6%. If retail inflation stays above the target, the RBI may raise interest rates to cool demand. When news says 'CPI inflation rose to 4.82% in August', it means a basket of household items cost 4.82% more than in August last year."
+    },
+    {
+      "term": "Floating rate",
+      "definition": "A loan interest rate that changes over time, usually in line with a benchmark such as the RBI's repo rate.",
+      "more": "Most home loans in India have floating rates. Many are linked to the repo rate, so when the RBI raises it, the bank raises your loan rate too, usually at the next reset date. A fixed rate, by contrast, stays the same for an agreed period. It's like a mobile plan whose price can change with the operator's tariffs, versus one locked in for a year. When news says 'EMIs will rise', it mostly means borrowers on floating rates."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "GDP",
+      "definition": "Gross domestic product: the total value of all goods and services produced in a country in a period.",
+      "more": "GDP is the broadest measure of the size of an economy. When news says 'GDP grew 7.8%', it means the economy produced 7.8% more, after adjusting for price rises, than in the same period a year earlier. Faster growth usually means more jobs, profits and tax income. Think of it as a household's total yearly earnings from every member's work. The RBI forecasts GDP growth at each policy meeting, and a strong forecast gives it more room to raise rates without worrying too much about slowing the economy."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Losing streak",
+      "definition": "A run of trading days in a row on which an index or share closed lower.",
+      "more": "News reports count how many sessions in a row the Sensex or Nifty has fallen, and say a streak is 'snapped' or 'broken' when the index finally closes higher. A streak tells you about mood rather than size: four small falls can add up to less than one big one. Think of a cricket team that loses four matches in a row. The fifth win lifts spirits, but it doesn't erase the earlier losses from the points table. When you read that a losing run ended, check how much ground was actually recovered."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "PSU bank",
+      "definition": "A public sector bank: a bank in which the government owns the majority stake, such as SBI, Bank of Baroda or Punjab National Bank.",
+      "more": "PSU stands for public sector undertaking, meaning a company mostly owned by the government. PSU banks like SBI, Canara Bank and Union Bank of India are listed on the stock exchange, so the public owns the rest of their shares. The Nifty PSU Bank index tracks 12 of them. Their shares can swing more than private banks' because investors react to government policy, interest rates and loan quality. It's like a big government-run cooperative that also has outside shareholders. On days of heavy selling, PSU bank shares are often among the biggest fallers."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Net interest margin",
+      "definition": "How much a bank earns from lending, after paying interest to depositors, as a percentage of its loans and other earning assets.",
+      "more": "A bank borrows money cheaply from depositors and lends it out at a higher rate. The gap is its main source of profit. Net interest margin, or NIM, expresses that gap as a percentage. A NIM of 4% means that, for every ₹100 of loans and similar assets, the bank earns about ₹4 a year more in interest than it pays out. It is like a vegetable seller's markup over the wholesale price. When NIM shrinks, the bank earns less on each rupee it lends. Reports on bank results almost always quote it, and investors watch even small changes closely."
+    },
+    {
+      "term": "Rate-sensitive sectors",
+      "definition": "Industries whose sales or profits depend heavily on interest rates, such as cars, property and banks.",
+      "more": "Many people buy cars and homes with loans. When interest rates rise, EMIs go up, and some buyers delay or cancel their plans. That can hurt carmakers and property developers, so their shares often fall when the RBI raises rates. Banks are also linked to rates, though in more mixed ways. It's like an ice-cream seller watching the weather forecast: the business depends on one outside factor. News reports often say 'rate-sensitive stocks fell' on the day of an RBI decision."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Futures",
+      "definition": "Contracts to buy or sell something, such as gold or shares, at a fixed price on a future date.",
+      "more": "A futures contract locks in a price today for a deal that settles later, for example gold for December delivery. Traders use futures to protect themselves against price swings or to bet on where prices will go. On MCX, gold and silver futures are traded every day, and their prices are a quick guide to where the metal is heading. It's like booking a wedding hall today at today's rate for a date months away. News reports about 'MCX gold' usually mean the price of the nearest futures contract."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it with Japan's Nikkei."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when describing 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 7 paise to 94.92', it means one dollar now costs ₹94.92 instead of ₹94.99. A few paise sounds tiny, but on large sums it adds up: on $1 million, 7 paise is ₹70,000. That's why importers, exporters and the RBI follow these small moves closely. Think of it like a small rise in the price of petrol per litre; small per unit, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "FPI",
+      "definition": "Foreign portfolio investor: a foreign fund or investor that buys Indian shares, bonds or similar investments, registered with SEBI.",
+      "more": "FPI is the official term SEBI uses for foreign investors who buy financial investments in India, such as shares and bonds, without taking control of a company. In everyday market news, 'FII' and 'FPI' are often used to mean the same group. Before they can invest, FPIs must register and complete checks, which can take time and paperwork. Think of it as the entry process at a big exhibition: the quicker and simpler the gate, the easier it is for visitors to come in. Their buying and selling can move the Sensex and the rupee."
+    },
+    {
+      "term": "NRI",
+      "definition": "A non-resident Indian: an Indian citizen who lives outside India.",
+      "more": "NRIs are Indian citizens who live abroad for work, study or family, for example in the Gulf, the US or the UK. Overseas Citizens of India (OCIs) are people of Indian origin who hold another country's citizenship. Both can invest in Indian shares and mutual funds, but under special rules. Opening accounts has often meant extra paperwork, notarised documents or even a trip to India. It's like a student who has moved to another city but still needs to visit the old school to collect certificates. Easier rules can bring in more money."
+    },
+    {
+      "term": "Preferential allotment",
+      "definition": "When a company sells new shares directly to chosen investors at a set price, instead of to the public.",
+      "more": "A preferential allotment, or preferential issue, lets a listed company raise money by issuing fresh shares to a few selected investors, such as a large fund or its own promoters. SEBI sets rules on the minimum price, shareholder approval and lock-in. Think of a family business inviting one rich relative to put in money in return for a share of the shop, rather than selling shares to the whole town. Existing shareholders own a slightly smaller slice afterwards. In the news, it often appears when a big investor such as a private equity fund buys into a company."
+    },
+    {
+      "term": "Fundraising",
+      "definition": "When a company raises money from investors or lenders, by selling new shares or by borrowing through bonds.",
+      "more": "Companies need money to build factories, open hospitals or pay off debt. They can borrow it, for example by issuing bonds or debentures, or they can sell new shares through routes such as a QIP, a rights issue or a preferential allotment. Selling new shares brings in money that never has to be repaid, but it means existing shareholders own a slightly smaller slice of the company. It is like a family business either taking a bank loan or bringing in a new partner. News reports usually mention fundraising when a company's board meets to approve a plan."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Terminal rate",
+      "definition": "The highest level economists expect an interest rate to reach before the central bank stops raising it.",
+      "more": "When a central bank is in a run of rate hikes, everyone wants to know where it will stop. That peak is called the terminal rate. If economists say the terminal repo rate is 6.5%, they expect a few more small hikes and then a pause. It's like a car climbing a hill: people want to know where the top is, not just how steep the next stretch is. Loan borrowers and bond investors watch this closely, because it tells them roughly how high EMIs and interest rates may go. Different economists often give different terminal rates."
+    },
+    {
+      "term": "Corporate bond",
+      "definition": "A loan that investors give to a company, in return for regular interest and their money back on a fixed date.",
+      "more": "When a company such as a power firm or a bank wants to borrow a large amount, it can sell bonds instead of taking a bank loan. Each bond is a promise to pay interest, called a coupon, and to repay the original amount when the bond matures. Corporate bonds usually pay more than government bonds because companies are riskier borrowers. It's like lending money to a local business owner who promises fixed monthly interest and repayment after three years. News reports mention them when rules change on who may buy them, or when companies raise money through them."
+    },
+    {
+      "term": "OCI",
+      "definition": "Overseas Citizen of India: a person of Indian origin who holds another country's citizenship but has long-term rights in India.",
+      "more": "India does not allow dual citizenship, so many people of Indian origin who became citizens of the US, UK, Canada or elsewhere hold an OCI card instead. It lets them live, work and invest in India with fewer restrictions than other foreigners, though they cannot vote. For investing, OCIs are often grouped with NRIs (Indian citizens living abroad) under special rules. Think of it as a long-term family pass to a club you used to be a full member of. News mentions OCIs when the RBI or government changes what they may invest in."
+    },
+    {
+      "term": "Lower circuit",
+      "definition": "The maximum a share is allowed to fall in one day. Once it hits that limit, trading below that price stops for the day.",
+      "more": "To stop panic, stock exchanges set daily price bands for many shares, such as 2%, 5%, 10% or 20%. If a share falls by its full band, it is 'locked' at the lower circuit: there are sellers but almost no buyers at that price, so it cannot fall further that day. The opposite is an upper circuit. It's like a shop rule that says a price cannot be cut more than 5% in a day, however keen the owner is to sell. A share hitting its lower circuit usually signals heavy selling on bad news."
+    },
+    {
+      "term": "DGCA",
+      "definition": "The Directorate General of Civil Aviation: the government body that regulates airlines and air safety in India.",
+      "more": "The DGCA licenses pilots and airlines, checks that aircraft are safe to fly, and can limit how many flights an airline runs if it has problems. When an airline is short of money or planes, the DGCA watches it closely to protect passengers, for example by cutting its approved schedule so fewer bookings are cancelled. It's like a school inspector who can tell a school to take fewer students if it doesn't have enough classrooms or teachers. Airline shares often move sharply on DGCA notices and orders."
+    },
+    {
+      "term": "Warrants",
+      "definition": "A right to buy a company's new shares later at a price fixed today. The investor pays part of the money now and the rest when converting.",
+      "more": "Companies sometimes issue warrants alongside shares when raising money from chosen investors. Under SEBI rules, the investor pays at least a quarter of the price upfront and the rest when the warrants are turned into shares, within a set time, usually up to 18 months. If the investor does not convert, the upfront money is lost. It's like booking a flat with a token payment and paying the balance on possession. For the company, warrants mean money arrives in two stages rather than all at once."
+    },
+    {
+      "term": "Capital adequacy ratio",
+      "definition": "A measure of how much of its own money a bank has, compared with the risk in its loans. Higher means a bigger safety cushion.",
+      "more": "Banks lend mostly depositors' money, so they must keep enough of their own capital to absorb losses if some loans go bad. The capital adequacy ratio compares that capital with the bank's loans, weighted by how risky they are. The RBI sets a minimum, and banks that want to grow their lending fast often raise fresh capital to stay well above it. Think of a shopkeeper who keeps some savings aside in case customers don't pay their credit. News mentions it when banks raise money or report results."
+    },
+    {
+      "term": "Monetary policy",
+      "definition": "How a central bank such as the RBI manages interest rates and the amount of money in the economy, mainly to control inflation.",
+      "more": "The RBI's main tool is the repo rate, the rate at which it lends to banks. Raising it makes loans costlier, which slows spending and helps cool prices; cutting it does the opposite. The RBI also uses other tools, such as how much cash banks must keep with it. A 'monetary policy announcement' is the regular event, roughly every two months, when the RBI announces its rate decision and its outlook for growth and inflation. It's like a thermostat for the economy: turned up or down to keep things from overheating or getting too cold."
+    }
+  ]
+}

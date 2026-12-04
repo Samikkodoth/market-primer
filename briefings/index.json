@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03T13:20:02Z",
+  "updated": "2026-12-04T13:20:05Z",
   "briefings": [
+    {
+      "date": "2026-12-04",
+      "session_label": "Friday 4 December 2026",
+      "headline": "The RBI raised the repo rate by 0.50 point to 6%, a bigger hike than expected, and the Sensex rose 430 points to 83,797 as bank shares rallied; IT shares gained even as an OpenAI report hit tech stocks across Asia, and the rupee ended at 93.",
+      "mood": "Relieved",
+      "concept": "Basis point"
+    },
     {
       "date": "2026-12-03",
       "session_label": "Thursday 3 December 2026",
