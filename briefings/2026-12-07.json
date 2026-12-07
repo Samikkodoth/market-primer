@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-07",
+  "session_label": "Monday 7 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex rose 681 points to 84,478 and the Nifty ended at 25,921 as IT shares jumped 4.6% while AI worries hit tech shares in Asia; the rupee gained 31 paise to 92.72, and the NSE's new 10-minute closing auction began.",
+  "mood": "Upbeat",
+  "mood_note": "A good day on the scoreboard, powered almost entirely by IT companies. Underneath, the mood was more mixed: about as many shares fell as rose, and investors are waiting for the US Federal Reserve's decision later this week.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "On Friday we said the US jobs report was due that evening. It showed US employers cut 6,000 jobs in November (see the global story).",
+    "On Friday, foreign investors sold a net ₹456.31 crore of Indian shares while domestic institutions bought a net ₹743.19 crore, provisional NSE data showed.",
+    "The rupee, which ended Friday at about 93 per dollar after the RBI's rate hike, strengthened to 92.72 today."
+  ],
+  "one_minute": [
+    "The Sensex rose 681.19 points (0.81%) to 84,478.13 and the Nifty 50 gained 222.30 points (0.87%) to 25,921.20, a second day of gains. About as many shares fell as rose.",
+    "IT shares led: the Nifty IT index jumped 4.62%, with Tech Mahindra up 5.26% and HCLTech, TCS and Infosys up more than 4%, as worries about AI companies hit tech shares in Taiwan, Korea and the US. Property shares fell more than 2%.",
+    "The rupee rose 31 paise to 92.72 per dollar, helped by foreign investors, who have bought a net ₹12,733 crore of Indian shares in December so far.",
+    "The NSE's new 10-minute closing auction, from 3:30 to 3:40 pm, started today. It sets each share's official closing price.",
+    "The US Federal Reserve is widely expected to raise rates by 0.25 point early Thursday India time. Brent crude rose to about $92.8 after fresh tanker attacks near the UAE."
+  ],
+  "big_picture": "Today's rise was really one story: Indian IT companies. Around the world, investors have grown nervous about how expensive AI-related shares have become, and Friday's news that Nvidia, the giant AI chipmaker, had delayed its quarterly report added to the jitters. Tech-heavy markets in Taiwan and South Korea fell. Some of that money looked for cheaper alternatives, and India's big IT services companies, which had fallen a lot this year, were an obvious choice. That lifted the Sensex and Nifty, even though the rest of the market was mixed. Foreign investors have also been buying Indian shares steadily this month, which helped the rupee strengthen. In the background, two outside forces still matter for Indian families: oil prices stuck above $90 a barrel, and the US Federal Reserve's decision later this week, which could move the rupee and foreign money flows. Closer to home, India's stock exchanges started a new way of setting each day's closing prices. It shouldn't affect long-term investors, but it's a change worth knowing about.",
+  "chain": [
+    {
+      "label": "Worries over AI shares abroad",
+      "note": "Nvidia's delayed report and a 2.37% Nasdaq fall on Friday unsettled tech investors."
+    },
+    {
+      "label": "Asian tech markets fall",
+      "note": "Taiwan's market fell more than 4%; Korea and Japan slipped."
+    },
+    {
+      "label": "Money moves to Indian IT",
+      "note": "Investors saw Indian IT, which had fallen a lot, as better value; brokerages turned more positive."
+    },
+    {
+      "label": "Nifty IT jumps 4.62%",
+      "note": "Tech Mahindra, HCLTech, TCS and Infosys each rose more than 4%."
+    },
+    {
+      "label": "Sensex up 681 points",
+      "note": "IT's heavy weight in the index lifted the market, though breadth was flat."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,478.13",
+      "change": "+681.19 (+0.81%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It rose for a second day in a row."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,921.20",
+      "change": "+222.30 (+0.87%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "+4.62%",
+      "direction": "up",
+      "what_it_is": "This tracks India's biggest software companies. It was the day's best-performing sector."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "+0.56%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+1%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 smaller companies. They rose more than the big indices."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.72",
+      "change": "+31 paise",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs. A lower number means a stronger rupee, so the rupee rose."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$92.78",
+      "change": "Higher, ending a 3-day fall",
+      "direction": "up",
+      "what_it_is": "The global oil price benchmark, per barrel, at about 3:39 pm India time."
+    },
+    {
+      "name": "MCX gold (Feb)",
+      "value": "₹1,30,370",
+      "change": "+0.10%",
+      "direction": "up",
+      "what_it_is": "Gold futures price per 10 grams on India's commodity exchange, at about 3:37 pm."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-rises-681-nifty-25921-it-shares-lead",
+      "category": "Stock market",
+      "title": "Sensex rises 681 points to 84,478 and the Nifty ends at 25,921 as IT shares jump 4.6%; property shares fall",
+      "tldr": "The Sensex rose 681.19 points, or 0.81%, to 84,478.13, and the Nifty 50 gained 222.30 points, or 0.87%, to 25,921.20. It was the second rise in a row. IT shares did most of the lifting, while property shares fell more than 2%. Underneath, about as many shares fell as rose.",
+      "what_happened": "The Sensex closed 681.19 points, or 0.81%, higher at 84,478.13, and the Nifty 50 rose 222.30 points, or 0.87%, to 25,921.20, Business Standard and HDFC Sky reported. Both indices rose for a second day in a row.\n\nThe day was choppy. The Sensex moved between 83,694.59 and 84,505.04, Univest reported, and much of the gain came in the final part of the day, led by tech shares, according to The Week. The Sensex is now not far from its 52-week high of 85,583.50.\n\nThe Nifty IT index jumped 4.62%, the best of the sector indices. Pharma rose 1.66% and healthcare 1.33%, according to Kotak Neo, and metal shares also gained. Property (realty) shares fell most, with the Nifty Realty index down more than 2%.\n\nAmong Nifty 50 shares, Tech Mahindra rose 5.26%, and HCL Technologies, TCS and Infosys each gained more than 4%. Dr Reddy's Laboratories rose 3.79%. Kotak Mahindra Bank fell most, down 1.70%, followed by Trent (down 1.45%) and BSE Ltd (down 1.25%), HDFC Sky reported.\n\nSmaller companies rose too: the Nifty Midcap 100 gained 0.56% and the Nifty Smallcap 100 rose 1%. But overall market breadth was flat, with 2,060 shares rising and 2,068 falling, according to HDFC Sky.",
+      "simple_explanation": "The market's two main scoreboards went up for the second day running.\n\nMost of the push came from one group: IT companies like TCS, Infosys and HCLTech, which rose 4–5% each. These are some of the biggest companies in the Sensex and Nifty, so when they rise together, the whole index rises. The next story explains why they rose.\n\nMedicine makers and metal companies also did well. Property developers fell.\n\nThe interesting part is underneath. Almost exactly as many shares fell as rose today. So this was not a day when everything went up. It was a day when one big group did very well and carried the scoreboard.",
+      "analogy": "Think of a cricket team that posts a good total because two top batsmen scored big, while the rest of the batting order made a few runs each. The scorecard looks great, but most players had an ordinary day. Today the IT companies were the big scorers.",
+      "why": "IT shares were the main reason, as investors moved money away from expensive AI-linked shares abroad and towards Indian IT companies, which had fallen a lot (see the next story). HDFC Sky said Indian shares were also being seen as a relative hedge against swings in AI-heavy markets elsewhere.\n\nA stronger rupee and continued buying by foreign investors helped the mood. Foreign investors bought a net ₹12,733 crore of Indian shares in the first four days of December, The Week reported.\n\nProperty and some bank shares held the market back. Higher interest rates after the RBI's rate hike on Friday can make home loans costlier, which weighs on property companies, HDFC Sky noted. Separately, Kotak Neo reported that 29 listed property companies' sales rose 5% from a year earlier to ₹98,400 crore in the first half of this financial year.",
+      "implications": {
+        "you": "A Nifty 50 index fund rose a little under 0.9% today. If you have an IT-focused fund, it probably had a much bigger day. SIPs carry on as usual; one day's move tells you little about long-term returns.",
+        "markets": "Experts quoted by The Week expect the Nifty to move back towards 26,000. The big event this week is the US Federal Reserve's decision, due early Thursday morning India time, which could affect foreign money flows.",
+        "economy": "A one-day rise in share prices has no direct effect on the real economy.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "Whether IT shares hold on to today's gains, whether the rally spreads beyond IT, and the US Federal Reserve's decision due early on Thursday India time.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Winning streak",
+        "Intraday",
+        "52-week high",
+        "Sectoral index",
+        "Nifty IT",
+        "Nifty Pharma",
+        "Realty",
+        "Midcap",
+        "Smallcap",
+        "Market breadth",
+        "Heavyweight stock",
+        "FII",
+        "Repo rate",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "The Sensex and Nifty are like scoreboards that add up the share prices of India's biggest companies. Today both went up, for the second day in a row.\n\nThe heroes were IT companies, the firms that build software and run computers for banks and shops around the world. Shares of TCS, Infosys and HCLTech went up by 4–5%. Because these companies are so big, they pushed the whole scoreboard up.\n\nCompanies that build flats and houses went down. People usually buy homes with loans, and loans just got a bit more expensive.\n\nHere's a twist. If you counted every company, about as many went down as went up today. So the scoreboard rose mostly because one team did really well.",
+        "real_life": "Meera, 31, is an accountant in Pune earning ₹70,000 a month. She puts ₹5,000 a month into a Nifty 50 index fund through an SIP, and has built up ₹2 lakh. Her brother put money into an IT sector fund last year.\n\nToday her index fund rose a little under 0.9%, about ₹1,700 on paper. Her brother's IT fund probably jumped far more, because IT shares rose 4–5%.\n\nNeither of these moves changes much. Meera's SIP will go in on its usual date whatever happened today. The lesson from today is about spreading money out: a fund focused on one sector can swing much more, up or down, than a fund that holds all 50 big companies."
+      }
+    },
+    {
+      "id": "it-shares-jump-as-ai-worries-hit-us-and-asian-tech",
+      "category": "Companies and sectors",
+      "title": "Indian IT shares jump up to 5% as worries over AI companies hit tech shares in the US and Asia",
+      "tldr": "The Nifty IT index rose 4.62%. Tech Mahindra, HCLTech, TCS and Infosys each gained more than 4%. While Taiwan's and Korea's chip-heavy markets fell on worries about AI companies, including Nvidia's delayed quarterly report, investors moved some money into Indian IT firms, which had fallen a lot and which global brokerages are becoming more positive on.",
+      "what_happened": "Indian IT shares had their best day in a while. The Nifty IT index rose 4.62%, the biggest gain among sector indices. Tech Mahindra rose 5.26%, and HCL Technologies, TCS and Infosys each gained more than 4%, HDFC Sky reported. Coforge rose about 6%, The Week reported.\n\nElsewhere in Asia, technology shares fell. Taiwan's market dropped more than 4% and South Korea's Kospi fell in early trade, Investinglive reported. By the afternoon, Japan's Nikkei 225 was down 0.4% at 59,729.82 and the Kospi was down 0.7% at 5,203.28, AP reported.\n\nThe selling followed a weak Friday on Wall Street, when the tech-heavy Nasdaq fell 2.37%. That day, Nvidia, the biggest maker of AI chips, said it had missed the deadline for its quarterly report after finding serious weaknesses in its internal controls. Its shares fell nearly 8%, AP reported.",
+      "simple_explanation": "For the past few years, investors around the world have poured money into companies building artificial intelligence (AI), especially chip makers. Lately, they have started to worry that these shares became too expensive.\n\nIndia's big IT companies, like TCS and Infosys, are different. They don't make AI chips. They do technology work for businesses around the world. Their shares had fallen a lot this year because investors feared AI could replace some of that work.\n\nToday some investors decided that Indian IT looked cheap compared with the costly AI shares abroad. Some global brokerages also argue that Indian IT firms will help businesses put AI to use. So money flowed in.",
+      "analogy": "Imagine a hugely popular new restaurant where tables have become very expensive, and then a bad health inspection report comes out. Some diners head to the old, reliable dhaba down the road, which had been losing customers and now looks like good value. Today, Indian IT was that dhaba.",
+      "why": "Global brokerages are turning more positive on India's IT services companies, seeing them as key partners for businesses that want to adopt AI, Business Today reported. It said worries about the stretched valuations of global AI companies led investors to rethink their tech holdings, and a selloff in global tech shares encouraged value buying in Indian IT, which had fallen sharply.\n\nThe selloff abroad had several triggers. Nvidia's delayed quarterly report came after it found weaknesses in its internal controls linked to an investigation involving its chief executive, according to AP and other reports. Traders also pointed to a report that OpenAI is missing revenue targets, and to weak US jobs data (see the global story), Investinglive reported.\n\nNot everyone sees this as a lasting shift. One market commentary called it an imported rally rather than a vote of confidence, and it does not mean investors have stopped worrying that AI could reduce demand for traditional IT work.",
+      "implications": {
+        "you": "If you work in IT services, one good day for share prices says little about hiring or pay; those depend on the orders these companies win over the coming months. If you own IT shares or an IT fund, today was a big up day, but this sector has swung sharply this year.",
+        "markets": "IT companies are among the biggest members of the Sensex and Nifty, so their moves can lift or drag the whole market. Whether this rally lasts may depend on how AI shares abroad behave and on the next round of IT results in January.",
+        "economy": "IT services are one of India's biggest sources of dollar earnings and white-collar jobs. A rise in share prices does not by itself change that business, but it does reflect a slightly better view of the sector's future.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether Nvidia files its delayed quarterly report on time within its extension, how US and Asian tech shares move this week, and IT companies' quarterly results starting in January.",
+      "terms": [
+        "Nifty IT",
+        "IT services",
+        "Outsourcing",
+        "Nvidia",
+        "Internal controls",
+        "Taiex",
+        "Kospi",
+        "Nikkei 225",
+        "Nasdaq",
+        "AI trade",
+        "Valuation",
+        "Value buying",
+        "Brokerage"
+      ],
+      "explainers": {
+        "like12": "Imagine kids at school all rushing to buy one popular brand of sneakers. The price keeps going up because everyone wants them. Then one day there's bad news about the sneaker company: it's late handing in its homework and some of its record-keeping was sloppy. Suddenly some kids worry they paid too much.\n\nThat's roughly what happened with AI companies abroad. Their shares fell in the US, Taiwan and Korea.\n\nSome of that money went looking for something cheaper. India's IT companies, like TCS and Infosys, help businesses all over the world with computers and software. Their shares had become cheap after falling for months. So today people bought them, and their shares rose 4–5% in a single day.",
+        "real_life": "Arjun, 27, is a software tester at a big IT company in Bengaluru, earning ₹60,000 a month. His company gives employees some shares, and he also has ₹80,000 in a technology mutual fund.\n\nToday both went up nicely. His tech fund probably gained a few thousand rupees on paper.\n\nBut Arjun's real question is about his job and his next pay rise. Those depend on whether his company keeps winning projects from clients in the US and Europe, not on one day's share price. The good sign for him is that some global brokerages now see Indian IT firms as helpers for businesses adopting AI, rather than as victims of it. The worry hasn't gone away, though, so he's keeping his emergency fund topped up."
+      }
+    },
+    {
+      "id": "rupee-gains-31-paise-to-92-72-on-foreign-inflows",
+      "category": "Rupee and money flows",
+      "title": "Rupee strengthens 31 paise to 92.72 per dollar as foreign money flows into Indian shares",
+      "tldr": "The rupee rose 31 paise to close at 92.72 per US dollar, helped by foreign investors buying Indian shares, a weaker dollar and the rally in the share market. Foreign investors have bought a net ₹12,733 crore of Indian shares so far in December.",
+      "what_happened": "The rupee closed at 92.72 against the US dollar, up 31 paise, PTI reported, as carried by several newspapers. It opened at 92.96 and touched 92.64 at its strongest during the day. On Friday it had ended at about 93 per dollar.\n\nForeign institutional investors bought a net ₹12,733 crore of Indian shares in the first four trading days of December, The Week reported, after investing ₹1.56 lakh crore in November. HDFC Sky put December's inflows so far at $1.38 billion.\n\nExchange figures for today's foreign and domestic institutional buying and selling were not yet available when this briefing was written.",
+      "simple_explanation": "The rupee's value against the dollar goes up and down every day, like a price at a market. Today it got stronger: a dollar cost 31 paise less than before.\n\nThe main reason is that foreign investors have been bringing money into India to buy shares. To do that, they sell dollars and buy rupees. More people wanting rupees pushes the rupee's price up.\n\nThe dollar was also a little weaker around the world today, and the rising share market added to the good mood.\n\nThe rupee is still much weaker than it was earlier in the year. One good day doesn't change that.",
+      "analogy": "Think of a popular sweet shop just before Diwali. When lots of customers arrive wanting its sweets, the shop can charge a bit more. When foreign investors arrive wanting rupees to buy Indian shares, the rupee 'costs' a bit more in dollars, which means it has strengthened.",
+      "why": "The rupee was supported by foreign fund inflows, a weaker dollar and the rally in Indian shares, according to PTI.\n\nHigh oil prices are a drag in the other direction. India buys most of its oil from abroad and pays in dollars, so when crude is expensive, more dollars flow out. The Week noted that crude prices remain high, but foreign money flows have supported both the market and the rupee.\n\nDilip Parmar of HDFC Securities sees the dollar facing resistance near 95.20 rupees and support near 92.50 rupees, HDFC Sky reported. In plain terms, he sees the rupee's likely range for now as roughly 92.50 to 95.20 per dollar.",
+      "implications": {
+        "you": "If you're paying for something in dollars, such as a child's fees abroad, an online course or a foreign trip, it got very slightly cheaper today: about ₹310 less for every $1,000. For most families, a one-day move like this makes little practical difference.",
+        "markets": "A steadier rupee makes Indian shares more attractive to foreign investors, because currency losses eat into their returns. IT exporters earn a little less in rupees when the rupee strengthens, but that didn't stop their shares from rising today.",
+        "economy": "Foreign money coming into Indian shares is helping the rupee. A stronger rupee makes oil and other imports slightly cheaper, which helps keep inflation in check.",
+        "prices": "In theory, a stronger rupee makes imported goods such as oil, electronics and gold slightly cheaper. A 31 paise move is too small to change prices in shops."
+      },
+      "watch": "Foreign investors' daily buying and selling figures, oil prices, and how the US Federal Reserve's decision this week affects the dollar.",
+      "terms": [
+        "Exchange rate",
+        "Paise",
+        "Rupee appreciation",
+        "FII",
+        "FPI",
+        "DII",
+        "Provisional",
+        "Brent crude",
+        "Import bill"
+      ],
+      "explainers": {
+        "like12": "Imagine India and the US use different kinds of money: rupees and dollars. To buy something from America, you have to swap rupees for dollars first. The 'exchange rate' is the swap price. Today, one dollar cost about ₹92.72.\n\nThat's 31 paise cheaper than before, which means the rupee got a bit stronger.\n\nWhy? Big investors from other countries want to buy shares of Indian companies. To do that, they have to swap their dollars for rupees. When lots of people want rupees, the rupee becomes more valuable, just like a toy everyone wants at the same time.\n\nA stronger rupee makes things we buy from abroad, like oil and phones, a tiny bit cheaper.",
+        "real_life": "Sunita, 45, is a bank clerk in Lucknow. Her son is studying in the US, and she sends him $1,000 a month for living costs.\n\nWhen the dollar cost ₹93, that was ₹93,000. At today's rate of 92.72, it's about ₹92,720, a saving of roughly ₹280 this month.\n\nThat's small, but over a year small moves can add up, in either direction. The rupee has been much weaker this year than before, so her monthly bill is far higher than when her son started. Some families in her position send money on a fixed date every month instead of trying to guess the best day, so good and bad days roughly even out."
+      }
+    },
+    {
+      "id": "nse-new-10-minute-closing-auction-starts",
+      "category": "Market rules",
+      "title": "New 10-minute closing auction begins: shares' official closing prices are now set between 3:30 and 3:40 pm",
+      "tldr": "From today, the NSE sets each share's official closing price through a 10-minute closing auction from 3:30 pm to 3:40 pm, under rules SEBI finalised in October. Expiring futures and options are no longer settled at the auction price. Some further changes start on 8 February 2027.",
+      "what_happened": "Monday was the first day of a new way of setting closing prices on India's stock exchanges. The NSE's closing auction now runs for 10 minutes, from 3:30 pm to 3:40 pm, several reports said. During this window, investors can place buy and sell orders, and the exchange works out one closing price from them.\n\nOrders can be placed from 3:31 pm, and order entry ends at a random moment between 3:38 pm and 3:40 pm, so that nobody can time a last-second trade, according to reports. The exchange first works out a reference price from the average of trades just before the auction.\n\nThe closing auction price is not used to settle expiring futures and options contracts. Most equity derivatives now trade until 3:45 pm, while expiring index contracts stop at 3:30 pm, reports said. Some changes about carrying forward unfilled orders into the auction start on 8 February 2027.",
+      "simple_explanation": "Every share gets one official 'closing price' each day. That number matters a lot: it decides the value shown in your investing app, the daily price of mutual fund units, and much more.\n\nUntil now, this price came from an average of trading in the last part of the day. Now, there's a short auction at the end of the day instead. For 10 minutes, buyers and sellers place orders, and the exchange finds the one price at which the most shares can be bought and sold.\n\nThe idea is to make the closing price fairer and harder for anyone to push up or down with a few trades at the last minute. Many big stock markets abroad already work this way.",
+      "analogy": "Think of a vegetable mandi at the end of the day. Instead of the last shouted price becoming the official rate, all remaining buyers and sellers gather for ten minutes, put in their bids, and one fair price is fixed for everyone. That's what the closing auction does for shares.",
+      "why": "SEBI finalised the closing auction in October after public consultation, saying it wants closing prices to be more accurate and less open to manipulation, as we reported then. Because closing prices are used for fund values, index levels and many contracts, even small distortions in them can affect a lot of money.\n\nAfter feedback from the market, SEBI decided not to use the auction price to settle expiring futures and options, and kept an average-price method for those instead.",
+      "implications": {
+        "you": "If you invest through SIPs or buy shares for the long term, almost nothing changes for you. If you place orders near the end of the day, check your broker's app for its new cut-off times, because the timings around 3:30 pm have changed.",
+        "markets": "Day one passed without reported problems. Traders and funds will now watch how smoothly the auction works and whether closing prices become steadier on busy days.",
+        "economy": "No direct effect. Over time, fairer closing prices can make Indian markets more trusted by investors at home and abroad.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "How smoothly the auction runs on busier days such as derivatives expiry days, and the next set of changes from 8 February 2027.",
+      "terms": [
+        "Closing auction session",
+        "Closing price",
+        "VWAP",
+        "NAV",
+        "Mutual fund",
+        "Futures and options",
+        "Expiry"
+      ],
+      "explainers": {
+        "like12": "Imagine a school fete where kids sell homemade lemonade. At the end of the day, the teacher wants to write down one 'official price' for lemonade.\n\nThe old way was a bit like taking the average price of the last few cups sold. But a sneaky kid could sell one cup at a silly price right at the end to change the number.\n\nThe new way: at the end of the day, everyone who still wants to buy or sell lemonade writes down their price for ten minutes. Then the teacher finds the one price that lets the most cups be sold. That becomes the official price.\n\nFrom today, India's stock market sets each share's closing price in this new way, between 3:30 and 3:40 pm.",
+        "real_life": "Ravi, 38, is a pharmacist in Coimbatore. He invests ₹3,000 a month in a mutual fund through an SIP and holds a few shares in a trading app.\n\nFor his SIP, nothing changes. The fund's daily NAV, the price of one unit, is based on the closing prices of the shares it holds. The new auction is meant to make those closing prices fairer, which in a small way protects his fund's value from last-minute price games.\n\nRavi sometimes sells a share late in the afternoon. From today, he should check his app's new timings, because the minutes around 3:30 pm work differently now. If he places orders earlier in the day, he won't notice any difference."
+      }
+    },
+    {
+      "id": "fed-decision-this-week-us-jobs-fall-oil-rises",
+      "category": "Global",
+      "title": "All eyes on the US Federal Reserve this week after US jobs fell in November; oil rises towards $93 on tanker attacks",
+      "tldr": "The US Federal Reserve announces its interest rate decision on Wednesday, US time, early Thursday in India, and is widely expected to raise rates by 0.25 percentage point. US employers cut 6,000 jobs in November. Brent crude rose to about $92.8 a barrel after fresh attacks on tankers near the UAE.",
+      "what_happened": "The US Federal Reserve will announce its interest rate decision on 9 December, US time, which is early Thursday morning in India. Its main rate is in a range of 3.75% to 4.00%, and markets widely expect a rise of 0.25 percentage point to 4.00–4.25%, according to several market reports.\n\nOn Friday, US data showed employers cut 6,000 jobs in November, and the US unemployment rate stood at 4.0%. Earlier months' job gains were revised down by 78,000, the US Bureau of Labor Statistics said.\n\nBrent crude oil rose on Monday, ending three days of falls. It was at $92.78 a barrel at about 3:39 pm India time, Kotak Neo reported. Earlier in the afternoon, Brent rose 1.8% to $93.29 after fresh attacks on tankers near the UAE renewed worries about oil supplies, Kotak Neo reported.\n\nOn MCX, gold futures were at ₹1,30,370 per 10 grams, up 0.10%, and silver futures were at ₹1,61,180 per kg, down 0.74%, at about 3:37 pm.",
+      "simple_explanation": "The US Federal Reserve, or 'Fed', is America's version of the RBI. When it raises interest rates, money in the US earns more, so some global investors move money there from places like India. That can weaken the rupee and pull money out of Indian shares.\n\nThe Fed is expected to raise rates because prices in the US are still rising too fast. But US employers cut jobs last month, a sign the economy is slowing. So investors are keen to hear what the Fed says about the future, not just this week's decision.\n\nOil is the other big outside factor for India. India buys most of its oil from abroad, so higher oil prices make life costlier here.",
+      "analogy": "Think of the Fed as the biggest family in a housing society. When it decides to save more and spend less, the shops in the whole colony feel it. India is one of those shops, so it watches the big family's plans closely.",
+      "why": "Inflation in the US remains well above the Fed's target. One market outlook said the Fed is still expected to raise rates even after the weak jobs report, because unemployment slipped to 4.0% and inflation is far above target.\n\nThe weak jobs data has made the Fed's guidance more important for money flowing into emerging markets like India, HDFC Sky noted.\n\nOil rose because of renewed tanker attacks near the UAE and the conflict in the Middle East, Kotak Neo reported. An analyst quoted by Kotak Neo sees $90 as a support level and $97 as a resistance level for Brent.",
+      "implications": {
+        "you": "The Fed's decision doesn't change your loan EMIs directly; those follow the RBI, which raised its repo rate on Friday. But Fed decisions can move the rupee, which affects anything you pay for in dollars, and can move Indian share prices and your mutual funds.",
+        "markets": "A rate rise is widely expected, so markets may react more to what the Fed says about next year. A sign of more hikes could pull some foreign money out of India; a softer tone could help.",
+        "economy": "Higher US interest rates and expensive oil are both headwinds for India. They can weaken the rupee and make imports, especially oil, costlier.",
+        "prices": "Pump prices of petrol and diesel in India do not usually change straight away when crude moves, so there is no immediate effect at the pump. Sustained oil prices above $90 add to costs for transport and many goods over time."
+      },
+      "watch": "The Fed's decision and its projections for next year, early on Thursday India time; oil prices and news from the Middle East; and India's November inflation data due later this month.",
+      "terms": [
+        "Federal Reserve",
+        "Fed funds rate",
+        "Rate hike",
+        "Basis point",
+        "Inflation",
+        "Nonfarm payrolls",
+        "Unemployment rate",
+        "Emerging markets",
+        "Brent crude",
+        "Barrel",
+        "MCX",
+        "Repo rate"
+      ],
+      "explainers": {
+        "like12": "Every country has a 'bank for banks' that decides how expensive it is to borrow money. In India it's the RBI. In America it's the Fed.\n\nThis week the Fed is expected to make borrowing a little more expensive in America, because prices there are rising too fast. When America pays more interest, some big investors move their money there from other countries, including India. That's why Indian investors are watching closely.\n\nThere's a puzzle, though. American companies cut jobs last month, which usually means the economy is slowing down. So people want to know what the Fed will do next.\n\nMeanwhile, oil prices went up after attacks on oil ships. India buys a lot of oil, so that matters to us too.",
+        "real_life": "Farhan, 42, runs a small logistics business in Hyderabad with six trucks. He also has a ₹25 lakh home loan and SIPs in two mutual funds.\n\nThe Fed's decision won't change his home loan EMI. That depends on the RBI, which raised its rate on Friday, so his EMI may rise at the next reset anyway.\n\nWhat the Fed decides could move the rupee and Indian shares, so his mutual fund values may swing this week.\n\nOil matters more to Farhan day to day. Diesel is one of his biggest costs. If crude stays above $90 for a long time, fuel costs could eventually rise, and he might need to raise his freight charges. For now, pump prices haven't changed."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Closing auction session",
+    "explanation": "Every share has one official 'closing price' each day. It's the number your investing app shows as the day's final price, and it's used to work out mutual fund NAVs, index levels and traders' margins. Because so much rests on it, exchanges want it to be fair and hard to manipulate.\n\nA closing auction is one way to set it. Instead of taking the last trade, or an average of trades near the end, the exchange opens a short window after normal trading stops. Buyers and sellers put in their orders, and the exchange finds the single price at which the most shares can change hands. That becomes the closing price.\n\nTo stop anyone from gaming the final second, order entry ends at a random moment near the end of the window. Many big stock markets abroad use closing auctions. India's version started on 7 December and runs from 3:30 pm to 3:40 pm.",
+    "example": "Suppose that at 3:30 pm, some investors want to buy a share at ₹500, others at ₹502, and some sellers want ₹501 or ₹503. During the auction, all these orders are collected. The exchange then calculates that at ₹501, the largest number of shares can be bought and sold. So ₹501 becomes the official closing price, and everyone whose orders match at that price trades at ₹501.",
+    "takeaway": "A closing auction sets each share's official end-of-day price by collecting orders for a few minutes and picking the price at which the most shares trade. It aims to make closing prices fairer and harder to manipulate."
+  },
+  "quiz": [
+    {
+      "q": "Which group of shares did most to lift the Sensex and Nifty on Monday?",
+      "options": [
+        "Property developers",
+        "Banks",
+        "IT services companies",
+        "Carmakers"
+      ],
+      "answer": 2,
+      "why": "The Nifty IT index jumped 4.62%, the best of the sector indices, with Tech Mahindra, HCLTech, TCS and Infosys each up more than 4%. Property shares fell."
+    },
+    {
+      "q": "Market breadth was roughly flat on Monday. What does that mean?",
+      "options": [
+        "The market did not move at all",
+        "About as many shares fell as rose, even though the indices went up",
+        "Only foreign investors traded",
+        "Trading was stopped early"
+      ],
+      "answer": 1,
+      "why": "Breadth compares the number of rising and falling shares. HDFC Sky reported 2,060 rising and 2,068 falling, so the index gain came mainly from a few large IT companies."
+    },
+    {
+      "q": "The rupee moved from about 93 to 92.72 per dollar. What does that mean?",
+      "options": [
+        "The rupee weakened",
+        "The rupee strengthened, because a dollar now costs fewer rupees",
+        "Nothing changed",
+        "The RBI fixed a new rate"
+      ],
+      "answer": 1,
+      "why": "A lower number means you need fewer rupees to buy one dollar, so the rupee got stronger. It rose 31 paise, helped by foreign investors buying Indian shares."
+    },
+    {
+      "q": "What does the new closing auction, which started on Monday, do?",
+      "options": [
+        "It sells government bonds",
+        "It sets each share's official closing price by collecting orders from 3:30 to 3:40 pm",
+        "It decides which companies can list",
+        "It sets the price of gold"
+      ],
+      "answer": 1,
+      "why": "For 10 minutes after normal trading, buyers and sellers place orders, and the exchange picks the single price at which the most shares can trade. That becomes the closing price."
+    },
+    {
+      "q": "What is the US Federal Reserve widely expected to do this week?",
+      "options": [
+        "Cut rates by 0.50 point",
+        "Keep rates unchanged",
+        "Raise rates by 0.25 point",
+        "Stop publishing its decision"
+      ],
+      "answer": 2,
+      "why": "Market reports say a 0.25 percentage point rise, to a range of 4.00–4.25%, is widely expected, because US inflation remains well above target even though employers cut jobs in November."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends choppy trade 681 pts up on buying in IT stocks; Nifty at 25,921",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+    },
+    {
+      "title": "HDFC Sky: Market close report, December 7, 2026: Nifty, Sensex extend gains as Asia slide inspires IT",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 7 December 2026: Sensex and Nifty manage to hold on to gains",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/"
+    },
+    {
+      "title": "The Week: Tech stocks champion final-hour bull run at Sensex, Nifty",
+      "url": "https://www.theweek.in/news/biz-tech/2026/12/07/indian-stock-markets-close-higher-led-by-tech-stocks.html"
+    },
+    {
+      "title": "Univest: Sensex jumps 681 points on day one of new closing auction",
+      "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026"
+    },
+    {
+      "title": "Business Today: IT shares: TCS, Infosys, HCL Tech, Tech Mahindra top gainers, rise up to 5%; here's why",
+      "url": "https://www.businesstoday.in/markets/stocks/story/it-shares-tcs-infosys-hcl-tech-tech-mahindra-top-gainers-rise-up-to-5-heres-why-571571-2026-12-07"
+    },
+    {
+      "title": "AP via Local10: Asian shares mostly decline as caution sets in over AI-related shares",
+      "url": "https://www.local10.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/"
+    },
+    {
+      "title": "Investinglive: Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
+      "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4"
+    },
+    {
+      "title": "AP via US News: Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-04/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs"
+    },
+    {
+      "title": "The Daily Pioneer (PTI): Rupee extends gains, settles 31 paise higher at 92.72 against US dollar",
+      "url": "https://dailypioneer.com/business/rupee-extends-gains-settles-31-paise-higher-at-9272-against-us-dollar"
+    },
+    {
+      "title": "Indian Opinion: Rupee rises 31 paise to 92.72 as stocks rally",
+      "url": "https://indianopinion.org/rupee-rises-31-paise-to-92-72-as-stocks-rally"
+    },
+    {
+      "title": "Kotak Neo: NSE new rules from 7 December 2026: closing auction, F&O expiry settlement and trading timings",
+      "url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/"
+    },
+    {
+      "title": "AIR News: NSE trims closing auction to 10 minutes from December 7",
+      "url": "https://www.airnews.in/articles/5099c71abb-nse-trims-closing-auction-to-10-minutes-from-december-7"
+    },
+    {
+      "title": "US Bureau of Labor Statistics: Employment Situation Summary",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "title": "24/7 Wall St.: The U.S. just lost 6,000 jobs ... why the Fed is still poised to raise rates in December",
+      "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+    },
+    {
+      "title": "Wisevoter: Fed expected to raise rates to 4-4.25%",
+      "url": "https://wisevoter.com/world/us/2026/12/06/fed-expected-raise-rates-december-2026"
+    },
+    {
+      "title": "Kotak Neo: Brent crude oil price rises as fresh tanker attacks renew concerns over Middle East oil supplies",
+      "url": "https://kotakneo.com/news/commodities/brent-crude-oil-price-rises-as-fresh-tanker-attacks-renew-concerns-over-middle-east-oil-supplies"
+    },
+    {
+      "title": "NSE: FII/FPI and DII trading activity",
+      "url": "https://www.nseindia.in/reports/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Winning streak",
+      "definition": "A run of consecutive days, weeks or matches in which something keeps going up or winning.",
+      "more": "In market news, a winning streak means an index such as the Sensex has closed higher than the day before for several sessions in a row. Reporters count the days because long streaks are fairly rare: on most stretches, up days and down days mix. It is like a batsman scoring fifties in five matches in a row. A streak says nothing about what happens next. It can end the following day, and a long run of gains often tempts some investors to sell and lock in profits, which is called profit booking."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Realty",
+      "definition": "Short for real estate: companies that build and sell homes, offices and malls.",
+      "more": "Realty companies such as DLF, Godrej Properties and Lodha build housing and commercial property. The Nifty Realty index tracks the listed ones. Their shares are very sensitive to interest rates, because most homebuyers take loans: when EMIs rise, fewer people buy flats. They also swing a lot because their profits arrive in lumps as projects are completed. It's like a mango seller whose income depends on one season. News reports often say 'realty stocks led the fall' on days when worries about rates or inflation rise."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "52-week high",
+      "definition": "The highest price a share or index has reached in the past year.",
+      "more": "Market reports often say a share 'hit a 52-week high', meaning it's trading at its highest price in the last 12 months. It shows strong recent demand, though it doesn't say whether the share is cheap or expensive. Its opposite is the 52-week low. It's like the best score a batsman has made this season: impressive, but no promise about the next innings. Exchanges publish daily counts of how many shares touched 52-week highs and lows, which gives a rough sense of the market's mood."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Outsourcing",
+      "definition": "When a company pays another firm to do some of its work, such as accounts, IT or customer support, instead of doing it itself.",
+      "more": "Outsourcing means handing a job to a specialist outside firm. Big global companies often outsource their IT systems, payroll, accounting or call centres to Indian firms such as TCS, Infosys and Wipro, because those firms can do the work well and at lower cost. It is like a busy family hiring a tiffin service instead of cooking every meal. For India, outsourcing is a huge source of jobs and dollar earnings. In the news, a large outsourcing contract is called a 'deal win', and investors watch these closely because they bring years of steady revenue."
+    },
+    {
+      "term": "Nvidia",
+      "definition": "A US company that designs the computer chips most widely used to build and run artificial intelligence (AI) systems.",
+      "more": "Nvidia began by making graphics chips for video games. Its chips turned out to be very good at the huge number of calculations AI needs, so tech giants have bought them in vast quantities. That made Nvidia one of the most valuable companies in the world. Its suppliers, such as chipmakers in Taiwan and memory makers in South Korea, rise and fall with it. So news about Nvidia, such as its quarterly earnings or a change in its leadership, can move share markets across Asia and the US within hours."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Taiex",
+      "definition": "The main share index of Taiwan's stock exchange.",
+      "more": "The Taiex tracks shares listed in Taiwan, much as the Sensex does for India. Taiwan is home to TSMC, the world's biggest contract chipmaker, which makes chips for companies such as Nvidia and Apple. TSMC alone is a very large part of the index, so the Taiex is heavily tied to the global chip and AI business. When news hits chip stocks, the Taiex often moves far more than other Asian indices. That is why it is watched as a signal of how investors feel about the AI boom."
+    },
+    {
+      "term": "Valuation",
+      "definition": "How expensive a share or market is compared with what the company earns or owns.",
+      "more": "A share's price alone doesn't tell you if it is cheap or costly. Valuation compares the price with measures like profit, often using the price-to-earnings or P/E ratio. When prices rise much faster than profits, investors say valuations are 'stretched'. It's like a flat in your city whose price has doubled while rents stayed the same: buyers start to wonder if it's worth it. Worries about stretched valuations of AI-related companies have recently led to sharp falls in US and Asian tech shares."
+    },
+    {
+      "term": "Value buying",
+      "definition": "Buying shares after they have fallen, because investors think they have become cheap compared with what the company is worth.",
+      "more": "When shares drop sharply, some investors step in, believing the price has fallen too far. That buying can help prices bounce back. It's like shoppers rushing to a store on sale day because prices look lower than usual. Market reports often use 'value buying' or 'bargain hunting' to explain a rise after a fall. It doesn't mean the shares will keep rising; it only describes why some investors chose to buy that day."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Rupee appreciation",
+      "definition": "When the rupee gets stronger against another currency, so fewer rupees are needed to buy one dollar.",
+      "more": "If the rate moves from 94.19 to 93.92 rupees per dollar, the rupee has appreciated: one dollar now costs 27 paise less. This happens when more dollars flow into India, for example when foreign investors buy Indian shares, or when India needs fewer dollars, for example when oil gets cheaper. A stronger rupee makes imports, foreign travel and overseas education slightly cheaper. It earns IT and other exporters slightly fewer rupees for each dollar. Daily moves are usually small, and the RBI steps in when moves become sharp."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "FPI",
+      "definition": "Foreign portfolio investor: a foreign fund or investor that buys Indian shares, bonds or similar investments, registered with SEBI.",
+      "more": "FPI is the official term SEBI uses for foreign investors who buy financial investments in India, such as shares and bonds, without taking control of a company. In everyday market news, 'FII' and 'FPI' are often used to mean the same group. Before they can invest, FPIs must register and complete checks, which can take time and paperwork. Think of it as the entry process at a big exhibition: the quicker and simpler the gate, the easier it is for visitors to come in. Their buying and selling can move the Sensex and the rupee."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Futures and options",
+      "definition": "Contracts whose value depends on the price of a share or index. They are used for hedging and for short-term betting on price moves. Often called F&O.",
+      "more": "A future is an agreement to buy or sell at a fixed price on a later date. An option gives the right, but not the duty, to buy or sell at a set price. Because you only put down a small amount to control a large position, gains and losses can be big and fast. It's like paying a small token amount to book a flat at today's price: if prices rise, the booking becomes valuable; if they fall, you can lose the token. SEBI studies have found that most individual F&O traders lose money."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "Fed funds rate",
+      "definition": "The main interest rate set by the US Federal Reserve, which affects borrowing costs around the world.",
+      "more": "The fed funds rate is the rate at which US banks lend to each other overnight, and the Federal Reserve sets a target range for it, such as 3.75% to 4%. It's America's version of the RBI's repo rate. When it goes up, money in the US becomes costlier to borrow, and global investors may pull money from places like India to earn more in the US, which can weaken the rupee. When it falls, the reverse can happen. News reports talk about the Fed 'holding', 'hiking' or 'cutting' rates, meaning this target."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Nonfarm payrolls",
+      "definition": "The monthly US report on how many jobs were added outside farming. It's one of the most-watched numbers in global markets.",
+      "more": "On the first Friday of most months, the US government reports how many jobs American employers created in the previous month, along with the unemployment rate. Strong job growth suggests a hot economy, which can push the Federal Reserve to keep interest rates high or raise them. Weak job growth suggests a slowdown, which makes rate hikes less likely. Because US interest rates affect money flows worldwide, this report can move Indian shares and the rupee on the next trading day. Think of it as a monthly health check-up of the world's biggest economy."
+    },
+    {
+      "term": "Emerging markets",
+      "definition": "Fast-growing, middle-income economies such as India, Brazil, Indonesia and South Africa, whose markets are seen as riskier than rich countries'.",
+      "more": "Global investors sort countries into groups. Rich countries like the US, Japan and Germany are 'developed markets'. Growing ones like India are 'emerging markets'. These usually offer faster growth but bigger swings, so money flows in when investors feel bold and out when they feel cautious. Higher US interest rates often pull money out of emerging markets, because investors can earn a good return in the US with less risk. It's like a saver choosing between a safe FD and a new local business: when FD rates rise, the business looks less tempting."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "MCX",
+      "definition": "The Multi Commodity Exchange of India, where gold, silver, oil and other commodities are traded.",
+      "more": "MCX is India's main exchange for trading commodities such as gold, silver, crude oil, natural gas and metals. Most trading is in futures contracts, which are agreements on a price for a future date. MCX gold prices are a common guide to what jewellers charge, though shop prices also include GST and making charges. It's like a big wholesale mandi for metals and energy. News reports quote MCX gold per 10 grams."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Mutual fund",
+      "definition": "A pool of money from many investors that a professional manager invests in shares, bonds or both.",
+      "more": "A mutual fund collects money from thousands of people and invests it on their behalf. Each investor owns 'units' whose value rises or falls with the fund's investments. It's like a group of friends pooling money to buy a big box of sweets and sharing them in proportion to what each paid. Most Indian SIPs go into mutual funds. Funds charge a small yearly fee. When you move money from one fund to another, the tax system usually treats it as selling one investment and buying another, which can create a tax bill."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency in terms of another, such as how many rupees buy one US dollar.",
+      "more": "The exchange rate tells you how much of your own money you need to buy foreign money. If one US dollar costs ₹93, the rate is 93. If it moves to 92.50, the rupee has strengthened, because a dollar now costs less; if it moves to 93.50, the rupee has weakened. The rate affects the cost of imports like oil and phones, foreign travel, studying abroad and the earnings of exporters. It's like the price of onions at the mandi: it changes every day with supply and demand. News reports quote it most evenings."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it alongside Japan's Nikkei."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when they describe 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Internal controls",
+      "definition": "The checks a company uses to make sure its accounts are correct and its rules are followed.",
+      "more": "Internal controls are a company's own safety checks: who can approve payments, how complaints are handled, how figures are checked before they are published. Auditors test these checks every year. If a company finds a 'material weakness', it means a check failed badly enough that its reports could be wrong or incomplete. It's like a shop where the cash register is never counted at night: the money may be fine, but nobody can be sure. News of weak controls can shake investors' trust even when the business itself is doing well."
+    },
+    {
+      "term": "Closing auction session",
+      "definition": "A short window at the end of the trading day when orders are collected and one official closing price is set.",
+      "more": "In a closing auction, buyers and sellers place orders during a fixed window. The exchange then finds the single price at which the most shares can change hands, and that becomes the closing price. Many big markets abroad use this method. India's version, which started on 7 December, runs from 3:30 pm to 3:40 pm, and order entry stops at a random moment near the end so nobody can game the final second. It's like a mandi's end-of-day auction, where all the remaining buyers and sellers agree on one fair price."
+    },
+    {
+      "term": "Closing price",
+      "definition": "The official final price of a share at the end of a trading day.",
+      "more": "Each listed share gets one official closing price every day. It is used to work out mutual funds' daily NAVs, to value investors' holdings in their apps, and to calculate the margins traders must keep. Because so much depends on it, exchanges try to make it hard to push around with a few last-minute trades. It's like the final score shown when the match ends: everyone uses that one number. From 7 December, India's exchanges set it through a short closing auction."
+    },
+    {
+      "term": "VWAP",
+      "definition": "Volume-weighted average price: the average price of a share over a period, giving more weight to bigger trades.",
+      "more": "VWAP adds up the value of all trades over a time window and divides it by the number of shares traded. Large trades count more than small ones. This gives a fairer average than simply taking the last price, because one small trade can't move it much. Exchanges use VWAP-style averages to set reference prices and to settle some contracts. It's like working out the average price of tomatoes at a mandi by counting how many kilos sold at each price, not just the price of the last sale."
+    },
+    {
+      "term": "Expiry",
+      "definition": "The last day a futures or options contract is valid, when it is settled.",
+      "more": "Futures and options contracts have an end date called expiry. On that day, any open contract is settled at a price worked out by the exchange, called the settlement price. Expiry days can be busy and jumpy as traders close their positions. Under India's new rules, expiring contracts are not settled at the closing auction price but at an average price from trading before it. It's like the last day of a sale offer: after that, the deal ends and the final bill is worked out."
+    },
+    {
+      "term": "NAV",
+      "definition": "Net asset value: the price of one unit of a mutual fund, worked out at the end of each trading day.",
+      "more": "A mutual fund adds up the closing value of everything it owns, subtracts its costs, and divides by the number of units held by investors. The result is the NAV. If you invest ₹5,000 through an SIP when the NAV is ₹50, you get 100 units. Because NAVs are based on closing prices, how the closing price is set matters to every fund investor. Think of it as the price tag on one slice of a shared cake. Fund apps and statements show the NAV every working day."
+    },
+    {
+      "term": "Unemployment rate",
+      "definition": "The share of people who want a job and are looking for one but don't have one.",
+      "more": "The unemployment rate measures how many people in the workforce are actively looking for work but can't find it, as a percentage of everyone working or looking. In the US, it comes out every month with the jobs report. A low rate usually means employers are competing for workers, which can push wages and prices up; a rising rate suggests the economy is slowing. It's like counting how many people at a bus stop still haven't got a seat. Central banks like the US Federal Reserve watch it closely when deciding interest rates."
+    },
+    {
+      "term": "Taiex",
+      "definition": "The main share index of Taiwan's stock exchange.",
+      "more": "The Taiex tracks shares listed in Taiwan, much as the Sensex does for India. Taiwan is home to TSMC, the world's biggest contract chipmaker, which makes chips for companies such as Nvidia and Apple. TSMC alone is a very large part of the index, so the Taiex is heavily tied to the global chip and AI business. When news hits chip stocks, the Taiex often moves far more than other Asian indices. That is why it is watched as a signal of how investors feel about the AI boom."
+    }
+  ]
+}
