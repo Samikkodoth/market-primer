@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-08",
+  "session_label": "Tuesday 8 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex slipped 71 points to 84,406 while the Nifty edged up to 25,935 as early gains faded before the US Fed decision; a Bharat Forge-led group was reported to win a ₹15,000-crore fighter jet prototype deal, the rupee rose 18 paise to 92.54 and oil slipped to about $90.",
+  "mood": "Waiting",
+  "mood_note": "A flat day on the scoreboards. Investors took some profits after Monday's rise and held back ahead of the US Federal Reserve's decision. Defence shares and some medium-sized companies had a lively day.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Yesterday we said the Fed decides on Wednesday US time. That's still the case: the announcement comes early on Thursday morning India time, and a 0.25-point rise is widely expected.",
+    "On Monday, foreign institutional investors bought a net ₹684 crore of Indian shares and domestic institutions a net ₹3,345 crore, provisional NSE data showed.",
+    "Yesterday we reported Brent crude rising to about $92.8 in the afternoon. It ended Monday lower and fell again today to about $90."
+  ],
+  "one_minute": [
+    "The Sensex fell 71.19 points (0.08%) to 84,406.94 while the Nifty 50 rose 14.15 points (0.05%) to 25,935.35, after giving up early gains. Midcaps rose 0.82%.",
+    "A Bharat Forge-led group with BEML and Data Patterns was reported to be the lowest bidder for a ₹15,000-crore project to build prototypes of India's stealth fighter. Bharat Forge rose up to 11% during the day; the companies say they haven't been officially told.",
+    "The rupee rose 18 paise to 92.54 per dollar, helped by oil near $90 and a steady dollar.",
+    "Brent crude slipped to about $90 a barrel, its lowest since 24 November, as supply worries eased. The US Fed is widely expected to raise rates by 0.25 point early on Thursday India time.",
+    "Fortis Healthcare plans to buy six Gleneagles hospitals for ₹2,182 crore from a company linked to its owner; Matangi Rubber listed almost flat despite 218 times IPO demand."
+  ],
+  "big_picture": "Today was a pause. After Monday's IT-led rise, investors locked in some profits, and the Sensex and Nifty ended almost exactly where they started. The bigger reason for the pause is across the ocean: the US Federal Reserve is almost certain to raise interest rates this week, and investors want to hear what it says about next year before making big bets. Two outside forces moved in India's favour today. Oil slipped to about $90 a barrel, down from about $96 a week ago, as experts expect more oil supply than the world needs. And the rupee strengthened for a second day. The most exciting story was in defence: a group of Indian private companies was reported to be picked to build test versions of India's planned stealth fighter, a first for the private sector. Investors cheered, though the deal is not yet official. Elsewhere, a hospital deal and two IPOs were a reminder that company news and IPO hype don't always translate into quick profits.",
+  "chain": [
+    {
+      "label": "Fed decision due this week",
+      "note": "A US rate hike is widely expected early on Thursday India time."
+    },
+    {
+      "label": "Investors hold back",
+      "note": "Many waited for the Fed's signals before making big moves."
+    },
+    {
+      "label": "Profit booking after Monday's rise",
+      "note": "Early gains faded as investors sold to lock in profits."
+    },
+    {
+      "label": "Banks drag, Titan and defence names rise",
+      "note": "Private banks and BEL fell; Titan, Bharat Forge and Data Patterns rose."
+    },
+    {
+      "label": "Sensex and Nifty end flat",
+      "note": "The Sensex fell 0.08% and the Nifty rose 0.05%."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,406.94",
+      "change": "-71.19 (-0.08%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It slipped slightly after two days of gains."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,935.35",
+      "change": "+14.15 (+0.05%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It edged up for a third day."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "+0.82%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 medium-sized companies. They did better than the big indices."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.18%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 smaller companies."
+    },
+    {
+      "name": "Nifty Consumer Durables",
+      "value": "",
+      "change": "+2.3%",
+      "direction": "up",
+      "what_it_is": "Companies making things like jewellery, watches and appliances. It was the best sector, led by Titan."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.54",
+      "change": "+18 paise",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs (provisional). A lower number means a stronger rupee, so the rupee rose."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$90.10",
+      "change": "Lower, lowest since 24 Nov",
+      "direction": "down",
+      "what_it_is": "The global oil price benchmark, per barrel, at about 3:37 pm India time."
+    },
+    {
+      "name": "MCX gold (Feb)",
+      "value": "₹1,30,050",
+      "change": "+0.39%",
+      "direction": "up",
+      "what_it_is": "Gold futures price per 10 grams on India's commodity exchange, at about 3:37 pm."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-slips-71-nifty-edges-up-to-25935-ahead-of-fed",
+      "category": "Stock market",
+      "title": "Sensex slips 71 points to 84,406 and the Nifty edges up to 25,935 as early gains fade before the US Fed decision",
+      "tldr": "The Sensex fell 71.19 points, or 0.08%, to 84,406.94, while the Nifty 50 rose 14.15 points, or 0.05%, to 25,935.35. Both had been higher during the day but gave up most of the gains. Titan, jewellery-linked shares and property shares rose; bank and defence major BEL fell. Medium-sized companies did better than the big ones.",
+      "what_happened": "The Sensex closed 71.19 points, or 0.08%, lower at 84,406.94, and the Nifty 50 ended 14.15 points, or 0.05%, higher at 25,935.35, Business Standard and HDFC Sky reported. Both indices had risen earlier in the day before giving back their gains, Kotak Neo said.\n\nAmong sectors, the Nifty Consumer Durables index rose 2.3%, HDFC Sky reported. Property (realty) shares and chemical companies also did well, with the Nifty Chemicals index up 1.76% and the Nifty IT index up 0.62%, according to Kotak Neo. Media shares fell, with the Nifty Media index down 1.04%, and private bank shares were weak.\n\nAmong Nifty 50 shares, Titan Company rose 3.13%, HCL Technologies 2.78%, Tata Steel 1.72%, Bajaj Finserv 1.32% and Infosys 1.11%, HDFC Sky reported. Bharat Electronics (BEL) fell 3.18%, Adani Enterprises 2.09%, NTPC 2.05% and Max Healthcare 1.60%. Axis Bank was also among the biggest losers.\n\nSmaller companies did better: the Nifty Midcap 100 rose 0.82% and the Nifty Smallcap 100 rose 0.18%, Kotak Neo reported. About as many shares rose as fell, Business Today said. It was also the first weekly expiry day since the NSE's new closing auction began on Monday.",
+      "simple_explanation": "The market's two main scoreboards barely moved. The Sensex dipped a tiny bit and the Nifty rose a tiny bit. In percentage terms, both moved less than a tenth of one percent.\n\nThe day started well, but investors sold some shares later on to lock in gains from Monday's rise. Many are also waiting for the US Federal Reserve's decision, due early on Thursday India time, before making big moves.\n\nUnder the surface, some groups had a good day. Titan, which sells jewellery and watches, rose more than 3%. Gold loan companies like Muthoot Finance and Manappuram Finance rose about 3% each as precious metal prices rose, Business Today reported. Banks held the market back.",
+      "analogy": "It's like a cricket team that was cruising at 120 for 1, then lost a few quick wickets before stumps. By the end of the day, the score looks ordinary, even though the morning was exciting. Today the market's 'morning' was good and its close was flat.",
+      "why": "Profit booking at higher levels, meaning investors selling after a rise to pocket gains, wiped out the early rise, HDFC Sky reported. Caution before the US Federal Reserve's decision also kept investors careful. IT shares gave up part of the morning's gains after Monday's big rally, the report said.\n\nFalling oil prices supported the market. Brent crude slipped to around $90 a barrel (see the oil story), which is good news for a country that buys most of its oil abroad.\n\nGold-related shares gained on higher precious metal prices, and cable and wire makers rose as copper prices recovered, Business Today reported. Bank and financial shares were under pressure and held the indices back.",
+      "implications": {
+        "you": "A Nifty 50 index fund barely moved today. SIPs carry on as usual. A flat day like this tells you almost nothing about long-term returns.",
+        "markets": "Ajit Mishra of Religare Broking told Business Today that a lasting move above 26,000 on the Nifty would be needed to strengthen the upward trend, and sees support around 25,500–25,800. The US Fed's decision and comments are the next big event.",
+        "economy": "No direct effect on the real economy from a flat day in the market.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "The US Federal Reserve's decision early on Thursday India time, whether the Nifty can get past 26,000, and whether bank shares recover.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Consumer durables",
+        "Realty",
+        "Nifty IT",
+        "Nifty Media",
+        "Midcap",
+        "Smallcap",
+        "Market breadth",
+        "Weekly expiry",
+        "Closing auction session",
+        "Profit booking",
+        "Gold loan",
+        "Support and resistance",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "The Sensex and Nifty are like scoreboards that add up the share prices of India's biggest companies. Today they hardly moved. The Sensex went down a little and the Nifty went up a little.\n\nIn the morning, prices were rising. But later, some people sold shares to keep the profits they had made after Monday's jump. That pulled the scoreboards back down to where they started.\n\nSome companies still had a good day. Titan, which makes jewellery and watches, went up more than 3%. Banks went down a little.\n\nMany grown-up investors are also waiting to hear what America's central bank decides this week. When people are waiting for big news, they often don't make big moves.",
+        "real_life": "Rahul, 34, is a sales executive in Lucknow earning ₹55,000 a month. He has an SIP of ₹3,000 a month in a Nifty 50 index fund, now worth about ₹1.5 lakh.\n\nToday his fund moved by only a few rupees, because the Nifty rose just 0.05%. On ₹1.5 lakh, that's about ₹75.\n\nHe also noticed a friend boasting that gold loan company shares rose 3%. That's interesting, but it doesn't change much for Rahul. His index fund already owns a little bit of 50 big companies, and his SIP will go in on its usual date regardless of what happened today. Flat days like this are normal and are part of investing for the long run."
+      }
+    },
+    {
+      "id": "bharat-forge-group-picked-for-15000-crore-amca-fighter-prototypes",
+      "category": "Companies and sectors",
+      "title": "Bharat Forge-led group reported to win ₹15,000-crore deal to build prototypes of India's stealth fighter; its shares jump",
+      "tldr": "A group led by Bharat Forge, with BEML and Data Patterns, has emerged as the lowest bidder for a ₹15,000-crore project to build prototypes of the AMCA, India's planned fifth-generation stealth fighter, according to several reports. Bharat Forge shares rose as much as 11% and Data Patterns more than 13% during the day. The companies said they had not yet been officially told the result.",
+      "what_happened": "A consortium led by Bharat Forge, with BEML and Data Patterns as partners, has won the contract to build prototypes of the Advanced Medium Combat Aircraft (AMCA), India's planned home-grown fifth-generation stealth fighter, ThePrint and Business Standard reported, citing sources. The project is worth about ₹15,000 crore.\n\nThe group emerged as the lowest bidder, or L1, ThePrint reported. Its price was at least 10% below that of Tata Advanced Systems, the second-lowest bidder, Daily Pioneer reported, citing BusinessLine. The third contender was a group led by L&T that included Bharat Electronics (BEL) and Dynamatic Technologies.\n\nThe work involves building five prototypes and a test structure, Business Standard reported. The winners must set up a new company within three months, after which the purchase order will be issued. The first prototype is expected to fly about 30 months after that order, though this timeline is indicative. Winning this stage does not automatically mean winning the later, larger order to make the aircraft in numbers.\n\nBharat Forge shares rose as much as 11.01% to ₹2,043.75 on the BSE, and Data Patterns jumped more than 13% to ₹4,990 during the day, PTI reported via Daily Pioneer. By the close, Bharat Forge was up 6.73%, Data Patterns 9.6% and BEML 1.3%, HDFC Sky reported. BEL was the Nifty 50's biggest loser.\n\nAfter questions from the stock exchanges, Bharat Forge and Data Patterns said they had not received any official communication about the outcome.",
+      "simple_explanation": "India wants to build its own advanced fighter jet, called the AMCA. Before making jets in large numbers, someone has to build and test a few early versions, called prototypes.\n\nThe government asked companies to bid for this job. According to news reports, a team of three Indian private companies, led by Bharat Forge, quoted the lowest price and is set to win.\n\nThis is a big deal because a private-sector group has not built prototypes of an Indian fighter jet before. ThePrint called it a first for the private sector.\n\nInvestors rushed to buy shares of the three companies. But the companies themselves say they haven't been officially told yet, so the news is not final.",
+      "analogy": "Think of a big wedding where the family invites three caterers to cook a trial meal. One caterer gives the best price and gets picked for the tasting. That's great news for the caterer, but the main wedding order may still be decided later. Bharat Forge's group has won the 'trial meal'.",
+      "why": "The government picked the bidder with the lowest price among those that met its technical standards, ThePrint reported, citing sources.\n\nShares jumped because investors expect years of work and revenue from the project, and because it could put these companies in a strong position for future defence orders. Bharat Forge makes heavy engineering parts, BEML makes machinery and vehicles, and Data Patterns makes defence electronics.\n\nHindustan Aeronautics (HAL), which builds most of India's military aircraft, was not among the shortlisted bidders for the prototypes but plans to bid separately for making the jets in numbers later, Business Standard reported.",
+      "implications": {
+        "you": "If you own a defence-focused mutual fund, these moves may have helped it today. For most people, there's no direct effect. A single day's jump in shares after a contract report can reverse if details change.",
+        "markets": "Defence shares are likely to stay in focus. Investors will watch for an official announcement and for the new company to be formed.",
+        "economy": "Building advanced aircraft at home could, over many years, mean skilled jobs, more local suppliers and less spending on imported jets. A new aircraft testing hub is planned near Puttaparthi in Andhra Pradesh, BusinessLine reported. These benefits are long-term.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "An official announcement from the Ministry of Defence or the Aeronautical Development Agency, the formation of the new company within three months, and the purchase order that follows.",
+      "terms": [
+        "Consortium",
+        "Prototype",
+        "L1 (lowest bidder)",
+        "Defence stocks",
+        "Intraday",
+        "Nifty 50",
+        "Mutual fund"
+      ],
+      "explainers": {
+        "like12": "India wants to build its own super-advanced fighter jet, a kind of plane that is very hard for enemy radar to spot. Before building lots of them, engineers need to build a few test versions first. These are called prototypes.\n\nThe government asked companies to say how much they would charge to build them. A team of three Indian companies, led by one called Bharat Forge, gave the lowest price, according to news reports.\n\nWhen people heard this, many rushed to buy shares in these companies, and their prices shot up.\n\nBut there's a catch. The companies say nobody has officially told them they've won yet. And building the test planes is only the first step. The order to make lots of real jets may come much later.",
+        "real_life": "Anita, 29, works in HR in Pune, where Bharat Forge is based. She earns ₹60,000 a month and invests ₹4,000 a month through an SIP in a flexi-cap mutual fund. Her colleague bought a few Bharat Forge shares last year.\n\nToday, her colleague's shares jumped sharply on the news, while Anita's fund barely noticed. A diversified fund holds dozens of companies, so one company's big day makes only a small difference.\n\nThe longer-term story may matter more for people like Anita. A big defence project can create engineering and factory jobs and work for smaller local suppliers in industrial cities like Pune. But that would happen over years, not days, and only if the project goes ahead as planned."
+      }
+    },
+    {
+      "id": "rupee-gains-18-paise-to-92-54-as-oil-eases",
+      "category": "Rupee and money flows",
+      "title": "Rupee rises 18 paise to 92.54 per dollar as oil eases before the US Fed decision",
+      "tldr": "The rupee strengthened 18 paise to 92.54 against the US dollar, provisionally, its second day of gains, helped by oil near $90 a barrel and a steady dollar. On Monday, both foreign and domestic institutions bought more Indian shares than they sold, provisional NSE data showed.",
+      "what_happened": "The rupee ended at 92.54 against the US dollar, provisionally, up 18 paise from Monday's close of 92.72, PTI reported via Deccan Herald. It opened at 92.57 and moved between 92.46 and 92.68 during the day.\n\nOn Monday, 7 December, foreign institutional investors (FIIs) bought a net ₹684 crore of Indian shares, and domestic institutional investors (DIIs) bought a net ₹3,345 crore, according to provisional NSE data reported by Business Upturn.\n\nForeign investors have bought a net $1.36 billion of Indian shares so far in December, after record inflows of $16.7 billion in November, HDFC Sky reported.",
+      "simple_explanation": "The exchange rate tells you how many rupees you need to buy one US dollar. Today you needed 92.54 rupees, a little less than Monday's 92.72. So the rupee got slightly stronger.\n\nTwo things helped. Oil got cheaper. India pays for most of its oil in dollars, so cheaper oil means India needs fewer dollars. And the dollar itself was steady around the world.\n\nForeign investors have also been bringing money into Indian shares this month. To buy Indian shares, they first have to swap dollars for rupees, which supports the rupee.",
+      "analogy": "Think of the rupee and dollar as two sides of a tug-of-war. Cheaper oil means India's oil companies tug a little less for dollars. Foreign investors bringing money in add a few people to the rupee's side. Today, the rupee pulled the rope a little its way.",
+      "why": "Crude oil trading near $90 a barrel and a steady US dollar supported the rupee, PTI reported, citing forex traders. Weak local shares held back gains, traders said.\n\nInvestors are also waiting for the US Federal Reserve's decision. Dilip Parmar of HDFC Securities told HDFC Sky that the rupee's near-term tilt favours strength, with support near 92.20 and resistance at 93.00, and that the Fed's projections will matter for currencies. Jateen Trivedi of LKP Securities expects a range of 92.00–92.55, PTI reported.",
+      "implications": {
+        "you": "An 18-paise move is small. If you're paying for something in dollars, such as a child's fees abroad or a foreign trip, it barely changes the cost. On $1,000, it saves about ₹180.",
+        "markets": "A steadier rupee makes Indian shares a little more attractive to foreign investors, because their returns aren't eaten up by a falling currency.",
+        "economy": "A stronger rupee makes imports like oil, electronics and gold a little cheaper, but makes Indian exports slightly less competitive. Today's move is too small to matter much either way.",
+        "prices": "No immediate effect on everyday prices from a move this small."
+      },
+      "watch": "The US Fed's decision early on Thursday India time, oil prices, and whether foreign investors keep buying Indian shares.",
+      "terms": [
+        "Exchange rate",
+        "Paise",
+        "Provisional",
+        "FII",
+        "DII",
+        "Net buyer",
+        "Brent crude",
+        "Support and resistance",
+        "Federal Reserve"
+      ],
+      "explainers": {
+        "like12": "Imagine you want to buy a toy from America that costs 1 dollar. Today you'd need about 92 rupees and 54 paise to get that dollar. Yesterday you needed 92 rupees and 72 paise. So today the rupee is a tiny bit stronger: it buys a little more.\n\nWhy? India buys lots of oil from other countries, and it pays in dollars. Oil became cheaper, so India needs fewer dollars. That helps the rupee.\n\nAlso, people from other countries have been buying shares of Indian companies this month. To do that, they swap their dollars for rupees. When lots of people want rupees, the rupee gets stronger.\n\nThe change today is very small, like finding a few coins in your pocket.",
+        "real_life": "Sameer, 40, is a bank officer in Kochi. His daughter is studying in the US, and he sends her $500 every month for living costs.\n\nAt Monday's rate of 92.72, $500 cost him about ₹46,360. At today's rate of 92.54, it costs about ₹46,270, roughly ₹90 less, before bank charges.\n\nThat's not a big saving, and the rate could move back just as quickly. For families like Sameer's, what matters more is the trend over months. The rupee has been near 92–93 per dollar for some weeks. A Fed rate hike this week could push it either way, which is why many parents in his position spread their transfers out over time rather than trying to guess the best day."
+      }
+    },
+    {
+      "id": "oil-slips-below-90-us-fed-decision-due-thursday",
+      "category": "Global",
+      "title": "Oil slips to about $90 as supply worries ease; Wall Street fell on Monday ahead of an expected US rate hike",
+      "tldr": "Brent crude fell to about $90 a barrel, its lowest since 24 November, as expectations of more oil supply than demand outweighed fresh attacks on tankers near Hormuz. US shares fell more than 1% on Monday, led by tech. The US Federal Reserve announces its decision early on Thursday India time and is widely expected to raise rates by 0.25 point.",
+      "what_happened": "Brent crude fell 26 cents to $89.63 a barrel early on Tuesday, its lowest since 24 November, Reuters reported via Arab News. Kotak Neo put Brent at $90.10 at about 3:37 pm India time. Reuters described it as the fourth session of falls in a row. (On Monday we reported Brent had risen in the afternoon; it ended that session lower.)\n\nThe International Energy Agency (IEA) expects the world oil market to return to a surplus this quarter, HDFC Sky reported. Iran's Revolutionary Guards navy said three tankers caught fire after hitting naval mines in the Strait of Hormuz, Reuters reported, but analysts said markets were treating disruptions as manageable so far. Kotak Neo also reported that Saudi Arabia has offered India deeper oil discounts for six months in a row.\n\nIn the US on Monday, the S&P 500 fell 1.02% to 7,222.54, the Nasdaq fell 1.49% to 23,826.04 and the Dow fell 0.67% to 50,420.61, AP reported. Nvidia fell 5.72%.\n\nThe US Federal Reserve announces its decision on Wednesday, US time. Traders put the chance of a 0.25 percentage point rise, to 4.00–4.25%, at more than 94%, according to the CME FedWatch tool. The 10-year US Treasury yield was about 5.00% on Monday, CNBC reported.\n\nOn MCX, gold futures were at ₹1,30,050 per 10 grams, up 0.39%, and silver at ₹1,60,377 per kg, up 1.49%, at about 3:37 pm, Kotak Neo reported.",
+      "simple_explanation": "Oil prices depend on how much is being pumped compared with how much the world uses. Right now, experts expect more oil to be produced than needed, so prices are easing, even though there is still trouble near the Strait of Hormuz, a key sea route for oil.\n\nFor India, cheaper oil is good news. India buys most of its oil from abroad, so every dollar off the price saves the country money.\n\nMeanwhile, the US Federal Reserve, America's version of the RBI, is almost certain to raise interest rates this week. Investors in the US sold shares on Monday, especially tech companies, while they wait.",
+      "analogy": "Think of oil like tomatoes at a sabzi mandi. Even if a few trucks get stuck on the highway, if the mandi is already overflowing with tomatoes, prices still fall. Today, the world's oil 'mandi' looks well stocked.",
+      "why": "Expectations of a supply surplus outweighed shipping risks in the Strait of Hormuz, Reuters reported. Steady oil exports from the Persian Gulf also helped, Kotak Neo said. The OPEC+ group of oil producers has decided to keep its current output quotas until 2027, the report added.\n\nUS shares fell as chip stocks slid again and investors turned to the Fed decision, according to market reports. The Fed is expected to raise rates because US inflation is still too high.",
+      "implications": {
+        "you": "Cheaper oil doesn't change petrol or diesel prices at the pump straight away in India. The Fed's decision doesn't change your EMIs directly; those follow the RBI. But a Fed hike can move the rupee and Indian share prices.",
+        "markets": "A rate rise is widely expected, so markets may react more to what the Fed says about next year. Hints of more hikes could pull some foreign money out of India.",
+        "economy": "Oil near $90 is still expensive, but cheaper than a week ago, when it was near $96. If it stays lower, India's import bill and pressure on the rupee ease.",
+        "prices": "Over time, lower oil prices can ease transport and production costs for many goods. There's no immediate effect on what you pay today."
+      },
+      "watch": "The Fed's decision and its projections for next year, early on Thursday India time, and whether oil stays below $90.",
+      "terms": [
+        "Brent crude",
+        "Barrel",
+        "Supply surplus",
+        "IEA",
+        "Strait of Hormuz",
+        "OPEC+",
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Federal Reserve",
+        "Rate hike",
+        "CME FedWatch",
+        "US Treasury yield",
+        "MCX",
+        "Import bill",
+        "EMI"
+      ],
+      "explainers": {
+        "like12": "Oil is like fuel for the whole world: cars, trucks, planes and factories all need it. India buys most of its oil from other countries.\n\nRight now, oil is getting cheaper. Experts think the world will soon be pumping out more oil than it needs. When there's plenty of something, its price usually falls. That's good for India.\n\nThere's still some danger: some oil ships near a narrow sea route called the Strait of Hormuz were damaged. But traders think enough oil is still getting through.\n\nIn America, the 'bank for banks', called the Fed, is expected to make borrowing a little more expensive this week. Investors there were nervous and sold some shares on Monday.",
+        "real_life": "Kavita, 36, runs a small tiffin service in Hyderabad and spends about ₹4,000 a month on LPG and transport for deliveries.\n\nCheaper crude oil doesn't immediately change what she pays for petrol or LPG, because these prices in India are set by oil companies and the government and don't move daily with world prices.\n\nBut if oil stays lower for months, it helps in quieter ways. Trucks carrying vegetables cost a little less to run, and some inflation pressure eases. That can feed through to the prices of the dal, oil and vegetables she buys. It's a slow, small effect, not something she'll notice this week. The bigger worry earlier this month, oil heading towards $96, has eased for now."
+      }
+    },
+    {
+      "id": "fortis-to-buy-gleneagles-india-matangi-rubber-lists-flat",
+      "category": "Companies and IPOs",
+      "title": "Fortis to buy Gleneagles' six Indian hospitals for ₹2,182 crore; Matangi Rubber lists almost flat despite 218 times demand",
+      "tldr": "Fortis Healthcare plans to buy about 99.2% of Gleneagles Healthcare India, which runs six hospitals, for ₹2,182 crore from a company linked to its own owner, IHH Healthcare. Its shares rose 1.7%. Matangi Rubber's shares listed at ₹173 on the BSE, just ₹1 above the IPO price, even though the IPO was 218 times subscribed. Integris Medtech's ₹1,112.60-crore IPO closed today with weak demand.",
+      "what_happened": "Fortis Healthcare's board approved buying about 99.2% of Gleneagles Healthcare India for ₹2,182 crore, according to company announcements reported by Kotak Neo and others. The seller is a company owned by IHH Healthcare, which is also Fortis's promoter (main owner). Gleneagles India runs six hospitals with about 900 beds in Mumbai, Bengaluru, Hyderabad and Chennai. Fortis also plans to raise ₹2,000 crore by selling new shares to the IHH company. Because the seller is linked to Fortis's owner, the deal needs approval from Fortis's public shareholders. Fortis shares rose 1.7%, HDFC Sky reported.\n\nMatangi Rubber's shares began trading today. They listed at ₹173 on the BSE, a 0.58% premium over the ₹172 issue price, and flat at ₹172 on the NSE, according to Angel One and Business Today. The ₹125.16-crore IPO had been subscribed 218.26 times. The shares later hit their 5% upper limit at ₹180.60 on the NSE.\n\nIntegris Medtech's ₹1,112.60-crore IPO, priced at ₹450–473 a share, closed today. By 12:15 pm on the last day it had been subscribed only 34%, with the retail portion at 1.06 times, Kotak Neo reported. Final figures were not available when we checked. Its listing is planned for 11 December.",
+      "simple_explanation": "Fortis is a big hospital chain. It wants to buy six hospitals in four big cities that belong to its sister company, Gleneagles India. Both are controlled by the same Malaysian group, IHH Healthcare.\n\nWhen a company buys something from its own owner, there's a worry that the price might suit the owner more than other shareholders. That's why the rules say ordinary shareholders must vote to approve it.\n\nSeparately, two IPOs, where companies sell shares to the public for the first time, show how mixed demand can be. Matangi Rubber's IPO was hugely popular, but its shares started trading at almost the same price people paid. Integris Medtech's much bigger IPO struggled to attract buyers.",
+      "analogy": "The Fortis deal is like a joint family business buying a shop from the eldest uncle. It might be a good deal, but the cousins will want to check the price before agreeing, because the uncle is on both sides of the table.",
+      "why": "Fortis CEO Ashutosh Raghuvanshi said the deal is an important step towards strengthening its presence across India, with a goal of reaching 12,000 beds over the next few years, according to reports.\n\nFor Matangi Rubber, a huge subscription doesn't guarantee a big listing gain. Many people apply hoping for a quick profit, and when shares open, some sell straight away. Business Today described the debut as muted given the strong demand.\n\nIntegris Medtech's weak response, particularly from big institutions, suggests investors are being more choosy about large IPOs and their pricing.",
+      "implications": {
+        "you": "If you applied for Matangi Rubber's IPO and got shares, the gain was small at listing. High subscription numbers are not a promise of profits. If you use Fortis or Gleneagles hospitals, nothing changes for you now.",
+        "markets": "Watch how Fortis's shareholders vote on the Gleneagles deal. Integris Medtech's final subscription figures will show whether institutions came in late.",
+        "economy": "More hospital beds under bigger chains can mean more investment in healthcare in large cities. The effect is gradual.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Integris Medtech's final subscription and allotment, its listing on 11 December, and the Fortis shareholder vote.",
+      "terms": [
+        "Acquisition",
+        "Hospital chain",
+        "Promoter",
+        "Related-party transaction",
+        "Preferential allotment",
+        "IPO",
+        "Listing",
+        "Issue price",
+        "Subscription",
+        "Oversubscribed",
+        "Upper circuit",
+        "Retail investor",
+        "Listing gain"
+      ],
+      "explainers": {
+        "like12": "Fortis runs lots of hospitals in India. Now it wants to buy six more hospitals in Mumbai, Bengaluru, Hyderabad and Chennai. Here's the interesting part: those hospitals belong to a company that has the same big owner as Fortis.\n\nIt's a bit like your elder sibling selling you their old bicycle. Is the price fair? Your parents might want to check. In companies, the other shareholders get to vote to check it's fair.\n\nThere was also news about IPOs. That's when a company sells its shares to the public for the first time. One company, Matangi Rubber, had so many people wanting its shares that it was like 218 people asking for every 1 share. But when its shares started trading, the price was almost the same as before. Excitement doesn't always mean a big profit.",
+        "real_life": "Priya, 27, a software tester in Chennai earning ₹50,000 a month, applied for Matangi Rubber's IPO with about ₹15,000, hoping for a quick gain. With 218 times demand, she, like most applicants, probably didn't get any shares, and her blocked money was released.\n\nThose who did get shares saw a gain of just ₹1 a share at listing on the BSE, though the price later rose 5%.\n\nThe lesson for Priya: a hugely oversubscribed IPO isn't a guaranteed money-maker, and most retail applicants don't get an allotment anyway. If she's investing for the long term, an SIP in a diversified fund is steadier than chasing IPO listings. As for Fortis, the Gleneagles deal doesn't change hospital bills for families like hers for now."
+      }
+    }
+  ],
+  "concept": {
+    "term": "L1 (lowest bidder)",
+    "explanation": "When the government needs something big, like a road, a bridge, medicines or fighter jet prototypes, it usually runs a tender. It publishes what it wants and invites companies to bid.\n\nMost big tenders happen in two stages. First comes the technical stage: officials check whether each bidder has the skills, experience, money and factories to do the job. Bidders who fail are dropped. Then the price bids of the remaining companies are opened. The lowest price is called L1, the second-lowest L2, and so on.\n\nIn most government tenders, L1 wins. This keeps the process fair and saves taxpayers money. But being L1 is not the same as having a signed contract. Negotiations, approvals and a formal order still have to follow, and the government can sometimes cancel or re-tender. That's why company shares often jump on 'L1' news, and why companies are careful to say whether they have been officially informed.",
+    "example": "Suppose a city corporation wants a new flyover. Five companies apply. Two are rejected at the technical stage because they've never built a flyover. The remaining three quote ₹480 crore, ₹455 crore and ₹500 crore. The company that quoted ₹455 crore is L1 and is likely to get the order. Today's AMCA news is similar: the Bharat Forge-led group was reported to be L1, with a price at least 10% below the next bidder.",
+    "takeaway": "L1 means the lowest-priced bidder that passed the technical checks in a tender. It usually wins, but the contract becomes final only when the formal order is issued."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Tuesday?",
+      "options": [
+        "Both rose more than 1%",
+        "Almost flat: the Sensex slipped 0.08% and the Nifty rose 0.05%",
+        "Both fell more than 1%",
+        "Trading was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 71.19 points to 84,406.94 and the Nifty rose 14.15 points to 25,935.35, after early gains faded."
+    },
+    {
+      "q": "What does it mean that the Bharat Forge-led group was 'L1' in the AMCA tender?",
+      "options": [
+        "It came last",
+        "It quoted the lowest price among the bidders that passed the technical checks",
+        "It is the government's own company",
+        "It has already started building jets"
+      ],
+      "answer": 1,
+      "why": "L1 is the lowest bidder. It usually wins, but the contract is final only when a formal order is issued, and the companies said they hadn't been officially told yet."
+    },
+    {
+      "q": "The rupee moved from 92.72 to 92.54 per dollar. What happened?",
+      "options": [
+        "The rupee weakened",
+        "The rupee strengthened slightly",
+        "The RBI fixed a new rate",
+        "Nothing changed"
+      ],
+      "answer": 1,
+      "why": "A lower number means fewer rupees are needed for one dollar, so the rupee got stronger. Cheaper oil and a steady dollar helped."
+    },
+    {
+      "q": "Why did oil prices fall even though tankers were damaged near the Strait of Hormuz?",
+      "options": [
+        "Oil was banned",
+        "Expectations of more supply than demand outweighed the shipping risks",
+        "India stopped buying oil",
+        "The Fed cut rates"
+      ],
+      "answer": 1,
+      "why": "Reports said surplus expectations outweighed the Hormuz risks, and analysts saw the disruptions as manageable so far."
+    },
+    {
+      "q": "Matangi Rubber's IPO was 218 times subscribed. How did its shares list on the BSE?",
+      "options": [
+        "At double the issue price",
+        "At ₹173, just ₹1 above the ₹172 issue price",
+        "Far below the issue price",
+        "They didn't list"
+      ],
+      "answer": 1,
+      "why": "Huge demand doesn't guarantee a big listing gain. The shares listed at a 0.58% premium on the BSE and flat on the NSE, then rose 5%."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Business Standard: Stock Market Close: Sensex erases all gains, down 72 pts; Nifty at 25,935; realty pack shines",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+    },
+    {
+      "title": "HDFC Sky: Market close report, December 8, 2026: Benchmarks end flat ahead of Fed",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 8 December 2026: Benchmark indices finish mixed",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+    },
+    {
+      "title": "Business Today: BT Closing Bell: Sensex, Nifty close flat on weekly expiry",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08"
+    },
+    {
+      "title": "ThePrint: In a 1st for pvt sector, Bharat Forge-led consortium to build AMCA prototypes in Rs 15,000 crore project",
+      "url": "https://theprint.in/defence/in-a-1st-for-pvt-sector-bharat-forge-led-consortium-to-build-amca-prototypes-in-rs-15000-crore-project/3120324/"
+    },
+    {
+      "title": "Business Standard: Bharat Forge-led consortium to build indigenous fifth-gen stealth jet Amca",
+      "url": "https://www.business-standard.com/blueprint-defence-magazine/reports/bharat-forge-led-consortium-to-build-indigenous-fifth-gen-stealth-jet-amca-126120800306_1.html"
+    },
+    {
+      "title": "Daily Pioneer (PTI): Bharat Forge shares jump 11% as consortium wins AMCA fighter jet project",
+      "url": "https://dailypioneer.com/business/bharat-forge-shares-jump-11-as-consortium-wins-amca-fighter-jet-project"
+    },
+    {
+      "title": "Social News XYZ: Bharat Forge, Data Patterns say not informed of AMCA fighter jet deal bid outcome",
+      "url": "https://www.socialnews.xyz/2026/12/08/bharat-forge-data-patterns-say-not-informed-of-amca-fighter-jet-deal-bid-outcome/"
+    },
+    {
+      "title": "Deccan Herald (PTI): Rupee rises 18 paise to 92.54 against US dollar",
+      "url": "https://www.deccanherald.com/business/rupee-rises-18-paise-to-9254-against-us-dollar-4246494"
+    },
+    {
+      "title": "Business Upturn: FII DII data, 7 December",
+      "url": "https://businessupturn.com/finance/stock-market/fiis-and-diis-both-net-buyers-on-7-december-dii-rs3-345-crore-fii-rs684-crore-fii-index-futures-long-short-ratio-at-24-76/"
+    },
+    {
+      "title": "Arab News (Reuters): Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608"
+    },
+    {
+      "title": "HDFC Sky: Brent crude oil price today, December 8, 2026",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms"
+    },
+    {
+      "title": "NBC Palm Springs (AP): Wall Street closes lower as Dow, S&P 500 and Nasdaq decline",
+      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline"
+    },
+    {
+      "title": "CNBC: Treasury yields hold steady as investors gear up for Fed decision this week",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "Kotak Neo: Fortis Healthcare announces ₹2,182 crore Gleneagles India acquisition and ₹2,000 crore fundraising",
+      "url": "https://www.kotakneo.com/news/stocks/fortis-healthcare-announces-rs-2182-crore-gleneagles-india-acquisition-and-rs-2000-crore-fundraising/"
+    },
+    {
+      "title": "Angel One: Matangi Rubber lists at ₹173.00 with a 0.58% premium on BSE; hits 5% upper circuit",
+      "url": "https://www.angelone.in/news/ipos/matangi-rubber-share-price-stock-lists-at-173-00-with-a-0-58-premium-on-bse-hits-5-upper-circuit"
+    },
+    {
+      "title": "Business Today: Matangi Rubber shares make a muted stock market debut despite 218x subscription",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/matangi-rubber-shares-make-a-muted-stock-market-debut-despite-218x-subscription-571777-2026-12-08"
+    },
+    {
+      "title": "Kotak Neo: Integris Medtech IPO subscription status, day 3",
+      "url": "https://www.kotakneo.com/news/ipos/integris-medtech-ipo-subscription-status/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Consumer durables",
+      "definition": "Long-lasting goods people buy for the home or themselves, such as appliances, electronics, watches and jewellery.",
+      "more": "Consumer durables are things you don't buy every week: fridges, TVs, air conditioners, watches and jewellery. Because they cost more and can be postponed, sales depend heavily on how confident families feel about their money. Think of a household that delays buying a new washing machine when petrol and school fees go up. The Nifty Consumer Durables index tracks listed makers of such goods, like Titan. When news says 'consumer durables led the fall', it usually means investors fear people will cut back on these purchases."
+    },
+    {
+      "term": "Realty",
+      "definition": "Short for real estate: companies that build and sell homes, offices and malls.",
+      "more": "Realty companies such as DLF, Godrej Properties and Lodha build housing and commercial property. The Nifty Realty index tracks the listed ones. Their shares are very sensitive to interest rates, because most homebuyers take loans: when EMIs rise, fewer people buy flats. They also swing a lot because their profits arrive in lumps as projects are completed. It's like a mango seller whose income depends on one season. News reports often say 'realty stocks led the fall' on days when worries about rates or inflation rise."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Media",
+      "definition": "An NSE index that tracks the biggest listed media and entertainment companies, such as TV broadcasters and film firms.",
+      "more": "The Nifty Media index follows companies that run TV channels, make and distribute films, operate cinemas and publish content, for example Zee Entertainment, Sun TV and PVR INOX. It is a small index with only a handful of companies, so a big move in one or two of them can make the whole index jump or fall sharply. Think of it like a small class of ten students: if two toppers do brilliantly, the class average rises a lot. When news says 'media shares surged 5%', it usually refers to this index."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Weekly expiry",
+      "definition": "The day each week when certain Nifty derivative contracts end, which can make trading busier and swings bigger.",
+      "more": "Derivatives are contracts whose value depends on something else, such as the Nifty 50. Some of these contracts run for just a week and end on a fixed weekday, which is currently Tuesday for Nifty contracts on the NSE. On that day traders close out or settle their positions, so trading volumes rise and prices can jump around more than usual. It's like the last day to return books to a library: there's always a rush at the counter. Most ordinary investors in mutual funds don't need to worry about it."
+    },
+    {
+      "term": "Closing auction session",
+      "definition": "A short window at the end of the trading day when orders are collected and one official closing price is set.",
+      "more": "In a closing auction, buyers and sellers place orders during a fixed window. The exchange then finds the single price at which the most shares can change hands, and that becomes the closing price. Many big markets abroad use this method. India's version, which started on 7 December, runs from 3:30 pm to 3:40 pm, and order entry stops at a random moment near the end so nobody can game the final second. It's like a mandi's end-of-day auction, where all the remaining buyers and sellers agree on one fair price."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Gold loan",
+      "definition": "A loan where you hand over gold jewellery or coins as security and get cash in return.",
+      "more": "A gold loan lets you borrow money by pledging gold. The lender keeps your gold safely, gives you cash worth a part of its value, and returns the gold once you repay with interest. If you do not repay, the lender can sell the gold. Many Indian families use gold loans for school fees, weddings, farming or small businesses because they are quick and need little paperwork. Banks and NBFCs both offer them. In the news, a rise in 'overdue gold loans' means more borrowers are late with repayments, which can hint at money stress among households."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Consortium",
+      "definition": "A group of companies that team up to bid for or carry out a big project together.",
+      "more": "Some projects are too large or complex for one company, so several join hands, each bringing different skills. In the AMCA bid, one company brings heavy engineering, another assembly and manufacturing, and a third electronics. It's like neighbours pooling money and skills to build a shared community hall. Consortium members usually agree in advance how they will split the work, costs and profits. Often they form a new joint company to sign the contract. In the news, a consortium win can lift the shares of every member."
+    },
+    {
+      "term": "Prototype",
+      "definition": "An early working version of a product, built to test the design before making it in large numbers.",
+      "more": "Before a company makes thousands of cars, phones or aircraft, it builds a few prototypes to test and fix problems. For a fighter jet, prototypes are flown for years to check safety, speed and weapons before mass production begins. Think of a tailor stitching a trial blouse before cutting the final silk. In the news, a prototype contract is important but is not the same as the much bigger order to manufacture the product in large numbers, which may go to someone else or come years later."
+    },
+    {
+      "term": "L1 (lowest bidder)",
+      "definition": "In a government tender, the bidder that quotes the lowest price after passing the technical tests. It usually wins the contract.",
+      "more": "When the government buys something big, such as aircraft, roads or medicines, it invites companies to bid. First, bids are checked to see whether each company can actually do the job. Those that pass then have their prices opened, and the cheapest is called 'L1', the next 'L2', and so on. It's like getting three quotes to repaint your flat from painters you trust, then picking the cheapest. In the news, 'emerged as L1' means a company is in line to win, but the contract is final only once the order is formally issued."
+    },
+    {
+      "term": "Defence stocks",
+      "definition": "Shares of companies that make weapons, radars, ships, aircraft or electronics for the armed forces.",
+      "more": "In India, many defence companies are government-owned, such as Bharat Electronics (BEL), Hindustan Aeronautics (HAL) and Mazagon Dock. Their main customer is the Ministry of Defence, so their business depends on government orders, which come in large contracts that take years to deliver. Investors watch the size of these orders closely. Defence shares often rise when the government announces bigger defence budgets or a push to make more equipment in India. Like a contractor with a few huge clients, one big order, or a delay, can move the share price sharply."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "Mutual fund",
+      "definition": "A pool of money from many investors that a professional manager invests in shares, bonds or both.",
+      "more": "A mutual fund collects money from thousands of people and invests it on their behalf. Each investor owns 'units' whose value rises or falls with the fund's investments. It's like a group of friends pooling money to buy a big box of sweets and sharing them in proportion to what each paid. Most Indian SIPs go into mutual funds. Funds charge a small yearly fee. When you move money from one fund to another, the tax system usually treats it as selling one investment and buying another, which can create a tax bill."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency in terms of another, such as how many rupees buy one US dollar.",
+      "more": "The exchange rate tells you how much of your own money you need to buy foreign money. If one US dollar costs ₹93, the rate is 93. If it moves to 92.50, the rupee has strengthened, because a dollar now costs less; if it moves to 93.50, the rupee has weakened. The rate affects the cost of imports like oil and phones, foreign travel, studying abroad and the earnings of exporters. It's like the price of onions at the mandi: it changes every day with supply and demand. News reports quote it most evenings."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Supply surplus",
+      "definition": "When more of something is being produced than buyers want, which usually pushes its price down.",
+      "more": "In the oil market, a surplus means the world is pumping more barrels each day than it is using, so unsold oil piles up in storage tanks. Sellers then cut prices to find buyers. It is like a bumper tomato harvest: when mandis are overflowing, the price per kilo drops. The opposite, a deficit, pushes prices up. Forecasts of a surplus can lower oil prices even before the extra oil arrives, because traders act on expectations. A surplus is usually good news for oil-importing countries such as India."
+    },
+    {
+      "term": "IEA",
+      "definition": "The International Energy Agency, a Paris-based body that tracks world oil and energy supply and demand and publishes regular forecasts.",
+      "more": "The IEA was set up after the 1970s oil crisis to help countries prepare for supply shocks. India is an associate member. Every month it publishes an oil market report estimating how much oil the world will produce and use. Traders read these reports closely: if the IEA says supply will exceed demand, prices tend to fall, and if it warns of a shortage, prices tend to rise. It is like a weather forecast for the oil market. Its forecasts are often revised as events change."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "OPEC+",
+      "definition": "A group of major oil-producing countries, led by Saudi Arabia and Russia, that meets to agree how much oil to pump.",
+      "more": "OPEC is the Organization of the Petroleum Exporting Countries, a club of oil producers such as Saudi Arabia, Iraq and Kuwait. OPEC+ adds other big producers, most importantly Russia. Together they pump a large share of the world's oil, so when they agree to produce more or less, global prices can move. It is a bit like a group of big vegetable wholesalers in a mandi deciding together how many trucks to send to market each week. India buys most of its oil from abroad, so OPEC+ decisions matter for our fuel costs and the rupee."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Dow Jones",
+      "definition": "A US stock index of 30 large American companies, one of the world's most watched market numbers.",
+      "more": "The Dow Jones Industrial Average, usually just 'the Dow', tracks 30 big US companies such as Apple, JPMorgan and Coca-Cola. It is one of the oldest stock indices in the world. Indian news reports mention it because what happens on Wall Street overnight often sets the mood for Asian and Indian markets the next morning. It is like checking the weather in a big neighbouring city before you step out. The S&P 500, which covers 500 companies, and the tech-heavy Nasdaq are the other two US indices you will often see quoted."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "CME FedWatch",
+      "definition": "A widely quoted tool that uses traders' bets in the futures market to estimate the chance that the US Federal Reserve will change interest rates.",
+      "more": "CME Group runs one of the world's biggest futures exchanges. Its FedWatch tool turns the prices of interest-rate futures into percentages, such as '93.5% chance of a rate hike in December'. It does not predict what the Fed will do; it shows what traders are betting. It's like a betting market on a cricket match: it reflects the crowd's view, which can change quickly. Market reports quote it to explain why shares, gold or currencies moved on expectations about US interest rates."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "MCX",
+      "definition": "The Multi Commodity Exchange of India, where gold, silver, oil and other commodities are traded.",
+      "more": "MCX is India's main exchange for trading commodities such as gold, silver, crude oil, natural gas and metals. Most trading is in futures contracts, which are agreements on a price for a future date. MCX gold prices are a common guide to what jewellers charge, though shop prices also include GST and making charges. It's like a big wholesale mandi for metals and energy. News reports quote MCX gold per 10 grams."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Acquisition",
+      "definition": "When one company buys all of another company, a controlling stake in it, or one of its businesses.",
+      "more": "An acquisition is a company purchase. The buyer may pay in cash, in its own shares, or both. Companies buy others to grow faster, enter new markets or gain products and customers. Large deals need approval from regulators such as SEBI and the Competition Commission of India, and can take months to complete. Investors often worry about the price paid, how the deal will be funded and whether the two businesses will fit together. It's like a family buying the shop next door: it can make sense, but only if the price is right."
+    },
+    {
+      "term": "Hospital chain",
+      "definition": "A company that runs many hospitals under one brand across different cities.",
+      "more": "Instead of a single hospital, a chain like Fortis, Apollo or Max runs dozens, sharing doctors, equipment buying and brand names. Investors track the number of beds, how full they are (occupancy) and how much each bed earns. Chains often grow by buying existing hospitals, which is faster than building new ones. It's like a restaurant brand opening outlets in new cities by taking over popular local places. In the news, acquisitions by hospital chains are usually about entering new cities and adding beds quickly."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "Related-party transaction",
+      "definition": "A deal between a company and someone closely linked to it, such as its main owner or a sister company.",
+      "more": "When a company buys from, sells to or borrows from its own promoter or group companies, there's a risk the deal is priced to suit the insider rather than ordinary shareholders. So SEBI requires big related-party deals to be disclosed and, if they are 'material' (large), approved by shareholders, with the related party not allowed to vote. Imagine a housing society buying paint from the secretary's brother: other members would want to check the price. In the news, these deals often draw extra scrutiny from proxy advisers."
+    },
+    {
+      "term": "Preferential allotment",
+      "definition": "When a company sells new shares directly to chosen investors at a set price, instead of to the public.",
+      "more": "A preferential allotment, or preferential issue, lets a listed company raise money by issuing fresh shares to a few selected investors, such as a large fund or its own promoters. SEBI sets rules on the minimum price, shareholder approval and lock-in. Think of a family business inviting one rich relative to put in money in return for a share of the shop, rather than selling shares to the whole town. Existing shareholders own a slightly smaller slice afterwards. In the news, it often appears when a big investor such as a private equity fund buys into a company."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Issue price",
+      "definition": "The price per share at which a company sold its shares to investors in its IPO.",
+      "more": "In most Indian IPOs, the company announces a price band, say ₹30 to ₹32, and investors bid within it. The final price, usually the top of the band, is the issue price. Everyone who gets shares pays that price. On listing day, the share's trading price is compared with the issue price to see whether IPO investors gained or lost. Think of it as the MRP printed on a new product at launch: once it hits the open market, what people are willing to pay can be higher or lower."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Oversubscribed",
+      "definition": "When investors apply for more shares in an IPO than are on offer.",
+      "more": "In an IPO, a company offers a fixed number of shares. If investors apply for, say, 10 times that number, the issue is 'oversubscribed 10 times'. Not everyone gets what they applied for: shares are shared out, often by lottery for small investors. High oversubscription shows strong demand, and it often leads to a higher first-day price, but not always. It's like 125 people applying for every seat on a popular train: most won't get a ticket."
+    },
+    {
+      "term": "Upper circuit",
+      "definition": "The maximum price rise a share is allowed in one day. Once it hits this limit, it can't trade any higher that day.",
+      "more": "Indian exchanges set daily price bands, such as 5%, 10% or 20%, for many shares, to slow down wild moves. When buyers keep bidding and the share hits the top of its band, it's 'locked in the upper circuit': there are plenty of buyers but few sellers. Newly listed shares often have tight bands on their first day. Think of a speed limit on a highway: the car can't go faster that day however hard you press. In the news, an upper circuit signals strong demand, but it can reverse."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Listing gain",
+      "definition": "The profit IPO investors see when a newly listed share starts trading above its issue price.",
+      "more": "When a company's shares start trading after an IPO, the first price can be higher or lower than the price IPO investors paid. If it's higher, the difference is called a listing gain. It's only a gain on paper unless the investor sells. Listing gains attract many small investors to IPOs, but they're not guaranteed, and some shares list below the issue price. It's like buying a concert ticket at face value and finding it's worth more on the day of the show, or less."
+    }
+  ]
+}
