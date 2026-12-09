@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-09",
+  "session_label": "Wednesday 9 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex rose 105 points to 84,512 and the Nifty ended at 25,963 as Indian IT shares gained while Asian tech stocks fell; Eternal jumped about 6% to a 52-week high, a ₹10,153-crore Adani Power block deal drove Tuesday's big foreign selling, and the rupee rose 10 paise to 92.54 ahead of the US Fed decision.",
+  "mood": "Steady",
+  "mood_note": "A calm, slightly positive day. The market gave back most of a brighter morning as investors waited for the US Fed. IT shares and Eternal stood out, while consumer durables and property shares slipped.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "A correction: yesterday we gave the rupee's provisional close as 92.54. PTI now reports that it finally closed Tuesday at 92.64, up 8 paise, so today's 92.54 is a 10-paise gain from there.",
+    "Tuesday's money flows were unusual: foreign institutions sold a net ₹10,230.39 crore and domestic institutions bought a net ₹14,879.40 crore, mostly because of one Adani Power block deal (see story 3).",
+    "The US Fed decision we've been tracking comes tonight: about 12:30 am on Thursday India time."
+  ],
+  "one_minute": [
+    "The Sensex rose 105.51 points (0.13%) to 84,512.45 and the Nifty 50 rose 28 points (0.11%) to 25,963.35, after touching 26,041 during the day. IT rose about 1.4%; consumer durables fell about 1.7%.",
+    "Eternal, owner of Zomato and Blinkit, jumped about 6% to a 52-week high as quick-commerce rivals cut discounts; Swiggy rose 4.4% on reports Instamart may pull back from about 10 smaller cities.",
+    "GQG-linked funds sold a 2.91% stake in Adani Power for ₹10,153 crore on Tuesday, causing the biggest one-day foreign selling in two months; Indian institutions bought even more.",
+    "The rupee rose 10 paise to 92.54 per dollar and Brent crude eased to about $90.5 a barrel.",
+    "The US Fed announces its decision at about 12:30 am Thursday India time; a 0.25-point rise is about 95% expected. Asian tech shares fell on AI worries."
+  ],
+  "big_picture": "Today was another day of waiting for America. The US Federal Reserve announces its rate decision in the middle of the night, India time, and investors didn't want to make big bets before hearing what it says about 2027. So the Sensex and Nifty rose a little in the morning and then gave most of it back.\n\nThe more interesting story was a contrast across Asia. Tech shares fell in Japan, South Korea and Taiwan on worries that companies are spending too much on AI. Indian IT companies rose instead, and some analysts think India's lower dependence on chip and AI companies could draw foreign money here.\n\nCompany news was lively. Eternal hit a one-year high as signs grew that the costly discount war in 10-minute delivery is cooling. And a giant ₹10,153-crore block deal in Adani Power was a good reminder that one scary headline number, 'foreigners sold ₹10,230 crore', can have a simple explanation: one big owner sold, and Indian funds bought.",
+  "chain": [
+    {
+      "label": "Fed decision due overnight",
+      "note": "A 0.25-point US rate rise is about 95% expected, early on Thursday India time."
+    },
+    {
+      "label": "Asian tech shares fall on AI worries",
+      "note": "Japan and South Korea fell about 1% as chip and tech shares slid."
+    },
+    {
+      "label": "Indian IT shares rise instead",
+      "note": "Nifty IT gained about 1.4%, led by HCL Technologies and Infosys."
+    },
+    {
+      "label": "Profit booking trims morning gains",
+      "note": "The Nifty touched 26,041 but couldn't stay above 26,000."
+    },
+    {
+      "label": "Sensex and Nifty end slightly higher",
+      "note": "Sensex up 0.13%, Nifty up 0.11%."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,512.45",
+      "change": "+105.51 (+0.13%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It rose slightly after a dip on Tuesday."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,963.35",
+      "change": "+28.00 (+0.11%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It rose for a fourth straight day."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "64,295.95",
+      "change": "+140.30 (+0.22%)",
+      "direction": "up",
+      "what_it_is": "This tracks the biggest bank shares. Banks did a little better than the Nifty."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "-0.13%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 medium-sized companies. They slipped slightly."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.78%",
+      "direction": "up",
+      "what_it_is": "This tracks 100 smaller companies. They did better than the big indices."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "about +1.4%",
+      "direction": "up",
+      "what_it_is": "India's main technology companies. It was the best sector, even as tech shares fell elsewhere in Asia."
+    },
+    {
+      "name": "India VIX",
+      "value": "14.46",
+      "change": "+0.28%",
+      "direction": "up",
+      "what_it_is": "A measure of how much traders expect the market to swing. It barely changed."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.54",
+      "change": "+10 paise",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs (provisional). A lower number means a stronger rupee, so the rupee rose."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90.5",
+      "change": "about -0.3%",
+      "direction": "down",
+      "what_it_is": "The global oil price benchmark, per barrel, during Indian trading hours."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-up-105-nifty-at-25963-as-it-shares-rise",
+      "category": "Stock market",
+      "title": "Sensex rises 105 points to 84,512 and the Nifty ends at 25,963 as IT shares gain while Asian tech stocks fall",
+      "tldr": "The Sensex rose 105.51 points, or 0.13%, to 84,512.45, and the Nifty 50 rose 28 points, or 0.11%, to 25,963.35, a fourth straight day of small gains for the Nifty. Both gave back most of a bigger morning rise. IT and government-owned bank shares led; consumer durables and property shares fell.",
+      "what_happened": "The Sensex closed 105.51 points, or 0.13%, higher at 84,512.45, and the Nifty 50 ended 28 points, or 0.11%, higher at 25,963.35, according to Business Standard and Nation Press. During the day the Nifty touched 26,041, Liquide reported, but it could not hold above 26,000. HDFC Sky said the Sensex had been up as much as 0.6% before paring gains.\n\nThe Nifty IT index rose about 1.4% and the Nifty PSU Bank index about 1.2%, HDFC Sky reported. The Nifty Consumer Durables index fell about 1.7% and realty shares also slipped. Nine of 16 major sector indices ended lower.\n\nAmong Nifty 50 shares, Eternal rose about 6% (see the next story), HCL Technologies about 3.2%, Power Grid about 2.4% and Infosys about 2%. Adani Enterprises fell about 2.1% and ONGC about 1.5%. Dixon Technologies fell 5.6% after a brokerage cut its rating, HDFC Sky said.\n\nSmaller companies were mixed: the Nifty Smallcap 100 rose 0.78% and the Nifty Midcap 100 slipped 0.13%, Nation Press reported.",
+      "simple_explanation": "The market's two main scoreboards ended a little higher. It was a quiet finish after a brighter morning.\n\nThe surprise was IT. Tech shares fell across Asia today, especially in Taiwan and South Korea, because of worries that companies are spending too much on artificial intelligence (AI) without enough profit to show for it. Yet Indian IT companies such as HCL Technologies and Infosys rose.\n\nCompanies that sell things like fans, TVs and air conditioners (consumer durables) had a bad day, as did property companies.",
+      "analogy": "Think of a school sports day where the favourite runners from two other schools trip and fall. Your school's runners don't suddenly get faster, but they look better by comparison, and more people start cheering for them. Indian IT shares got some of that attention today.",
+      "why": "Analysts cited by HDFC Sky said India held up better than Taiwan and South Korea because technology makes up a much smaller part of its market and its earnings are steadier. IT makes up about 86% of MSCI's Taiwan index and 68% of its Korea index, the report said. Some analysts think this could lead foreign funds to move money towards India.\n\nProfit booking at higher levels and caution before the US Federal Reserve's decision (see the global story) trimmed the morning gains, HDFC Sky reported. Dixon Technologies fell after a brokerage cut its rating twice in one go, citing high stock with dealers and weaker-than-expected festive demand.",
+      "implications": {
+        "you": "A Nifty 50 index fund rose about 0.1% today, so a ₹1 lakh holding gained roughly ₹100 on paper. SIPs carry on as usual. One quiet day says nothing about long-term returns.",
+        "markets": "Market watchers quoted by Nation Press see 26,000–26,100 as the hurdle for the Nifty and 25,750–25,800 as support. The US Fed's message early on Thursday is the next big test.",
+        "economy": "No direct effect on the real economy from a small move like today's.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "How the market reacts on Thursday to the US Fed decision, and whether the Nifty can close above 26,000.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Nifty IT",
+        "PSU bank",
+        "Consumer durables",
+        "Realty",
+        "Midcap",
+        "Smallcap",
+        "Brokerage",
+        "Downgrade",
+        "Profit booking",
+        "Winning streak",
+        "Support and resistance",
+        "Index fund",
+        "SIP",
+        "Federal Reserve"
+      ],
+      "explainers": {
+        "like12": "The Sensex and Nifty are like scoreboards that add up the share prices of India's biggest companies. Today both went up a little.\n\nHere's the interesting part. In other Asian countries, like Taiwan and South Korea, shares of tech companies fell. People there are worried that companies are spending huge amounts on AI and might not earn it back. But in India, IT companies like Infosys and HCL went up.\n\nWhy? India's market isn't packed with chip and AI companies the way Taiwan's is. So some investors think India is a safer place to park money for now.\n\nCompanies that sell TVs and air conditioners went down, though. One of them, Dixon, fell after experts said fewer people bought gadgets during the festive season than expected.",
+        "real_life": "Meera is a 31-year-old nurse in Pune. She puts ₹4,000 a month into a Nifty 50 index fund through a SIP and has about ₹1.5 lakh saved in it.\n\nToday the Nifty rose about 0.1%. On paper her fund went up roughly ₹150. That's about the cost of a cup of coffee and a snack. Tomorrow it could go the other way after the US Fed decision.\n\nShe also sees a headline that tech shares crashed in Asia and wonders whether her fund is in danger. It isn't directly: her fund holds Indian companies, and Indian IT shares actually rose today.\n\nThe practical lesson: daily moves of a fraction of a percent are normal. Meera's SIP keeps buying units every month whatever happens on one day, which is what it's designed to do."
+      }
+    },
+    {
+      "id": "eternal-jumps-6-percent-to-52-week-high-quick-commerce",
+      "category": "Companies",
+      "title": "Zomato and Blinkit owner Eternal jumps about 6% to a 52-week high as quick-commerce rivals cut discounts; Swiggy rises 4.4%",
+      "tldr": "Eternal, which owns Zomato and Blinkit, rose about 6% and touched ₹403.95, its highest in a year, after reports that rivals in 10-minute delivery are cutting discounts and that Swiggy's Instamart may scale back in about 10 smaller cities. Swiggy's own shares rose about 4.4%.",
+      "what_happened": "Eternal's shares rose over 6% and hit a 52-week high of ₹403.95 on the NSE on Wednesday, Kotak Neo reported. Liquide put its closing gain at 6.05%, to ₹402.35, making it the Nifty 50's best performer.\n\nKotak Neo said competition in quick commerce appears to be easing. Zepto and Flipkart have cut product discounts, and Zepto has raised its handling fee. The price gap between Blinkit and its cheapest rival narrowed to 12% in December from about 28% three months earlier, the report said.\n\nThere were also reports that Swiggy's Instamart may scale back operations in about 10 cities, mostly smaller Tier-II and Tier-III markets, to cut costs. Swiggy has not confirmed this. Swiggy's shares rose 4.4%, HDFC Sky reported.\n\nEternal's shares are up about 64% in six months and more than 42% this year, Kotak Neo said.",
+      "simple_explanation": "Quick commerce means apps like Blinkit, Zepto, Swiggy Instamart and Flipkart Minutes that deliver groceries and household items in about 10 minutes.\n\nFor the last couple of years these companies have fought hard for customers, offering big discounts and free delivery. That costs a lot of money, so it eats into profits.\n\nNow it looks like the fight is cooling down. Rivals are offering smaller discounts and charging a bit more in fees. If Instamart also pulls back from some smaller cities, Blinkit faces less competition there. Investors think that means Blinkit can earn more on each order, so they bought Eternal's shares.",
+      "analogy": "Imagine three sweet shops on the same street, all giving 30% off to win customers. Nobody makes much money. If two shops quietly drop their discount to 10%, the third shop can do the same without losing customers, and all three earn more per box of sweets. Investors think something like that is starting in 10-minute delivery.",
+      "why": "Lower discounts across quick-commerce platforms raised hopes of better profit margins at Blinkit, Kotak Neo reported. Blinkit has been growing fast: its net order value rose 79.3% from a year earlier to ₹20,940 crore in the July–September quarter, and its adjusted profit before interest, tax and other items (adjusted EBITDA) was ₹184 crore, its sixth straight quarter of improving margins, the report said.\n\nSwiggy rose because investors expect it to focus more on profit than on expansion, HDFC Sky said. Last month, Swiggy said it would cut about 340 jobs at Instamart as part of a restructuring, according to reports.",
+      "implications": {
+        "you": "If quick-commerce apps keep cutting discounts and raising fees, your 10-minute grocery orders may cost slightly more than before. A small handling or delivery fee added to every order can add up over a month.",
+        "markets": "The rally shows investors care about profit, not just growth, in new-age tech companies. The Instamart report is not confirmed, so the shares could react if Swiggy says otherwise.",
+        "economy": "Quick commerce employs many delivery workers and runs thousands of small warehouses called dark stores. If companies pull back from smaller cities, some of those jobs could be affected there.",
+        "prices": "Fewer discounts on delivery apps could mean slightly higher prices for app shoppers. Prices at your local kirana shop are not affected."
+      },
+      "watch": "Whether Swiggy confirms or denies the reports about Instamart, and whether delivery apps raise fees further.",
+      "terms": [
+        "Quick commerce",
+        "Dark store",
+        "52-week high",
+        "Margin",
+        "EBITDA",
+        "Gross order value",
+        "Quarter",
+        "Nifty 50"
+      ],
+      "explainers": {
+        "like12": "You know those apps where you order milk or chips and they arrive in 10 minutes? Blinkit is one of them. It belongs to a company called Eternal, which also owns Zomato.\n\nThese apps have been competing like crazy, giving big discounts so you'd pick them instead of the others. Discounts are fun for shoppers, but they cost the companies a lot.\n\nNow the competition is calming down. Some apps are giving smaller discounts, and one rival, Instamart, may stop working in a few smaller cities.\n\nWhen there's less fighting, Blinkit can keep more money from each order. People who own shares liked that idea, so Eternal's share price jumped about 6% today, to its highest level in a year.",
+        "real_life": "Arjun, 27, works at a bank in Indore and orders groceries on quick-commerce apps three or four times a week. Each order is about ₹400.\n\nIf discounts shrink and apps add an extra handling fee of, say, ₹10–15 per order, his monthly spend rises by around ₹150–200. That's not huge, but it's worth noticing. He might group small orders together or buy staples like rice and dal at the local kirana shop.\n\nIf Instamart does scale back in some smaller cities, people living there may have one fewer app to choose from.\n\nArjun doesn't own Eternal shares. Today's jump doesn't affect his savings, unless his mutual fund holds the stock, as many large-company funds do."
+      }
+    },
+    {
+      "id": "fiis-sell-10230-crore-gqg-adani-power-block-deal",
+      "category": "Foreign money",
+      "title": "Foreign investors sold a net ₹10,230 crore on Tuesday, mostly from one big Adani Power block deal; domestic funds bought ₹14,879 crore",
+      "tldr": "Foreign institutional investors sold a net ₹10,230.39 crore of Indian shares on Tuesday, their biggest one-day sale in two months. Almost all of it came from GQG-linked funds selling a 2.91% stake in Adani Power for ₹10,153 crore. Domestic institutions bought a net ₹14,879.40 crore, and the market barely moved.",
+      "what_happened": "Two funds linked to US investment firm GQG Partners sold about 56.05 crore shares of Adani Power on Tuesday, a combined 2.91% stake, for ₹10,153.37 crore, Kotak Neo reported, citing exchange data. The shares were sold at an average of ₹181.12 each. The two funds together held 3.94% of Adani Power at the end of September.\n\nAdani Power's shares fell nearly 5.5% on Tuesday to close at ₹186.94, and rose slightly early on Wednesday.\n\nThe sale pushed foreign institutional investors' (FIIs') net selling for the day to ₹10,230.39 crore, the largest one-day sale in two months, according to exchange data reported by PTI. Domestic institutional investors (DIIs) bought a net ₹14,879.40 crore.\n\nBloomberg reported that ICICI Prudential AMC and SBI Funds Management were among the biggest buyers, citing people familiar with the matter. The buyers have not been officially confirmed.",
+      "simple_explanation": "Big investors sometimes want to sell a huge number of shares at once. Selling them bit by bit on the normal market could push the price down a lot. So they arrange a block deal: one big trade with a few big buyers, done in a special trading window.\n\nThat's what happened with Adani Power. A US fund sold most of its stake, worth over ₹10,000 crore, in one go. Because the seller is foreign, it showed up as a huge 'foreign selling' number for the day.\n\nBut Indian mutual funds appear to have bought most of those shares. So money didn't really leave the market in a panic. One owner simply handed shares to another.",
+      "analogy": "It's like a family selling a big flat to another family in one deal through a broker, instead of renting out each room separately to strangers. The building still stands. Only the owner on the papers changes.",
+      "why": "GQG has been cutting its exposure to the Adani group this year, Kotak Neo noted. In June it sold about ₹5,747 crore of shares in Adani Enterprises and Adani Energy Solutions, which SBI Mutual Fund bought. GQG did not comment on the reasons for Tuesday's sale.\n\nThe Adani Power shares were sold at ₹181.12, below Monday's price, which is common in block deals: buyers usually want a small discount for taking such a large lot. That discount helped pull the share price down on Tuesday.\n\nThe big domestic buying reflects steady money from Indians' monthly SIPs flowing into mutual funds, which then need to invest it.",
+      "implications": {
+        "you": "If you invest in mutual funds through SIPs, your money is part of the domestic buying that absorbed this sale. Nothing changes for you. If your fund bought Adani Power shares, it now owns a bit more of that company.",
+        "markets": "A single large FII sale figure can look scary in headlines. Today's case shows why it's worth checking whether it came from one block deal or from broad selling across many companies.",
+        "economy": "No direct effect on the economy. Adani Power's business does not change because a shareholder sold.",
+        "prices": "No effect on electricity bills or everyday prices."
+      },
+      "watch": "Wednesday's provisional FII and DII figures, and any official confirmation of who bought the Adani Power shares.",
+      "terms": [
+        "FII",
+        "DII",
+        "Block deal",
+        "Stake",
+        "Mutual fund",
+        "SIP",
+        "Net buyer"
+      ],
+      "explainers": {
+        "like12": "Imagine a big kid owns lots of football stickers and wants to sell most of them at once. If he tried selling them one by one in the playground, the price would drop because everyone would know he's desperate to sell. So instead he sells them all to two or three other kids in one big swap.\n\nThat's a block deal. On Tuesday, an American investment company called GQG sold a large chunk of Adani Power shares, worth over ₹10,000 crore, in one go.\n\nBecause GQG is from abroad, the news said 'foreigners sold a lot of Indian shares'. But Indian mutual funds were reported to be the big buyers. So the shares just moved from one owner to another. The market overall hardly moved.",
+        "real_life": "Kavita, 38, is an accountant in Chennai. She puts ₹5,000 a month into a large-company mutual fund through a SIP. On Wednesday morning she reads, 'Foreign investors dump ₹10,230 crore of Indian shares', and gets worried.\n\nBut when she looks closer, almost all of it came from one block deal in Adani Power. And on the same day, Indian institutions, including mutual funds like hers, bought ₹14,879 crore of shares. The Nifty barely moved.\n\nHer SIP money is part of the reason Indian funds could absorb such a big sale without a crash. The lesson: one dramatic number can hide a simple story. Kavita doesn't need to change anything because of it."
+      }
+    },
+    {
+      "id": "rupee-gains-10-paise-to-92-54-oil-near-90-5",
+      "category": "Rupee and oil",
+      "title": "Rupee rises 10 paise to 92.54 per dollar as oil eases to about $90.5 before the US Fed decision",
+      "tldr": "The rupee strengthened 10 paise to 92.54 against the US dollar, provisionally, helped by slightly cheaper oil and gains in Indian shares. Brent crude slipped about 0.3% to around $90.5 a barrel after US fuel stockpiles rose more than expected.",
+      "what_happened": "The rupee closed at 92.54 against the US dollar, provisionally, up 10 paise from Tuesday's close of 92.64, PTI reported via DT Next. It opened at 92.72.\n\nThe dollar index, which measures the dollar against six major currencies, was at 104.73, almost unchanged.\n\nBrent crude futures were around $90.5 a barrel, down about 0.3%, PTI and HDFC Sky reported. HDFC Sky linked the fall to a bigger-than-expected rise in US crude and fuel stockpiles. Brent had risen about 1% on Tuesday.",
+      "simple_explanation": "The exchange rate tells you how many rupees buy one US dollar. Today it was 92.54, a little less than Tuesday's 92.64. Fewer rupees per dollar means the rupee got a little stronger.\n\nOil matters because India buys most of its oil from abroad and pays in dollars. When oil is cheaper, India needs fewer dollars, which helps the rupee. Today oil slipped slightly.\n\nIn the US, oil storage tanks filled up more than expected. When there's more oil sitting in storage, buyers are less worried about running short, so the price eases.",
+      "analogy": "Think of a water tank on your building's roof. If the tank is fuller than usual, nobody rushes to order a water tanker, and the tanker price stays calm. US oil stockpiles are like that tank: when they rise, oil prices tend to soften.",
+      "why": "Softer crude prices and gains in Indian shares supported the rupee, forex traders told PTI. But FIIs' big net sale on Tuesday (see the previous story) and caution before the Fed limited the rise.\n\nAmit Pabari of CR Forex Advisors told PTI the dollar-rupee rate has stayed between 92.20 and 93.10 in recent sessions. He said oil prices, foreign fund flows and the Fed's comments are the key things to watch, and that the Fed's comments could move markets more than the decision itself.",
+      "implications": {
+        "you": "A 10-paise move is tiny. On a $2,000 payment for a child's college fees abroad, it saves about ₹200. Petrol and diesel prices are set by oil companies and do not change with daily oil moves like this.",
+        "markets": "A steady rupee helps foreign investors, because currency losses don't eat into their returns. Analysts see 93.10 as the level to watch if the dollar strengthens after the Fed.",
+        "economy": "Oil near $90 is cheaper than the roughly $96 seen a week ago, which eases India's import bill a little. It is still much higher than the low $70s seen in June.",
+        "prices": "No immediate change in everyday prices. If oil stays lower for weeks, it eases cost pressure on transport and goods."
+      },
+      "watch": "How the rupee reacts on Thursday to the US Fed's decision and comments, and whether oil stays near $90.",
+      "terms": [
+        "Exchange rate",
+        "Paise",
+        "Provisional",
+        "Dollar index",
+        "Brent crude",
+        "Barrel",
+        "Crude inventories",
+        "Import bill",
+        "Federal Reserve"
+      ],
+      "explainers": {
+        "like12": "Imagine you want to buy something from America that costs 1 dollar. Today you'd need 92 rupees and 54 paise. Yesterday you needed 92 rupees and 64 paise. So the rupee is a tiny bit stronger today.\n\nWhy? India buys lots of oil from other countries and pays in dollars. Today oil got a little cheaper, so India needs a few fewer dollars.\n\nOil got cheaper partly because America had more oil sitting in its storage tanks than people expected. When there's plenty in storage, nobody panics about running out, so the price drops a bit.\n\nAll of these are very small changes. You won't notice them in the shop today.",
+        "real_life": "Rohit, 45, works in IT in Hyderabad. His daughter studies in Canada, and he sends about $2,000 worth of money every few months for her expenses.\n\nAt Tuesday's rate of 92.64, that would cost him about ₹1,85,280. At today's 92.54, it's about ₹1,85,080. He saves around ₹200, not enough to change his plans.\n\nWhat matters more for Rohit is the bigger trend. If the US Fed's decision makes the dollar much stronger, the rupee could weaken and his next transfer could cost more. Some parents spread their transfers across several months so that no single bad day hurts too much.\n\nFor petrol, nothing changes today: pump prices don't follow daily oil moves."
+      }
+    },
+    {
+      "id": "us-fed-decision-due-early-thursday-asia-tech-falls",
+      "category": "Global markets",
+      "title": "US Fed set to announce its rate decision early on Thursday India time, with a 0.25-point hike widely expected; Asian tech shares fall on AI worries",
+      "tldr": "The US Federal Reserve announces its decision at about 12:30 am on Thursday India time. Traders see about a 95% chance of a 0.25-point rate rise, CNBC reported. Wall Street rose on Tuesday, but Asian markets fell today as tech shares slid on doubts about AI spending.",
+      "what_happened": "The Fed's decision is due at 2 pm US Eastern time on Wednesday, which is about 12:30 am on Thursday in India. Markets see about a 95% chance of a 0.25-point (25 basis point) rise and about 5% for a 0.5-point rise, according to CME's FedWatch tool as reported by CNBC. The Fed's benchmark rate is currently 3.75%–4%.\n\nOn Tuesday in the US, the S&P 500 rose 0.48% to 7,257.08, the Dow Jones gained 0.63% to 50,738.80, and the Nasdaq rose 0.84% to 24,026.10, Kiplinger reported, as investors returned to technology shares.\n\nIn Asia today, Japan's Nikkei 225 fell about 1.1% and South Korea's Kospi about 1%, Liquide reported, as tech and chip shares fell on concerns about AI valuations. CNBC reported that US Treasury yields edged lower ahead of the decision.",
+      "simple_explanation": "The Federal Reserve is America's central bank, like the RBI is India's. It sets the basic interest rate for the US. Prices in the US are still rising too fast, so the Fed is expected to raise rates to cool things down.\n\nA rise is almost fully expected, so the decision alone may not surprise anyone. What investors really want to hear is what comes next: will there be more increases in 2027?\n\nMeanwhile, investors in Asia are nervous about AI companies. Many firms are spending huge sums on AI, and some investors doubt the profits will justify it. That hit tech-heavy markets like South Korea and Taiwan today.",
+      "analogy": "It's like a school announcing exam results when everyone already knows the topper. The real suspense isn't the rank. It's what the principal says in the speech afterwards about next year's rules. The Fed chair's comments are that speech.",
+      "why": "US inflation remains elevated, so the Fed is expected to keep raising rates, according to previews reported by CNBC and others. Economists at ING expect a balanced-to-firm message and projections pointing to another rise in 2027.\n\nHigher US rates can make the dollar and US bonds more attractive, which may pull some money away from markets like India, HDFC Sky noted.\n\nAsian tech shares fell on doubts about returns from AI investments, HDFC Sky reported.",
+      "implications": {
+        "you": "US rates don't directly change your home loan EMI or FD rate. Those follow the RBI, which raised its repo rate on 4 December. But a strong dollar after the Fed can weaken the rupee, making foreign travel, fees abroad and imported goods costlier.",
+        "markets": "If the Fed signals more hikes in 2027 than expected, foreign investors may pull some money from Indian shares. If its tone is softer, markets could cheer.",
+        "economy": "Higher US rates can slow the US economy, which is a big buyer of Indian IT services and other exports.",
+        "prices": "No direct effect on everyday prices in India."
+      },
+      "watch": "The Fed's decision, its projections for 2027 and the Fed chair's comments, all overnight. Then the reaction of Indian shares and the rupee on Thursday morning.",
+      "terms": [
+        "Federal Reserve",
+        "Rate hike",
+        "Basis point",
+        "CME FedWatch",
+        "S&P 500",
+        "Dow Jones",
+        "Nasdaq",
+        "Nikkei 225",
+        "Kospi",
+        "US Treasury yield",
+        "Valuation",
+        "EMI",
+        "Repo rate"
+      ],
+      "explainers": {
+        "like12": "Every country has a main bank that sets how expensive it is to borrow money. In India it's the RBI. In America it's called the Federal Reserve, or the Fed.\n\nPrices in America are still going up too quickly. To slow that down, the Fed is expected to make borrowing a little more expensive. It will announce this while most of India is asleep, around half past midnight.\n\nAlmost everyone already expects the increase. So people are more curious about what the Fed says about next year.\n\nIn other Asian countries today, shares of tech companies fell. Some people worry that companies are spending too much money on AI and won't earn enough back. It's a bit like a shop spending lakhs on decorations without knowing if more customers will come.",
+        "real_life": "Sunita, 34, is a software tester in Bengaluru. Her company does most of its work for American clients.\n\nThe Fed's decision won't change her car loan EMI. That depends on the RBI and her bank. But it can affect her in two quieter ways.\n\nFirst, if US rates stay high for longer, American companies may spend more carefully, including on Indian IT projects. That can affect hiring and pay rises in her industry over time.\n\nSecond, if the dollar gets stronger, the rupee may weaken. That would make the family's planned trip to Singapore next year a bit more expensive.\n\nNeither effect is immediate. One Fed meeting rarely changes much on its own, but the direction over months matters."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Block deal",
+    "explanation": "Most share trading happens in small pieces. You buy 10 shares, someone else sells 50, and the exchange matches buyers and sellers all day long.\n\nBut sometimes a big investor, like a foreign fund or a company's founder, wants to sell crores of shares at once. If they simply dumped them on the normal market, the price would crash before they finished selling, and they'd get a poor price.\n\nA block deal solves this. The seller, usually with the help of an investment bank, lines up a few large buyers in advance, such as mutual funds or insurance companies. Then the whole lot changes hands in one trade, in a special window on the exchange. The price is usually a little below the market price, a discount that rewards buyers for taking such a large lot.\n\nBlock deals are reported publicly, so everyone can see who sold. Headlines often focus on the seller, but the buyers matter too: strong demand from big buyers can be a sign of confidence in the company.",
+    "example": "On Tuesday, two funds linked to GQG Partners sold about 56 crore Adani Power shares, a 2.91% stake, for ₹10,153 crore at an average of ₹181.12 each. Because GQG is a foreign investor, it pushed the day's foreign selling figure to ₹10,230 crore. But Indian mutual funds were reported to be big buyers, and domestic institutions bought ₹14,879 crore that day. Adani Power fell about 5.5%, while the Nifty barely moved.",
+    "takeaway": "A block deal is one big pre-arranged trade between large investors. It can create huge buying or selling headlines, so always check who was on the other side."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Wednesday?",
+      "options": [
+        "Both fell more than 1%",
+        "Both rose slightly: Sensex up 0.13%, Nifty up 0.11%",
+        "Both rose more than 2%",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 105.51 points to 84,512.45 and the Nifty rose 28 points to 25,963.35, after giving back most of their morning gains."
+    },
+    {
+      "q": "Why did Eternal's shares jump about 6%?",
+      "options": [
+        "It announced a new CEO",
+        "Quick-commerce rivals are cutting discounts, which could improve Blinkit's profits",
+        "The government bought a stake",
+        "It was added to the Sensex"
+      ],
+      "answer": 1,
+      "why": "Reports said rivals like Zepto and Flipkart cut discounts and Swiggy's Instamart may scale back in about 10 cities, so investors expect less competition for Blinkit."
+    },
+    {
+      "q": "What is a block deal?",
+      "options": [
+        "A trade that the exchange blocks",
+        "One large pre-arranged trade of shares between big investors",
+        "A ban on selling a company's shares",
+        "A type of fixed deposit"
+      ],
+      "answer": 1,
+      "why": "Block deals let big investors buy or sell a large lot in one go, in a special exchange window, without pushing the price around too much."
+    },
+    {
+      "q": "Foreign investors sold a net ₹10,230 crore on Tuesday. What was the main reason?",
+      "options": [
+        "Panic about India's economy",
+        "One big block deal: GQG-linked funds sold an Adani Power stake worth ₹10,153 crore",
+        "A new tax on foreign investors",
+        "The RBI ordered them to sell"
+      ],
+      "answer": 1,
+      "why": "Almost all of the day's foreign selling came from the Adani Power block deal. Domestic institutions bought ₹14,879 crore the same day."
+    },
+    {
+      "q": "The rupee moved from 92.64 to 92.54 per dollar. What does that mean?",
+      "options": [
+        "The rupee got slightly stronger",
+        "The rupee got weaker",
+        "Petrol prices fell by 10 paise",
+        "The RBI fixed a new rate"
+      ],
+      "answer": 0,
+      "why": "A lower number means fewer rupees are needed for one dollar, so the rupee strengthened a little, helped by softer oil prices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends choppy trade 106 pts higher, Nifty at 25,963 ahead of FOMC decision",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-9-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bank-stocks-today-ipo-today-126120900085_1.html"
+    },
+    {
+      "title": "HDFC Sky: Market close report, December 9, 2026",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision"
+    },
+    {
+      "title": "HDFC Sky: Sectoral snapshot, December 9, 2026: IT stocks rise amid global AI selloff",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-9-2026-it-stocks-rise-amid-global-ai-selloff-consumer-durables-drag"
+    },
+    {
+      "title": "Nation Press: Sensex rises 105 points to 84,512 ahead of US Fed decision",
+      "url": "https://www.nationpress.com/business/sensex-edges-up-105-points-ahead-of-fed-call"
+    },
+    {
+      "title": "Liquide: Nifty gains 28 points to 25,963, Sensex rises 106 points as IT stocks lead gains",
+      "url": "https://blog.liquide.life/share-market-today-nifty-gains-28-points-to-25-963-sensex-rises-106-points-as-it-stocks-lead-gains/"
+    },
+    {
+      "title": "Kotak Neo: Eternal share price surges over 6% to hit fresh 52-week high as competition in quick commerce eases",
+      "url": "https://www.kotakneo.com/news/stocks/eternal-share-price-surges-over-6-percent-to-hit-fresh-52-week-high-as-competition-in-quick-commerce-eases/"
+    },
+    {
+      "title": "Kotak Neo: Adani Power share price recovers after 5.5% fall as GQG-linked funds sell stake worth ₹10,153 crore",
+      "url": "https://www.kotakneo.com/news/stocks/adani-power-share-price-recovers-after-5-5-percent-fall-as-gqg-linked-funds-sell-stake-worth-10153-crore/"
+    },
+    {
+      "title": "Bloomberg: ICICI Prudential, SBI Funds said to buy into Adani Power sale",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/icici-prudential-sbi-funds-said-to-buy-into-adani-power-sale-gqg-partners"
+    },
+    {
+      "title": "DT Next (PTI): Rupee rises 10 paise to close at 92.54 against US dollar",
+      "url": "https://www.dtnext.in/news/business/rupee-rises-10-paise-to-close-at-9254-against-us-dollar"
+    },
+    {
+      "title": "HDFC Sky: Oil prices today, December 9, 2026: Brent declines 0.3% as US inventory build weighs",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+    },
+    {
+      "title": "CNBC: Treasury yields edge lower ahead of Fed interest rate decision",
+      "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "Kiplinger: December Fed meeting live updates and commentary",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "52-week high",
+      "definition": "The highest price a share or index has reached in the past year.",
+      "more": "Market reports often say a share 'hit a 52-week high', meaning it's trading at its highest price in the last 12 months. It shows strong recent demand, though it doesn't say whether the share is cheap or expensive. Its opposite is the 52-week low. It's like the best score a batsman has made this season: impressive, but no promise about the next innings. Exchanges publish daily counts of how many shares touched 52-week highs and lows, which gives a rough sense of the market's mood."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "Block deal",
+      "definition": "A single large trade of shares between a few big investors, done in a special window on the stock exchange.",
+      "more": "When a big investor wants to buy or sell a very large number of shares, doing it bit by bit on the regular market could swing the price sharply. A block deal lets them do it in one go, usually at a small discount, with large buyers lined up in advance. Exchanges run special windows for these trades, with minimum sizes set by rules that can change. Block deals are publicly reported, so everyone can see who sold. It's like selling a whole truckload of mangoes to one wholesaler rather than basket by basket at the market."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "CME FedWatch",
+      "definition": "A widely quoted tool that uses traders' bets in the futures market to estimate the chance that the US Federal Reserve will change interest rates.",
+      "more": "CME Group runs one of the world's biggest futures exchanges. Its FedWatch tool turns the prices of interest-rate futures into percentages, such as '93.5% chance of a rate hike in December'. It does not predict what the Fed will do; it shows what traders are betting. It's like a betting market on a cricket match: it reflects the crowd's view, which can change quickly. Market reports quote it to explain why shares, gold or currencies moved on expectations about US interest rates."
+    },
+    {
+      "term": "Consumer durables",
+      "definition": "Long-lasting goods people buy for the home or themselves, such as appliances, electronics, watches and jewellery.",
+      "more": "Consumer durables are things you don't buy every week: fridges, TVs, air conditioners, watches and jewellery. Because they cost more and can be postponed, sales depend heavily on how confident families feel about their money. Think of a household that delays buying a new washing machine when petrol and school fees go up. The Nifty Consumer Durables index tracks listed makers of such goods, like Titan. When news says 'consumer durables led the fall', it usually means investors fear people will cut back on these purchases."
+    },
+    {
+      "term": "Crude inventories",
+      "definition": "The amount of crude oil and fuel held in storage, closely watched in the US through weekly reports.",
+      "more": "Every week, the US publishes figures showing how much crude oil, petrol and diesel is held in storage tanks. If stocks rise more than expected, it suggests supply is plentiful or demand is weak, which tends to push oil prices down. If they fall sharply, prices often rise. Traders worldwide watch these numbers because the US is one of the biggest oil users and producers. It's like checking the stock in a kirana store's back room: a full room means no rush to reorder, an empty one means prices may go up."
+    },
+    {
+      "term": "Dark store",
+      "definition": "A small warehouse, closed to walk-in shoppers, that stocks goods only for fast online delivery.",
+      "more": "Dark stores are the backbone of quick-commerce apps. They look like a small supermarket inside, but no customers walk in. Workers pick items from the shelves as soon as an order arrives on the app, and a rider takes it to your home. Because they sit inside neighbourhoods, deliveries can take just minutes. Companies often report how many dark stores they have as a sign of growth, and closing stores in some cities can signal cost-cutting. Think of it as a kitchen in a cloud kitchen, but for groceries instead of food."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Dow Jones",
+      "definition": "A US stock index of 30 large American companies, one of the world's most watched market numbers.",
+      "more": "The Dow Jones Industrial Average, usually just 'the Dow', tracks 30 big US companies such as Apple, JPMorgan and Coca-Cola. It is one of the oldest stock indices in the world. Indian news reports mention it because what happens on Wall Street overnight often sets the mood for Asian and Indian markets the next morning. It is like checking the weather in a big neighbouring city before you step out. The S&P 500, which covers 500 companies, and the tech-heavy Nasdaq are the other two US indices you will often see quoted."
+    },
+    {
+      "term": "Downgrade",
+      "definition": "When a brokerage lowers its rating on a share, for example from 'buy' to 'hold' or 'sell'.",
+      "more": "Brokerages publish research reports with ratings like buy, add, hold, reduce or sell, plus a target price. A downgrade means the analyst has become less positive, perhaps because demand is weakening or the share already looks expensive. A 'double downgrade' skips a step, such as going straight from buy to sell. It's like a food critic cutting a restaurant from four stars to two. Shares often fall on downgrade news because many investors read these reports, but ratings are opinions and analysts are often wrong."
+    },
+    {
+      "term": "EBITDA",
+      "definition": "Earnings before interest, tax, depreciation and amortisation: a measure of profit from a company's core operations.",
+      "more": "EBITDA strips out loan interest, taxes and accounting charges for the wear and tear of assets, so it shows how much a business earns from its day-to-day work. It's useful for comparing companies with different amounts of debt or different tax situations. 'Adjusted EBITDA' removes some further items the company considers one-off or non-cash, so check what's excluded. Think of it as a shopkeeper's earnings before paying the bank EMI on the shop loan or the taxman. A business can have positive EBITDA but still make a final loss."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency in terms of another, such as how many rupees buy one US dollar.",
+      "more": "The exchange rate tells you how much of your own money you need to buy foreign money. If one US dollar costs ₹93, the rate is 93. If it moves to 92.50, the rupee has strengthened, because a dollar now costs less; if it moves to 93.50, the rupee has weakened. The rate affects the cost of imports like oil and phones, foreign travel, studying abroad and the earnings of exporters. It's like the price of onions at the mandi: it changes every day with supply and demand. News reports quote it most evenings."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Gross order value",
+      "definition": "The total value of all orders placed on a platform, before discounts, refunds and other deductions.",
+      "more": "Delivery and e-commerce companies report gross order value (GOV) or similar measures like net order value (NOV) to show how much is being bought through their apps. It's not the company's revenue: the company keeps only a fee or margin from each order. If customers buy ₹500 of groceries on an app, that ₹500 counts towards order value, but the app's own income might be a small slice of it. Fast growth in order value shows the platform is getting more popular, but investors also check whether each order is profitable."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it alongside Japan's Nikkei."
+    },
+    {
+      "term": "Margin",
+      "definition": "The share of each rupee of sales that a company keeps as profit after its costs.",
+      "more": "If a shop sells goods worth ₹100 and is left with ₹8 after paying for stock, rent, salaries and other costs, its margin is 8%. Investors watch margins closely because a company can grow sales fast but still lose money if margins are thin or negative. Discounts, price wars and rising costs squeeze margins; less competition and higher fees can widen them. In news reports you'll see terms like 'margin expansion', meaning the company is keeping a bigger slice of each sale, or 'margin pressure', meaning it is keeping less."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Mutual fund",
+      "definition": "A pool of money from many investors that a professional manager invests in shares, bonds or both.",
+      "more": "A mutual fund collects money from thousands of people and invests it on their behalf. Each investor owns 'units' whose value rises or falls with the fund's investments. It's like a group of friends pooling money to buy a big box of sweets and sharing them in proportion to what each paid. Most Indian SIPs go into mutual funds. Funds charge a small yearly fee. When you move money from one fund to another, the tax system usually treats it as selling one investment and buying another, which can create a tax bill."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when they describe 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "PSU bank",
+      "definition": "A public sector bank: a bank in which the government owns the majority stake, such as SBI, Bank of Baroda or Punjab National Bank.",
+      "more": "PSU stands for public sector undertaking, meaning a company mostly owned by the government. PSU banks like SBI, Canara Bank and Union Bank of India are listed on the stock exchange, so the public owns the rest of their shares. The Nifty PSU Bank index tracks 12 of them. Their shares can swing more than private banks' because investors react to government policy, interest rates and loan quality. It's like a big government-run cooperative that also has outside shareholders. On days of heavy selling, PSU bank shares are often among the biggest fallers."
+    },
+    {
+      "term": "Quarter",
+      "definition": "A three-month period. Indian companies report results every quarter.",
+      "more": "India's financial year runs from April to March, so the quarters are April–June (Q1), July–September (Q2), October–December (Q3) and January–March (Q4). Companies listed on stock exchanges must publish results every quarter, showing sales, costs and profit. News reports compare a quarter with the same quarter last year ('year-on-year') or with the previous quarter ('quarter-on-quarter'). For example, 'Q2 FY27' means July–September 2026, part of the financial year ending March 2027. It's like a report card that comes four times a year instead of once."
+    },
+    {
+      "term": "Quick commerce",
+      "definition": "Apps that deliver groceries and daily items in about 10–30 minutes, such as Blinkit, Zepto, Swiggy Instamart and Flipkart Minutes.",
+      "more": "Quick commerce, often shortened to q-commerce, works by keeping stock in small warehouses close to where customers live, so a delivery rider can reach you within minutes. It has grown very fast in Indian cities, but it's expensive to run: companies pay for warehouses, riders and, often, big discounts to win customers. That's why investors watch closely for signs of fewer discounts or higher fees, which can mean better profits. It's like a kirana shop that runs to your door, but at a huge scale and backed by investor money."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Realty",
+      "definition": "Short for real estate: companies that build and sell homes, offices and malls.",
+      "more": "Realty companies such as DLF, Godrej Properties and Lodha build housing and commercial property. The Nifty Realty index tracks the listed ones. Their shares are very sensitive to interest rates, because most homebuyers take loans: when EMIs rise, fewer people buy flats. They also swing a lot because their profits arrive in lumps as projects are completed. It's like a mango seller whose income depends on one season. News reports often say 'realty stocks led the fall' on days when worries about rates or inflation rise."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Valuation",
+      "definition": "How expensive a share or market is compared with what the company earns or owns.",
+      "more": "A share's price alone doesn't tell you if it is cheap or costly. Valuation compares the price with measures like profit, often using the price-to-earnings or P/E ratio. When prices rise much faster than profits, investors say valuations are 'stretched'. It's like a flat in your city whose price has doubled while rents stayed the same: buyers start to wonder if it's worth it. Worries about stretched valuations of AI-related companies have recently led to sharp falls in US and Asian tech shares."
+    },
+    {
+      "term": "Winning streak",
+      "definition": "A run of consecutive days, weeks or matches in which something keeps going up or winning.",
+      "more": "In market news, a winning streak means an index such as the Sensex has closed higher than the day before for several sessions in a row. Reporters count the days because long streaks are fairly rare: on most stretches, up days and down days mix. It is like a batsman scoring fifties in five matches in a row. A streak says nothing about what happens next. It can end the following day, and a long run of gains often tempts some investors to sell and lock in profits, which is called profit booking."
+    }
+  ]
+}
