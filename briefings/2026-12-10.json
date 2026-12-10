@@ -1,0 +1,650 @@
+{
+  "date": "2026-12-10",
+  "session_label": "Thursday 10 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 673 points to 83,839 and the Nifty slid to 25,719, ending a four-day rise, after the US Fed raised rates by 0.25 point and signalled at least two more hikes in 2027; Encube Ethicals listed about 44% above its IPO price and the rupee fell 17 paise to 92.75.",
+  "mood": "Jittery",
+  "mood_note": "A broad sell-off. Every sector fell as investors digested a tougher-than-hoped message from the US Fed, and IT shares gave back part of a strong four-day run. A bumper IPO listing and Swiggy's rally were the bright spots.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "A correction: yesterday we gave the rupee's provisional close as 92.54. PTI now reports that it finally closed Wednesday at 92.58, so today's 92.75 is a 17-paise fall from there.",
+    "The US Fed decision we were waiting for came early on Thursday India time: a 0.25-point hike, as expected, with a signal of more to come (see story 2).",
+    "After Tuesday's huge block-deal selling, foreign investors turned net buyers on Wednesday, buying ₹3,412.23 crore of Indian shares."
+  ],
+  "one_minute": [
+    "The Sensex fell 672.68 points (0.80%) to 83,839.77 and the Nifty 50 fell 243.90 points (0.94%) to 25,719.45, ending a four-day winning streak. Every major sector fell; media, IT and metal fell most.",
+    "The US Fed raised its key rate by 0.25 point to 4.00–4.25% and its projections point to at least two more hikes in 2027. Japan and South Korea's markets still rose.",
+    "Encube Ethicals listed at ₹945 on the NSE, about 44% above its ₹657 IPO price, and ended near ₹996 on the BSE.",
+    "Swiggy rose nearly 8% during the day as it confirmed Instamart is scaling back in some smaller cities.",
+    "The rupee fell 17 paise to 92.75 per dollar; Brent crude was about $90 a barrel."
+  ],
+  "big_picture": "Last night's news from America set the tone. The US Federal Reserve raised interest rates, which everyone expected, but also signalled that it will probably raise them at least twice more next year. That was a tougher message than some investors hoped for.\n\nHigher US interest rates make America a more attractive place to park money, which can draw foreign investors away from markets like India. So Indian shares fell across the board, the rupee weakened and gold dipped. IT shares, which had jumped in the last four days, gave back some gains, and Reliance kept sliding.\n\nIt wasn't all gloom. Encube Ethicals had a blockbuster stock market debut, and Swiggy rose sharply as the costly 10-minute delivery war shows signs of cooling. And on Wednesday, foreign investors were actually big buyers of Indian shares, a reminder that one day's mood doesn't set the trend.",
+  "chain": [
+    {
+      "label": "US Fed raises rates by 0.25 point",
+      "note": "The new range is 4.00–4.25%, and officials signal at least two more hikes in 2027."
+    },
+    {
+      "label": "Worry about foreign money",
+      "note": "Higher US rates can pull global investors' money towards the US and away from markets like India."
+    },
+    {
+      "label": "Dollar firms, rupee slips",
+      "note": "The rupee falls 17 paise to 92.75 per dollar."
+    },
+    {
+      "label": "Profit booking in IT and Reliance",
+      "note": "Nifty IT falls 1.85% after a four-day rally; Reliance falls about 3.5%."
+    },
+    {
+      "label": "Sensex and Nifty fall about 1%",
+      "note": "Every major sector ends lower, ending the Nifty's four-day winning streak."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,839.77",
+      "change": "-672.68 (-0.80%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It had its biggest fall in several sessions."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,719.45",
+      "change": "-243.90 (-0.94%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It ended a four-day winning streak."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "",
+      "change": "-0.66%",
+      "direction": "down",
+      "what_it_is": "This tracks the biggest bank shares. Banks fell less than the Nifty."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "62,281.35",
+      "change": "-0.88%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 medium-sized companies. They fell about as much as the big indices."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "19,922.50",
+      "change": "-0.88%",
+      "direction": "down",
+      "what_it_is": "This tracks 100 smaller companies. They also fell."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "-1.85%",
+      "direction": "down",
+      "what_it_is": "India's main technology companies. They gave back part of an 8.8% four-day rally."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.75",
+      "change": "-17 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs (provisional). A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90.3",
+      "change": "about +0.7%",
+      "direction": "up",
+      "what_it_is": "The global oil price benchmark, per barrel, during Indian trading hours."
+    },
+    {
+      "name": "US Fed rate",
+      "value": "4.00–4.25%",
+      "change": "+0.25 point",
+      "direction": "up",
+      "what_it_is": "The US central bank's main interest rate range, raised early on Thursday India time."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-673-nifty-at-25719-after-fed-hike",
+      "category": "Stock market",
+      "title": "Sensex falls 673 points to 83,839 and the Nifty ends at 25,719 after the US Fed raises rates and hints at more",
+      "tldr": "The Sensex fell 672.68 points, or 0.80%, to 83,839.77, and the Nifty 50 fell 243.90 points, or 0.94%, to 25,719.45. That ended the Nifty's four-day winning streak. Every major sector index fell, led by media, IT and metal shares. Reliance Industries, JSW Steel and HCL Technologies were among the biggest drags.",
+      "what_happened": "The Sensex closed 672.68 points, or 0.80%, lower at 83,839.77, and the Nifty 50 ended 243.90 points, or 0.94%, lower at 25,719.45, according to HDFC Sky and DSIJ. It was the Nifty's first fall in five sessions.\n\nSelling was broad. None of the 12 sector indices tracked by DSIJ ended higher. Nifty Media fell 2.09%, Nifty IT 1.85% and Nifty Metal 1.64%. Nifty Bank fell 0.66%. The Nifty Midcap 100 and Nifty Smallcap 100 both fell 0.88%.\n\nAmong Nifty 50 shares, Reliance Industries fell about 3.5%, its fourth straight fall, HDFC Sky reported. JSW Steel fell about 3.2%, and HCL Technologies and Infosys also fell. Bharat Electronics rose about 1.7%, and Grasim and Mahindra & Mahindra rose about 1%.",
+      "simple_explanation": "The market's two main scoreboards had their worst day in a while. The trigger came from America overnight: the US central bank, the Federal Reserve, raised interest rates and said it may raise them twice more next year.\n\nIT shares, which had risen sharply over the last four days, gave back part of those gains. Reliance, India's biggest company by value, kept falling after a big run-up in November.\n\nWhen big companies like Reliance fall, they pull the whole Sensex and Nifty down with them, because they carry so much weight in these indices.",
+      "analogy": "Imagine a cricket team that has won four matches in a row. Then the weather report says the next few games will be played in heavy rain. Nobody has lost yet, but the fans get a bit nervous and some leave early. Today's fall was partly that kind of nervousness about higher interest rates ahead.",
+      "why": "Vinod Nair, head of research at Geojit Investments, said the Fed kept a hawkish (tough-on-inflation) tone even though the hike itself was expected, and that the prospect of more US hikes raised concerns about foreign money flowing into India.\n\nDSIJ noted that the RBI's own recent rate rise, to 6%, adds to the worry that interest rates are rising both at home and abroad. Profit booking after a four-day rally also played a part. IT shares had gained 8.8% over the previous four sessions, HDFC Sky said, so some investors cashed in.\n\nReliance has fallen 7.6% so far in December after rising nearly 19% in November, HDFC Sky reported. Reports did not point to any company-specific news behind the fall.",
+      "implications": {
+        "you": "A Nifty 50 index fund fell about 0.9% today, so a ₹1 lakh holding lost roughly ₹900 on paper. That's still well within normal day-to-day swings. SIPs carry on as usual, and a lower price simply buys a few more units.",
+        "markets": "The Nifty is back below 26,000, a level it couldn't break this week. Investors will watch US inflation data due late tonight India time and whether foreign investors keep buying.",
+        "economy": "A one-day market fall doesn't change the economy. The bigger story is that interest rates are rising both in India and the US, which can slowly cool spending and business borrowing.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "Whether the Nifty steadies on Friday, and how markets react to US inflation numbers due late on Thursday night India time.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Winning streak",
+        "Sectoral index",
+        "Nifty IT",
+        "Midcap",
+        "Smallcap",
+        "Heavyweight stock",
+        "Hawkish",
+        "Federal Reserve",
+        "Repo rate",
+        "Profit booking",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "The Sensex and Nifty are scoreboards that add up the share prices of India's biggest companies. Today both went down by almost 1%.\n\nWhy? Last night America's central bank, which is like America's money manager, made borrowing money a little more expensive. It also said it might do this twice more next year. When money gets costlier to borrow in America, some big investors keep more of their money there instead of sending it to countries like India.\n\nIT companies like HCL and Infosys fell. They had gone up a lot in the past four days, so some people sold to lock in their gains. Reliance, India's biggest company, also fell for the fourth day in a row.",
+        "real_life": "Arjun is a 29-year-old sales executive in Lucknow. He puts ₹3,000 a month into a Nifty 50 index fund through a SIP and has about ₹1.2 lakh in it.\n\nToday the Nifty fell about 0.9%, so his fund dropped by roughly ₹1,100 on paper. He sees a red headline on his phone and wonders whether to stop his SIP.\n\nBut nothing has really changed for him. The fall came after four days of gains, and his next SIP instalment will simply buy units at a slightly lower price. A one-day drop like this matters only if he needs to take money out this week, which he doesn't. His plan is for the next ten years."
+      }
+    },
+    {
+      "id": "us-fed-raises-rates-to-4-4-25-signals-two-more-hikes",
+      "category": "Global markets",
+      "title": "US Fed raises its key rate by 0.25 point to 4.00–4.25% and signals at least two more rises in 2027; Asian markets rise anyway",
+      "tldr": "As expected, the US Federal Reserve raised its main interest rate by 0.25 percentage point to a range of 4.00–4.25%. All voting officials agreed. Its projections point to at least two more hikes in 2027. Wall Street swung but ended roughly flat, while markets in Japan and South Korea rose on Thursday.",
+      "what_happened": "The US Federal Reserve raised its benchmark rate by 25 basis points, or 0.25 percentage point, to a range of 4.00–4.25%, announcing the decision early on Thursday India time. The vote was unanimous, HDFC Sky reported. The Fed's projections point to at least another 0.5 percentage point of rises in 2027, and DSIJ reported that 8 of 18 officials projected a third hike next year.\n\nFed Chair Kevin Warsh called inflation 'too high', HDFC Sky reported. Wall Street swung sharply after the announcement but ended roughly where it started. The 10-year US Treasury yield briefly touched about 4.99% before easing to about 4.96%.\n\nAsian markets rose on Thursday. Japan's Nikkei 225 closed at 59,814.04, and South Korea's Kospi rose about 2%, led by chipmakers. Reports linked this to an upbeat forecast from US chipmaker Broadcom and to the hike having been widely expected.",
+      "simple_explanation": "The Federal Reserve is America's central bank, like the RBI is ours. It raises interest rates when prices are rising too fast, because costlier loans make people and companies spend a little less.\n\nThe hike itself was no surprise. What mattered was the hint about next year: most Fed officials think they'll need to raise rates at least twice more.\n\nIndia was hit harder than its neighbours today. Japan and South Korea rose, helped by good news for chip companies, which India's market doesn't have many of.",
+      "analogy": "Think of a strict school principal who announces that homework will increase from next week. Everyone expected that. But then the principal adds, 'and probably twice more next term'. It's that second sentence that makes students groan.",
+      "why": "The Fed is worried that US inflation, the pace at which prices rise, is still too high. Raising rates is its main tool to bring it down.\n\nHigher US rates matter for India because they make American bonds more attractive. Big global investors can earn a good return there with little risk, so some may move money out of countries like India, analysts said. That can weigh on Indian shares and the rupee.\n\nAsian markets in Japan and South Korea rose because chip shares there got a lift from Broadcom's forecast, and investors felt the Fed news was already priced in, reports said.",
+      "implications": {
+        "you": "This doesn't directly change your loan or FD rates; those follow the RBI. But a tougher US Fed can make the RBI more cautious about cutting rates, so the recent rise in Indian loan rates may last a while.",
+        "markets": "Foreign investors may be choosier about putting money into India while US rates are rising. Investors now watch US inflation data due on Thursday and the Bank of Japan's meeting on 17–18 December.",
+        "economy": "Higher global interest rates can slow world growth, which matters for Indian exporters and IT companies that earn from US clients. The effect builds slowly, over months.",
+        "prices": "A stronger dollar can make imports like oil, electronics and gold a little costlier in rupees. Today's effect is small."
+      },
+      "watch": "US consumer inflation (CPI) figures for November, due late on Thursday India time, and the Bank of Japan's decision on 17–18 December, where a Reuters poll found all 70 economists expect a hike to 1.5%.",
+      "terms": [
+        "Federal Reserve",
+        "Rate hike",
+        "Basis point",
+        "Dot plot",
+        "Inflation",
+        "US Treasury yield",
+        "Nikkei 225",
+        "Kospi",
+        "Emerging markets",
+        "CPI",
+        "Bank of Japan"
+      ],
+      "explainers": {
+        "like12": "Every country has a central bank that acts like the money manager for the whole country. In India it's the RBI. In America it's the Federal Reserve, or the Fed.\n\nWhen things in shops get expensive too fast, the Fed makes borrowing money a bit costlier. Then people borrow and spend a little less, and prices calm down.\n\nLast night the Fed did exactly that, which everyone expected. But it also said it will probably do it twice more next year. That worried investors, because when America pays more interest, some of the world's money prefers to stay there.\n\nFunnily, Japan and South Korea's markets went up today, because their chip companies got good news. India doesn't have many chip companies, so it missed out.",
+        "real_life": "Sunita, 41, is a software tester at an IT services company in Hyderabad. Most of her company's clients are in the US.\n\nThe Fed's hike doesn't change her home loan EMI; that depends on the RBI and her bank. But it touches her in two quieter ways.\n\nFirst, if higher US rates slow American businesses, her company's clients may trim tech spending next year, which can affect pay hikes and hiring. That's a slow, uncertain effect, not something that happens overnight.\n\nSecond, the rupee weakened today. That makes her family's planned trip abroad slightly costlier, and imported phones and laptops could cost a bit more over time. On the other hand, her company earns in dollars, which a weaker rupee helps."
+      }
+    },
+    {
+      "id": "encube-ethicals-lists-44-percent-above-ipo-price",
+      "category": "IPOs",
+      "title": "Drugmaker Encube Ethicals lists about 44% above its IPO price of ₹657 and ends its first day near ₹996",
+      "tldr": "Shares of Encube Ethicals, a pharmaceutical company, started trading on Thursday at ₹945 on the NSE, 43.84% above the IPO price of ₹657. They rose further during the day and ended at about ₹996 on the BSE. The ₹2,830.79-crore IPO had been subscribed 81.84 times.",
+      "what_happened": "Encube Ethicals listed at ₹945 on the NSE, a premium of 43.84% over its issue price of ₹657, and at ₹950 on the BSE, a premium of 44.6%, Free Press Journal reported. During the day the shares moved between ₹908 and ₹1,026.80. BSE data showed them at ₹996.15 at the end of trading, roughly 52% above the issue price.\n\nThe ₹2,830.79-crore IPO was subscribed 81.84 times overall, meaning investors asked for nearly 82 times as many shares as were on offer. The whole issue was an offer for sale of about 4.31 crore shares: promoter Mehul Madhusudan Shah and investor Frontier Investment Holdings sold part of their holdings, so none of the money goes to the company itself.\n\nOther IPOs are open this week. Incred Holdings' issue, which closes on Friday, had been subscribed 0.66 times by Thursday noon, ipomarket.in reported.",
+      "simple_explanation": "An IPO is when a company sells its shares to the public for the first time. People apply, and if they're lucky they get shares at a fixed price. Then the shares start trading on the stock exchange.\n\nEncube's shares started trading today at a much higher price than the IPO price, because far more people wanted them than there were shares to go around. Someone who got shares at ₹657 saw them worth about ₹996 by evening.\n\nBut because demand was so high, most applicants got few or no shares at all.",
+      "analogy": "It's like tickets for a hugely popular concert. The official price is ₹657, but 82 people want every ticket. The few who get one can resell it outside the venue for much more. A first-day jump like this is that resale price.",
+      "why": "Demand was strong because investors were keen on the company and its business, which drew bids worth many times the issue size. When far more people want shares than are available, many disappointed applicants buy on the first day of trading instead, pushing the price up.\n\nThe grey market premium, an unofficial pre-listing price, had hinted at a listing near ₹896, but the shares opened higher than that. The rise came on a day when the wider market fell, which shows that a single company's demand can differ sharply from the overall mood.",
+      "implications": {
+        "you": "If you applied and got shares, you have a big gain on paper. If you didn't, it's a reminder that hugely oversubscribed IPOs mean most small investors get few or no shares. A strong first day says nothing about long-term returns.",
+        "markets": "A strong listing tends to boost interest in upcoming IPOs, which can draw even more applications to the next issues.",
+        "economy": "No direct effect. Because this was entirely an offer for sale, the money went to the selling shareholders, not into new factories or hiring.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether Encube's shares hold their first-day gains, and how demand turns out for IPOs closing this week.",
+      "terms": [
+        "IPO",
+        "Issue price",
+        "Listing gain",
+        "Oversubscribed",
+        "Offer for sale",
+        "Promoter",
+        "Grey market premium"
+      ],
+      "explainers": {
+        "like12": "Imagine your school canteen started selling a new snack, and only 100 packets were available. But 8,200 students wanted one! Only a few lucky ones would get it.\n\nThat's what happened with Encube Ethicals, a company that makes medicines. It offered its shares to the public at ₹657 each, but almost 82 times as many people wanted them as there were shares.\n\nToday the shares started trading on the stock exchange. Because so many people still wanted them, the price shot up to about ₹996 by the end of the day. The lucky ones who got shares made a nice profit on paper. Most people who applied didn't get any at all.",
+        "real_life": "Neha, 33, is a primary school teacher in Ahmedabad. A colleague told her about the Encube IPO, and she applied for one lot, the minimum, using money from her savings account. The amount was blocked in her account for a few days.\n\nWith the issue subscribed nearly 82 times, she didn't get any shares, and the blocked money came back. Her colleague did get a lot and saw a gain of several thousand rupees on paper by evening.\n\nNeha feels she missed out. But IPO allotment in hugely popular issues is mostly a lottery, and first-day jumps don't always last. Her regular SIP, which runs every month whatever happens to IPOs, remains the steadier part of her savings."
+      }
+    },
+    {
+      "id": "swiggy-extends-rally-as-instamart-scales-back-in-smaller-cities",
+      "category": "Companies",
+      "title": "Swiggy rises nearly 8% during the day in a falling market as it confirms Instamart is scaling back in some smaller cities",
+      "tldr": "Swiggy shares jumped nearly 8% during Thursday's trade to as high as ₹196.39 on the BSE, extending Wednesday's rally, even as the wider market fell. Swiggy confirmed that its Instamart grocery delivery arm is 'recalibrating' in some smaller cities. Eternal, owner of Zomato and Blinkit, rose about 2%.",
+      "what_happened": "Swiggy shares rose nearly 8% during Thursday's trade to a high of ₹196.39 on the BSE, Business Standard reported, a second straight day of sharp gains. On Wednesday they had jumped about 10% during the day. Eternal, which owns Zomato and Blinkit, rose about 2% on Thursday after hitting a 52-week high on Wednesday.\n\nSwiggy confirmed that Instamart, its 10-minute grocery delivery service, is recalibrating its presence in select smaller markets, mainly tier-2 and tier-3 cities, Goodreturns reported. Earlier reports said Instamart may pull back from about 10 smaller cities.\n\nNot everyone is convinced. Brokerage JM Financial said shrinking weak markets could be prudent but raised questions about management's growth plans, and kept a 'reduce' rating with a target price of ₹200, Goodreturns reported.",
+      "simple_explanation": "Swiggy and Zomato's owner Eternal compete fiercely in quick commerce, which means delivering groceries in about 10 minutes. That race has cost both companies a lot of money in discounts and new warehouses.\n\nNow Swiggy says it is scaling back in some smaller cities where the business wasn't paying off. Investors liked that, because it suggests less money-burning and a calmer fight. So Swiggy shares rose even on a bad day for the market.",
+      "analogy": "Think of two tea stalls on the same street, each offering bigger and bigger discounts to steal customers. Both are losing money. When one owner decides to close a loss-making second stall in a quieter lane, both owners can stop slashing prices quite so much.",
+      "why": "Investors see the pull-back as a sign that the costly competition in quick commerce is easing, which could help both Swiggy's and Eternal's profits over time. Swiggy's shares had recently fallen to a record low, Bloomberg reported, so part of the bounce may also be bargain-hunting.\n\nAnalysts remain divided. JM Financial's 'reduce' rating means it thinks the shares could do worse than the market from here.",
+      "implications": {
+        "you": "If you live in a smaller city that loses Instamart, you may have fewer options for 10-minute deliveries. In big cities, less fierce competition may slowly mean fewer deep discounts on grocery apps.",
+        "markets": "Investors will watch whether rivals like Zepto and Flipkart Minutes also cut back, which would confirm the price war is cooling.",
+        "economy": "Shutting dark stores in smaller cities can mean fewer jobs for delivery riders and warehouse staff there, though no job numbers have been reported.",
+        "prices": "Fewer discounts on quick-commerce apps could make some grocery orders slightly costlier over time. Today's direct effect is small."
+      },
+      "watch": "Any update from Swiggy on which cities Instamart is leaving, and whether other quick-commerce companies follow.",
+      "terms": [
+        "Quick commerce",
+        "Dark store",
+        "Tier-2 city",
+        "52-week high",
+        "Brokerage",
+        "Analyst rating",
+        "Target price"
+      ],
+      "explainers": {
+        "like12": "You know those apps that bring milk, chips or a phone charger to your door in about 10 minutes? Swiggy's Instamart and Zomato's Blinkit are two of them.\n\nTo win customers, these companies gave big discounts and built lots of small warehouses called dark stores. That cost them a lot of money, especially in smaller cities where people order less.\n\nNow Swiggy says it's scaling back in some of those smaller cities. Investors were happy, because it means the company may lose less money. So Swiggy's share price went up a lot today, even though most other shares fell.\n\nIt's like a shop that stops opening branches where hardly anyone comes in, so it can focus on the busy ones.",
+        "real_life": "Ravi, 27, works at a bank branch in Jabalpur, a smaller city. He often orders groceries on Instamart after work because it's quick and has had good discounts.\n\nIf Instamart cuts back in cities like his, he may have to switch to another app or go back to the local kirana store. That's a small inconvenience, but it might also mean paying a little more without the deep discounts.\n\nHis friend Pooja in Mumbai may notice something different: fewer big discounts over time, as companies try to make money instead of chasing customers.\n\nFor Ravi's savings, nothing changes. Unless he owns Swiggy shares directly, the move doesn't affect his mutual funds in any meaningful way."
+      }
+    },
+    {
+      "id": "rupee-falls-17-paise-to-92-75-foreign-investors-bought-wednesday",
+      "category": "Rupee and money flows",
+      "title": "Rupee falls 17 paise to 92.75 per dollar after the Fed hike; foreign investors bought ₹3,412 crore of Indian shares on Wednesday",
+      "tldr": "The rupee fell 17 paise to 92.75 against the US dollar (provisional), ending a three-day winning run, as the Fed's hike lifted demand for dollars. Brent crude was about $90 a barrel. Gold opened lower on MCX. On Wednesday, foreign investors were net buyers of ₹3,412.23 crore of Indian shares.",
+      "what_happened": "The rupee settled at 92.75 against the US dollar (provisional), down 17 paise from Wednesday's close of 92.58, PTI reported. It ended a three-day winning streak. The dollar index, which measures the dollar against six major currencies, was at 104.76, up 0.11%. Brent crude futures were at $90.32 a barrel, up 0.69%, Free Press Journal reported.\n\nGold opened lower in India. The February gold contract on MCX opened ₹381 lower at ₹1,29,701 per 10 grams, Business Standard reported, before recovering some ground later in the morning.\n\nOn Wednesday, foreign institutional investors (FIIs) were net buyers of ₹3,412.23 crore of Indian shares, and domestic institutional investors (DIIs) were net sellers of ₹654.44 crore, according to exchange data reported by DSIJ and Free Press Journal. Thursday's figures were not yet available when this was written.",
+      "simple_explanation": "The rupee got a little weaker today. It now takes ₹92.75 to buy one US dollar, up from ₹92.58 on Wednesday.\n\nWhen US interest rates rise, the dollar tends to get stronger, because investors want to hold dollars to earn that higher interest. That pushes currencies like the rupee down.\n\nGold also dipped at first. Gold pays no interest, so when interest rates rise, some investors prefer to hold interest-paying assets instead.",
+      "analogy": "Think of the dollar and the rupee on a seesaw. When America raises its interest rates, it's like a heavier child sitting on the dollar's side: the dollar goes up and the rupee goes down a little.",
+      "why": "Forex traders said the Fed's tougher outlook and strong demand for dollars pushed the rupee down, PTI reported. The sharp fall in Indian shares and firmer oil prices added pressure.\n\nWednesday's foreign buying of ₹3,412 crore followed Tuesday's heavy selling of over ₹10,000 crore, which was mostly one Adani Power block deal. Analysts said the prospect of more US rate hikes could make foreign investors more cautious about India in the coming weeks.",
+      "implications": {
+        "you": "A 17-paise move is small. It makes things priced in dollars, like a foreign holiday, a child's overseas tuition or an imported phone, very slightly costlier. If a family member abroad sends you money, you get a little more in rupees.",
+        "markets": "HDFC Securities' Dilip Parmar sees support for the dollar near ₹92.20 and resistance near ₹93.00, HDFC Sky reported. Foreign investment flows will be a key driver.",
+        "economy": "A weaker rupee raises the cost of imports like oil, but helps exporters such as IT and pharma companies earn more rupees for each dollar.",
+        "prices": "With Brent near $90 and the rupee a bit weaker, there's no immediate change to petrol or diesel prices, which are set separately. Gold prices in shops may move slightly."
+      },
+      "watch": "Thursday's foreign investor figures, published in the evening, and whether the rupee holds below 93 per dollar.",
+      "terms": [
+        "Paise",
+        "Provisional",
+        "Exchange rate",
+        "Dollar index",
+        "Brent crude",
+        "Barrel",
+        "MCX",
+        "FII",
+        "DII",
+        "Net buyer",
+        "Net seller",
+        "Block deal"
+      ],
+      "explainers": {
+        "like12": "Money from different countries has a price, just like apples. Today one US dollar cost ₹92.75. Yesterday it cost ₹92.58. So the rupee got a tiny bit weaker.\n\nWhy? America made borrowing more expensive last night. That means people who keep their money in dollars earn more interest. So lots of people want dollars, and when something is in demand, its price goes up.\n\nGold also dropped a little in the morning, because gold doesn't earn any interest, and higher interest makes other things look more attractive.\n\nOne good bit of news: on Wednesday, big foreign investors put more than ₹3,400 crore into Indian shares.",
+        "real_life": "Farhan, 45, runs a small mobile phone shop in Kochi. He buys most of his stock from distributors who import phones and accessories.\n\nWhen the rupee weakens, imported goods slowly get a bit costlier. A 17-paise move on one day won't change his prices, but if the rupee keeps slipping for months, his distributor may raise prices and Farhan may have to pass some of that on.\n\nOn the bright side, his cousin works in Dubai and sends money home every month. With a weaker rupee, each transfer is worth slightly more in rupees.\n\nFor Farhan's savings in an FD and a small SIP, today's rupee move makes no real difference."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Dot plot",
+    "explanation": "Every few months, the US Federal Reserve decides on interest rates. Four times a year, it also publishes a simple chart that markets around the world study very closely: the dot plot.\n\nEach senior Fed official places one dot on the chart for where they think the Fed's main interest rate should be at the end of this year, next year and the year after. The officials' names are not shown, just the dots. Put together, the chart shows what the Fed's leaders are thinking about the future.\n\nThe dot plot is a forecast, not a promise. Officials change their minds as new data on prices and jobs arrives, and the dots often shift from one meeting to the next.\n\nStill, it matters a lot. When the dots point higher, investors expect US interest rates to stay high for longer. That can strengthen the dollar and pull global money towards the US, which affects markets like India.",
+    "example": "On Thursday, India time, the Fed raised its rate to 4.00–4.25%. Its projections pointed to at least two more 0.25-point hikes in 2027, and DSIJ reported that 8 of 18 officials projected a third. Headlines like 'Fed signals two more hikes' came from this chart. That signal, more than the hike itself, was blamed for Thursday's fall in Indian shares and the rupee.",
+    "takeaway": "The dot plot shows where Fed officials expect US interest rates to go. Markets often react more to these dots than to the day's actual rate decision."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Thursday?",
+      "options": [
+        "Both rose about 1%",
+        "Both fell: Sensex down 0.80%, Nifty down 0.94%",
+        "Both fell more than 3%",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 672.68 points to 83,839.77 and the Nifty fell 243.90 points to 25,719.45, ending the Nifty's four-day winning streak."
+    },
+    {
+      "q": "What did the US Federal Reserve do?",
+      "options": [
+        "Cut rates by 0.5 point",
+        "Kept rates unchanged",
+        "Raised its key rate by 0.25 point to 4.00–4.25% and signalled more hikes in 2027",
+        "Stopped publishing forecasts"
+      ],
+      "answer": 2,
+      "why": "The hike was expected. The bigger news was the signal of at least two more hikes next year, which unsettled investors."
+    },
+    {
+      "q": "What is the Fed's dot plot?",
+      "options": [
+        "A chart of each Fed official's forecast for future interest rates",
+        "A list of US companies that will pay dividends",
+        "A map of US banks",
+        "A record of the dollar's daily price"
+      ],
+      "answer": 0,
+      "why": "Each official places a dot for where they expect rates to be in future years. It's a forecast, not a promise."
+    },
+    {
+      "q": "Encube Ethicals' IPO price was ₹657. Where did its shares list on the NSE?",
+      "options": [
+        "₹500",
+        "₹657",
+        "₹945, about 44% higher",
+        "₹2,000"
+      ],
+      "answer": 2,
+      "why": "The shares listed at ₹945 on the NSE, a 43.84% premium, after the IPO was subscribed 81.84 times. They ended the day near ₹996 on the BSE."
+    },
+    {
+      "q": "Why do higher US interest rates tend to weaken the rupee?",
+      "options": [
+        "Because India must pay the US a fee",
+        "Because investors want to hold dollars to earn the higher interest, raising demand for dollars",
+        "Because the RBI prints more rupees",
+        "They have no connection"
+      ],
+      "answer": 1,
+      "why": "Higher US rates make dollar investments more attractive. More demand for dollars pushes the dollar up and the rupee down, as happened on Thursday."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 10, 2026: Nifty, Sensex slide as Fed fear grips markets",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+    },
+    {
+      "title": "DSIJ: Closing Bell: Nifty 50 snaps 4-day streak as US Fed rate outlook hits market sentiment",
+      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-60-points-nifty-50-snap-4-day-streak-as-us-fed-rate-outlook-hits-market-sentiment-60921"
+    },
+    {
+      "title": "ANI: Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "https://www.aninews.in/news/business/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment20261210155558/"
+    },
+    {
+      "title": "Free Press Journal (PTI): Rupee's three-day rally comes to a halt, Fed rate hike dragging currency down to 92.75",
+      "url": "https://www.freepressjournal.in/business/rupees-three-day-rally-comes-to-a-halt-fed-rate-hike-dragging-currency-down-to-9275-against-us-dollar"
+    },
+    {
+      "title": "Deccan Herald: Rupee falls 17 paise to close at 92.75 against US dollar",
+      "url": "https://www.deccanherald.com/business/markets/rupee-falls-17-paise-to-close-at-9275-against-us-dollar-4249252"
+    },
+    {
+      "title": "political.org: Fed unanimously raises rates to 4.00%-4.25%, signals more hikes in 2027",
+      "url": "https://political.org/2026/12/10/fed-unanimously-raises-rates-to-4-00-4-25-signals-more-hikes-in-2027-as-treasury-yields-pull-back/"
+    },
+    {
+      "title": "Toledo Blade (AP): Wall Street swings sharply on worries about interest rates but ends nearly where it began",
+      "url": "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106"
+    },
+    {
+      "title": "Free Malaysia Today: Asian markets stage relief rally after Fed hike",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike"
+    },
+    {
+      "title": "Free Press Journal: Encube Ethicals shares debut at ₹945 with 44% listing gains",
+      "url": "https://www.freepressjournal.in/business/encube-ethicals-takes-dalal-street-by-storm-shares-debut-at-945-with-impressive-44-listing-gains"
+    },
+    {
+      "title": "BSE: Encube Ethicals Ltd share price",
+      "url": "https://www.bseindia.com/stock-share-price/encube-ethicals-ltd/encube/545047"
+    },
+    {
+      "title": "Business Standard: Eternal, Swiggy shares extend rally; gain up to 8% in weak market",
+      "url": "https://www.business-standard.com/amp/markets/news/eternal-swiggy-shares-extend-rally-gain-up-to-8-in-weak-market-126121000549_1.html"
+    },
+    {
+      "title": "Goodreturns: Swiggy clarifies on Instamart's exit from 10 cities",
+      "url": "https://www.goodreturns.in/news/swiggy-clarifies-on-instamarts-exit-from-10-cities-why-swiggys-shares-jumped-10-and-should-you-buy-1552489.html"
+    },
+    {
+      "title": "Business Standard: Gold, silver prices fall on MCX after US Fed raises interest rates",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-on-mcx-after-us-fed-raises-interest-rates-126121000318_1.html"
+    },
+    {
+      "title": "ipomarket.in: Incred Holdings IPO",
+      "url": "https://www.ipomarket.in/ipo/incred-holdings-ipo"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "52-week high",
+      "definition": "The highest price a share or index has reached in the past year.",
+      "more": "Market reports often say a share 'hit a 52-week high', meaning it's trading at its highest price in the last 12 months. It shows strong recent demand, though it doesn't say whether the share is cheap or expensive. Its opposite is the 52-week low. It's like the best score a batsman has made this season: impressive, but no promise about the next innings. Exchanges publish daily counts of how many shares touched 52-week highs and lows, which gives a rough sense of the market's mood."
+    },
+    {
+      "term": "Analyst rating",
+      "definition": "A recommendation from a brokerage's research team, such as 'Buy', 'Hold' or 'Sell', on a company's shares.",
+      "more": "Brokerages and banks employ analysts who study companies and publish views on their shares. A 'Buy' rating means they expect the price to rise, 'Hold' means they expect little change, and 'Sell' means they expect it to fall. They often add a target price for the next 12 months. When a firm starts covering a company for the first time, it is called 'initiating coverage'. These are opinions, not guarantees, and analysts are often wrong. Treat them like a film critic's star rating: useful information, but not a reason on its own to act."
+    },
+    {
+      "term": "Bank of Japan",
+      "definition": "Japan's central bank, which sets interest rates for the Japanese yen. Often shortened to BoJ.",
+      "more": "The Bank of Japan does for Japan what the RBI does for India: it sets the main interest rate and manages the money supply. For many years it kept rates near zero or even below zero, which made Japan a cheap place to borrow money. Investors around the world borrowed in yen and invested elsewhere, including in India. So when the BoJ raises rates, some of that money can flow back to Japan. It's like a cheap lender in your town raising its rates: borrowers everywhere rethink their plans. News reports watch its guidance on future hikes closely."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "Block deal",
+      "definition": "A single large trade of shares between a few big investors, done in a special window on the stock exchange.",
+      "more": "When a big investor wants to buy or sell a very large number of shares, doing it bit by bit on the regular market could swing the price sharply. A block deal lets them do it in one go, usually at a small discount, with large buyers lined up in advance. Exchanges run special windows for these trades, with minimum sizes set by rules that can change. Block deals are publicly reported, so everyone can see who sold. It's like selling a whole truckload of mangoes to one wholesaler rather than basket by basket at the market."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "CPI",
+      "definition": "The consumer price index: a measure of how fast the prices that ordinary households pay are rising. It is the main gauge of inflation.",
+      "more": "The consumer price index tracks the cost of a typical basket of things people buy, such as food, fuel, rent, clothes and services. When the index is, say, 3% higher than a year ago, inflation is 3%. India publishes its CPI, often called retail inflation, every month, and the US does the same. Think of it as tracking the cost of your monthly shopping list over time. In the news, CPI matters because central banks such as the RBI and the US Federal Reserve set interest rates with an eye on it."
+    },
+    {
+      "term": "Dark store",
+      "definition": "A small warehouse, closed to walk-in shoppers, that stocks goods only for fast online delivery.",
+      "more": "Dark stores are the backbone of quick-commerce apps. They look like a small supermarket inside, but no customers walk in. Workers pick items from the shelves as soon as an order arrives on the app, and a rider takes it to your home. Because they sit inside neighbourhoods, deliveries can take just minutes. Companies often report how many dark stores they have as a sign of growth, and closing stores in some cities can signal cost-cutting. Think of it as a kitchen in a cloud kitchen, but for groceries instead of food."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Dot plot",
+      "definition": "A chart the US Federal Reserve publishes showing where each of its officials expects interest rates to be in the coming years.",
+      "more": "Four times a year, each senior Fed official secretly marks one dot for where they think the Fed's main interest rate should be at the end of each year. The Fed publishes all the dots together on one chart. It's a forecast, not a promise, and the dots often move from one meeting to the next. Think of it like asking every member of a family to guess the monthly grocery bill next year: the middle guess tells you a lot. Markets study it closely, and headlines like 'Fed signals two more hikes' usually come from the dot plot."
+    },
+    {
+      "term": "Emerging markets",
+      "definition": "Fast-growing, middle-income economies such as India, Brazil, Indonesia and South Africa, whose markets are seen as riskier than rich countries'.",
+      "more": "Global investors sort countries into groups. Rich countries like the US, Japan and Germany are 'developed markets'. Growing ones like India are 'emerging markets'. These usually offer faster growth but bigger swings, so money flows in when investors feel bold and out when they feel cautious. Higher US interest rates often pull money out of emerging markets, because investors can earn a good return in the US with less risk. It's like a saver choosing between a safe FD and a new local business: when FD rates rise, the business looks less tempting."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency in terms of another, such as how many rupees buy one US dollar.",
+      "more": "The exchange rate tells you how much of your own money you need to buy foreign money. If one US dollar costs ₹93, the rate is 93. If it moves to 92.50, the rupee has strengthened, because a dollar now costs less; if it moves to 93.50, the rupee has weakened. The rate affects the cost of imports like oil and phones, foreign travel, studying abroad and the earnings of exporters. It's like the price of onions at the mandi: it changes every day with supply and demand. News reports quote it most evenings."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Grey market premium",
+      "definition": "An unofficial price that shows how much above the IPO price some people are willing to pay for a share before it lists.",
+      "more": "Before an IPO share starts trading on the exchange, some people informally buy and sell the right to it outside the official system. The extra amount they pay over the issue price is called the grey market premium, or GMP. It is not regulated, not published by the exchanges, and can change daily. It's like a rumour about how good a film will be before release: sometimes right, often wrong. News reports quote GMP as a hint of the likely listing price, but it is no guarantee, and SEBI does not recognise it."
+    },
+    {
+      "term": "Hawkish",
+      "definition": "Describes a central bank, or its message, that leans towards keeping interest rates high or raising them to fight inflation.",
+      "more": "Markets borrow two bird names to describe central banks. A 'hawk' worries most about rising prices and prefers higher interest rates. A 'dove' worries more about jobs and growth and prefers lower rates. So a 'hawkish' message hints that rates may stay high or rise; a 'dovish' one hints at cuts. It's like a strict parent who keeps pocket money tight because prices keep rising, versus a relaxed one who loosens it. News reports often say a decision was a 'hawkish hold': rates unchanged, but with a warning that a hike could come."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Issue price",
+      "definition": "The price per share at which a company sold its shares to investors in its IPO.",
+      "more": "In most Indian IPOs, the company announces a price band, say ₹30 to ₹32, and investors bid within it. The final price, usually the top of the band, is the issue price. Everyone who gets shares pays that price. On listing day, the share's trading price is compared with the issue price to see whether IPO investors gained or lost. Think of it as the MRP printed on a new product at launch: once it hits the open market, what people are willing to pay can be higher or lower."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it alongside Japan's Nikkei."
+    },
+    {
+      "term": "Listing gain",
+      "definition": "The profit IPO investors see when a newly listed share starts trading above its issue price.",
+      "more": "When a company's shares start trading after an IPO, the first price can be higher or lower than the price IPO investors paid. If it's higher, the difference is called a listing gain. It's only a gain on paper unless the investor sells. Listing gains attract many small investors to IPOs, but they're not guaranteed, and some shares list below the issue price. It's like buying a concert ticket at face value and finding it's worth more on the day of the show, or less."
+    },
+    {
+      "term": "MCX",
+      "definition": "The Multi Commodity Exchange of India, where gold, silver, oil and other commodities are traded.",
+      "more": "MCX is India's main exchange for trading commodities such as gold, silver, crude oil, natural gas and metals. Most trading is in futures contracts, which are agreements on a price for a future date. MCX gold prices are a common guide to what jewellers charge, though shop prices also include GST and making charges. It's like a big wholesale mandi for metals and energy. News reports quote MCX gold per 10 grams."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when they describe 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Offer for sale",
+      "definition": "The part of an IPO where existing shareholders sell some of their own shares to the public. The company itself gets no money from this part.",
+      "more": "An IPO can have two parts. In the 'fresh issue', the company creates new shares and keeps the money to spend on its business. In the 'offer for sale' (OFS), existing owners, such as founders or early investors, sell shares they already hold, and the money goes to them. Investors read this split closely: a large OFS can mean early backers want to cash out. It's like the difference between a shop owner raising money to open a new branch, and a partner selling their stake in the existing shop."
+    },
+    {
+      "term": "Oversubscribed",
+      "definition": "When investors apply for more shares in an IPO than are on offer.",
+      "more": "In an IPO, a company offers a fixed number of shares. If investors apply for, say, 10 times that number, the issue is 'oversubscribed 10 times'. Not everyone gets what they applied for: shares are shared out, often by lottery for small investors. High oversubscription shows strong demand, and it often leads to a higher first-day price, but not always. It's like 125 people applying for every seat on a popular train: most won't get a ticket."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Quick commerce",
+      "definition": "Apps that deliver groceries and daily items in about 10–30 minutes, such as Blinkit, Zepto, Swiggy Instamart and Flipkart Minutes.",
+      "more": "Quick commerce, often shortened to q-commerce, works by keeping stock in small warehouses close to where customers live, so a delivery rider can reach you within minutes. It has grown very fast in Indian cities, but it's expensive to run: companies pay for warehouses, riders and, often, big discounts to win customers. That's why investors watch closely for signs of fewer discounts or higher fees, which can mean better profits. It's like a kirana shop that runs to your door, but at a huge scale and backed by investor money."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Target price",
+      "definition": "The price an analyst expects a share to reach, usually within about a year.",
+      "more": "Brokerage firms study companies and publish a target price along with a rating like 'buy', 'outperform' or 'sell'. A target is an educated guess, not a promise, and analysts often change targets as news changes. Different firms can have very different targets for the same share. It's like a weather forecast: useful to know, but it can be wrong. News reports quote target prices often, for example 'Macquarie sees the stock reaching ₹1,965'. Market Primer reports these views but never recommends buying or selling."
+    },
+    {
+      "term": "Tier-2 city",
+      "definition": "A mid-sized Indian city, smaller than the big metros like Mumbai or Delhi, such as Indore, Lucknow or Coimbatore.",
+      "more": "India's cities are often grouped into tiers by size and spending power. Tier-1 means the big metros, such as Mumbai, Delhi, Bengaluru and Chennai. Tier-2 and tier-3 cities are smaller, like Nagpur, Jaipur or Mysuru. Companies use these labels when they talk about where they are growing. Customers in smaller cities often spend less per order, so a service like 10-minute grocery delivery may struggle to cover its costs there. When a company says it is 'recalibrating' in tier-2 and tier-3 cities, it usually means it is shutting or shrinking some operations to cut losses."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Winning streak",
+      "definition": "A run of consecutive days, weeks or matches in which something keeps going up or winning.",
+      "more": "In market news, a winning streak means an index such as the Sensex has closed higher than the day before for several sessions in a row. Reporters count the days because long streaks are fairly rare: on most stretches, up days and down days mix. It is like a batsman scoring fifties in five matches in a row. A streak says nothing about what happens next. It can end the following day, and a long run of gains often tempts some investors to sell and lock in profits, which is called profit booking."
+    }
+  ]
+}
