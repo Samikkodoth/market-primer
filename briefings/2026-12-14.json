@@ -1,0 +1,745 @@
+{
+  "date": "2026-12-14",
+  "session_label": "Monday 14 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex ended flat at 84,602 and the Nifty edged up to 25,931 as pharma gains offset a slide in government banks; after the close, data showed retail inflation rising to 6.17% in November, and the rupee rose 32 paise to 92.19 after India and Canada concluded a trade deal.",
+  "mood": "Cautious",
+  "mood_note": "A tug-of-war with no winner. Investors waited for the evening's inflation figure, government banks fell on a court ruling, and medicine makers rose. More shares fell than rose, even though the main indices barely moved.",
+  "reading_minutes": 13,
+  "since_yesterday": [
+    "A correction: on Friday we gave the rupee's provisional close as 92.45. Reports now put Friday's final close at 92.51, so today's 92.19 is a 32-paise gain from there.",
+    "Foreign investors turned sellers on Friday, after two days of buying: a net ₹444.45 crore of shares sold (see story 5).",
+    "The inflation figure we said to watch came out this evening: 6.17% for November, still above the RBI's 6% limit (see story 2)."
+  ],
+  "one_minute": [
+    "The Sensex fell 2.64 points to 84,602.55 and the Nifty 50 rose 9.70 points (0.04%) to 25,931.50. Pharma, healthcare and realty rose; PSU banks, FMCG and IT fell. More shares fell than rose.",
+    "Retail inflation rose to 6.17% in November from 6.09% in October, the second month above the RBI's 6% limit. Food inflation was 9.04%.",
+    "Government bank shares fell up to 5% after the Supreme Court ordered pensions for eligible retired bank officers to be revised in line with RBI pensioners.",
+    "India and Canada concluded talks on a trade deal that would cut or remove tariffs on over 95% of their trade. The rupee rose 32 paise to 92.19 per dollar (provisional).",
+    "OYO parent PRISM's ₹3,350-crore IPO was 71% subscribed by day two, with the retail portion booked 1.24 times. It closes on 15 December."
+  ],
+  "big_picture": "Today was a day of waiting, and of news that pulled in different directions.\n\nInvestors spent the trading day waiting for one number: India's retail inflation for November, which came out after the market closed. It showed prices rising 6.17% from a year ago, above the RBI's 6% comfort limit for the second month in a row. That makes it unlikely the RBI will cut interest rates soon, and more rate rises are possible.\n\nMeanwhile, a Supreme Court ruling on pensions hit government bank shares, while medicine makers and property companies rose. The main indices ended almost unchanged.\n\nThere was good news on trade. India and Canada finished negotiating a deal to cut most tariffs between them, which helped the rupee strengthen. And OYO's parent company drew strong interest from small investors in its IPO.",
+  "chain": [
+    {
+      "label": "Inflation data due after the close",
+      "note": "Traders hold back, waiting to see if prices are still rising fast."
+    },
+    {
+      "label": "Court ruling hits government banks",
+      "note": "The Supreme Court orders pension revisions; PSU bank shares fall up to 5%."
+    },
+    {
+      "label": "Pharma and property shares rise",
+      "note": "Sun Pharma gains 3.32%; realty and healthcare indices rise over 1%."
+    },
+    {
+      "label": "Indices end flat",
+      "note": "Sensex down 2.64 points, Nifty up 9.70; more shares fall than rise."
+    },
+    {
+      "label": "Inflation comes in at 6.17%",
+      "note": "Above the RBI's 6% limit for a second month, keeping pressure on interest rates."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,602.55",
+      "change": "-2.64 (0.00%)",
+      "direction": "flat",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It ended almost exactly where it began."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,931.50",
+      "change": "+9.70 (+0.04%)",
+      "direction": "flat",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It briefly crossed 26,000 in the morning."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "9,593.90",
+      "change": "-2.59%",
+      "direction": "down",
+      "what_it_is": "Government-owned banks. All 12 fell after the Supreme Court's pension ruling."
+    },
+    {
+      "name": "Nifty Pharma",
+      "value": "30,623.25",
+      "change": "+1.32%",
+      "direction": "up",
+      "what_it_is": "India's biggest medicine makers. Sun Pharma led with a 3.32% gain."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "-0.07%",
+      "direction": "flat",
+      "what_it_is": "Smaller companies. Roughly flat; midcaps also ended largely unchanged."
+    },
+    {
+      "name": "India VIX",
+      "value": "15.01",
+      "change": "about +1%",
+      "direction": "up",
+      "what_it_is": "The market's 'fear gauge'. A small rise, showing slightly more nervousness."
+    },
+    {
+      "name": "Retail inflation (Nov)",
+      "value": "6.17%",
+      "change": "from 6.09% in Oct",
+      "direction": "up",
+      "what_it_is": "How much more everyday goods and services cost than a year ago. The RBI aims for 4%."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.19",
+      "change": "+32 paise",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs (provisional). A lower number means a stronger rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$85.73",
+      "change": "+1.13%",
+      "direction": "up",
+      "what_it_is": "The global oil price benchmark, per barrel, in futures trade. Up slightly after Friday's four-month low."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-flat-nifty-25931-psu-banks-fall-pharma-rises",
+      "category": "Stock market",
+      "title": "Sensex ends flat at 84,602 and the Nifty edges up to 25,931 as pharma gains offset a slide in government banks",
+      "tldr": "The Sensex slipped just 2.64 points to 84,602.55 and the Nifty 50 rose 9.70 points (0.04%) to 25,931.50 after a choppy day. Pharma, healthcare and property shares rose; government-owned banks, FMCG and IT fell. More shares fell than rose.",
+      "what_happened": "The Sensex closed at 84,602.55, down 2.64 points, and the Nifty 50 closed at 25,931.50, up 9.70 points or 0.04%, reports said. Both opened higher, and the Nifty touched 26,046.40 early on, but selling soon set in. The Sensex was down as much as 474 points at one stage before recovering by the close, HDFC Sky reported.\n\nAngel One data showed Nifty Realty up 1.46%, Nifty Healthcare up 1.37% and Nifty Pharma up 1.32%. Nifty PSU Bank fell 2.59%, the worst sector (see story 3), while Nifty IT fell 0.74% and Nifty FMCG 0.71%. The Nifty Midcap 100 slipped 0.03% and the Nifty Smallcap 100 0.07%. India VIX rose about 1% to 15.01.\n\nSun Pharma was the top Nifty gainer, up 3.32%, followed by Hindalco (2.13%), Bajaj Auto and HDFC Life (1.75% each). Trent fell 1.89%, ITC 1.60%, Tata Motors Passenger Vehicles 1.44%, IndiGo 1.34% and Infosys 1.23%. On the NSE, 1,391 shares rose and 2,224 fell.",
+      "simple_explanation": "Imagine a tug-of-war where both teams pull equally hard. The rope barely moves, even though everyone is sweating. That was the market today.\n\nOn one side, medicine makers and property companies rose. On the other, government banks fell sharply after a court ruling, and big consumer companies like ITC and IT firms like Infosys slipped.\n\nThe main scoreboards ended almost exactly where they started. But underneath, more shares fell than rose, so most investors had a slightly worse day than the headline numbers suggest.",
+      "analogy": "Think of a class average that stays the same after an exam. A few students did much better and a few did much worse, so the average didn't move. To know how the class really did, you'd look at how many improved and how many slipped. Today, more slipped.",
+      "why": "Reports said traders were cautious ahead of India's retail inflation figure, which was due after the market closed (see story 2), and as oil bounced back from Friday's four-month low (see story 5). After Friday's 765-point jump, the market was also catching its breath, NationPress reported.\n\nThe Supreme Court's pension ruling hit government banks (story 3). HDFC Sky linked a 4.4% fall in Hero MotoCorp to a government proposal to make anti-lock brakes compulsory on two-wheelers, which could raise their cost.\n\nPharma and property shares are often bought on uncertain days. Experts quoted by NationPress also said interest-rate decisions by the European, British and Japanese central banks later this week could affect foreign money flows into India.",
+      "implications": {
+        "you": "A Nifty 50 index fund barely moved today. A ₹1 lakh holding changed by only about ₹40 on paper. Your SIP carries on as usual; flat days like this are very common.",
+        "markets": "The Nifty is still stuck just below 26,000. HDFC Sky noted the Nifty is down 0.8% so far in December, after a big rise in November. Weak breadth today suggests smaller shares are struggling more than the big names.",
+        "economy": "A flat day for shares says very little about the economy. The inflation figure released this evening (story 2) is the more important economic news.",
+        "prices": "No effect on everyday prices from today's market move."
+      },
+      "watch": "How shares react on Tuesday to today's inflation figure, and whether the Nifty can finally close above 26,000.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Nifty PSU Bank",
+        "Nifty Pharma",
+        "Realty",
+        "Midcap",
+        "Smallcap",
+        "India VIX",
+        "Market breadth",
+        "Defensive stocks",
+        "Heavyweight stock",
+        "Index fund",
+        "SIP",
+        "ECB",
+        "Bank of Japan"
+      ],
+      "explainers": {
+        "like12": "The Sensex and Nifty are like scoreboards that add up the share prices of India's biggest companies. Today they ended almost exactly where they started on Friday.\n\nBut that doesn't mean nothing happened. Some companies, like Sun Pharma, which makes medicines, went up nicely. Others, like government-owned banks, went down a lot, because a court told them to pay their retired workers more pension.\n\nThe ups and downs cancelled each other out on the scoreboard. If you counted every company, though, more of them went down than up. So it was a slightly gloomy day for most shares, even though the big scoreboard looked calm.",
+        "real_life": "Arjun is a 29-year-old software tester in Pune. He puts ₹3,000 a month into a Nifty 50 index fund through a SIP, and also owns a few shares of Punjab National Bank that his uncle suggested.\n\nToday his index fund hardly changed. But his PNB shares fell about 4%, so they lost a little value on paper.\n\nThis shows why the index alone doesn't tell you how your own money did. A fund spread across 50 companies moves gently, while a single share can swing a lot on one piece of news, like today's court ruling. Arjun's SIP continues next month as usual."
+      }
+    },
+    {
+      "id": "retail-inflation-rises-to-6-17-percent-in-november",
+      "category": "Economy",
+      "title": "Retail inflation rises to 6.17% in November, staying above the RBI's 6% upper limit for a second month",
+      "tldr": "Prices of everyday goods and services were 6.17% higher in November than a year earlier, up from 6.09% in October, government data released on Monday evening showed. Food inflation rose to 9.04%. Wholesale inflation eased to 11.92% as oil got cheaper.",
+      "what_happened": "India's retail inflation, measured by the consumer price index (CPI), rose to 6.17% in November from 6.09% in October, provisional data from the statistics ministry showed on Monday, Forbes India reported. It is the second straight month above 6%, the top of the RBI's comfort band.\n\nFood inflation rose to 9.04% from 8.94%. Inflation was 6.74% in villages and 5.46% in towns and cities. Restaurant and accommodation services saw the fastest price rise, at 10.73%. The figures use the new CPI series with 2024 as the base year.\n\nSeparately, wholesale inflation, which tracks prices businesses pay, eased to 11.92% in November from 12.29% in October, mainly because crude oil got cheaper.\n\nThe RBI raised its repo rate by 0.50 percentage points to 6% on 4 December, after a 0.25-point rise in October. Its next policy meeting is in February 2027.",
+      "simple_explanation": "Inflation tells you how much more things cost compared with a year ago. A figure of 6.17% means a basket of things a typical family buys, like food, rent, transport and school fees, costs about ₹106 today for every ₹100 it cost last November.\n\nThe RBI wants this number near 4%, and gets worried when it goes above 6%. It has now been above 6% for two months in a row.\n\nFood is the biggest worry: food prices are about 9% higher than a year ago. The good news is that cheaper oil is starting to cool prices at the wholesale level.",
+      "analogy": "Think of a pressure cooker. The RBI is watching the gauge, and 6% is the line where the whistle should blow. The needle crossed it last month and moved a little further this month. The RBI has already turned the flame down twice by raising interest rates, and is now waiting to see if that's enough.",
+      "why": "Aditi Nayar, chief economist at ICRA, said the rise was broad-based, with prices climbing in 10 of the 12 categories. ICRA expects inflation to rise further in December before slowly easing, helped by base effects and cooling prices of precious metals. Nayar flagged a weak monsoon and low water levels in reservoirs as risks that could push food prices higher.\n\nWholesale inflation eased because the price of crude oil and natural gas has fallen sharply in recent weeks.",
+      "implications": {
+        "you": "Your monthly grocery and eating-out bills are likely higher than last year. Food costing about 9% more hits household budgets hardest. If you have a floating-rate home loan, the RBI's two recent rate rises may already be pushing up your EMI.",
+        "markets": "High inflation makes the RBI less likely to cut rates soon. ICRA expects the repo rate could go up to 6.25%, with another rise possible in February or April 2027 if inflation stays above 6%.",
+        "economy": "Inflation above 6% eats into what people can buy with their salaries. Under India's inflation-targeting rules, if inflation stays above 6% for three quarters in a row, the RBI must formally explain to the government why it missed its target.",
+        "prices": "Food, restaurant meals and services are rising fastest. Cheaper oil is helping at the wholesale level, but that can take months to reach shop prices, and only if oil stays low."
+      },
+      "watch": "December's inflation figure, due in mid-January, and whether oil stays low enough to ease the pressure.",
+      "terms": [
+        "Retail inflation",
+        "CPI",
+        "Food inflation",
+        "Inflation target",
+        "Wholesale inflation",
+        "Repo rate",
+        "MPC",
+        "Basis point",
+        "EMI",
+        "Fixed deposit",
+        "Real interest rate"
+      ],
+      "explainers": {
+        "like12": "Imagine your favourite samosa cost ₹20 last year. If it costs about ₹21.25 now, its price has gone up by about 6%. That rise in prices over a year is called inflation.\n\nThe government checks the prices of hundreds of things every month, like vegetables, milk, bus tickets and haircuts. In November, everything together cost 6.17% more than a year before. Food went up even more, by about 9%.\n\nThe RBI, India's big money manager, wants prices to rise only slowly, about 4% a year. When they rise faster than 6%, it worries, because families find it harder to afford things. To slow prices down, the RBI has been making loans more expensive.",
+        "real_life": "Sunita is a 38-year-old school administrator in Lucknow. She spends about ₹12,000 a month on groceries and vegetables for her family of four.\n\nWith food prices about 9% higher than a year ago, the same shopping list now costs her roughly ₹1,000 more each month than last November. Her salary rose 5% this year, so her pay hasn't kept up with her kitchen bill.\n\nShe also has a ₹20 lakh home loan linked to the repo rate. The RBI's recent rate rises mean her bank may raise her EMI or extend her loan tenure. On the plus side, the interest on her new fixed deposits is likely higher now."
+      }
+    },
+    {
+      "id": "psu-bank-shares-fall-after-supreme-court-pension-ruling",
+      "category": "Banking",
+      "title": "Government bank shares fall up to 5% after the Supreme Court orders a revision of pensions for retired bank officers",
+      "tldr": "The Nifty PSU Bank index fell 2.59%, the worst of the day, after a Supreme Court ruling on Friday told state-run banks to revise pensions for eligible retired officers in line with RBI pensioners. Union Bank fell 5% and PNB 4%.",
+      "what_happened": "Shares of government-owned banks fell sharply on Monday, the first trading day after the Supreme Court ruled on pensions for retired bank officers. Reports said the court directed banks to revise the pensions of eligible retirees in line with revisions made for retired RBI officers.\n\nUnion Bank of India fell 5%, Punjab National Bank 4%, Canara Bank 3.6%, Bank of Baroda 2% and SBI 1.2%, HDFC Sky reported. The Nifty PSU Bank index fell 2.59%, with all 12 of its banks ending lower, Angel One data showed. It was the weakest of the major sector indices.\n\nBrokerage ICICI Securities said the ruling could add to the banks' pension-related costs and weigh on their profits, Moneycontrol reported.",
+      "simple_explanation": "Many older bank officers retired with a pension, a fixed monthly payment for life. The Supreme Court has now said some of them should get their pensions raised, to match what retired RBI officers get.\n\nThat means the banks will have to pay more money every month to these retirees, and possibly arrears too. Money paid out as pensions is money that doesn't count as profit.\n\nInvestors who own bank shares expect a share of the profits. When profits look set to shrink, they sell, and the share price falls. That's what happened today.",
+      "analogy": "Imagine a company that promised its old employees a monthly cheque for life. A court now says those cheques must be bigger. The company's current owners get less of the earnings, so the value of owning the company drops a little. That's why bank shares fell.",
+      "why": "Investors worried about extra costs for the banks. Reports have not yet given a reliable figure for the total cost across banks, and banks may need to set money aside, called a provision, to cover it.\n\nThe size of the share fall differed from bank to bank, partly because each bank has a different number of eligible retirees and different finances. SBI, the biggest, fell the least.",
+      "implications": {
+        "you": "If you bank with SBI, PNB or another government bank, your deposits are not affected by this ruling. If you are a retired bank officer, or have a parent who is, it may mean a higher pension; check with the bank or your association for details.",
+        "markets": "Today's fall shows how a single court ruling or policy change can quickly move a whole group of related shares.",
+        "economy": "Little direct effect on the wider economy. Government banks are well funded, and the extra pension cost is spread over several years and many banks.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether banks disclose how much the ruling will cost them, which may appear in their December-quarter results in January.",
+      "terms": [
+        "PSU bank",
+        "Nifty PSU Bank",
+        "Pension",
+        "Provision"
+      ],
+      "explainers": {
+        "like12": "A pension is money that a company keeps paying you every month after you retire, for the rest of your life.\n\nSome people who used to work as officers in government banks thought their pensions were too low compared with people who retired from the RBI, India's central bank. They went to court, and the Supreme Court agreed with them. Now the banks have to pay them more.\n\nPeople who own shares in these banks were not happy, because money paid out as pensions means less profit left for them. So many sold their shares, and the share prices of banks like Union Bank and PNB dropped by 4 to 5% in one day.",
+        "real_life": "Ramesh is a 71-year-old in Chandigarh who retired as a manager from Punjab National Bank in 1998. He gets a monthly pension from the bank.\n\nThe court ruling could mean his pension is revised upwards, and he might receive some arrears. That's good news for his household budget, though the details and timing will depend on how the bank applies the ruling.\n\nHis granddaughter Priya, a 26-year-old analyst, owns some PNB shares. Hers fell about 4% today. The same ruling helped one family member and slightly hurt the other, which shows how one piece of news can cut both ways."
+      }
+    },
+    {
+      "id": "india-and-canada-conclude-trade-deal-cutting-most-tariffs",
+      "category": "Trade",
+      "title": "India and Canada conclude a trade deal that would cut or remove tariffs on over 95% of trade between them",
+      "tldr": "Prime Ministers Narendra Modi and Mark Carney announced in Ottawa that talks on a Comprehensive Economic Partnership Agreement are finished. Canada would remove duties on almost all Indian goods; India would open up more gradually and protect dairy, poultry and cereals. It is due to be signed next year.",
+      "what_happened": "India and Canada said they have concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), a kind of free trade deal, during Prime Minister Narendra Modi's visit to Ottawa, reports said. The deal would cut or remove barriers on more than 95% of trade between the two countries. India says it will be signed next year.\n\nCanada will remove import duties on 97.77% of Indian product categories, covering 99.64% of what it buys from India, Al Jazeera reported. Tariffs would go on Indian textiles and clothing (now up to 18%), leather and footwear (20%) and gems and jewellery (up to 8.5%). India will give lower tariffs on 84% of its product lines, many phased in over 5 to 10 years. Potash and timber would enter India duty-free, and India agreed to take some Canadian lentils without duty up to a set limit. India said dairy, poultry and cereals stay protected.\n\nTrade in goods was about $9.7 billion last year, and over $23 billion including services. Shares of textile and seafood exporters rose on Monday, HDFC Sky said.",
+      "simple_explanation": "When India sells a shirt to Canada, Canada charges a tax at its border called a tariff. That makes Indian shirts more expensive for Canadian shops.\n\nThis deal says Canada will remove almost all such taxes on Indian goods. India will also lower many of its taxes on Canadian goods, but more slowly, and it will keep protecting some things its farmers produce, like milk and grains.\n\nThe deal isn't working yet. Talks are finished, but both countries still have to sign it and get it approved. Once that happens, Indian makers of clothes, shoes and jewellery should find it easier to sell in Canada.",
+      "analogy": "Think of two neighbouring towns that used to charge each other's traders a toll at the bridge. They've now agreed to scrap most of the tolls. Traders from both sides will be able to sell more cheaply across the river, though one town is keeping a toll on milk carts to protect its own dairy farmers.",
+      "why": "Relations between the two countries had been poor for several years under the previous Canadian government, Al Jazeera noted, before improving after Mark Carney became prime minister. For Canada, the deal is a way to sell more to a fast-growing market and depend less on the US, whose trade policies have become unpredictable. For India, it opens a market for labour-heavy goods mostly made by smaller firms.\n\nNot everyone is happy. Trade economist Biswajit Dhar told Al Jazeera that farmer groups may object to India allowing some Canadian lentils in duty-free.",
+      "implications": {
+        "you": "No immediate change for you. If you work in textiles, leather, jewellery or seafood, especially in an export hub like Tiruppur, Surat or Kanpur, the deal could mean more orders once it takes effect.",
+        "markets": "Shares of some export companies rose today on hopes of more business. The real effect will take years to show up in their earnings.",
+        "economy": "The two countries are aiming for $50 billion of trade by 2030. Canada has also committed to promote over $100 billion of investment in India over 15 years, reports said. These are goals, not guarantees.",
+        "prices": "Over time, duty-free potash could lower costs for fertiliser makers, and cheaper Canadian lentils could help keep dal prices in check, but these effects are likely to be small and gradual."
+      },
+      "watch": "When the deal is formally signed, and how farmer groups in India respond to the lentil quota.",
+      "terms": [
+        "Free trade agreement",
+        "CEPA",
+        "Tariff",
+        "Tariff-rate quota",
+        "MSME",
+        "Exporter",
+        "Potash",
+        "Pulses"
+      ],
+      "explainers": {
+        "like12": "Countries often charge a tax on things that come in from other countries. It's called a tariff. It makes foreign goods more expensive.\n\nIndia and Canada have agreed to remove most of these taxes on each other's goods. So Indian T-shirts, shoes and jewellery will become cheaper for people in Canada to buy. That could mean Indian factories get more orders and hire more workers.\n\nIn return, India will make it cheaper to buy some things from Canada, like a mineral used to make fertiliser for farms. But India is keeping some taxes on things like milk and grains, so that Indian farmers don't have to compete with lots of cheap imports.",
+        "real_life": "Lakshmi is a 33-year-old supervisor at a garment factory in Tiruppur that makes cotton T-shirts for export.\n\nRight now, a Canadian store buying her factory's T-shirts pays an import tax of up to 18%, which makes them pricier than shirts from some other countries. Once this deal is signed and in force, that tax would go. Her factory could offer better prices and win more Canadian orders.\n\nFor Lakshmi, that could mean steadier work, more overtime, or even a promotion as the factory grows. But this will take time: the deal still needs to be signed next year and approved, so nothing changes in her pay packet this month."
+      }
+    },
+    {
+      "id": "rupee-rises-32-paise-to-92-19-oil-rebounds-to-about-86",
+      "category": "Currency",
+      "title": "Rupee rises 32 paise to 92.19 per dollar; oil edges up to about $86 a barrel from Friday's four-month low",
+      "tldr": "The rupee closed at 92.19 against the US dollar (provisional), up 32 paise, helped by the India–Canada trade deal, foreign money and cheaper oil. Brent crude rose about 1% to around $86 after Friday's sharp fall. Foreign investors sold a net ₹444.45 crore of shares on Friday.",
+      "what_happened": "The rupee closed at a provisional 92.19 against the US dollar on Monday, up 32 paise from Friday's close of 92.51, PTI reported. It opened at 92.21. The dollar index, which tracks the dollar against six major currencies, was up 0.20% at 105.71.\n\nBrent crude futures rose 1.13% to $85.73 a barrel, PTI said, bouncing back from a four-month low on Friday. HDFC Sky put the rise at 1.4% to about $86.\n\nForeign institutional investors (FIIs) were net sellers of ₹444.45 crore of Indian shares on Friday, provisional exchange data showed, ending two days of buying. Domestic institutional investors (DIIs) bought a net ₹1,272.32 crore. Separately, India's foreign exchange reserves fell $802 million to $698.588 billion in the week to 4 December, RBI data showed.",
+      "simple_explanation": "The rupee's value depends on how many people want dollars versus rupees. Today, more dollars came into India than went out, so the rupee got a little stronger.\n\nTraders gave three reasons. The Canada trade deal made investors feel better about India's exports. Some foreign money kept flowing in. And oil, which India pays for in dollars, is much cheaper than a few weeks ago, even after today's small rise.\n\nA rate of 92.19 means you need ₹92.19 to buy one dollar. Yesterday you needed ₹92.51. So the dollar got slightly cheaper.",
+      "analogy": "Think of the rupee as a cricket team's ranking. One good match, like today's, nudges it up a little. But one match doesn't change its season, which depends on bigger things like oil prices and whether foreign investors keep coming.",
+      "why": "Forex traders credited steady foreign inflows, the India–Canada trade deal and lower crude oil prices, PTI reported. Anuj Choudhary of Mirae Asset Sharekhan expected the rupee to keep a positive tone, but said a strong dollar, driven by US inflation worries and a US Federal Reserve that is raising rates, could limit its gains. He expected the dollar to trade between ₹91.90 and ₹92.50.\n\nOil rose a little today after a big drop last week, when hopes of calm in the conflict involving Iran pulled prices down.",
+      "implications": {
+        "you": "If you are paying for something in dollars, like a foreign course fee or an overseas holiday, it got very slightly cheaper today: on ₹1 lakh worth of dollars, roughly ₹350 less.",
+        "markets": "Foreign investors flipped to selling on Friday, though only a small amount. Their buying or selling in the coming days will matter for both the rupee and large-company shares.",
+        "economy": "A firmer rupee and cheaper oil together lower India's import bill, which helps keep inflation in check. That matters even more now, with inflation above 6% (story 2).",
+        "prices": "Petrol and diesel prices are set by oil companies and the government and do not change with each day's oil move. Today's moves are too small to affect shop prices on their own."
+      },
+      "watch": "Whether the rupee can hold below 92.50, and whether foreign investors return to buying this week.",
+      "terms": [
+        "Rupee appreciation",
+        "Paise",
+        "Provisional",
+        "Forex trader",
+        "Brent crude",
+        "Barrel",
+        "Dollar index",
+        "FII",
+        "DII",
+        "Net seller",
+        "Forex reserves"
+      ],
+      "explainers": {
+        "like12": "Different countries use different money. India uses rupees and America uses dollars. When India buys things from other countries, like oil, it usually has to pay in dollars.\n\nThe exchange rate tells you how many rupees you need for one dollar. Today it was about 92 rupees and 19 paise, which is a little fewer rupees than on Friday. That means the rupee got a bit stronger.\n\nWhy? Oil is cheaper than it was a few weeks ago, so India needs fewer dollars to buy it. And India just made a trade deal with Canada, which made people more hopeful about Indian businesses selling more abroad.",
+        "real_life": "Farhan is a 24-year-old in Kochi who is saving to pay a $2,000 application and deposit fee for a master's course in Canada next month.\n\nAt Friday's rate of 92.51, $2,000 would have cost him about ₹1,85,020. At today's 92.19, it costs about ₹1,84,380, a saving of roughly ₹640.\n\nThat's helpful but small, and the rate could easily move the other way next week. Many people in Farhan's position don't try to guess the perfect day. They either pay when the bill is due, or convert the money in a few smaller amounts to spread out the risk."
+      }
+    },
+    {
+      "id": "oyo-parent-prism-ipo-71-percent-subscribed-on-day-two",
+      "category": "IPO",
+      "title": "OYO parent PRISM's ₹3,350-crore IPO is 71% subscribed by day two, with the retail portion fully booked",
+      "tldr": "The IPO of PRISM, the company behind hotel booking brand OYO, was 71% subscribed by 4 pm on its second day, with the retail portion subscribed 1.24 times. Shares are priced at ₹12–13, bidding closes on 15 December and listing is expected on 18 December.",
+      "what_happened": "The initial public offering of PRISM, OYO's parent company, received bids for about 71% of the shares on offer by 4 pm on Monday, its second day, NSE data cited by Upstox showed. The portion for retail investors was subscribed 1.24 times, the portion for large institutions (QIBs) 71% and the portion for wealthy individuals (NIIs) 35%.\n\nThe ₹3,350-crore issue is made up entirely of new shares, with the money going to the company, mainly to repay debt and for general purposes. The price band is ₹12–13 a share, and the minimum bid is one lot of 1,153 shares, about ₹14,989 at the top price. PRISM had earlier planned a bigger ₹6,650-crore IPO. It raised ₹1,507 crore from anchor investors before the issue opened.\n\nBidding closes on Tuesday, 15 December. Shares are expected to be allotted on 16 December and to list on the NSE and BSE on 18 December.",
+      "simple_explanation": "When a company wants to raise money from the public for the first time, it holds an IPO. People apply for shares at a set price, and once the sale is over, the shares start trading on the stock exchange.\n\nPRISM, which runs OYO hotels, is selling new shares at ₹12 to ₹13 each. After two of three days, people have asked for about 71% of the shares on offer. Ordinary investors have already asked for more than their quota.\n\nMany big investors bid on the last day, so the final numbers often jump on day three.",
+      "analogy": "Think of a new restaurant taking advance bookings for its opening week. By day two, the family section is overbooked while the corporate tables are about two-thirds full. The final count will be known only when bookings close.",
+      "why": "The company is raising money mainly to reduce its debt. Founder and CEO Ritesh Agarwal said the business generated about ₹2,500 crore in operating cash flow last year but paid about ₹1,400 crore in finance costs, and expects the IPO to cut those costs significantly, Upstox reported.\n\nAt the top of the price band, the company would be valued at about ₹22,957 crore after the issue, reports said.",
+      "implications": {
+        "you": "IPO shares are not guaranteed to rise after listing. If an issue is oversubscribed, retail applicants may get shares by lottery, or none. Anyone considering an IPO should read the company's offer document and understand the risks first.",
+        "markets": "A large, well-known company listing tests how much appetite investors have for new issues at a time when the overall market is going sideways.",
+        "economy": "Little direct effect on the wider economy. Using IPO money to repay debt can make a company financially stronger.",
+        "prices": "No effect on everyday prices, including OYO room rates."
+      },
+      "watch": "The final subscription figures when bidding closes on 15 December, and how the shares trade on listing day, 18 December.",
+      "terms": [
+        "IPO",
+        "Price band",
+        "Lot size",
+        "Fresh issue",
+        "Anchor investor",
+        "Subscription",
+        "QIB",
+        "NII",
+        "Retail investor",
+        "Listing",
+        "Valuation",
+        "Operating cash flow",
+        "Finance cost"
+      ],
+      "explainers": {
+        "like12": "OYO is a company that helps people book hotel rooms on their phones. Its parent company, PRISM, now wants to let ordinary people own small pieces of it, called shares. This is called an IPO.\n\nEach share costs ₹12 or ₹13, but you have to buy at least 1,153 of them together, which costs about ₹15,000.\n\nPeople have three days to ask for shares. After two days, ordinary investors have already asked for more than their share. Big investors have asked for about 71% of theirs. The company will use most of the money to pay back loans, so it pays less interest in future.",
+        "real_life": "Kavya is a 31-year-old nurse in Bengaluru who has never applied for an IPO. A colleague mentions the OYO IPO, and Kavya sees it costs about ₹15,000 for one lot.\n\nBefore deciding anything, she learns a few basics. Because the retail portion is already oversubscribed, if she applies she may get one lot by lottery or none at all. If she gets none, her money is unblocked from her bank account.\n\nShe also learns that a share's price can go up or down on listing day. She decides to read the company's offer document and see how the shares do, rather than acting on office chatter. Whatever she chooses, her monthly SIP continues separately."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Free trade agreement (FTA)",
+    "explanation": "A free trade agreement is a deal between countries to cut or remove the taxes and rules that make it harder to buy and sell from each other.\n\nThe main tool is the tariff, a tax charged at the border on imported goods. In an FTA, each country agrees to lower its tariffs on the other's goods, sometimes immediately and sometimes in steps over many years. Modern deals often go further, covering services like IT, investment rules and the movement of professionals. India calls some of these broader deals a CEPA.\n\nEvery country protects some 'sensitive' products. India usually shields dairy, grains and some farm goods to protect farmers' incomes. Some products get a quota instead: a fixed amount can come in tax-free, but anything beyond that pays the normal tariff.\n\nAn FTA goes through stages. First talks are 'concluded', then the deal is 'signed', then each country approves it, and only then does it come 'into force'. That whole process can take a year or more.",
+    "example": "India and Canada said today that talks on their CEPA are concluded. Canada would remove tariffs on 97.77% of Indian product categories, such as clothes and shoes, while India would cut tariffs on 84% of its product lines, many over 5 to 10 years. India kept dairy, poultry and cereals protected, and agreed to a duty-free quota for some Canadian lentils. The deal is to be signed next year.",
+    "takeaway": "A free trade agreement lowers the border taxes between countries so their businesses can sell to each other more cheaply. The benefits arrive slowly, only after the deal is signed and in force."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Monday?",
+      "options": [
+        "Both fell more than 1%",
+        "Almost unchanged: Sensex down 2.64 points, Nifty up 9.70 points",
+        "Both rose more than 1%",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex closed at 84,602.55, down 2.64 points, and the Nifty 50 at 25,931.50, up 9.70 points. Gains in pharma were cancelled out by falls in government banks."
+    },
+    {
+      "q": "What was India's retail inflation in November?",
+      "options": [
+        "4.00%",
+        "5.46%",
+        "6.17%",
+        "9.04%"
+      ],
+      "answer": 2,
+      "why": "Retail inflation was 6.17%, up from 6.09% in October and above the RBI's 6% upper limit. 9.04% was food inflation, and 5.46% was urban inflation."
+    },
+    {
+      "q": "Why did government bank shares fall today?",
+      "options": [
+        "The RBI cut interest rates",
+        "A Supreme Court ruling on pensions for retired bank officers",
+        "The banks reported losses",
+        "Foreign investors bought heavily"
+      ],
+      "answer": 1,
+      "why": "The Supreme Court ordered banks to revise pensions for eligible retired officers in line with RBI pensioners, which could raise their costs and reduce profits."
+    },
+    {
+      "q": "In a free trade agreement, what is a 'tariff-rate quota'?",
+      "options": [
+        "A ban on all imports",
+        "A fixed amount of a product that can come in at low or zero tax, with a higher tax beyond it",
+        "A limit on how many shares foreign investors can buy",
+        "A tax on exports"
+      ],
+      "answer": 1,
+      "why": "Under the India–Canada deal, India agreed to let a fixed quantity of some Canadian lentils in duty-free, while protecting farmers from unlimited cheap imports."
+    },
+    {
+      "q": "What does 'market breadth' tell you on a day like today?",
+      "options": [
+        "How big the biggest company is",
+        "How many shares rose compared with how many fell",
+        "How much foreign investors bought",
+        "The total value of all shares"
+      ],
+      "answer": 1,
+      "why": "The Nifty was flat, but 2,224 shares fell and 1,391 rose on the NSE. That weak breadth shows most shares had a worse day than the headline index suggests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 14, 2026: Sensex, Nifty end flat after volatile session as inflation data looms",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-14-2026-sensex-nifty-end-flat-after-volatile-session-as-inflation-data-looms"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends flat, Nifty at 25,932; realty, pharma indices rise 1% each",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    },
+    {
+      "title": "NationPress (IANS): Sensex flat at 84,602.55, Nifty up 9.70 pts as FMCG drags",
+      "url": "https://www.nationpress.com/business/sensex-nifty-end-flat-as-pharma-offsets-fmcg"
+    },
+    {
+      "title": "Angel One: Top gainers and losers on December 14, 2026",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-14-2026-sun-pharma-and-hindalco-industries-gain-while-trent-drops-over-1"
+    },
+    {
+      "title": "Forbes India: Retail inflation stays above RBI's 6 percent limit for second straight month",
+      "url": "https://www.forbesindia.com/business/economy/retail-inflation-stays-above-rbis-6-percent-limit-for-second-straight-month-article/3001613"
+    },
+    {
+      "title": "Outlook Money: Retail inflation rises to 6.17 per cent in November",
+      "url": "https://www.outlookmoney.com/news/retail-inflation-rises-to-617-per-cent-in-november-food-prices-up-over-nine-per-cent-how-it-affects-your-budget"
+    },
+    {
+      "title": "Business Standard: Nifty PSU Bank index slides over 2%, PNB down 4%: What's behind the fall?",
+      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html"
+    },
+    {
+      "title": "Moneycontrol (via TradingView): PNB, SBI, other PSU bank shares fall up to 4.5% as SC revises pension norms",
+      "url": "https://www.tradingview.com/news/moneycontrol:bd83b95e3094b:0-pnb-sbi-other-psu-bank-shares-fall-up-to-4-5-as-sc-revises-pension-norms-of-retired-govt-bank-officials/"
+    },
+    {
+      "title": "Al Jazeera: India, Canada announce trade deal: How do they each gain?",
+      "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+    },
+    {
+      "title": "CNBC: Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"
+    },
+    {
+      "title": "Daily Excelsior (PTI): Rupee rises 32 paise to close at 92.19 against US dollar",
+      "url": "https://www.dailyexcelsior.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar"
+    },
+    {
+      "title": "AIR News: FIIs sell ₹444 crore, DIIs absorb ₹1,272 crore as Nifty reclaims 25,922",
+      "url": "https://www.airnews.in/articles/7a368f59db-fiis-sell-444-crore-diis-absorb-1-272-crore-as-nifty-reclaims-25-922"
+    },
+    {
+      "title": "Upstox: OYO IPO subscribed so far on Day 2; retail portion fully booked",
+      "url": "https://upstox.com/news/market-news/ipo/oyo-ipo-subscribed-66-so-far-on-day-2-retail-portion-fully-booked/article-205003/"
+    },
+    {
+      "title": "Chittorgarh: Oravel Stays (OYO) IPO details",
+      "url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Anchor investor",
+      "definition": "A large investor, such as a mutual fund or insurer, that commits to buy shares in an IPO a day before it opens to the public.",
+      "more": "Anchor investors are big institutions that agree to buy part of an IPO at a fixed price before ordinary investors can bid. They must hold the shares for a set period before selling. Their participation is meant to show confidence and give the IPO a steady start. It's like a few well-known guests confirming for a wedding early, which reassures others that the event will be good. News reports mention how much a company raised from anchors, but anchor interest doesn't guarantee a good listing."
+    },
+    {
+      "term": "Bank of Japan",
+      "definition": "Japan's central bank, which sets interest rates for the Japanese yen. Often shortened to BoJ.",
+      "more": "The Bank of Japan does for Japan what the RBI does for India: it sets the main interest rate and manages the money supply. For many years it kept rates near zero or even below zero, which made Japan a cheap place to borrow money. Investors around the world borrowed in yen and invested elsewhere, including in India. So when the BoJ raises rates, some of that money can flow back to Japan. It's like a cheap lender in your town raising its rates: borrowers everywhere rethink their plans. News reports watch its guidance on future hikes closely."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "CEPA",
+      "definition": "Comprehensive Economic Partnership Agreement: India's name for a wide-ranging free trade deal that covers goods, services and investment.",
+      "more": "CEPA is the label India uses for some of its broader trade deals, such as with the UAE, and now the one concluded with Canada. 'Comprehensive' means it goes beyond cutting tariffs on goods. It can also cover services like IT, rules on investment, movement of professionals and standards. It's like a long-term rental agreement that covers not just the rent but also parking, maintenance and guests. In the news you will see phrases like 'CEPA talks concluded', which means negotiators have agreed on the text, but it still has to be signed and approved before it takes effect."
+    },
+    {
+      "term": "CPI",
+      "definition": "The consumer price index: a measure of how fast the prices that ordinary households pay are rising. It is the main gauge of inflation.",
+      "more": "The consumer price index tracks the cost of a typical basket of things people buy, such as food, fuel, rent, clothes and services. When the index is, say, 3% higher than a year ago, inflation is 3%. India publishes its CPI, often called retail inflation, every month, and the US does the same. Think of it as tracking the cost of your monthly shopping list over time. In the news, CPI matters because central banks such as the RBI and the US Federal Reserve set interest rates with an eye on it."
+    },
+    {
+      "term": "Defensive stocks",
+      "definition": "Shares of companies whose business tends to stay steady in good times and bad, such as IT services, FMCG and pharma.",
+      "more": "Some companies sell things people keep buying whatever happens to the economy: medicines, soap, tea, or IT services under long contracts. Their profits swing less, so investors treat their shares as a safer place to wait out uncertain times. When investors feel braver, they often sell some of these defensive shares and move into riskier ones, such as small companies, hoping for bigger gains. It's like choosing a dal-chawal thali when you're unsure of a new restaurant, and trying the chef's special once you feel confident. News reports say 'defensives' fell when investors are taking more risk."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "ECB",
+      "definition": "The European Central Bank, which sets interest rates for the countries that use the euro.",
+      "more": "The ECB, based in Frankfurt, Germany, is the central bank for the 20-plus European countries that share the euro, such as Germany, France and Italy. Like the RBI in India, it raises interest rates to fight inflation and cuts them to support growth. Its decisions affect the euro, global bond markets and the flow of money between countries, including into India. It's like the head of a joint family deciding the household budget for everyone. News reports usually mention its 'deposit rate', the main rate it uses to steer borrowing costs."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Exporter",
+      "definition": "A company that sells its goods or services to buyers in other countries.",
+      "more": "An exporter earns money from customers abroad, usually in foreign currency like US dollars, and changes it into rupees. Indian exporters include garment makers in Tiruppur, gem polishers in Surat, IT companies in Bengaluru and drug makers in Hyderabad. When another country cuts its tariffs on Indian goods, exporters can price their products more competitively there. It's like a Diwali sweet shop getting permission to sell in a neighbouring city without paying a toll. A weaker rupee also helps exporters, because each dollar earned converts into more rupees."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Finance cost",
+      "definition": "The interest and related charges a company pays on its borrowings.",
+      "more": "When a company borrows money through loans or bonds, it must pay interest. This shows up in its accounts as finance cost. A company with heavy debt can see much of its operating earnings eaten up by these payments, leaving little profit for shareholders. It's like a family whose salary is fine but whose credit card interest swallows most of it every month. Companies often raise money through an IPO to repay debt, because lower borrowing means lower finance costs and, if all else stays the same, higher profit."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "Food inflation",
+      "definition": "How fast food prices are rising compared with a year earlier.",
+      "more": "Food is a big part of the inflation basket, especially for poorer households who spend a large share of their income on it. Food prices can jump quickly because of poor rains, floods, heatwaves or supply problems, and fall just as quickly after a good harvest. Vegetables like onions and tomatoes swing the most. When food inflation rises, the overall inflation number usually rises too. In the news it is often measured by the Consumer Food Price Index. A kitchen budget that suddenly needs more money for the same thali is food inflation at home."
+    },
+    {
+      "term": "Forex reserves",
+      "definition": "The foreign currencies, gold and similar assets held by the RBI, which it can use to steady the rupee and pay for imports.",
+      "more": "Foreign exchange reserves are India's national savings in other currencies, mostly US dollars, plus gold and some IMF holdings. The RBI publishes the total every Friday, usually with a one-week delay. When the rupee is falling quickly, the RBI can sell some dollars from the reserves to slow the fall, so the total can drop. Think of it as a household's emergency fund kept in a safe: the bigger it is, the more confident everyone feels. News reports often say how many months of imports the reserves could cover."
+    },
+    {
+      "term": "Forex trader",
+      "definition": "Someone at a bank or firm who buys and sells currencies, such as dollars and rupees.",
+      "more": "Forex is short for foreign exchange. Forex traders work at banks and financial firms, buying and selling currencies for companies that need dollars to pay for imports, for investors moving money in or out of India, and for their own bank's account. Because the RBI does not always announce what it does in the currency market on the day, news reports often quote what forex traders say is moving the rupee. Think of them as the regulars at a vegetable mandi who know why prices moved today."
+    },
+    {
+      "term": "Free trade agreement",
+      "definition": "A deal between two or more countries to cut or remove taxes and other barriers on trade with each other.",
+      "more": "In a free trade agreement (FTA), countries agree to lower tariffs, the import taxes they charge on each other's goods, and sometimes to open up services and investment too. Each side usually protects some 'sensitive' products, such as dairy in India's case. Cuts are often phased in over several years. Think of two neighbouring housing societies agreeing to let each other's vendors in without an entry fee. India has FTAs with countries like the UAE, Australia and the UK. News reports often talk about deals being 'concluded' (talks finished), 'signed' and later 'in force' (actually working)."
+    },
+    {
+      "term": "Fresh issue",
+      "definition": "New shares a company creates and sells in an IPO, with the money going to the company itself.",
+      "more": "An IPO can have two parts. In a fresh issue, the company creates new shares and keeps the money raised, usually to repay debt or fund growth. In an offer for sale, existing owners sell some of their shares and keep the money themselves. A 100% fresh issue means all the money goes into the business. It's like a shop owner taking in a new partner who puts cash into the shop, rather than the owner selling part of the shop and pocketing the money."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Inflation target",
+      "definition": "The level of inflation the RBI is asked to aim for: 4%, with an acceptable band of 2% to 6%.",
+      "more": "Under India's inflation-targeting system, the government asks the RBI to keep retail inflation at 4%, while allowing it to move between 2% and 6%. If inflation stays above 6% for three quarters in a row, the RBI has to formally explain why to the government. Think of it like a thermostat set to 24°C that only sounds an alarm if the room goes above 30°C or below 18°C. The target is reviewed every five years, so the exact numbers can change. News reports often describe a reading above 6% as 'breaching the upper tolerance limit'."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Lot size",
+      "definition": "The minimum number of shares you must apply for in an IPO. You can apply only in multiples of it.",
+      "more": "IPO shares are sold in fixed bundles called lots. If the lot size is 49 shares, you must apply for 49, 98, 147 and so on, not 10 or 60. The smallest application therefore costs the lot size multiplied by the price: at ₹305, one lot of 49 shares costs ₹14,945. It's like a shop selling eggs only by the tray, not singly. News reports mention the lot size so readers know the minimum amount needed to apply."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "MPC",
+      "definition": "The Monetary Policy Committee: the six-member RBI panel that decides the repo rate.",
+      "more": "The MPC includes RBI officials and outside experts, and meets several times a year to decide interest rates, mainly to keep inflation near the government's target. Members vote, and the decision and its reasons are announced publicly. It's like a family meeting that decides the household budget after looking at rising grocery bills. News before a meeting is full of economists' predictions, and afterwards reports focus on the decision, the vote split and hints about the next move."
+    },
+    {
+      "term": "MSME",
+      "definition": "Micro, small and medium enterprises: India's millions of smaller businesses, from tailoring units to small factories.",
+      "more": "MSMEs are businesses below certain size limits for investment and turnover. They range from a two-person workshop to a mid-sized factory. India has crores of them, and they employ a very large share of the country's workers, especially in textiles, leather, food processing and handicrafts. They are like the small shops and workshops in every town that together keep the local economy running. Trade deals that cut tariffs on labour-heavy goods are often described as helping MSMEs, because these firms make many of those products and are more sensitive to costs."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Nifty PSU Bank",
+      "definition": "An NSE index that tracks the share prices of 12 government-owned banks, such as SBI, Punjab National Bank and Canara Bank.",
+      "more": "The Nifty PSU Bank index adds up the share prices of the biggest listed banks in which the government owns a majority stake. Because these banks share the same owner and many of the same rules, news that affects one often moves all of them together, like this week's Supreme Court pension ruling. Think of it as a single report card for a whole family of government banks. When reporters say 'PSU banks dragged the market', they usually mean this index fell sharply. It is one of the most volatile sector indices on the NSE."
+    },
+    {
+      "term": "NII",
+      "definition": "Non-institutional investor: a wealthy individual or company that bids more than ₹2 lakh in an IPO, also called an HNI.",
+      "more": "In an Indian IPO, shares are split into separate portions for big institutions (QIBs), ordinary retail investors who bid up to ₹2 lakh, and non-institutional investors, who bid more than that. NIIs are often high-net-worth individuals, family offices or companies investing their own money. Each portion's demand is reported separately. It's like a concert with VIP, general and corporate ticket counters, each with its own queue. When a report says 'the NII portion was 35% subscribed', it means bids in that queue covered about a third of the shares kept for it."
+    },
+    {
+      "term": "Operating cash flow",
+      "definition": "The actual cash a business brings in from its everyday activities, after paying its day-to-day running costs.",
+      "more": "Operating cash flow counts the money that really comes in and goes out from running the business: customers paying, staff and suppliers being paid, and so on. It leaves out borrowing, loan repayments and big investments. It can differ from profit, because profit includes non-cash items. Think of a tiffin service: operating cash flow is the cash left at month-end after buying vegetables, gas and paying the cooks. Investors like to see strong operating cash flow, because it shows a business can fund itself instead of relying on loans."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Pension",
+      "definition": "A regular monthly payment made to a person after they retire, usually by their former employer or the government.",
+      "more": "A pension is money paid every month after someone stops working, so they can meet daily expenses in old age. Some older bank and government employees get a 'defined' pension, where the amount is fixed by a formula linked to their last salary, and the employer must keep paying it for life. Think of it as a promise the employer keeps paying long after the job ends. If a court or rule says the formula must be revised upwards, the employer has to pay more every month, and sometimes back payments too. That is why pension rulings can hit a company's profits."
+    },
+    {
+      "term": "Potash",
+      "definition": "A potassium-rich mineral used mainly to make fertiliser for crops.",
+      "more": "Potash supplies potassium, one of the three main nutrients plants need, alongside nitrogen and phosphorus. India has almost no potash mines of its own, so it imports nearly all of it, and Canada is one of the world's biggest producers. Farmers use potash-based fertiliser to grow healthier crops. It's like a vitamin supplement for soil. When news mentions potash entering India 'at zero duty', it means the import tax is removed, which can lower costs for fertiliser companies, and indirectly for the government, which subsidises fertiliser prices for farmers."
+    },
+    {
+      "term": "Price band",
+      "definition": "The range of prices, from lowest to highest, within which investors can bid for shares in an IPO.",
+      "more": "Before an IPO opens, the company announces a price band, such as ₹290–305 per share. Investors bid for shares at a price inside that range. Once bidding closes, the company fixes the final issue price, usually at the top of the band if demand is strong. It's like a seller saying a used bike will go for somewhere between ₹29,000 and ₹30,500 depending on interest. Most small investors simply bid at the top price (called the 'cut-off') to improve their chance of getting shares."
+    },
+    {
+      "term": "Provision",
+      "definition": "Money a company sets aside from its profits today to cover a cost or loss it expects to pay later.",
+      "more": "When a company knows a bill is coming, such as extra pension payments or loans that may not be repaid, accounting rules ask it to set money aside in advance. This is called making a provision, and it reduces reported profit in the quarter it is made. It's like a family keeping aside part of this month's salary because they know a big school fee is due next term. In bank results, words like 'higher provisions' usually mean lower profits for that quarter, even if the actual cash goes out later."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "PSU bank",
+      "definition": "A public sector bank: a bank in which the government owns the majority stake, such as SBI, Bank of Baroda or Punjab National Bank.",
+      "more": "PSU stands for public sector undertaking, meaning a company mostly owned by the government. PSU banks like SBI, Canara Bank and Union Bank of India are listed on the stock exchange, so the public owns the rest of their shares. The Nifty PSU Bank index tracks 12 of them. Their shares can swing more than private banks' because investors react to government policy, interest rates and loan quality. It's like a big government-run cooperative that also has outside shareholders. On days of heavy selling, PSU bank shares are often among the biggest fallers."
+    },
+    {
+      "term": "Pulses",
+      "definition": "Edible seeds such as lentils, chickpeas, peas and beans: the dal on India's plates.",
+      "more": "Pulses are the dried seeds of certain plants, including masoor, chana, moong, tur and yellow peas. India is the world's biggest consumer of pulses, and it imports some every year to fill the gap between what farmers grow and what people eat. Canada is a major supplier of lentils and yellow peas. Because dal is a daily staple, governments watch pulse prices closely, and import taxes are raised or cut to protect farmers or to cool prices. In the news, pulse imports often come up alongside food inflation."
+    },
+    {
+      "term": "QIB",
+      "definition": "Qualified institutional buyer: a large professional investor, such as a mutual fund, bank or insurer, that gets a separate share of an IPO.",
+      "more": "In an Indian IPO, the shares on offer are divided into portions for different kinds of investors. QIBs are big, regulated institutions like mutual funds, insurance companies, banks and foreign funds. Retail investors, who apply for smaller amounts, get their own portion, and wealthy individuals (NIIs or HNIs) get another. Reports on IPO demand usually break down subscription by category. It's like a cinema holding separate queues for bulk bookings, families and single tickets. Strong QIB demand is often read as a sign that professionals like the issue."
+    },
+    {
+      "term": "Real interest rate",
+      "definition": "The interest rate after subtracting inflation; it shows how much a saver or lender really gains in buying power.",
+      "more": "If your fixed deposit pays 7% a year but prices rise 6%, your money grows in buying power by only about 1%: that is the real interest rate. Central banks watch it closely. If the real rate is very low or negative, borrowing is cheap in real terms, which can keep demand and prices rising. If it is high, borrowing is costly and spending cools. When an RBI member says real rates 'might not be high enough', it means the RBI may need to raise its repo rate further to cool inflation."
+    },
+    {
+      "term": "Realty",
+      "definition": "Short for real estate: companies that build and sell homes, offices and malls.",
+      "more": "Realty companies such as DLF, Godrej Properties and Lodha build housing and commercial property. The Nifty Realty index tracks the listed ones. Their shares are very sensitive to interest rates, because most homebuyers take loans: when EMIs rise, fewer people buy flats. They also swing a lot because their profits arrive in lumps as projects are completed. It's like a mango seller whose income depends on one season. News reports often say 'realty stocks led the fall' on days when worries about rates or inflation rise."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Retail inflation",
+      "definition": "How fast the prices of everyday goods and services bought by households are rising, measured by the Consumer Price Index (CPI).",
+      "more": "Every month the government collects prices of hundreds of items, from vegetables and milk to rent, school fees and bus fares, and works out how much more they cost than a year earlier. That figure is retail inflation. The RBI aims to keep it around 4%, within a band of 2% to 6%. If retail inflation stays above the target, the RBI may raise interest rates to cool demand. When news says 'CPI inflation rose to 4.82% in August', it means a basket of household items cost 4.82% more than in August last year."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Rupee appreciation",
+      "definition": "When the rupee gets stronger against another currency, so fewer rupees are needed to buy one dollar.",
+      "more": "If the rate moves from 94.19 to 93.92 rupees per dollar, the rupee has appreciated: one dollar now costs 27 paise less. This happens when more dollars flow into India, for example when foreign investors buy Indian shares, or when India needs fewer dollars, for example when oil gets cheaper. A stronger rupee makes imports, foreign travel and overseas education slightly cheaper. It earns IT and other exporters slightly fewer rupees for each dollar. Daily moves are usually small, and the RBI steps in when moves become sharp."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Tariff",
+      "definition": "A tax a country charges on goods brought in from another country.",
+      "more": "A tariff makes imported goods more expensive, which can protect local makers but raises prices for buyers. If the US puts a 25% tariff on Indian shirts, a $10 shirt costs American shops $12.50 at the border, so they may buy fewer of them. That hurts Indian exporters and their workers. Over the past two years, US tariff decisions have moved stock markets worldwide. When analysts say a political change could bring a 'more measured approach to tariffs', they mean fewer sudden or very large new taxes on trade."
+    },
+    {
+      "term": "Tariff-rate quota",
+      "definition": "A trade rule that lets a fixed quantity of a product come in at low or zero tax, with a higher tax on anything above that amount.",
+      "more": "A tariff-rate quota is a middle path between fully opening a market and keeping it closed. A country agrees to let in, say, a set number of tonnes of lentils every year at zero duty, but anything beyond that pays the normal, higher tariff. This gives the exporting country some guaranteed access while protecting local farmers from a flood of cheap imports. It's like a shop letting the first 100 customers in free and charging an entry fee after that. In India, such quotas on farm goods are often debated because farmers' groups worry about price pressure."
+    },
+    {
+      "term": "Valuation",
+      "definition": "How expensive a share or market is compared with what the company earns or owns.",
+      "more": "A share's price alone doesn't tell you if it is cheap or costly. Valuation compares the price with measures like profit, often using the price-to-earnings or P/E ratio. When prices rise much faster than profits, investors say valuations are 'stretched'. It's like a flat in your city whose price has doubled while rents stayed the same: buyers start to wonder if it's worth it. Worries about stretched valuations of AI-related companies have recently led to sharp falls in US and Asian tech shares."
+    },
+    {
+      "term": "Wholesale inflation",
+      "definition": "How fast prices that businesses pay for goods in bulk are rising, measured by the Wholesale Price Index (WPI).",
+      "more": "Wholesale inflation tracks prices at the factory gate or wholesale market level, for things like crude oil, metals, chemicals and farm produce bought in bulk. It does not include services such as rent or school fees. Because many of these goods are raw materials, a big rise in wholesale inflation can feed into shop prices later, as companies pass on higher costs. It's like the mandi price of tomatoes, which eventually shows up at your local vegetable vendor. In the news, it is usually reported a day or two around the retail inflation figure each month."
+    }
+  ]
+}
