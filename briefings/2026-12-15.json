@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-15",
+  "session_label": "Tuesday 15 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 143 points to 84,460 and the Nifty slipped to 25,901 as early cheer over an India-US interim trade deal faded amid inflation worries and weak Asian markets; pharma shares rose, the rupee gained 17 paise to 92.00 and OYO's parent's IPO was fully subscribed.",
+  "mood": "Hesitant",
+  "mood_note": "A hopeful start that didn't last. The trade deal lifted shares at the open, but worries about high inflation and falling markets abroad pulled them back. The rupee had a better day than shares.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "A correction: on Monday we gave the rupee's provisional close as 92.19. Reports now put Monday's final close at 92.17, so today's 92.00 is a 17-paise gain from there.",
+    "Foreign investors returned as buyers on Monday, putting a net ₹1,741.99 crore into Indian shares, and Indian institutions bought ₹812.33 crore (see story 3).",
+    "OYO parent PRISM's IPO, which was about 71% subscribed on Monday afternoon, ended up fully subscribed on its last day (see story 5)."
+  ],
+  "one_minute": [
+    "The Sensex fell 142.64 points (0.17%) to 84,459.91 and the Nifty 50 fell 30.90 points (0.12%) to 25,900.60, after opening higher on the trade deal. Pharma rose; oil and gas, and media fell.",
+    "India and the US said they had substantially concluded an interim trade deal. Reports put the US tariff on eligible Indian goods at 17%, with generic medicines kept tariff-free.",
+    "The rupee rose 17 paise to 92.00 per dollar, its strongest close since March, as Brent crude fell to $83.75.",
+    "US shares fell 1.15% on Monday on chip and bank worries, and Asian markets fell on Tuesday."
+  ],
+  "big_picture": "Today began with good news and ended with caution.\n\nOvernight, India and the US announced that they had agreed most of a first trade deal. Reports say most Indian goods will face a 17% tax in the US, and Indian medicines none. Shares jumped at the open and the Nifty crossed 26,000.\n\nBut the good mood faded. Monday evening's figure showing retail inflation at 6.17%, above the RBI's comfort limit, means interest rates are unlikely to fall soon. Markets in America and Asia were also falling, on doubts about artificial-intelligence spending and worries about US interest rates. By the close, the Sensex and Nifty were slightly lower.\n\nThe rupee had a better day, helped by the trade deal, cheaper oil and foreign buying. And OYO's parent company got enough demand to complete its IPO.",
+  "chain": [
+    {
+      "label": "India-US trade deal announced",
+      "note": "Shares open higher; the Nifty briefly crosses 26,000."
+    },
+    {
+      "label": "Inflation and global worries return",
+      "note": "High inflation and falling Asian markets bring sellers back."
+    },
+    {
+      "label": "Indices close slightly lower",
+      "note": "Sensex down 142.64 points, Nifty down 30.90; pharma gains on tariff-free medicine exports."
+    },
+    {
+      "label": "Rupee gains on deal and cheaper oil",
+      "note": "Up 17 paise to 92.00, its strongest close since March."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "84,459.91",
+      "change": "-142.64 (-0.17%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It fell for a second day."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,900.60",
+      "change": "-30.90 (-0.12%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It briefly crossed 26,000 in the morning."
+    },
+    {
+      "name": "Nifty Pharma",
+      "value": "",
+      "change": "about +1.2%",
+      "direction": "up",
+      "what_it_is": "Medicine makers. The best sector today, helped by tariff-free US access for generic drugs."
+    },
+    {
+      "name": "India VIX",
+      "value": "14.21",
+      "change": "about -5%",
+      "direction": "down",
+      "what_it_is": "The market's 'fear gauge'. A lower number means traders expect calmer days ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.00",
+      "change": "+17 paise",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs. A lower number means a stronger rupee. Provisional close."
+    },
+    {
+      "name": "Brent crude",
+      "value": "$83.75",
+      "change": "-1.21%",
+      "direction": "down",
+      "what_it_is": "The international oil price, per barrel. India imports most of its oil."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-143-nifty-25900-trade-deal-cheer-fades",
+      "category": "Stock market",
+      "title": "Sensex falls 143 points to 84,460 and the Nifty ends at 25,901 as early trade-deal cheer fades",
+      "tldr": "The Sensex fell 142.64 points (0.17%) to 84,459.91 and the Nifty 50 fell 30.90 points (0.12%) to 25,900.60. Both opened higher on the India-US trade deal, but gains faded as worries about high inflation and weak Asian markets returned. Pharma rose; oil and gas, and media fell.",
+      "what_happened": "The Sensex closed at 84,459.91, down 142.64 points or 0.17%, and the Nifty 50 closed at 25,900.60, down 30.90 points or 0.12%, reports said. Both opened higher after the India-US trade deal (see story 2): the Sensex rose nearly 300 points and the Nifty briefly crossed 26,000. Selling then set in, and the Sensex touched a low of 84,212.80 before recovering part of the loss. It was the second day in a row of small falls.\n\nHDFC Sky data showed Nifty Pharma up about 1.2%, the best sector, with Nifty Auto up 0.81% and Consumer Durables up 0.46%. Nifty Oil & Gas fell 1.26%, Media 1.17% and Energy 0.85%. Midcap and smallcap indices ended nearly flat. India VIX, the market's fear gauge, fell about 5% to 14.21.\n\nSun Pharma was the top Sensex gainer, up 2.57%, followed by L&T, Trent, Tech Mahindra and Eternal, BusinessToday reported. Infosys, Power Grid, Kotak Mahindra Bank, Adani Ports, Reliance and Bajaj Finance were the biggest losers, falling up to 1.97%. More shares fell (2,246) than rose (1,930).",
+      "simple_explanation": "The day started with a cheer. Overnight, India and the US announced a trade deal, so buyers rushed in at the opening bell and the Nifty crossed 26,000 for a while.\n\nThen the excitement wore off. Investors remembered Monday evening's news that prices in India are rising faster than the RBI wants. They also saw share markets in Japan, Hong Kong and Taiwan falling. So people started selling, and the market slipped into a small loss.\n\nMedicine makers did well, because the trade deal keeps their exports to America tax-free. Oil and gas companies, including Reliance, fell.",
+      "analogy": "Think of a cricket team that gets a flying start with three boundaries in the first over, then loses a couple of quick wickets and finishes with an ordinary score. The good start was real, but it didn't last the whole innings.",
+      "why": "Initial optimism about the US trade deal faded as investors focused on retail inflation, which is at a two-year high, Vinod Nair, head of research at Geojit Investments, told BusinessToday. November's figure, out on Monday evening, was 6.17%, above the RBI's 6% upper limit. High inflation makes interest-rate cuts unlikely.\n\nWeakness in Asian markets added to the caution (see story 4). Sunny Agrawal of SBICAPS Securities told Reuters the deal gives exporters and the market much-needed certainty, but that there was nothing surprising in the details, which explains the muted reaction.\n\nTuesday was also the weekly expiry of Nifty derivative contracts, which can make prices swing more, BusinessToday noted. Pharma rose because the trade deal keeps zero-tariff access to the US for Indian generic medicines, The Week reported. Sun Pharma has also just completed its purchase of US drug maker Organon.",
+      "implications": {
+        "you": "A Nifty 50 index fund lost about 0.12% today, roughly ₹120 on a ₹1 lakh holding, on paper. That is a very ordinary day. A SIP carries on as usual.",
+        "markets": "The Nifty again failed to hold above 26,000. Sudeep Shah of SBI Securities sees support around 25,800–25,770 and resistance around 26,050–26,080; a fall below 25,770 could take it towards 25,600, he said.",
+        "economy": "A small fall in shares says little about the economy. The trade deal (story 2) and inflation are the bigger economic stories.",
+        "prices": "No direct effect on everyday prices from today's market move."
+      },
+      "watch": "How the market takes the India-EU trade deal signing planned for Wednesday, and US wholesale inflation data due on Tuesday night, India time.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Nifty Pharma",
+        "Nifty Oil & Gas",
+        "Nifty Media",
+        "Midcap",
+        "Smallcap",
+        "India VIX",
+        "Market breadth",
+        "Retail inflation",
+        "Weekly expiry",
+        "Generics",
+        "Support and resistance",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Imagine the whole class gets excited because the principal announces a school trip. Everyone cheers in the morning. But by lunch, someone remembers the trip costs more than expected, and the mood calms down.\n\nThat's what happened in the share market. In the morning, prices jumped because India and America agreed to make trade easier. Later, people remembered that prices of everyday things in India are rising quite fast, and that share markets in other Asian countries were falling. So the cheer faded, and the market ended a little lower than the day before.\n\nCompanies that make medicines did well, because the deal means America will keep buying Indian medicines without extra taxes.",
+        "real_life": "Sneha, 34, is an accountant in Ahmedabad. She invests ₹5,000 a month through a SIP in a Nifty 50 index fund and has about ₹2 lakh in it now.\n\nIn the morning she saw a headline saying the Nifty had crossed 26,000 and felt pleased. By the evening, the Nifty had closed slightly lower. Her fund was down about 0.12%, roughly ₹240 on paper.\n\nThe lesson for Sneha is that a morning headline can be very different from the closing number. A day's move of this size is normal and tells her nothing about where her savings will be in five or ten years. Her SIP will go through next month as planned, whatever the market does."
+      }
+    },
+    {
+      "id": "india-and-us-announce-interim-trade-deal",
+      "category": "Trade",
+      "title": "India and the US announce an interim trade deal; reports put the US tariff on eligible Indian goods at 17%",
+      "tldr": "India and the US said they have substantially concluded talks on an interim trade agreement, announced at the G20 summit in Miami. Several reports put the US tariff on eligible Indian goods at 17%, with generic medicines kept tariff-free. India says dairy, poultry, cereals and small businesses stay protected.",
+      "what_happened": "India and the US said they had reached a \"substantial conclusion\" in talks on an interim bilateral trade agreement. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement on the sidelines of the G20 summit in Miami, with Prime Minister Modi and President Trump present, AP reported. Both governments will now start their internal processes to prepare the agreement for signature and for it to come into force.\n\nThe official statement did not spell out the tariff rate, AP and Business Standard noted. Several reports said eligible Indian goods would face a 17% US tariff, with about 1,850 product categories exempt from extra duty. The Week reported that Indian generic medicines and drug ingredients keep zero-tariff access to the US.\n\nUnder the framework agreed in February, India intends to buy about $500 billion of US goods over five years. Goyal said there was no compromise on sensitive farm sectors, including dairy, poultry, cereals and meat, or on small businesses, AP reported. Indian opposition parties largely criticised the deal, saying it favours the US and hurts farmers.",
+      "simple_explanation": "India sells a lot of things to America: medicines, clothes, jewellery, seafood, machine parts. America has been charging extra taxes on many of these, which made Indian goods more expensive there and hurt Indian exporters.\n\nNow the two countries say they have agreed most of a first deal. Reports say most Indian goods will face a 17% tax in the US, and medicines will face none. In return, India plans to buy a lot more American goods, over five years.\n\nIt's not finished yet. Both governments still need to complete their own approvals before the deal actually starts.",
+      "analogy": "It's like two neighbours who have been arguing about a shared wall finally shaking hands on the main terms. The handshake matters, but the builder can't start until the paperwork is signed.",
+      "why": "Talks began about two years ago, and a framework was agreed in February, AP reported. Talks dragged on because India wanted to protect sensitive farm products. In November, the US threatened tariffs of up to 25% on Indian imports after a trade investigation, with the rate capped at 17% if the two countries reached a deal. That pushed both sides to finish.\n\nGoyal said the deal brings stability and predictability to India-US trade. Foreign Secretary Vikram Misri said the delay had weighed on the wider relationship between the two countries.\n\nIndia has been signing several trade deals: talks with Canada concluded on Monday, and a deal with the European Union is due to be signed in Brussels on Wednesday, 16 December.",
+      "implications": {
+        "you": "No immediate change for most people. If you work for an exporter of clothes, jewellery, seafood, medicines or auto parts, the deal gives your employer more certainty about US orders, which can support jobs over time.",
+        "markets": "Pharma shares rose on the zero-tariff news. The Week reported gains in some export-linked shares such as textiles, seafood, auto components and jewellery. But the wider market slipped, as the details were largely expected.",
+        "economy": "The US is one of India's biggest customers. Lower and more predictable tariffs could help exports and the rupee over time. The deal still needs approvals, and its real effects will come only after it is in force.",
+        "prices": "Little or no change to prices in Indian shops for now. Any effect on imported US goods would come only after the deal takes effect, and India has said key farm products stay protected."
+      },
+      "watch": "The final text and tariff list, how quickly each side completes its approvals, and the India-EU deal signing on Wednesday.",
+      "terms": [
+        "Interim trade agreement",
+        "Trade deal",
+        "Tariff",
+        "Joint statement",
+        "G20",
+        "USTR",
+        "Generics",
+        "MSME",
+        "Exporter"
+      ],
+      "explainers": {
+        "like12": "Imagine your school sells handmade cards to a shop in another town. For a while, that shop charged your school a big fee for every card, so fewer cards got sold.\n\nNow the two sides have sat down and agreed a smaller fee. And for one special item, medicines in India's case, there will be no fee at all. In return, your school promises to buy more things from that town.\n\nThat's what India and America have agreed. The US will charge a smaller tax on many Indian goods, and Indian medicines can go in tax-free. India will buy more American goods. But the deal isn't fully done yet: both sides still need to finish their paperwork before it starts.",
+        "real_life": "Ravi, 41, is a supervisor at a garment factory in Tiruppur that makes T-shirts for American shops. This year, orders have been uncertain because buyers didn't know what US tax would apply to Indian clothes.\n\nIf the reported 17% rate is confirmed and the deal comes into force, his factory's American buyers will know what they will pay. That certainty can help them place larger orders, which supports jobs and overtime at factories like Ravi's.\n\nBut nothing changes overnight. The deal must be approved and come into force first, and other countries also compete for the same orders. For now, Ravi's job and salary are not directly affected."
+      }
+    },
+    {
+      "id": "rupee-rises-17-paise-to-92-oil-near-84",
+      "category": "Currency",
+      "title": "Rupee rises 17 paise to 92.00 per dollar, its strongest since March, as oil slips to about $84",
+      "tldr": "The rupee closed at 92.00 (provisional) against the US dollar, up 17 paise, helped by the trade deal, cheaper oil and foreign buying of Indian shares. Brent crude fell 1.21% to $83.75 a barrel. Foreign investors bought a net ₹1,741.99 crore of shares on Monday.",
+      "what_happened": "The rupee opened at 91.95 against the dollar, moved between 91.87 and 92.24 during the day, and closed at 92.00 (provisional), up 17 paise from Monday's close of 92.17, PTI reported via Free Press Journal. Business Standard said this was the rupee's strongest close since 10 March.\n\nBrent crude, the international oil price, fell 1.21% to $83.75 a barrel. The dollar index, which tracks the dollar against six major currencies, rose 0.04% to 105.96.\n\nOn Monday, foreign institutional investors (FIIs) bought a net ₹1,741.99 crore of Indian shares, provisional exchange data showed. Domestic institutional investors (DIIs), such as Indian mutual funds, bought a net ₹812.33 crore.",
+      "simple_explanation": "The rupee got a little stronger today. One dollar now costs about ₹92.00, down from ₹92.17 yesterday.\n\nThree things helped. The trade deal with America made investors more hopeful about India's exports. Oil got cheaper, and since India buys most of its oil from abroad in dollars, it needs fewer dollars when oil is cheap. And foreign investors were buying Indian shares, which means they were bringing in dollars and swapping them for rupees.\n\nA stronger dollar against other world currencies held back bigger gains.",
+      "analogy": "Think of the rupee as a shop's popularity. When more customers walk in wanting to buy (foreigners buying Indian shares) and fewer customers walk out (less money spent on oil), the shop's standing goes up a bit.",
+      "why": "Positive mood after the India-US trade deal, lower oil prices and foreign investment inflows supported the rupee, PTI reported. V K Vijayakumar, chief investment strategist at Geojit Investments, linked the rupee's recovery to steady FII buying.\n\nOil eased as expectations of more supply than the world needs outweighed security worries in the Middle East, The Week reported. A firmer dollar limited the rupee's gains.",
+      "implications": {
+        "you": "A 17-paise move is small. For a family paying a child's foreign tuition or planning a trip abroad, every dollar costs about 17 paise less than yesterday: about ₹170 less per $1,000.",
+        "markets": "Steady foreign buying and a stronger rupee often go together and can support Indian shares. FIIs bought on Monday after selling on Friday; these flows can change quickly.",
+        "economy": "Cheaper oil lowers India's import bill, which helps the rupee and can ease pressure on inflation over time. Brent near $84 is well below the levels above $100 seen in October.",
+        "prices": "No immediate change at the petrol pump. If oil stays lower for a long time, it can slowly ease transport and goods prices, but that takes months and depends on government decisions on fuel taxes."
+      },
+      "watch": "Whether the rupee can stay around 92, whether oil stays below $85, and whether foreign investors keep buying.",
+      "terms": [
+        "Rupee appreciation",
+        "Paise",
+        "Provisional",
+        "Dollar index",
+        "Brent crude",
+        "Barrel",
+        "FII",
+        "DII",
+        "Net buyer",
+        "Import bill",
+        "Supply surplus"
+      ],
+      "explainers": {
+        "like12": "Money from different countries can be swapped, like trading stickers. Today, to get one American dollar you needed to give about ₹92. Yesterday you needed about ₹92.17. So the rupee got a tiny bit stronger.\n\nWhy? India buys a lot of oil from other countries and pays in dollars. Today oil got cheaper, so India needs fewer dollars. Also, people from other countries were buying shares of Indian companies, so they brought dollars into India and swapped them for rupees.\n\nWhen more people want rupees, the rupee gets stronger. It's like a popular sticker that everyone wants: its value goes up.",
+        "real_life": "Meera, 45, works as an office manager in Kochi. Her son is studying in the US, and she sends him $500 every month for expenses.\n\nWhen the rupee was at 92.17, $500 cost her about ₹46,085. At today's 92.00, it would cost about ₹46,000, a saving of about ₹85.\n\nThat is a small change. Currency rates move up and down every day, and a few paise either way makes little difference to her monthly budget. What matters more for Meera is the big trend over months, which affects how much she needs to set aside for her son's fees next year."
+      }
+    },
+    {
+      "id": "wall-street-and-asia-fall-on-ai-and-rate-worries",
+      "category": "Global markets",
+      "title": "US shares slide 1.15% as chip and bank stocks fall; Asian markets also end lower",
+      "tldr": "The S&P 500 fell 1.15% on Monday to 6,984.58, its first close below 7,000 since 20 November, as chip and bank shares slid. On Tuesday, Japan's Nikkei, Hong Kong's Hang Seng and Taiwan's index all fell, amid doubts about heavy spending on artificial intelligence.",
+      "what_happened": "In New York on Monday, the S&P 500 index closed at 6,984.58, down 1.15%. It was the index's first close below 7,000 since 20 November, leaving it 10.7% below its record close of 7,818.93 on 6 October. Chipmakers Nvidia and Intel led a fall in technology shares, and bank shares also slid. The US 10-year Treasury yield eased to 4.86% from 4.90% on Friday.\n\nIn Asia on Tuesday, Japan's Nikkei fell 306 points to 58,377, Hong Kong's Hang Seng fell 192 points to 22,140, and Taiwan's main index fell 926 points to 36,102, BusinessToday reported.\n\nThe US Federal Reserve raised its interest rate on 9 December to a range of 4% to 4.25%. A US report on producer prices, a measure of inflation at the wholesale level, is due on Tuesday.",
+      "simple_explanation": "Big share markets abroad had a bad day. In America, prices of companies that make computer chips and of big banks fell. Then markets in Japan, Hong Kong and Taiwan fell too.\n\nTwo worries are behind this. First, investors are less sure that the huge sums companies are spending on artificial intelligence will pay off. Second, the US central bank has been raising interest rates, and may raise them more, which makes borrowing costlier.\n\nIndia's market fell only a little today. India has few big AI-linked companies, so it has been less affected by these worries.",
+      "analogy": "Think of a crowded food stall that everyone has been queuing at. When some people start saying the food isn't worth the price, the queue shrinks quickly. The AI shares are that stall, and the queue has been getting shorter.",
+      "why": "Doubts about whether heavy spending on artificial intelligence will pay off weighed on Asian markets, The Week reported. In the US, chip and bank shares led Monday's losses, and investors are worried about more interest-rate rises from the Federal Reserve, reports said.\n\nThe Fed raised rates on 9 December. Higher US rates make American savings more attractive and borrowing costlier, which can pull money away from shares and from countries like India.",
+      "implications": {
+        "you": "If you own an international mutual fund or a US-focused fund, its value has likely fallen in recent days. Most Indian equity funds hold Indian shares, so they are less directly affected.",
+        "markets": "Weak global markets can make foreign investors cautious about India too. But on Monday they were net buyers of Indian shares, and HDFC Sky said doubts about AI may have drawn some money towards India.",
+        "economy": "Higher US interest rates can make it costlier for Indian companies to borrow abroad and can put pressure on the rupee. The effect on India's economy so far is small.",
+        "prices": "No direct effect on everyday prices in India."
+      },
+      "watch": "The US producer price report on Tuesday night, India time, and whether US shares steady or keep falling.",
+      "terms": [
+        "S&P 500",
+        "AI trade",
+        "US Treasury yield",
+        "Federal Reserve",
+        "Rate hike",
+        "Nikkei 225",
+        "Hang Seng",
+        "Taiex",
+        "Producer price index (PPI)"
+      ],
+      "explainers": {
+        "like12": "Imagine a school fair where one stall, selling robot toys, has been the most popular for months. Everyone spent lots of pocket money there. Now some kids are asking whether the robots are really worth that much, and they've started spending less.\n\nIn the world's share markets, companies connected to artificial intelligence, like chipmakers, are that popular stall. On Monday in America and Tuesday in Asia, their prices fell as people became less sure about them.\n\nAt the same time, America's central bank has been making loans more expensive. That makes people more careful with money. India's market fell only slightly today, because India doesn't have many of those robot-toy companies.",
+        "real_life": "Karan, 31, is a marketing executive in Bengaluru. Two years ago, he started a SIP of ₹2,000 a month in a mutual fund that invests in big US technology companies, alongside a larger SIP in an Indian index fund.\n\nThis month, his US fund has fallen noticeably, because chip and tech shares in America have slid. His Indian fund has barely moved.\n\nThis shows how spreading money across different markets works: when one falls, another may hold steady. Karan doesn't need to react to one bad week. But it reminds him that funds focused on one hot theme, like AI, can swing up and down a lot more than a broad index fund."
+      }
+    },
+    {
+      "id": "oyo-parent-prism-ipo-fully-subscribed-on-final-day",
+      "category": "IPO",
+      "title": "OYO parent PRISM's ₹3,350-crore IPO is fully subscribed on its final day",
+      "tldr": "The IPO of PRISM, OYO's parent company, received more bids than shares on offer on its third and last day. It was 1.28 times subscribed by 1:06 pm, with the retail portion booked 1.94 times. Shares are due to be allotted on 16 December and to list on 18 December.",
+      "what_happened": "PRISM's ₹3,350-crore IPO, all new shares priced at ₹12 to ₹13 each, was fully subscribed on its last day of bidding, reports said. By 1:06 pm it had drawn bids for 1.28 times the shares on offer, a report carried on TradingView showed. Bids from ordinary investors (retail) covered their portion 1.94 times, large institutions (QIBs) 1.33 times and wealthy individuals (NIIs) 0.72 times. The employee portion was 9.29 times subscribed by late morning, Inc42 reported. We could not find a confirmed final figure for the close of bidding.\n\nThe company raised about ₹1,507 crore from anchor investors last week, including the Government of Singapore and LIC, Reuters reported. At the top of the price band, PRISM is valued at about ₹23,000 crore, Inc42 said. It plans to use ₹2,512.5 crore to repay borrowings of a Singapore subsidiary.\n\nThe basis of allotment is due on Wednesday, 16 December, and the shares are due to list on the NSE and BSE on Friday, 18 December.",
+      "simple_explanation": "OYO is a company that helps people book hotel rooms on their phones. Its parent company, PRISM, has been selling new shares to the public for the first time, in an IPO.\n\nFor most of the first two days, fewer people had asked for shares than were on offer. On the last day, demand picked up, and more shares were asked for than were available. Ordinary investors asked for almost twice their share.\n\nWhen more people apply than there are shares, not everyone gets them. A computer lottery will decide who gets shares, and the results come on Wednesday.",
+      "analogy": "It's like a film that had slow advance bookings but sold out on the day of release. Getting a full house matters, but it doesn't tell you yet whether people will love the film.",
+      "why": "Many investors, especially large institutions, often wait until the final day of an IPO to place their bids, so demand usually jumps at the end. On Monday, the issue was about 71% subscribed by the afternoon.\n\nMost of the money raised will go to cutting the company's debt. Inc42 reported a net profit of ₹353 crore for April to June, up 17.3% from a year earlier, though that included a tax credit of nearly ₹244 crore.",
+      "implications": {
+        "you": "If you applied, check your allotment status after Wednesday, 16 December, on the registrar's or exchange's website. If you don't get shares, the blocked money is released to your bank account.",
+        "markets": "Being fully subscribed means the IPO will go ahead. Demand was modest rather than huge, so a large first-day jump is not guaranteed. Reported grey-market signals pointed to a muted listing, but those are unofficial and often wrong.",
+        "economy": "A large IPO completing shows that companies can still raise money from Indian investors, even in a choppy market.",
+        "prices": "No effect on hotel room prices or other everyday prices."
+      },
+      "watch": "The allotment on Wednesday and the listing price on Friday, 18 December.",
+      "terms": [
+        "IPO",
+        "Fresh issue",
+        "Price band",
+        "Subscription",
+        "Retail investor",
+        "QIB",
+        "NII",
+        "Anchor investor",
+        "Allotment",
+        "Listing"
+      ],
+      "explainers": {
+        "like12": "Imagine a popular new shop in your area decides to let people own a small piece of it. It prints a fixed number of 'pieces', called shares, and invites people to apply for them.\n\nOYO, the hotel-booking app, did this through its parent company, PRISM. For the first two days, fewer people applied than there were pieces. On the last day, many more people came, and now more pieces have been asked for than exist.\n\nSince there aren't enough for everyone, a computer will pick who gets them, like a lucky draw. On Friday, the pieces start trading on the stock market, and everyone will see what price people are willing to pay.",
+        "real_life": "Pooja, 27, is a nurse in Lucknow who recently opened a demat account. She applied for one lot of PRISM shares at ₹13 each, which cost her about ₹15,000. The money is blocked in her bank account, not taken yet.\n\nBecause the retail portion was asked for more than once over, not every applicant will get a lot; a computerised lottery decides. On Wednesday she will check the allotment. If she gets shares, the money is taken and the shares appear in her account; if not, the ₹15,000 is unblocked.\n\nShe also knows that an IPO being fully subscribed doesn't promise a profit. The listing price on Friday could be above or below ₹13."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Weekly expiry",
+    "explanation": "Alongside ordinary shares, the stock market has contracts called derivatives. Their value depends on something else, such as the Nifty 50. Traders use them to bet on where the Nifty will go, or to protect themselves against a fall.\n\nThese contracts don't last forever. Each has a fixed end date, called its expiry. Some run for a month, but the most heavily traded Nifty options run for just a week, and on the NSE they currently end every Tuesday.\n\nOn expiry day, traders must close their positions or have them settled. Many buy or sell at the same time, so trading gets busier and the Nifty can swing more than usual, especially in the last hours. Reporters often blame 'expiry-day volatility' for sudden moves.\n\nFor someone who simply holds shares or mutual funds, expiry day doesn't change anything. The value of a company doesn't depend on which weekday it is. But knowing about expiry helps explain why the market sometimes jumps around on Tuesdays for no obvious news reason.",
+    "example": "Today, Tuesday, was the weekly expiry of Nifty contracts. BusinessToday linked part of the market's decline to it: after opening nearly 300 points higher, the Sensex swung to a low of 84,212.80 before closing at 84,459.91, down 142.64 points.",
+    "takeaway": "Weekly expiry is the day short-term Nifty contracts end, currently Tuesday. It can make prices swing more, but it doesn't change the value of the companies you own."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Tuesday?",
+      "options": [
+        "Both rose more than 1%",
+        "Both fell slightly: Sensex down 142.64 points, Nifty down 30.90 points",
+        "Both were exactly unchanged",
+        "Both fell more than 2%"
+      ],
+      "answer": 1,
+      "why": "The Sensex closed at 84,459.91 and the Nifty 50 at 25,900.60. They opened higher on the trade deal, but gains faded."
+    },
+    {
+      "q": "What US tariff on eligible Indian goods did several reports mention under the interim trade deal?",
+      "options": [
+        "0%",
+        "10%",
+        "17%",
+        "50%"
+      ],
+      "answer": 2,
+      "why": "Reports put the rate at 17%, with Indian generic medicines kept tariff-free. The official statement did not spell out the rate."
+    },
+    {
+      "q": "Which sector did best today, and why?",
+      "options": [
+        "Oil and gas, because crude prices rose",
+        "Pharma, because generic medicines keep zero-tariff access to the US",
+        "Media, because of a new film release",
+        "Banks, because the RBI cut rates"
+      ],
+      "answer": 1,
+      "why": "Nifty Pharma rose about 1.2%. Sun Pharma was the top Sensex gainer, up 2.57%, also helped by completing its purchase of Organon."
+    },
+    {
+      "q": "Where did the rupee close against the US dollar?",
+      "options": [
+        "92.00, up 17 paise",
+        "92.17, unchanged",
+        "92.65, down 48 paise",
+        "90.00, up ₹2"
+      ],
+      "answer": 0,
+      "why": "The rupee closed at 92.00 (provisional), its strongest close since 10 March, helped by the trade deal, cheaper oil and foreign buying."
+    },
+    {
+      "q": "What is 'weekly expiry'?",
+      "options": [
+        "The day the stock market closes for the weekend",
+        "The day each week when certain Nifty derivative contracts end",
+        "The last day to apply for an IPO",
+        "The day mutual fund SIPs are deducted"
+      ],
+      "answer": 1,
+      "why": "Short-term Nifty contracts currently end each Tuesday. Trading can be busier and prices more volatile on that day."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 15, 2026: Nifty, Sensex edge lower as inflation offsets US trade deal, AI rotation",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-15-2026-nifty-sensex-edge-lower-as-inflation-offsets-us-trade-deal-ai-rotation"
+    },
+    {
+      "title": "BusinessToday: BT Closing Bell: Sensex, Nifty close lower; Infosys, PowerGrid, Kotak Mahindra Bank among top losers",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+    },
+    {
+      "title": "The Week: Why Sensex, Nifty slipped despite the US-India trade deal",
+      "url": "https://www.theweek.in/news/biz-tech/2026/12/15/why-sensex-nifty-slipped-despite-the-us-india-trade-deal.html"
+    },
+    {
+      "title": "AP (via WTOP): India and the US ink an interim trade deal in a bid to repair ties strained by Trump's tariffs",
+      "url": "https://wtop.com/world/2026/12/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs"
+    },
+    {
+      "title": "Business Standard: India-US interim trade deals: What changed between February and December?",
+      "url": "https://www.business-standard.com/economy/news/india-us-interim-trade-deals-comparison-between-february-and-december-126121500799_1.html"
+    },
+    {
+      "title": "Free Press Journal (PTI): Rupee climbs 17 paise to 92 against US dollar",
+      "url": "https://www.freepressjournal.in/business/rupee-climbs-17-paise-to-92-against-us-dollar-india-us-trade-deal-cheaper-crude-fuel-recovery"
+    },
+    {
+      "title": "Business Standard: Rupee settles at 92/$, highest since March 10, on India-US interim deal",
+      "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
+    },
+    {
+      "title": "Inc42: OYO parent PRISM's IPO crosses full subscription on final day",
+      "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/"
+    },
+    {
+      "title": "TradingView: OYO IPO Day 3: Issue subscribed 1.28 times so far on final day",
+      "url": "https://www.tradingview.com/news/moodys:7ea005d5446d2:0-oyo-ipo-day-3-issue-subscribed-1-28-times-so-far-on-final-day/"
+    },
+    {
+      "title": "TradingView (Reuters): SoftBank-backed Oyo parent PRISM's $360 million IPO fully booked on final day of bidding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0DY:0-softbank-backed-oyo-parent-prism-s-360-million-ipo-fully-booked-on-final-day-of-bidding/"
+    },
+    {
+      "title": "ETF.net: Stock market today: S&P 500 falls 1.15% as chip stocks and banks slide",
+      "url": "https://etf.net/news/stocks-fall-on-ai-bank-worries-2026-12-14"
+    },
+    {
+      "title": "Quantsapp: FII DII data (14 Dec)",
+      "url": "https://www.quantsapp.com/fii-dii"
+    },
+    {
+      "title": "BusinessToday: Brussels greenlights EU-India trade pact, sets December 16 signing ceremony",
+      "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Allotment",
+      "definition": "The step after an IPO closes, when the company decides who gets shares and how many.",
+      "more": "If an IPO receives more bids than shares, not everyone gets what they asked for. Retail investors are usually given shares by a computerised lottery, with each lucky applicant getting at least one lot. If an IPO is not fully subscribed, everyone who applied gets shares. Money for unsuccessful bids, which was only blocked, is released back to the bank account. It's like a housing lottery for flats: you apply, wait for the draw and then learn if you got one. News reports give the allotment date so applicants know when to check."
+    },
+    {
+      "term": "Anchor investor",
+      "definition": "A large investor, such as a mutual fund or insurer, that commits to buy shares in an IPO a day before it opens to the public.",
+      "more": "Anchor investors are big institutions that agree to buy part of an IPO at a fixed price before ordinary investors can bid. They must hold the shares for a set period before selling. Their participation is meant to show confidence and give the IPO a steady start. It's like a few well-known guests confirming for a wedding early, which reassures others that the event will be good. News reports mention how much a company raised from anchors, but anchor interest doesn't guarantee a good listing."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Bear market",
+      "definition": "A fall of 20% or more in an index or share from its recent peak.",
+      "more": "Market watchers use 'bear market' for a deep and usually lasting fall: at least 20% below the latest high. A smaller fall of 10% to 20% is called a correction. The opposite, a long rise, is a 'bull market'. A bear is said to swipe its paws downward, a bull to toss its horns upward. Bear markets often come with gloom about the economy, but they do end. News reports say an index has 'entered bear territory' on the day it closes 20% below its peak."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Exporter",
+      "definition": "A company that sells its goods or services to buyers in other countries.",
+      "more": "An exporter earns money from customers abroad, usually in foreign currency like US dollars, and changes it into rupees. Indian exporters include garment makers in Tiruppur, gem polishers in Surat, IT companies in Bengaluru and drug makers in Hyderabad. When another country cuts its tariffs on Indian goods, exporters can price their products more competitively there. It's like a Diwali sweet shop getting permission to sell in a neighbouring city without paying a toll. A weaker rupee also helps exporters, because each dollar earned converts into more rupees."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Fresh issue",
+      "definition": "New shares a company creates and sells in an IPO, with the money going to the company itself.",
+      "more": "An IPO can have two parts. In a fresh issue, the company creates new shares and keeps the money raised, usually to repay debt or fund growth. In an offer for sale, existing owners sell some of their shares and keep the money themselves. A 100% fresh issue means all the money goes into the business. It's like a shop owner taking in a new partner who puts cash into the shop, rather than the owner selling part of the shop and pocketing the money."
+    },
+    {
+      "term": "G20",
+      "definition": "The Group of 20, a forum of the world's major economies, including India, the US, China and the European Union, whose leaders meet every year.",
+      "more": "The G20 brings together 19 large countries plus the European Union and the African Union to discuss the world economy, trade, climate and finance. Its yearly leaders' summit is hosted by a different member each time; India hosted it in 2023. Much of the real business happens on the sidelines, where leaders hold one-to-one meetings and sometimes announce deals. It is like a big family wedding where relatives settle all sorts of side matters while they are together anyway. News reports often say an agreement was reached 'on the sidelines of the G20 summit'."
+    },
+    {
+      "term": "Generics",
+      "definition": "Copies of a product, such as a drug or crop chemical, made by other companies after the original's patent runs out.",
+      "more": "When a company invents a new chemical, a patent gives it the sole right to sell it for some years. Once the patent ends, other makers can sell copies, called generics, usually at much lower prices. This is great for buyers but hurts the original maker's prices and profits. It's like a popular recipe that a restaurant guarded for years: once it leaks, every dhaba sells a cheaper version. In medicine and farm chemicals, news reports often blame 'generic competition' or 'pricing pressure' when a company's sales fall."
+    },
+    {
+      "term": "Hang Seng",
+      "definition": "Hong Kong's main stock market index, which tracks large companies listed there, including many big Chinese firms.",
+      "more": "The Hang Seng is to Hong Kong what the Sensex is to India. Because it includes many large Chinese technology and property companies, it is often read as a gauge of investor mood about China. Indian market reports list it with Japan's Nikkei and South Korea's Kospi under 'Asian cues', since a big fall across Asia in the morning often makes Indian investors cautious too. Like any index, its percentage change matters more than its points."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Interim trade agreement",
+      "definition": "A first, partial trade deal that settles some issues now, while countries keep talking about a bigger, complete agreement.",
+      "more": "Full trade agreements can take many years to negotiate, because every product and rule has to be agreed. An interim deal lets countries lock in the easier parts first, such as tariff rates on certain goods, and leave harder issues for later. It is like agreeing the rent and moving-in date for a flat before you have settled who pays for repairs. News reports often describe several stages: talks 'substantially concluded', the deal 'signed', and finally the deal 'in force'. Real effects on prices and exports usually come only at the last stage."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Joint statement",
+      "definition": "An official announcement that two or more governments agree on and release together.",
+      "more": "When countries reach an agreement, they often publish a joint statement setting out what they have agreed and what happens next. It shows both sides stand behind the same words. A joint statement is not always the final legal text: it may announce that talks are complete while the detailed agreement is still being prepared for signing. Think of it as two families announcing an engagement before the wedding: the intention is public, but the formalities come later. News reports quote joint statements to show exactly what each side has officially committed to."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Midcap",
+      "definition": "A company of medium size by stock market value, smaller than the biggest firms but larger than small ones.",
+      "more": "Indian markets group listed companies by size, measured by market value. The largest are large caps; the next tier is midcaps; then smallcaps. Midcap shares can grow faster than giants but tend to swing more. The Nifty Midcap 100 index tracks 100 such firms. Picture a town's businesses: the big mall, then busy local supermarkets, then small corner shops. Midcaps are the supermarkets. News reports often compare midcap moves with the Sensex to show whether a rally is broad or narrow."
+    },
+    {
+      "term": "MSME",
+      "definition": "Micro, small and medium enterprises: India's millions of smaller businesses, from tailoring units to small factories.",
+      "more": "MSMEs are businesses below certain size limits for investment and turnover. They range from a two-person workshop to a mid-sized factory. India has crores of them, and they employ a very large share of the country's workers, especially in textiles, leather, food processing and handicrafts. They are like the small shops and workshops in every town that together keep the local economy running. Trade deals that cut tariffs on labour-heavy goods are often described as helping MSMEs, because these firms make many of those products and are more sensitive to costs."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Media",
+      "definition": "An NSE index that tracks the biggest listed media and entertainment companies, such as TV broadcasters and film firms.",
+      "more": "The Nifty Media index follows companies that run TV channels, make and distribute films, operate cinemas and publish content, for example Zee Entertainment, Sun TV and PVR INOX. It is a small index with only a handful of companies, so a big move in one or two of them can make the whole index jump or fall sharply. Think of it like a small class of ten students: if two toppers do brilliantly, the class average rises a lot. When news says 'media shares surged 5%', it usually refers to this index."
+    },
+    {
+      "term": "Nifty Oil & Gas",
+      "definition": "An NSE index that tracks oil, gas and fuel companies such as Reliance, ONGC and the oil marketing companies.",
+      "more": "The Nifty Oil & Gas index follows companies that explore for oil and gas, refine it, or sell fuel and gas to customers. Reliance is by far its biggest member, so a big move in Reliance can swing the whole index. Oil prices affect these companies in different ways: producers like ONGC earn more when crude rises and less when it falls, while fuel retailers and gas distributors can gain from cheaper crude. It's a bit like a cricket team with one superstar: when that player has a good or bad day, the whole team's total shows it."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "NII",
+      "definition": "Non-institutional investor: a wealthy individual or company that bids more than ₹2 lakh in an IPO, also called an HNI.",
+      "more": "In an Indian IPO, shares are split into separate portions for big institutions (QIBs), ordinary retail investors who bid up to ₹2 lakh, and non-institutional investors, who bid more than that. NIIs are often high-net-worth individuals, family offices or companies investing their own money. Each portion's demand is reported separately. It's like a concert with VIP, general and corporate ticket counters, each with its own queue. When a report says 'the NII portion was 35% subscribed', it means bids in that queue covered about a third of the shares kept for it."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when they describe 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Price band",
+      "definition": "The range of prices, from lowest to highest, within which investors can bid for shares in an IPO.",
+      "more": "Before an IPO opens, the company announces a price band, such as ₹290–305 per share. Investors bid for shares at a price inside that range. Once bidding closes, the company fixes the final issue price, usually at the top of the band if demand is strong. It's like a seller saying a used bike will go for somewhere between ₹29,000 and ₹30,500 depending on interest. Most small investors simply bid at the top price (called the 'cut-off') to improve their chance of getting shares."
+    },
+    {
+      "term": "Producer price index (PPI)",
+      "definition": "A measure of how fast the prices that businesses receive for their goods and services are rising. The US version is closely watched by markets.",
+      "more": "Retail inflation measures what shoppers pay. The producer price index looks one step earlier, at the prices companies charge each other and wholesale buyers. If producers' prices rise, those costs often reach shop shelves later. In the US, a high PPI reading can make the Federal Reserve more likely to keep raising interest rates, which can pull money out of countries like India. It is like noticing the mandi price of onions rising before your local vendor changes his price. India's similar measure has long been the wholesale price index (WPI)."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "QIB",
+      "definition": "Qualified institutional buyer: a large professional investor, such as a mutual fund, bank or insurer, that gets a separate share of an IPO.",
+      "more": "In an Indian IPO, the shares on offer are divided into portions for different kinds of investors. QIBs are big, regulated institutions like mutual funds, insurance companies, banks and foreign funds. Retail investors, who apply for smaller amounts, get their own portion, and wealthy individuals (NIIs or HNIs) get another. Reports on IPO demand usually break down subscription by category. It's like a cinema holding separate queues for bulk bookings, families and single tickets. Strong QIB demand is often read as a sign that professionals like the issue."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Retail inflation",
+      "definition": "How fast the prices of everyday goods and services bought by households are rising, measured by the Consumer Price Index (CPI).",
+      "more": "Every month the government collects prices of hundreds of items, from vegetables and milk to rent, school fees and bus fares, and works out how much more they cost than a year earlier. That figure is retail inflation. The RBI aims to keep it around 4%, within a band of 2% to 6%. If retail inflation stays above the target, the RBI may raise interest rates to cool demand. When news says 'CPI inflation rose to 4.82% in August', it means a basket of household items cost 4.82% more than in August last year."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Rupee appreciation",
+      "definition": "When the rupee gets stronger against another currency, so fewer rupees are needed to buy one dollar.",
+      "more": "If the rate moves from 94.19 to 93.92 rupees per dollar, the rupee has appreciated: one dollar now costs 27 paise less. This happens when more dollars flow into India, for example when foreign investors buy Indian shares, or when India needs fewer dollars, for example when oil gets cheaper. A stronger rupee makes imports, foreign travel and overseas education slightly cheaper. It earns IT and other exporters slightly fewer rupees for each dollar. Daily moves are usually small, and the RBI steps in when moves become sharp."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Supply surplus",
+      "definition": "When more of something is being produced than buyers want, which usually pushes its price down.",
+      "more": "In the oil market, a surplus means the world is pumping more barrels each day than it is using, so unsold oil piles up in storage tanks. Sellers then cut prices to find buyers. It is like a bumper tomato harvest: when mandis are overflowing, the price per kilo drops. The opposite, a deficit, pushes prices up. Forecasts of a surplus can lower oil prices even before the extra oil arrives, because traders act on expectations. A surplus is usually good news for oil-importing countries such as India."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Taiex",
+      "definition": "The main share index of Taiwan's stock exchange.",
+      "more": "The Taiex tracks shares listed in Taiwan, much as the Sensex does for India. Taiwan is home to TSMC, the world's biggest contract chipmaker, which makes chips for companies such as Nvidia and Apple. TSMC alone is a very large part of the index, so the Taiex is heavily tied to the global chip and AI business. When news hits chip stocks, the Taiex often moves far more than other Asian indices. That is why it is watched as a signal of how investors feel about the AI boom."
+    },
+    {
+      "term": "Tariff",
+      "definition": "A tax a country charges on goods brought in from another country.",
+      "more": "A tariff makes imported goods more expensive, which can protect local makers but raises prices for buyers. If the US puts a 25% tariff on Indian shirts, a $10 shirt costs American shops $12.50 at the border, so they may buy fewer of them. That hurts Indian exporters and their workers. Over the past two years, US tariff decisions have moved stock markets worldwide. When analysts say a political change could bring a 'more measured approach to tariffs', they mean fewer sudden or very large new taxes on trade."
+    },
+    {
+      "term": "Trade deal",
+      "definition": "An agreement between two countries on the taxes and rules for goods and services they sell to each other.",
+      "more": "A trade deal sets the import taxes (tariffs) and rules that two or more countries apply to each other's goods and services. Lower tariffs make it cheaper to sell abroad, which can help exporters and their workers. For India, a deal with the US matters because the US is one of its biggest customers, especially for IT services, medicines, textiles and gems. It is like two neighbouring shopkeepers agreeing not to charge each other an entry fee. News about trade talks often moves exporters' shares even before anything is signed."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "USTR",
+      "definition": "The Office of the US Trade Representative, the US government agency that negotiates trade deals and runs trade investigations.",
+      "more": "The USTR advises the US President on trade, negotiates trade agreements with other countries and carries out investigations under US trade laws such as Section 301. Its head, the US Trade Representative, is a senior member of the government. For India, the USTR is the main office on the other side of the table in trade talks. It is a bit like the person a housing society sends to negotiate with the builder. News reports mention it whenever the US announces tariffs, opens trade probes or holds talks on a trade deal."
+    },
+    {
+      "term": "Weekly expiry",
+      "definition": "The day each week when certain Nifty derivative contracts end, which can make trading busier and swings bigger.",
+      "more": "Derivatives are contracts whose value depends on something else, such as the Nifty 50. Some of these contracts run for just a week and end on a fixed weekday, which is currently Tuesday for Nifty contracts on the NSE. On that day traders close out or settle their positions, so trading volumes rise and prices can jump around more than usual. It's like the last day to return books to a library: there's always a rush at the counter. Most ordinary investors in mutual funds don't need to worry about it."
+    }
+  ]
+}
