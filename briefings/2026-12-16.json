@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-16",
+  "session_label": "Wednesday 16 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 923 points to 83,537 and the Nifty dropped to 25,667 as IT shares slid on US rate-hike fears and government bank shares fell on pension-ruling worries; the rupee slipped 12 paise to 92.11 as Modi arrived in Brussels for the India-EU trade deal signing.",
+  "mood": "Gloomy",
+  "mood_note": "A broad sell-off. Worries about higher US interest rates hit software companies, and a court order on pensions hit government banks. Only makers of everyday goods held up.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "A correction: on Tuesday we gave the rupee's provisional close as 92.00. Reports now put Tuesday's final close at 91.99, an 18-paise gain, so today's 92.11 is a 12-paise fall from there.",
+    "Foreign investors bought a net ₹1,068.20 crore of Indian shares on Tuesday, while domestic institutions sold about ₹2,475 crore, provisional data showed.",
+    "The US wholesale price data we said to watch came out on Tuesday night: the headline was softer than expected, but core prices rose faster, raising bets on another US rate rise (see story 2)."
+  ],
+  "one_minute": [
+    "The Sensex fell 922.59 points (1.09%) to 83,537.32 and the Nifty 50 fell 233.90 points (0.90%) to 25,666.70, a third day of losses. Nifty PSU Bank fell 3.69% and Nifty IT 2.80%; only FMCG rose.",
+    "US core producer prices rose 0.4% in November, twice the expected rise, lifting bets on a January US rate hike. Wall Street fell on Tuesday, and Indian IT shares slid.",
+    "Government bank shares fell again on worries about a Supreme Court order to revise retired staff's pensions with arrears from 2019; SBI dropped 3.89%.",
+    "Modi arrived in Brussels for the formal signing of the India-EU free trade agreement. The rupee slipped 12 paise to 92.11 and gold fell 1.53%."
+  ],
+  "big_picture": "Today was one of the weaker days in recent weeks, and the reasons came from two directions.\n\nFrom abroad: new US figures showed that underlying prices businesses charge each other rose faster than expected. That made investors more sure the US central bank will raise interest rates again in January. US shares fell on Tuesday night, and Indian software companies, which earn most of their money from American clients, fell the most here.\n\nAt home: government-owned banks kept falling over a Supreme Court order to pay retired staff higher pensions, backdated to 2019. That means a big new bill for them.\n\nThere was hopeful news too. Prime Minister Modi arrived in Brussels to sign India's trade deal with the European Union, and oil stayed near a four-month low. But on a day of rate worries, the market focused on the bad news.",
+  "chain": [
+    {
+      "label": "Hot US core price data",
+      "note": "US core producer prices rise 0.4% in November, twice the forecast."
+    },
+    {
+      "label": "Bets on a US rate rise grow",
+      "note": "Wall Street falls on Tuesday; Indian IT shares slide 2.80% today."
+    },
+    {
+      "label": "Pension-ruling worries hit PSU banks",
+      "note": "Nifty PSU Bank falls 3.69%; SBI drops 3.89%."
+    },
+    {
+      "label": "Broad sell-off",
+      "note": "Sensex down 922.59 points, Nifty down 233.90; only FMCG ends higher."
+    },
+    {
+      "label": "Rupee and gold slip",
+      "note": "Rupee falls 12 paise to 92.11; gold down 1.53%."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,537.32",
+      "change": "-922.59 (-1.09%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It fell for a third day."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,666.70",
+      "change": "-233.90 (-0.90%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It closed below 25,700."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "",
+      "change": "-3.69%",
+      "direction": "down",
+      "what_it_is": "Government-owned banks. The worst sector today, on pension-ruling worries."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "-2.80%",
+      "direction": "down",
+      "what_it_is": "Software and IT services companies. Hit by fears of higher US interest rates."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.11",
+      "change": "-12 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee. Provisional close."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $83.9",
+      "change": "+0.85%",
+      "direction": "up",
+      "what_it_is": "The international oil price, per barrel. Still near a four-month low."
+    },
+    {
+      "name": "Gold (24-carat, 10 g)",
+      "value": "₹1,25,210",
+      "change": "-1.53%",
+      "direction": "down",
+      "what_it_is": "The price of 10 grams of pure gold in India, before making charges and GST."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-923-nifty-25667-it-psu-banks-drag",
+      "category": "Stock market",
+      "title": "Sensex falls 923 points to 83,537 and the Nifty ends at 25,667 as IT and government bank shares lead a broad sell-off",
+      "tldr": "The Sensex fell 922.59 points (1.09%) to 83,537.32 and the Nifty 50 fell 233.90 points (0.90%) to 25,666.70, the third straight day of losses. Nifty PSU Bank fell 3.69% and Nifty IT 2.80%. FMCG was the only sector that ended higher.",
+      "what_happened": "The Sensex closed at 83,537.32, down 922.59 points or 1.09%, and the Nifty 50 closed at 25,666.70, down 233.90 points or 0.90%, PTI reported. It was the Sensex's third losing session in a row, and at one point it was down about 1,010 points.\n\nThe selling was broad. Nifty PSU Bank was the worst sector, down 3.69%, followed by Nifty IT (down 2.80%), Nifty Oil and Gas (down 1.56%) and Nifty Auto (down 1.36%), ANI reported. Nifty FMCG, up 0.15%, was the only sector to close higher. Smaller companies fell too: the Nifty Midcap 100 lost 0.80% and the Nifty Smallcap 100 lost 0.85%. On the BSE, 2,603 shares fell and 1,580 rose, HDFC Sky reported.\n\nAmong Nifty companies, HCL Technologies, SBI and Infosys were the biggest fallers, each down more than 3%, while Reliance Industries, TCS and Bajaj Auto lost more than 2%. Nestle India and Sun Pharma were the top gainers, each up nearly 2%.",
+      "simple_explanation": "Today was a clearly bad day for Indian shares. Almost every part of the market fell, and the two main scoreboards, the Sensex and the Nifty, lost about 1%.\n\nTwo groups did most of the damage. Software companies like Infosys and HCLTech fell because of worries about interest rates in America, which is where they earn most of their money (story 2). Government-owned banks like SBI fell because of a court order that will make them pay more pension to retired staff (story 3).\n\nOnly companies that make everyday goods, like Nestle, held up. People keep buying food and soap even in uncertain times.",
+      "analogy": "It's like a cricket team where two senior batsmen get out cheaply in the same innings. The rest of the team tries, but the total ends up well short, because those two usually score the most runs.",
+      "why": "Vinod Nair, head of research at Geojit Investments, linked the fall to weak global technology shares, stubborn inflation worries and expectations that major central banks will keep raising interest rates, ANI reported. He also pointed to uncertainty over the final tariff details of the India-US interim trade deal.\n\nHDFC Sky noted that stronger-than-expected US wholesale price data had added to expectations of further US rate rises, hurting IT shares. It also noted that foreign investors have kept buying, but the Nifty has repeatedly struggled to stay above 26,000, so many investors sold at higher levels.\n\nFlows were mixed on Tuesday: foreign investors bought a net ₹1,068.20 crore of Indian shares, while domestic institutions sold about ₹2,475 crore, provisional data showed.",
+      "implications": {
+        "you": "A Nifty 50 index fund lost about 0.9% today, roughly ₹900 on a ₹1 lakh holding, on paper. That stings, but falls of this size happen several times a year. A SIP continues as usual and simply buys at a lower price this month.",
+        "markets": "Nair expects the market to move sideways for a while as investors watch central bank decisions, trade news and foreign flows. He said cheaper crude, easing bond yields and better company earnings could limit further falls.",
+        "economy": "A one-day fall in shares does not by itself say much about India's economy. The bigger questions are US interest rates, inflation and how the new trade deals work out.",
+        "prices": "No direct effect on everyday prices from today's share market move."
+      },
+      "watch": "Whether the selling continues, foreign investors' flows for Wednesday, and US retail sales data due later this week.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Nifty PSU Bank",
+        "Nifty IT",
+        "Nifty FMCG",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "Heavyweight stock",
+        "Monetary tightening",
+        "FII",
+        "DII",
+        "Provisional",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Imagine your class has a big scoreboard that adds up everyone's marks. Today, two of the best students, the computer whizz and the class monitor, both had a bad test. The computer whizz was nervous because of news from America. The class monitor had just been told by the principal to pay back extra money to old students.\n\nBecause those two usually score the most, the whole scoreboard dropped, even though some others, like the quiet student who always brings tiffin for everyone, did a bit better.\n\nThat's what happened today. Software companies and government banks fell, and they are big enough to pull the whole market down. A bad day happens sometimes, and it doesn't mean the class has stopped learning.",
+        "real_life": "Imran, 29, works in customer support at a bank in Pune and earns ₹45,000 a month. He puts ₹3,000 a month into a Nifty 50 index fund through a SIP, and the fund is now worth about ₹1.5 lakh.\n\nToday's 0.9% fall means his fund is worth roughly ₹1,350 less on paper than yesterday. He hasn't lost anything unless he sells now.\n\nHis next SIP instalment will buy units at a lower price than it would have last week, so he gets a little more for the same ₹3,000. His salary, his EMIs and the price of his groceries are not affected by today's fall."
+      }
+    },
+    {
+      "id": "hot-us-wholesale-prices-raise-fed-hike-bets-it-shares-fall",
+      "category": "Global markets",
+      "title": "Hotter US wholesale prices raise bets on another US rate rise; Wall Street falls and Indian IT shares slide",
+      "tldr": "US core producer prices rose 0.4% in November, double what economists expected, strengthening bets on another US Federal Reserve rate rise in January. The S&P 500 fell 1.30% and the Dow lost 786 points on Tuesday. In India, Nifty IT fell 2.80%, led by HCLTech and Infosys.",
+      "what_happened": "On Tuesday, the US released its producer price index (PPI) for November, which tracks the prices businesses charge each other. The headline figure was softer than expected: prices fell 0.1% in the month and were up 5.7% from a year earlier, against forecasts of 5.9%, mainly because petrol got cheaper. But 'core' prices, which leave out food and energy, rose 0.4% in the month, double the expected 0.2%, and were up 4.9% from a year earlier.\n\nTraders raised their bets that the US Federal Reserve will raise interest rates again in January, to around 80%, according to reports citing CME FedWatch.\n\nUS shares fell. The S&P 500 dropped 1.30% to 6,893.46, its lowest close since 13 April, and the Dow fell 786.04 points (1.62%). Reports said the Dow and the Nasdaq Composite are now both lower for 2026. In Asia on Wednesday, markets were mixed: Japan's Nikkei slipped 0.32% and Hong Kong's Hang Seng 0.84%, while Taiwan rose 2.00% and South Korea's Kospi 0.59%.\n\nIn India, Nifty IT fell 2.80%. HCL Technologies fell about 4.3%, Infosys about 3.5% and TCS about 2.4%, HDFC Sky reported.",
+      "simple_explanation": "America is fighting high inflation, meaning prices there are rising too fast. Its central bank, the Federal Reserve, has been raising interest rates to slow that down.\n\nNew figures showed that, once you leave out petrol and food, prices businesses charge each other rose faster than expected last month. So investors now think the Fed is more likely to raise rates again in January. Higher rates make borrowing costlier and can slow American businesses, so US shares fell.\n\nIndian software companies earn most of their money from American clients. If US businesses slow down, they may spend less on technology work. That is why Indian IT shares fell the most today.",
+      "analogy": "It's like a school bus driver who has been slowing down because the road is slippery. When a new puddle appears, the passengers brace for another tap on the brakes, even before it happens.",
+      "why": "Analysts said the core figure matters more to the Fed than the headline number, because it shows whether price rises are spreading beyond petrol and food. A rate rise in January would add to the Fed's earlier increases.\n\nWorries about whether big spending on artificial intelligence will pay off also continued to weigh on technology shares around the world, reports said. Indian IT shares are sensitive to both: they depend on US clients' budgets and are often sold when global tech shares fall.",
+      "implications": {
+        "you": "If you work in an IT services company, a single day's share fall doesn't change your job. But a slower US economy can mean fewer new projects and cautious hiring over the coming months. If you hold an IT-heavy mutual fund, expect it to swing more than the wider market.",
+        "markets": "Higher US interest rates can make foreign investors less keen on markets like India, though they have been net buyers recently. IT shares may stay sensitive to each new US data release.",
+        "economy": "Higher US rates tend to strengthen the dollar and can put pressure on the rupee. They can also make it costlier for Indian companies to borrow abroad.",
+        "prices": "No direct effect on prices in India today. A weaker rupee over time can make imported goods, such as electronics and fuel, slightly more expensive."
+      },
+      "watch": "US retail sales and other data later this week, comments from Fed officials before the January meeting, and the Bank of Japan's decision on Friday, 18 December.",
+      "terms": [
+        "Producer price index (PPI)",
+        "Core inflation",
+        "Federal Reserve",
+        "Rate hike",
+        "CME FedWatch",
+        "S&P 500",
+        "Dow Jones",
+        "Nasdaq",
+        "Nikkei 225",
+        "Hang Seng",
+        "Kospi",
+        "Nifty IT",
+        "IT services",
+        "AI trade",
+        "Bank of Japan"
+      ],
+      "explainers": {
+        "like12": "Imagine your mum checks the grocery bill every month. This month, vegetables were cheaper, so the total looked fine. But when she looked closely at soap, rice and school supplies, those had gone up more than she expected.\n\nSo she decides she might need to cut pocket money again next month to keep the budget in check.\n\nAmerica's central bank is like that mum. It looked at prices, saw that the 'everything else' part was rising quickly, and people now expect it to raise interest rates again. That makes American companies careful about spending. Indian software companies, who do a lot of work for those American companies, saw their shares fall because people worry they will get fewer orders.",
+        "real_life": "Ananya, 27, is a software tester at a mid-sized IT company in Hyderabad. Most of her company's clients are American banks and retailers.\n\nWhen US interest rates rise, those clients sometimes delay new technology projects to save money. That can mean slower hiring, smaller pay rises or fewer chances to work on new projects at companies like Ananya's. Today's share fall doesn't change anything for her overnight.\n\nShe also has ₹50,000 in a technology mutual fund, which probably fell more than the market today. If she is investing for many years, one day's fall matters less than how much she keeps saving."
+      }
+    },
+    {
+      "id": "psu-bank-shares-slide-on-pension-ruling-worries",
+      "category": "Banking",
+      "title": "Government-owned bank shares fall 3.69% as worries over a Supreme Court pension order continue; SBI drops nearly 4%",
+      "tldr": "The Nifty PSU Bank index fell 3.69%, the worst sector today. SBI fell 3.89% to ₹1,075.80. Analysts have linked the recent selling to a Supreme Court ruling that some banks must revise retired staff's pensions, with arrears from 2019. Some reports also pointed to worries about farm loans after Maharashtra's drought relief package.",
+      "what_happened": "The Nifty PSU Bank index, which tracks government-owned banks, fell 3.69% today, the biggest fall among sectors, ANI reported. SBI, India's largest bank, fell 3.89% to ₹1,075.80, HDFC Sky reported. The selling also spread to other banks: Nifty Bank fell about 1.3%.\n\nThe main worry is a Supreme Court ruling last week. A bench of Justices Vikram Nath and Sandeep Mehta directed banks that are members of the Indian Banks' Association to update retired employees' pensions using the formula that applies to RBI staff, with revisions backdated to March 2019 and to be put in place within three months, Upstox reported. Petitioners estimate the extra pension cost at ₹3,520 crore a year, on top of one-time arrears. Morgan Stanley called the ruling a headwind for public sector banks. PSU bank shares had already fallen on Monday.\n\nSeparately, on Tuesday Maharashtra's government announced a drought relief package of about ₹57,557 crore for farmers in 316 drought-hit talukas. Some reports linked part of today's bank selling to worries about farm loan repayments in drought-hit areas.",
+      "simple_explanation": "Government-owned banks, like SBI and Punjab National Bank, had a bad day on the stock market.\n\nLast week, the Supreme Court said that many retired bank employees should get higher pensions, calculated the same way as pensions for RBI staff. The banks must also pay the extra amount for past years, going back to 2019.\n\nThat is good news for retired bank staff. But for the banks, it is a large new bill, which means lower profits, at least for a while. When investors expect lower profits, they pay less for a company's shares. So these bank shares have been falling.",
+      "analogy": "It's like a shop owner learning that he must pay his retired workers more every month, plus the extra for the past six years in one go. The shop is still sound, but this year's profit will be smaller.",
+      "why": "Analysts say banks with many retired staff on older pension schemes, and with less money already set aside for pensions, face the biggest hit to profits. Morgan Stanley said the amount banks have to set aside for this is a key thing to watch.\n\nPublic sector banks have large numbers of older employees and pensioners, so the ruling matters more for them than for most private banks. Today's fall also came on a day when the whole market was weak, which added to the selling.",
+      "implications": {
+        "you": "Your deposits in SBI or any other government bank are not affected by this. Your FD rate, savings account and loan EMI stay the same. If you or a family member is a retired employee of a bank covered by the ruling, the pension revision and arrears could be good news, once banks put it in place.",
+        "markets": "Analysts will watch how much each bank sets aside for the extra pension cost in its next quarterly results. Until then, PSU bank shares may stay under pressure.",
+        "economy": "The extra cost falls mainly on the banks' own profits. It is too early to say whether it will affect how much they lend.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "How banks respond to the ruling, any estimate of the total cost in their next quarterly results, and details of how Maharashtra's relief package will be paid out.",
+      "terms": [
+        "PSU bank",
+        "Nifty PSU Bank",
+        "Nifty Bank",
+        "Pension",
+        "Arrears",
+        "Provision",
+        "Drought relief package",
+        "Quarterly results"
+      ],
+      "explainers": {
+        "like12": "Imagine a school that promised its retired teachers a pension. For years, it didn't increase that pension the way it should have. Now a judge has said the school must raise the pension and also pay what it missed for the last few years, all at once.\n\nThat's great for the retired teachers. But the school now has a big bill to pay, so it will have less money left over this year for new things.\n\nGovernment banks are like that school. The Supreme Court said they must pay their retired workers more. People who own shares in these banks expect smaller profits, so they sold some of their shares, and the share prices fell.",
+        "real_life": "Raghavan, 68, retired as a clerk from a government bank in Chennai and gets a monthly pension. His daughter, Kavya, 38, has an FD and a home loan with SBI.\n\nFor Kavya, nothing changes. Her FD is safe, and her home loan EMI doesn't depend on SBI's share price.\n\nFor Raghavan, the ruling may be good news. If his bank is covered and he is eligible, his pension could be revised under the RBI formula, and he could receive arrears going back to March 2019. The court has given banks three months to put this in place, so he will have to watch for an official notice from his bank."
+      }
+    },
+    {
+      "id": "india-and-eu-set-to-sign-free-trade-agreement-in-brussels",
+      "category": "Trade",
+      "title": "Modi arrives in Brussels as India and the EU prepare to sign their free trade agreement",
+      "tldr": "Prime Minister Modi arrived in Brussels on Wednesday for the formal signing of the India-EU free trade agreement, concluded in January. EU governments approved the signing on 9 December. Under the deal, India will cut or remove tariffs on 96.6% of EU imports by value. It still needs the European Parliament's consent.",
+      "what_happened": "Prime Minister Narendra Modi arrived in Brussels on Wednesday for a two-day visit, during which India and the European Union are to formally sign their free trade agreement, The National reported. Commerce Minister Piyush Goyal and EU Trade Commissioner Maroš Šefčovič are to sign it at an EU-India summit. At the time of writing, we had not seen confirmation that the signing had taken place.\n\nThe deal was concluded at a political level in New Delhi in January, after nearly two decades of talks. On 9 December, the Council of the EU, which represents the 27 member governments, approved its signing. The Council says India will reduce or remove tariffs on 96.6% of EU imports by value. The European Commission expects EU exporters to save about €4 billion a year in tariffs. India-EU trade was worth €118 billion in 2025, reports said.\n\nThe deal still needs the European Parliament's consent before it can start. A separate investment protection agreement is not part of this signing. India's steel exports are also not exempt from the EU's carbon border tax, a point of friction, The National reported.",
+      "simple_explanation": "India and Europe have agreed to make trade between them cheaper. Each side will cut or remove the extra taxes it charges on many of the other's goods.\n\nThe main terms were agreed in January. Now leaders are in Brussels to put their signatures on the final text. After that, the European Parliament still has to approve it before the new, lower taxes actually begin.\n\nFor India, this means Indian clothes, jewellery, leather goods and other products could sell more easily in Europe. For Europe, it means cars, machines and wines could become cheaper to sell in India.",
+      "analogy": "It's like a wedding where both families agreed on everything months ago. Today is the official signing of the register. The couple still has to finish a few formalities before moving into the new home.",
+      "why": "India and the EU began talks almost two decades ago. Talks sped up as both sides looked for new trade partners amid US tariffs, reports said. The EU is India's second-largest trading partner after China, according to the European Council.\n\nThe signing comes days after India and the US announced an interim trade deal (see Tuesday's briefing) and after India concluded talks with Canada. India's Commerce Minister had said earlier that the EU deal would be signed by December.",
+      "implications": {
+        "you": "No change to your daily life yet. If you work for an exporter of clothes, gems and jewellery, leather or engineering goods, the deal could bring more European orders once it starts. Some European products, such as cars and wines, could eventually become cheaper in India.",
+        "markets": "The signing was widely expected, so the market didn't react much today. Export-linked companies may benefit over time as details become clearer.",
+        "economy": "The EU is a huge market. Lower tariffs can help Indian exports and jobs over time, but the benefits will come gradually, only after the deal is in force.",
+        "prices": "No immediate effect on prices. Any changes for imported European goods would come only after the deal starts, which needs the European Parliament's approval first."
+      },
+      "watch": "Confirmation of the signing and any statements from the summit, the European Parliament's vote, and when the lower tariffs actually begin.",
+      "terms": [
+        "Free trade agreement",
+        "Tariff",
+        "European Parliament",
+        "Carbon border tax (CBAM)",
+        "Interim trade agreement",
+        "Exporter"
+      ],
+      "explainers": {
+        "like12": "Imagine two big schools that have been charging each other entry fees for every student who visits for a sports match or science fair. This made visits expensive, so students rarely went.\n\nNow the two schools have agreed to drop or cut most of those fees. After almost twenty years of discussion, the principals are finally signing the agreement. Once the school boards also say yes, students can visit each other much more cheaply.\n\nIndia and Europe are like those two schools. The 'fees' are taxes on goods. Cutting them means Indian goods can sell more in Europe, and European goods can sell more in India.",
+        "real_life": "Fatima, 35, works as a quality checker at a leather goods factory in Kanpur that makes bags for European shops. Right now, her factory's products face extra taxes when they enter Europe, which makes them pricier than bags from some other countries.\n\nIf the deal comes into force and those taxes are cut, her factory's European buyers could place bigger orders. That could mean steadier work and more overtime for people like Fatima.\n\nBut nothing changes this month. The European Parliament still has to approve the deal, and factories in other countries compete for the same orders. For now, Fatima's job and wages stay as they are."
+      }
+    },
+    {
+      "id": "rupee-slips-12-paise-to-92-11-gold-falls",
+      "category": "Currency",
+      "title": "Rupee slips 12 paise to 92.11 against the dollar; gold falls 1.53% to ₹1,25,210 per 10 grams",
+      "tldr": "The rupee weakened 12 paise to 92.11 per dollar (provisional), ending a three-day rise, on a stronger dollar, slightly higher oil and weak shares. Brent crude was at about $83.9 a barrel. Gold fell 1.53% to ₹1,25,210 per 10 grams and silver fell 2.51%.",
+      "what_happened": "The rupee closed at 92.11 against the US dollar (provisional), 12 paise weaker than Tuesday's close of 91.99, PTI reported. On Tuesday, it had risen 18 paise to a nine-month high after the India-US trade deal.\n\nForex traders said a stronger US dollar, higher crude oil prices and weak Indian shares pushed the rupee down, while the trade deal and foreign investors' buying limited the fall. The dollar index, which measures the dollar against six major currencies, was up 0.47% at 105.88. Brent crude futures were 0.85% higher at about $83.88 a barrel, though still near a four-month low.\n\nGold fell 1.53% to ₹1,25,210 per 10 grams for 24-carat, and silver fell 2.51% to ₹1,48,366 per kg, ANI reported.",
+      "simple_explanation": "The rupee had three good days in a row after the India-US trade deal. Today it slipped back a little: one dollar now costs about ₹92.11 instead of ₹91.99.\n\nThree things pushed it down. The dollar got stronger around the world because people expect higher US interest rates. Oil got slightly costlier, and India buys most of its oil with dollars. And Indian shares fell, which made some investors cautious.\n\nGold also fell in price today. Higher US interest rates make gold, which pays no interest, a little less attractive to investors.",
+      "analogy": "It's like a cricket team that won three matches in a row and then lost a close one. The form is still decent, but you can't win every day.",
+      "why": "Anuj Choudhary, research analyst at Mirae Asset Sharekhan, said a strong dollar and selling in Indian markets could keep a slight negative bias on the rupee, and that rising US bond yields and a Fed leaning towards higher rates could add pressure, PTI reported. He said optimism over the India-US trade deal may support the rupee. He expects the rupee to trade between 91.85 and 92.50 per dollar in the near term.\n\nOil remains well below recent highs as supplies from West Asia recover, reports said.",
+      "implications": {
+        "you": "A 12-paise change is very small. If you plan a trip abroad or pay a foreign fee, it barely changes the cost. If someone in your family sends money from abroad, they get slightly more rupees per dollar today.",
+        "markets": "The rupee is still near its strongest level since March. Analysts expect it to stay in a narrow range unless US data or oil prices move sharply.",
+        "economy": "Oil near a four-month low helps India's import bill. A slightly weaker rupee today doesn't change that picture much.",
+        "prices": "Petrol and diesel prices are set separately and don't change with a single day's rupee move. A small dip in gold prices may matter to families buying jewellery for the wedding season, but jewellers' prices also include making charges and GST."
+      },
+      "watch": "US retail sales and other data, the dollar's direction, oil prices, and whether foreign investors keep buying Indian shares.",
+      "terms": [
+        "Paise",
+        "Provisional",
+        "Dollar index",
+        "Brent crude",
+        "Barrel",
+        "Rupee depreciation",
+        "Hawkish",
+        "Import bill",
+        "Silver"
+      ],
+      "explainers": {
+        "like12": "Imagine your school canteen sells chocolates that come from abroad, and the canteen pays for them in dollars. Each day, the price of a dollar in rupees changes a little.\n\nFor the past three days, the rupee got stronger, so the canteen paid a bit less. Today it got slightly weaker: a dollar now costs ₹92.11 instead of ₹91.99. That's a change of only 12 paise, less than the cost of a single toffee.\n\nIt happened because the dollar got stronger everywhere, oil cost a little more, and the stock market had a bad day. Gold also got cheaper today, by about ₹1,900 for 10 grams.",
+        "real_life": "Sunita, 45, runs a small boutique in Jaipur. Her younger brother works in Dubai and sends home money for their parents.\n\nWhen the rupee weakens, his money converts into slightly more rupees. Today's 12-paise move means that for every $1,000 he sends, the family gets about ₹120 more than yesterday. That's a tiny difference.\n\nSunita is also planning to buy a gold chain for her niece's wedding. Gold fell 1.53% today, to ₹1,25,210 per 10 grams. On 10 grams, that's about ₹1,900 cheaper than yesterday, before making charges and GST. Gold prices move every day, so one day's fall is no guarantee of where they go next."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Core inflation",
+    "explanation": "Inflation is how fast prices are rising. Usually it is measured with a big basket of things people and businesses buy: food, fuel, clothes, rent, transport, haircuts and so on.\n\nBut food and fuel prices jump around a lot. A bad monsoon can send tomato prices soaring, and a war can push up oil overnight, then both can fall back just as fast. Those swings can hide what is really happening to prices.\n\nSo economists also look at 'core' inflation, which leaves out food and energy. If core inflation is rising, it means price increases are spreading to everyday goods and services, and are more likely to stick. Central banks watch core inflation closely when deciding whether to raise or cut interest rates.\n\nThe same idea applies to different price measures: consumer prices, which shoppers pay, and producer or wholesale prices, which businesses charge each other.",
+    "example": "In the US data released on Tuesday, headline producer prices actually fell 0.1% in November, mainly because petrol got cheaper. But core producer prices, without food and energy, rose 0.4%, double what economists expected. Markets focused on the core number, raising bets on a January US rate hike, and Indian IT shares fell 2.80% today.",
+    "takeaway": "Core inflation leaves out volatile food and fuel prices to show the underlying trend. Central banks, and markets, often pay more attention to it than to the headline number."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Wednesday?",
+      "options": [
+        "Both rose about 1%",
+        "Both fell: Sensex down 922.59 points, Nifty down 233.90 points",
+        "Both were unchanged",
+        "Both fell more than 5%"
+      ],
+      "answer": 1,
+      "why": "The Sensex closed at 83,537.32 (down 1.09%) and the Nifty 50 at 25,666.70 (down 0.90%), the third straight day of losses."
+    },
+    {
+      "q": "Why did Indian IT shares fall the most today?",
+      "options": [
+        "The rupee got much stronger",
+        "US data raised expectations of another US interest rate rise, which could slow American clients' spending",
+        "The RBI raised interest rates",
+        "A new tax on software exports"
+      ],
+      "answer": 1,
+      "why": "US core producer prices rose faster than expected, raising bets on a January Fed rate hike. Indian IT firms earn most of their revenue from US clients."
+    },
+    {
+      "q": "What is the main worry hitting government-owned bank shares this week?",
+      "options": [
+        "A Supreme Court order to revise retired staff's pensions, with arrears from 2019",
+        "The RBI closing several branches",
+        "A ban on home loans",
+        "A cut in FD interest rates"
+      ],
+      "answer": 0,
+      "why": "The ruling directs banks to update pensions using the RBI formula, backdated to March 2019. That means a big new cost for public sector banks."
+    },
+    {
+      "q": "What is 'core inflation'?",
+      "options": [
+        "Inflation in only the biggest cities",
+        "Inflation measured without volatile food and energy prices",
+        "Inflation of gold prices",
+        "The RBI's inflation target"
+      ],
+      "answer": 1,
+      "why": "Core inflation leaves out food and fuel, whose prices swing a lot, to show the underlying trend in prices."
+    },
+    {
+      "q": "What still needs to happen before the India-EU trade deal can start?",
+      "options": [
+        "Nothing, it started today",
+        "A referendum in India",
+        "The European Parliament must give its consent",
+        "The US must approve it"
+      ],
+      "answer": 2,
+      "why": "After the signing, the European Parliament still has to approve the deal before the lower tariffs can begin."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 16, 2026: Nifty, Sensex crash as IT, PSU banks drag",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-16-2026-nifty-sensex-crash-as-it-psu-banks-drag"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump",
+      "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+    },
+    {
+      "title": "The Tribune (ANI): Sensex plunges 923 points, Nifty falls 234 amid global risk aversion; IT stocks drag",
+      "url": "https://www.tribuneindia.com/news/business/sensex-plunges-923-points-nifty-falls-234-amid-global-risk-aversion-it-stocks-drag"
+    },
+    {
+      "title": "DT Next (PTI): Sensex tanks 922.59 points; Nifty drops to 25,666.70 dragged by IT, bank stocks",
+      "url": "https://www.dtnext.in/news/business/sensex-tanks-92259-points-nifty-drops-to-2566670-dragged-by-it-bank-stocks"
+    },
+    {
+      "title": "Metro Vaartha (PTI): Rupee sheds 12 paise to settle at 92.11 against US dollar",
+      "url": "https://english.metrovaartha.com/economy/market/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar"
+    },
+    {
+      "title": "Upstox: SBI, PNB, Bank of India: NIFTY PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks",
+      "url": "https://upstox.com/news/market-news/stocks/sbi-pnb-bank-of-india-nifty-psu-bank-falls-3-after-sc-revises-pension-norms-morgan-stanley-flags-risks/article-204997/"
+    },
+    {
+      "title": "Business Standard: Nifty PSU Bank index slide 3%; BOI, UBI, BOB, Central Bank down up to 5%",
+      "url": "https://business-standard.com/markets/news/nifty-psu-bank-index-slide-3-boi-ubi-bob-central-bank-down-up-to-5-126121600349_1.html"
+    },
+    {
+      "title": "Deccan Herald: Maharashtra drought relief: Rs 57,557-crore package for farmers announced",
+      "url": "https://www.deccanherald.com/india/maharashtra/maharashtra-announces-rs-57557-crore-drought-relief-package-for-farmers-4255199"
+    },
+    {
+      "title": "The National: Indian Prime Minister Modi arrives in Brussels to sign trade deal",
+      "url": "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"
+    },
+    {
+      "title": "Council of the EU: EU-India: Council greenlights signature of historic free trade agreement",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+    },
+    {
+      "title": "FXStreet: US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected",
+      "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
+    },
+    {
+      "title": "GlobalEye24: US November PPI: headline cools, core beats and January hike odds hit new high",
+      "url": "https://globaleye24.com/news/us-november-ppi-headline-cools-core-beats-and-january-hike-odds-hit-new-high-5520"
+    },
+    {
+      "title": "Stock Market Today, December 15, 2026: S&P 500 falls 1.30%, Dow sheds 786 points",
+      "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+    },
+    {
+      "title": "Upstox: Trade setup for Dec 16 (FII/DII data for December 15)",
+      "url": "https://upstox.com/news/market-news/trading/trade-setup-for-dec-16-can-nifty-50-breakout-of-25-800-26-000-consolidation-range/article-205105/"
+    },
+    {
+      "title": "Kotak Neo: Brent crude oil price steadies near $83 as West Asia supplies recover",
+      "url": "https://kotakneo.com/news/commodities/brent-crude-oil-price-steadies-near-83-as-west-asia-supplies-recover-despite-tanker-attacks"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Arrears",
+      "definition": "Money that was owed for a past period but not yet paid, and must now be paid in one go.",
+      "more": "When a pay or pension increase is applied to a past date, the person is owed the difference for every month since then. That pile of backdated money is called arrears. For example, if a pension should have been ₹2,000 a month higher since 2019, the arrears are several years of that difference, paid together. For the person receiving it, arrears are a welcome lump sum. For the employer, they are a sudden large bill, which is why news about backdated pay or pension orders can hit company profits and share prices."
+    },
+    {
+      "term": "Bank of Japan",
+      "definition": "Japan's central bank, which sets interest rates for the Japanese yen. Often shortened to BoJ.",
+      "more": "The Bank of Japan does for Japan what the RBI does for India: it sets the main interest rate and manages the money supply. For many years it kept rates near zero or even below zero, which made Japan a cheap place to borrow money. Investors around the world borrowed in yen and invested elsewhere, including in India. So when the BoJ raises rates, some of that money can flow back to Japan. It's like a cheap lender in your town raising its rates: borrowers everywhere rethink their plans. News reports watch its guidance on future hikes closely."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Carbon border tax (CBAM)",
+      "definition": "An EU charge on certain imports, such as steel, based on how much carbon pollution was released in making them.",
+      "more": "The European Union makes its own factories pay for the carbon they release. To stop that work simply moving abroad, it is bringing in a 'carbon border adjustment mechanism', or CBAM. Importers of goods such as steel, aluminium and cement must account for the emissions behind them and pay a charge. It's like a housing society charging residents for garbage, and also charging outsiders who dump waste at its gate. Indian steel makers worry it will make their exports to Europe costlier, so it often comes up in news about India-EU trade."
+    },
+    {
+      "term": "CME FedWatch",
+      "definition": "A widely quoted tool that uses traders' bets in the futures market to estimate the chance that the US Federal Reserve will change interest rates.",
+      "more": "CME Group runs one of the world's biggest futures exchanges. Its FedWatch tool turns the prices of interest-rate futures into percentages, such as '93.5% chance of a rate hike in December'. It does not predict what the Fed will do; it shows what traders are betting. It's like a betting market on a cricket match: it reflects the crowd's view, which can change quickly. Market reports quote it to explain why shares, gold or currencies moved on expectations about US interest rates."
+    },
+    {
+      "term": "Core inflation",
+      "definition": "Inflation measured without food and fuel prices, which jump around a lot, to show the underlying trend in prices.",
+      "more": "Food and fuel prices can swing sharply because of weather, wars or oil supply. Core inflation leaves them out to show whether price rises are spreading to everything else, like clothes, rent, haircuts and services. It's like judging a cricketer by their average over many matches rather than one lucky or unlucky innings. Central banks such as the RBI and the US Federal Reserve watch core inflation closely. If core inflation is rising, they worry that high prices are becoming widespread and may keep interest rates high for longer."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Dow Jones",
+      "definition": "A US stock index of 30 large American companies, one of the world's most watched market numbers.",
+      "more": "The Dow Jones Industrial Average, usually just 'the Dow', tracks 30 big US companies such as Apple, JPMorgan and Coca-Cola. It is one of the oldest stock indices in the world. Indian news reports mention it because what happens on Wall Street overnight often sets the mood for Asian and Indian markets the next morning. It is like checking the weather in a big neighbouring city before you step out. The S&P 500, which covers 500 companies, and the tech-heavy Nasdaq are the other two US indices you will often see quoted."
+    },
+    {
+      "term": "Drought relief package",
+      "definition": "Government money and help given to farmers and villages hit by a shortage of rain.",
+      "more": "When rains fail, crops dry up and farmers lose their income, but many still have loans and daily expenses. State governments then announce relief packages: direct cash to farmers, compensation for lost crops, fodder for cattle and sometimes help with loans. Think of it as an emergency fund a family uses when the main earner falls ill. Such packages help households in trouble, but markets also watch them because they can raise questions about farm loan repayments and about the state's own finances."
+    },
+    {
+      "term": "European Parliament",
+      "definition": "The elected law-making body of the European Union, whose consent is needed before big EU trade deals can take effect.",
+      "more": "The European Parliament has members elected by voters in all 27 EU countries. Along with the EU's member governments, it approves laws and international agreements. For a trade deal, signing by ministers is not the last step: the Parliament must also vote to give its consent. It's like a big family decision where the elders have agreed, but the rest of the family still gets a vote before money is spent. News reports about the India-EU deal mention this step because it affects when the deal actually starts."
+    },
+    {
+      "term": "Exporter",
+      "definition": "A company that sells its goods or services to buyers in other countries.",
+      "more": "An exporter earns money from customers abroad, usually in foreign currency like US dollars, and changes it into rupees. Indian exporters include garment makers in Tiruppur, gem polishers in Surat, IT companies in Bengaluru and drug makers in Hyderabad. When another country cuts its tariffs on Indian goods, exporters can price their products more competitively there. It's like a Diwali sweet shop getting permission to sell in a neighbouring city without paying a toll. A weaker rupee also helps exporters, because each dollar earned converts into more rupees."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Free trade agreement",
+      "definition": "A deal between two or more countries to cut or remove taxes and other barriers on trade with each other.",
+      "more": "In a free trade agreement (FTA), countries agree to lower tariffs, the import taxes they charge on each other's goods, and sometimes to open up services and investment too. Each side usually protects some 'sensitive' products, such as dairy in India's case. Cuts are often phased in over several years. Think of two neighbouring housing societies agreeing to let each other's vendors in without an entry fee. India has FTAs with countries like the UAE, Australia and the UK. News reports often talk about deals being 'concluded' (talks finished), 'signed' and later 'in force' (actually working)."
+    },
+    {
+      "term": "Hang Seng",
+      "definition": "Hong Kong's main stock market index, which tracks large companies listed there, including many big Chinese firms.",
+      "more": "The Hang Seng is to Hong Kong what the Sensex is to India. Because it includes many large Chinese technology and property companies, it is often read as a gauge of investor mood about China. Indian market reports list it with Japan's Nikkei and South Korea's Kospi under 'Asian cues', since a big fall across Asia in the morning often makes Indian investors cautious too. Like any index, its percentage change matters more than its points."
+    },
+    {
+      "term": "Hawkish",
+      "definition": "Describes a central bank, or its message, that leans towards keeping interest rates high or raising them to fight inflation.",
+      "more": "Markets borrow two bird names to describe central banks. A 'hawk' worries most about rising prices and prefers higher interest rates. A 'dove' worries more about jobs and growth and prefers lower rates. So a 'hawkish' message hints that rates may stay high or rise; a 'dovish' one hints at cuts. It's like a strict parent who keeps pocket money tight because prices keep rising, versus a relaxed one who loosens it. News reports often say a decision was a 'hawkish hold': rates unchanged, but with a warning that a hike could come."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Interim trade agreement",
+      "definition": "A first, partial trade deal that settles some issues now, while countries keep talking about a bigger, complete agreement.",
+      "more": "Full trade agreements can take many years to negotiate, because every product and rule has to be agreed. An interim deal lets countries lock in the easier parts first, such as tariff rates on certain goods, and leave harder issues for later. It is like agreeing the rent and moving-in date for a flat before you have settled who pays for repairs. News reports often describe several stages: talks 'substantially concluded', the deal 'signed', and finally the deal 'in force'. Real effects on prices and exports usually come only at the last stage."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Kospi",
+      "definition": "South Korea's main stock market index.",
+      "more": "The Kospi tracks shares listed on the Korea Exchange. It is dominated by big technology and chip makers such as Samsung Electronics and SK Hynix, so it is very sensitive to news about chips and AI. Because South Korea and India compete for foreign investors' money in Asia, big moves in the Kospi can affect flows into India. It's like a neighbour's shop sale: it can pull customers away or send them your way. News reports often quote it alongside Japan's Nikkei."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Monetary tightening",
+      "definition": "When a central bank raises interest rates or reduces the money flowing in the economy, usually to bring down inflation.",
+      "more": "A central bank 'tightens' when it makes borrowing more expensive, mainly by raising its key interest rate. Loans become costlier, people and companies borrow and spend less, and price rises slow down. It's like turning down the tap when a bucket is about to overflow. The opposite, cutting rates to encourage borrowing, is called easing. Markets usually dislike tightening, because higher rates make safe deposits and bonds more attractive compared with shares, and can slow company profits. News reports often blame falls in shares on 'expected tightening'."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Nifty FMCG",
+      "definition": "An NSE index that tracks the biggest listed makers of everyday consumer goods, such as Hindustan Unilever, ITC and Nestle India.",
+      "more": "FMCG stands for fast-moving consumer goods: soap, shampoo, biscuits, tea, noodles and other things households buy every week. The Nifty FMCG index adds up the share prices of the biggest companies that make them. Because people keep buying these items even in hard times, investors often treat this index as a steady, defensive part of the market. It is like the kirana shop on your street: business rarely booms, but it rarely collapses either. News reports mention it when consumer shares move sharply or when companies report sales in towns and villages."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty PSU Bank",
+      "definition": "An NSE index that tracks the share prices of 12 government-owned banks, such as SBI, Punjab National Bank and Canara Bank.",
+      "more": "The Nifty PSU Bank index adds up the share prices of the biggest listed banks in which the government owns a majority stake. Because these banks share the same owner and many of the same rules, news that affects one often moves all of them together, like this week's Supreme Court pension ruling. Think of it as a single report card for a whole family of government banks. When reporters say 'PSU banks dragged the market', they usually mean this index fell sharply. It is one of the most volatile sector indices on the NSE."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when they describe 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Pension",
+      "definition": "A regular monthly payment made to a person after they retire, usually by their former employer or the government.",
+      "more": "A pension is money paid every month after someone stops working, so they can meet daily expenses in old age. Some older bank and government employees get a 'defined' pension, where the amount is fixed by a formula linked to their last salary, and the employer must keep paying it for life. Think of it as a promise the employer keeps paying long after the job ends. If a court or rule says the formula must be revised upwards, the employer has to pay more every month, and sometimes back payments too. That is why pension rulings can hit a company's profits."
+    },
+    {
+      "term": "Producer price index (PPI)",
+      "definition": "A measure of how fast the prices that businesses receive for their goods and services are rising. The US version is closely watched by markets.",
+      "more": "Retail inflation measures what shoppers pay. The producer price index looks one step earlier, at the prices companies charge each other and wholesale buyers. If producers' prices rise, those costs often reach shop shelves later. In the US, a high PPI reading can make the Federal Reserve more likely to keep raising interest rates, which can pull money out of countries like India. It is like noticing the mandi price of onions rising before your local vendor changes his price. India's similar measure has long been the wholesale price index (WPI)."
+    },
+    {
+      "term": "Provision",
+      "definition": "Money a company sets aside from its profits today to cover a cost or loss it expects to pay later.",
+      "more": "When a company knows a bill is coming, such as extra pension payments or loans that may not be repaid, accounting rules ask it to set money aside in advance. This is called making a provision, and it reduces reported profit in the quarter it is made. It's like a family keeping aside part of this month's salary because they know a big school fee is due next term. In bank results, words like 'higher provisions' usually mean lower profits for that quarter, even if the actual cash goes out later."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "PSU bank",
+      "definition": "A public sector bank: a bank in which the government owns the majority stake, such as SBI, Bank of Baroda or Punjab National Bank.",
+      "more": "PSU stands for public sector undertaking, meaning a company mostly owned by the government. PSU banks like SBI, Canara Bank and Union Bank of India are listed on the stock exchange, so the public owns the rest of their shares. The Nifty PSU Bank index tracks 12 of them. Their shares can swing more than private banks' because investors react to government policy, interest rates and loan quality. It's like a big government-run cooperative that also has outside shareholders. On days of heavy selling, PSU bank shares are often among the biggest fallers."
+    },
+    {
+      "term": "Quarterly results",
+      "definition": "A company's report of its earnings, costs and profit for a three-month period.",
+      "more": "Listed companies in India must publish results every quarter: April–June, July–September, October–December and January–March. These show revenue, expenses and profit, usually compared with the same quarter a year earlier and the previous quarter. Investors use them to judge whether a business is improving. It's like a student's term report card, which parents read closely. 'Results season' is the few weeks when most companies report, and individual share prices can jump or fall sharply on the day."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Silver",
+      "definition": "A precious metal used in jewellery and coins and also in industry, for example in solar panels and electronics.",
+      "more": "Silver is often grouped with gold as a precious metal, and Indian families buy it for jewellery, utensils and gifts. Unlike gold, a large share of silver is used by industry, in solar panels, electronics and car parts. So its price moves with both fear in markets and the health of factories. It tends to swing more sharply than gold. On MCX, silver futures are quoted in rupees per kilogram. News reports usually mention silver right after gold in daily commodity updates."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Tariff",
+      "definition": "A tax a country charges on goods brought in from another country.",
+      "more": "A tariff makes imported goods more expensive, which can protect local makers but raises prices for buyers. If the US puts a 25% tariff on Indian shirts, a $10 shirt costs American shops $12.50 at the border, so they may buy fewer of them. That hurts Indian exporters and their workers. Over the past two years, US tariff decisions have moved stock markets worldwide. When analysts say a political change could bring a 'more measured approach to tariffs', they mean fewer sudden or very large new taxes on trade."
+    }
+  ]
+}
