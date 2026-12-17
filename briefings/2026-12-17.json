@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-17",
+  "session_label": "Thursday 17 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex edged up 49 points to 83,587 while the Nifty slipped 6 points to 25,660 as IT shares fell for a sixth day and drug makers rallied; oil jumped on Gulf tanker attacks and the rupee fell 15 paise to 92.28.",
+  "mood": "Split",
+  "mood_note": "A tug of war. Software companies fell again and oil rose on fresh attacks on tankers, but drug makers and banks bounced back, so the main indices ended almost exactly where they started.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "The India-EU free trade agreement we said to watch was formally signed in Brussels on Wednesday by India's trade minister Piyush Goyal and EU trade commissioner Maroš Šefčovič. It still needs ratification, and India's commerce secretary expects that to take three to four months.",
+    "Foreign investors bought a net ₹1,984.41 crore of Indian shares on Wednesday, their third straight day of buying, while domestic institutions sold a net ₹426.36 crore, provisional data showed.",
+    "Yesterday we said oil was near a four-month low. That changed overnight: Brent settled 3.6% higher at $86.18 on Wednesday after attacks on tankers in the Gulf, and rose further today (see story 3)."
+  ],
+  "one_minute": [
+    "The Sensex rose 49.23 points (0.06%) to 83,586.55, while the Nifty 50 slipped 6.45 points (0.03%) to 25,660.25. Both had fallen to their lowest since 23 November during the day before recovering.",
+    "Nifty IT fell about 2%, its sixth straight day of losses, as investors waited for US company Accenture's results and worried about higher US interest rates. TCS and Infosys led the fall.",
+    "Brent crude rose about 1.4% to roughly $87.40 a barrel after attacks on oil tankers in the Gulf, and the rupee weakened 15 paise to 92.28 per dollar.",
+    "Pharma shares led gains: Zydus Lifesciences jumped 6.41% after the USFDA closed an inspection of its Ahmedabad plant. SEBI told brokers and other regulated firms to stop publishing IPO 'grey market premiums'."
+  ],
+  "big_picture": "On the surface, today looked like nothing happened: the Sensex ended a little up and the Nifty a little down. Underneath, different parts of the market pulled hard in opposite directions.\n\nSoftware companies such as TCS and Infosys fell again. Investors are nervous ahead of results from Accenture, a big US firm that does similar work, and worry that higher US interest rates could make American clients spend less.\n\nOil also became costlier after attacks on tankers in the Gulf. India buys most of its oil from abroad, so that is unwelcome, and it weakened the rupee.\n\nBut drug makers rallied, led by Zydus Lifesciences after good news from the US regulator, and banks recovered some of Wednesday's losses. Smaller companies did better than big ones. The result was a flat day with a lot of movement inside it.",
+  "chain": [
+    {
+      "label": "Tanker attacks in the Gulf",
+      "note": "Brent crude rises about 1.4% to around $87.40, about 5% higher over two days."
+    },
+    {
+      "label": "Rupee and IT under pressure",
+      "note": "Rupee falls 15 paise to 92.28; Nifty IT drops about 2% for a sixth day of losses."
+    },
+    {
+      "label": "Indices hit a three-week low",
+      "note": "Sensex and Nifty touch their lowest since 23 November during the day."
+    },
+    {
+      "label": "Pharma and banks step in",
+      "note": "Nifty Pharma up 1.4%, Zydus up 6.41%; Bank Nifty up 0.52%."
+    },
+    {
+      "label": "A flat finish",
+      "note": "Sensex up 49.23 points; Nifty down 6.45 points."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,586.55",
+      "change": "+49.23 (+0.06%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. It ended a three-day losing run, just about."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,660.25",
+      "change": "-6.45 (-0.03%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. It ended almost unchanged."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "about -2%",
+      "direction": "down",
+      "what_it_is": "Software and IT services companies. The worst sector today, down for a sixth day."
+    },
+    {
+      "name": "Nifty Pharma",
+      "value": "",
+      "change": "+1.4%",
+      "direction": "up",
+      "what_it_is": "Medicine makers. The best sector today, led by Zydus Lifesciences."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.92%",
+      "direction": "up",
+      "what_it_is": "100 smaller listed companies. They did better than the big names today."
+    },
+    {
+      "name": "India VIX",
+      "value": "about 14.1",
+      "change": "about -3%",
+      "direction": "down",
+      "what_it_is": "The market's 'fear gauge'. Lower means traders expect calmer days ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.28",
+      "change": "-15 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee. Provisional close."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $87.40",
+      "change": "about +1.4%",
+      "direction": "up",
+      "what_it_is": "The international oil price, per barrel. Up about 5% in two days after tanker attacks."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-up-49-nifty-flat-at-25660-it-falls-pharma-rises",
+      "category": "Stock market",
+      "title": "Sensex edges up 49 points to 83,587 and the Nifty ends flat at 25,660 as pharma and banks offset another fall in IT",
+      "tldr": "The Sensex rose 49.23 points (0.06%) to 83,586.55 and the Nifty 50 slipped 6.45 points (0.03%) to 25,660.25, after both touched their lowest since 23 November during the day. Nifty Pharma rose 1.4% and Nifty IT fell about 2%. Smaller companies did better: the Nifty Smallcap 100 rose 0.92%.",
+      "what_happened": "The Sensex closed at 83,586.55, up 49.23 points or 0.06%, and the Nifty 50 closed at 25,660.25, down 6.45 points or 0.03%, HDFC Sky reported, citing NSE and BSE data. Both indices opened lower and fell to their lowest levels since 23 November before recovering. Both are down more than 1% so far this week, after rising in six of the previous seven weeks.\n\nEleven of 16 sector indices rose. Nifty Pharma led with a 1.4% gain, Nifty PSU Bank rose 0.5% and Bank Nifty gained 0.52% to 63,579.75. Nifty IT was the weakest, down about 2%, and Nifty Auto slipped 0.4%. The Nifty Midcap 100 rose 0.39% and the Nifty Smallcap 100 0.92%.\n\nOn the NSE, 2,076 shares rose and 2,139 fell. Among Nifty 50 stocks, Trent, ITC, Max Healthcare, ICICI Bank and Dr Reddy's gained the most; TCS, Infosys, BSE, Shriram Finance and HCLTech fell the most. India VIX eased about 3% to around 14.1.",
+      "simple_explanation": "Think of the Nifty as a tug of war with 50 people on the rope. Today, the software companies pulled down hard. But the medicine makers, some banks and a few shop and hospital companies pulled up just as hard. The rope barely moved: the Nifty ended only 6 points lower and the Sensex 49 points higher.\n\nThe day had a scary start. Prices fell to their lowest in more than three weeks in the morning. Then buyers came back.\n\nSmaller companies actually had a decent day, rising about 0.4% to 0.9%. And the 'fear gauge', India VIX, went down, which means traders expect calmer days ahead.",
+      "analogy": "It's like a family budget in a month when petrol got costlier but vegetables got cheaper. The total spend barely changed, even though two big items moved a lot in opposite directions.",
+      "why": "Reports linked the early fall to a jump in crude oil after fresh attacks on tankers in the Middle East, and to worries that US interest rates will stay higher for longer, which hurts IT companies that earn mostly from American clients. HDFC Sky noted that the India-EU trade deal signed on Wednesday was a positive, but crude and US rate worries overshadowed it for now.\n\nBanks recovered after a sharp fall on Wednesday, and pharma shares rose on company-specific news, which helped the indices recover.\n\nAnalysts quoted in market reports expect the Nifty to keep moving sideways for now. It has stayed between about 25,500 and 26,150 for the past 16 sessions, and analysts see 25,500 as a key support level.",
+      "implications": {
+        "you": "A Nifty 50 index fund was almost unchanged today, so your SIP's value barely moved. This week has still been weak overall, with the main indices down more than 1%. Short sideways phases like this are common and say little about long-term returns.",
+        "markets": "The Nifty has been stuck in a narrow band for over three weeks. Analysts say a clear move below 25,500 would be a worrying sign, while a move above about 25,775–25,800 would ease the pressure. Foreign investors' steady buying this week has helped.",
+        "economy": "A flat day in shares tells us little about the economy. Oil prices and US interest rates are the bigger questions for India right now.",
+        "prices": "No direct effect on everyday prices from today's share market move."
+      },
+      "watch": "Accenture's results and what they say about IT spending, Atomberg and OYO's stock market debuts on Friday, the Bank of Japan's decision on Friday, and oil prices.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Nifty Pharma",
+        "Nifty IT",
+        "Bank Nifty",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "India VIX",
+        "Support and resistance",
+        "FII",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Imagine a class tug of war with 50 children on one rope. On one side, the computer club pulled down hard today. On the other side, the children from the medicine club and the bank club pulled up just as hard.\n\nIn the morning, the computer club was winning, and the rope slipped to its lowest point in three weeks. By the end of the day, the other side had caught up, and the rope finished almost exactly where it started.\n\nThat's what happened to the Nifty today. It moved a lot during the day but ended just 6 points lower, out of more than 25,000. The Sensex, a smaller team of 30, ended 49 points higher.",
+        "real_life": "Ravi, 34, is a bank clerk in Coimbatore earning ₹48,000 a month. He puts ₹4,000 a month into a Nifty 50 index fund through a SIP, and his holding is worth about ₹1.5 lakh.\n\nToday, the Nifty fell just 0.03%, so his holding changed by roughly ₹45 on paper. Over this week, though, the Nifty is down more than 1%, so his fund is about ₹1,500 lower than last Friday.\n\nFor Ravi, nothing about today changes his plan. His SIP will buy units as usual next month. If prices are slightly lower then, the same ₹4,000 buys slightly more units. Flat weeks and small dips are a normal part of investing in shares."
+      }
+    },
+    {
+      "id": "it-shares-fall-sixth-day-ahead-of-accenture-results",
+      "category": "Global markets",
+      "title": "IT shares fall for a sixth straight day as investors await Accenture's results and weigh higher US interest rates",
+      "tldr": "Nifty IT fell about 2%, its sixth straight daily fall and about 5% down over the past week. TCS fell about 2.6% and Infosys about 2.5–2.9%. Investors are waiting for results from US firm Accenture and worrying about higher US interest rates, even though Wall Street rallied on Wednesday.",
+      "what_happened": "The Nifty IT index fell about 2% today, the worst of all sector indices. It was the sixth straight day of losses, and the index is down about 5% over the past week, Upstox reported. TCS fell about 2.6% and Infosys between 2.5% and 2.9%, depending on the report. HCLTech, Mphasis and Oracle Financial Services Software also fell.\n\nThe fall came even though US shares rallied on Wednesday. The S&P 500 rose 80.62 points to 6,974.08 and the Nasdaq 342.07 points to 23,448.50, their best day since late November, led by chip and AI companies. But the US 10-year Treasury yield rose to 4.90% from 4.84%, and the dollar index hit a 21-month high.\n\nIn Britain, the Bank of England kept its main interest rate at 4% on Thursday, but four of its nine policymakers voted to raise it to 4.25%.",
+      "simple_explanation": "Indian IT companies like TCS and Infosys earn most of their money by doing computer work for big companies in the US and Europe. So they depend on how much those clients want to spend.\n\nTwo things are worrying investors. First, US interest rates look likely to stay high or rise further. When borrowing is expensive, companies often cut back on spending, including on IT projects.\n\nSecond, Accenture, a giant US company that does similar work, is about to announce its results. Investors use Accenture as an early clue for Indian IT. Many sold first rather than wait for the news.\n\nInterestingly, US tech shares rose. But the money there went into chip and AI companies, not IT services firms like ours.",
+      "analogy": "It's like the night before the first board exam result in your area comes out. If the neighbour's child, who studies the same syllabus, is about to get results, every parent gets nervous, even before they know anything.",
+      "why": "Reports pointed to three reasons for the IT selling: caution before Accenture's results, global investors preferring AI and chip shares in Asia and the US, and markets pricing in more US rate rises, Upstox said. HDFC Sky added that higher-for-longer US rates could curb spending by American clients, a key source of revenue for Indian IT exporters.\n\nAcross the world, central banks are leaning towards higher rates. The US Federal Reserve raised rates last week and signalled more rises in 2027. The Bank of England held rates today, but the close 5–4 vote showed many members want a rise. The European Central Bank was also widely expected to raise its rates on Thursday.",
+      "implications": {
+        "you": "If you have money in an IT-focused mutual fund, it has lost about 5% in a week. Most broad index funds hold only a modest share of IT companies, so the effect on a regular Nifty SIP is much smaller. If you work in IT, a share price fall does not directly affect your job, but management may be cautious about hiring if client spending slows.",
+        "markets": "IT is one of the biggest sectors in the Nifty, so its losing streak has been a major drag on the index this week. Accenture's results could decide the next move for IT shares, in either direction.",
+        "economy": "IT services are one of India's biggest exports and big employers of young graduates. A short share price slide doesn't change that, but a lasting slowdown in client spending would matter for jobs and dollar earnings.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Accenture's results and its forecast for client spending, the Bank of Japan's decision on Friday, and whether US bond yields keep rising.",
+      "terms": [
+        "Nifty IT",
+        "IT services",
+        "Accenture",
+        "Earnings season",
+        "S&P 500",
+        "Nasdaq",
+        "AI trade",
+        "US Treasury yield",
+        "Dollar index",
+        "Federal Reserve",
+        "Rate hike",
+        "Bank of England",
+        "European Central Bank"
+      ],
+      "explainers": {
+        "like12": "Imagine an Indian company that writes computer programs for big shops and banks in America. Those American customers pay in dollars, and that's how the company earns.\n\nNow imagine America's money rules become stricter, so loans get costlier there. American companies might decide to spend less on new computer programs. That could mean less work for the Indian company.\n\nThere's also a big American company called Accenture that does the same kind of work. It's about to tell everyone how its business is going. People are nervous about what it will say, so for six days they've been selling shares of Indian software companies like TCS and Infosys. Their prices have dropped about 5% in a week.",
+        "real_life": "Priya, 27, is a software tester at an IT company in Hyderabad, earning ₹60,000 a month. She also has ₹50,000 in an IT-sector mutual fund that a colleague suggested.\n\nThis week, her IT fund is down about 5%, roughly ₹2,500 on paper. Her regular Nifty 50 SIP has fallen much less, because IT is only one part of the index.\n\nShe also wonders about her job. A week of share price falls doesn't change her salary or work. What matters more is whether clients in the US and Europe keep spending on projects, which companies explain in their results. Funds that focus on a single sector tend to swing more, up and down, than broad index funds."
+      }
+    },
+    {
+      "id": "oil-jumps-on-gulf-tanker-attacks-rupee-falls-15-paise",
+      "category": "Commodities",
+      "title": "Oil jumps about 5% in two days after attacks on tankers in the Gulf; the rupee falls 15 paise to 92.28",
+      "tldr": "Brent crude rose about 1.4% to roughly $87.40 a barrel today, after jumping 3.6% on Wednesday, following reported attacks on oil tankers in the Gulf. The rupee weakened 15 paise to 92.28 per dollar (provisional), hit by costlier oil and a strong dollar.",
+      "what_happened": "Brent crude, the international oil price, settled 3.6% higher at $86.18 a barrel on Wednesday, CNBC reported, and rose about 1.4% to around $87.40 during Indian trading hours on Thursday, according to HDFC Sky. That is about 5% higher over two sessions, after oil had hit a four-month low earlier this week.\n\nThe rise followed reported attacks on several tankers in the Gulf. Iran's Revolutionary Guards claimed four tankers were on fire in the Strait of Hormuz, a claim that was not independently verified, and other reports cited a drone strike on tankers near the UAE port of Fujairah. US crude stocks also fell unexpectedly, by 2.1 million barrels.\n\nThe rupee opened at 92.30, moved between 92.12 and 92.43, and settled at 92.28 against the dollar (provisional), 15 paise weaker than its previous close, PTI reported. Wednesday's provisional close had been 92.11.",
+      "simple_explanation": "Oil got more expensive today because of trouble at sea. Ships carrying oil out of the Gulf were reportedly attacked. When ships are at risk, traders worry less oil will arrive, so they pay more for it.\n\nThis matters a lot for India, because India buys most of its oil from other countries and pays in dollars. When oil costs more, India needs more dollars. That demand for dollars made the rupee weaker today: one dollar now costs ₹92.28, 15 paise more than on Wednesday.\n\nThe dollar was also strong around the world, because people expect higher US interest rates. That added to the pressure.\n\nThe good news: oil is still cheaper than it was a few months ago, and the move today was not huge.",
+      "analogy": "It's like the price of tomatoes jumping when the main highway into the city gets blocked. Even if there are plenty of tomatoes on the farms, fewer trucks can get through, so prices at the market go up.",
+      "why": "Traders said the tanker attacks revived worries about oil supply, PTI and CNBC reported. Gains were limited because demand is weak and the International Energy Agency expects the world to have more oil than it needs next year, about 2.5 million barrels a day more, analysts said.\n\nHDFC Sky noted that higher oil could widen India's fiscal deficit, add to inflation and hurt company profits.\n\nForex traders said costlier oil and a firm dollar weighed on the rupee. One analyst expected the rupee to stay weak while oil rises, trading between 92 and 92.60 per dollar, PTI reported.",
+      "implications": {
+        "you": "A 15-paise move is small. On a $1,000 payment abroad, it adds about ₹150. If a family member sends money home from overseas, they get slightly more rupees. Petrol and diesel prices don't change automatically with a two-day oil move.",
+        "markets": "Higher oil tends to hurt shares of paint, tyre, airline and oil marketing companies, which use oil-based inputs or fuel. It helps oil producers. If the tanker attacks continue, oil could stay volatile.",
+        "economy": "India imports most of its crude oil, so costlier oil raises the import bill and can push up inflation. One or two days of higher prices make little difference; what matters is whether prices stay high for weeks.",
+        "prices": "No immediate effect on petrol, diesel or cooking gas prices, which are set separately. If oil stays higher for a long time, fuel and transport costs could eventually rise."
+      },
+      "watch": "Whether attacks on tankers continue, oil prices over the next few days, and the dollar's direction after central bank decisions this week.",
+      "terms": [
+        "Brent crude",
+        "Barrel",
+        "Oil tanker",
+        "Strait of Hormuz",
+        "Paise",
+        "Provisional",
+        "Rupee depreciation",
+        "Import bill",
+        "Fiscal deficit",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "Imagine India is a big house that needs a lot of cooking gas and petrol, but most of it has to be bought from shops in other countries. The shops only accept dollars.\n\nThis week, some delivery trucks, actually huge ships called tankers, were reportedly attacked at sea near the oil-selling countries. When deliveries look risky, the price of oil goes up. In two days, oil became about 5% costlier.\n\nNow India needs more dollars to buy the same oil. When lots of people want dollars, a dollar costs more rupees. Today a dollar cost ₹92.28, 15 paise more than the day before. That's a small change, but it shows how events far away can reach our wallets.",
+        "real_life": "Mohan, 41, drives his own taxi in Bengaluru and earns about ₹35,000 a month after costs. Fuel is his biggest expense.\n\nToday's oil jump doesn't change what he pays at the pump. Petrol and diesel prices in India are set separately and don't move every time world oil prices change for a couple of days.\n\nBut if oil stayed high for many weeks, fuel prices could eventually rise. A ₹2-a-litre rise on 15 litres a day would cost him about ₹900 a month.\n\nHis sister works as a nurse in Kuwait and sends home $300 a month. With the rupee 15 paise weaker, each $300 now converts into about ₹45 more for the family."
+      }
+    },
+    {
+      "id": "zydus-jumps-after-usfda-closes-ahmedabad-plant-inspection",
+      "category": "Companies",
+      "title": "Zydus Lifesciences jumps 6.41% to a 52-week high after the USFDA closes an inspection of its Ahmedabad plant",
+      "tldr": "Zydus Lifesciences shares rose 6.41% to ₹1,333.50, after touching a 52-week high of ₹1,357.10. The USFDA classified its Moraiya plant near Ahmedabad as 'Voluntary Action Indicated' and closed the inspection. Health Canada also accepted its cancer biosimilar for review. Nifty Pharma rose 1.4%.",
+      "what_happened": "Zydus Lifesciences shares closed 6.41% higher at ₹1,333.50 after rising as much as 8.29% to a 52-week high of ₹1,357.10 during the day, Kotak Neo reported.\n\nThe company said the USFDA had classified its Moraiya plant near Ahmedabad as 'Voluntary Action Indicated' (VAI) and closed the inspection. The USFDA had inspected the plant from 5 to 13 October 2026 and given it five observations, on a form called Form 483. Separately, Health Canada accepted for review the company's proposed biosimilar of the cancer drug Keytruda.\n\nOther drug makers rose too. Glenmark gained 5.3% and Dr Reddy's was among the top Nifty 50 gainers, helping Nifty Pharma rise 1.4%, the best sector of the day.",
+      "simple_explanation": "Zydus is a big Indian medicine maker that sells many medicines in the US. To do that, its factories must pass checks by the American medicine regulator, the USFDA.\n\nIn October, US inspectors visited Zydus's factory near Ahmedabad and listed five things they wanted improved. That made investors nervous. In November, the USFDA also turned down a new Zydus medicine for now.\n\nToday's news cleared the cloud. The USFDA gave the factory a middle rating that means 'fix these issues yourself, no official action needed', and closed the inspection. So the factory can keep working normally for the US market.\n\nZydus also got a step forward in Canada for a copy of an expensive cancer medicine. Investors liked both pieces of news.",
+      "analogy": "It's like a restaurant that had a food inspector's visit and was told to fix a few small things. Then the final report arrives saying 'minor issues, no penalty'. Customers who were worried start coming back.",
+      "why": "Investors had been worried about the plant since the October inspection. In late November, Zydus shares fell about 3% after the USFDA declined to approve a new drug, saroglitazar, for now, with a 'complete response letter' that came after that inspection. A VAI rating removes much of that worry, because the plant can usually keep getting approvals, reports said.\n\nThe Health Canada step adds to hopes for Zydus's biosimilars, which are copies of expensive biological medicines. These are harder to make than ordinary generic tablets but can earn more.",
+      "implications": {
+        "you": "If you hold a pharma or healthcare mutual fund, it likely had a good day. For most people with a broad index fund, a single company's jump makes only a tiny difference.",
+        "markets": "Pharma shares are often seen as a safer place when worries rise about the US economy or interest rates, and today they helped keep the Nifty steady. Analysts will still watch what the USFDA does next on Zydus's pending products.",
+        "economy": "Medicines are one of India's major exports, and clean factory inspections help Indian companies keep selling in the US, the world's biggest drug market. This one result is a small positive for that.",
+        "prices": "No effect on medicine prices in India. This news is about a factory that supplies the US market."
+      },
+      "watch": "Whether Zydus re-applies for its new drug in the US, other USFDA inspection results for Indian drug makers, and Indian pharma companies' quarterly results next month.",
+      "terms": [
+        "USFDA",
+        "Plant inspection",
+        "Voluntary Action Indicated (VAI)",
+        "Form 483",
+        "Complete response letter (CRL)",
+        "Biosimilar",
+        "Generic drugs",
+        "52-week high",
+        "Nifty Pharma"
+      ],
+      "explainers": {
+        "like12": "Imagine a bakery in Ahmedabad that sells cakes in America. Before it can sell there, American food inspectors check the kitchen.\n\nIn October, the inspectors came and wrote down five things to fix. Everyone worried the bakery might be stopped from selling new cakes in America.\n\nToday, the final report arrived. It said: 'There are a few small problems, but you can fix them yourselves. We won't punish you.' The case is now closed.\n\nThe bakery here is really a medicine company called Zydus, and the inspectors are the USFDA. People who own its shares were so relieved that the share price jumped about 6% in a day, to its highest in a year.",
+        "real_life": "Farhan, 38, is a sales manager in Lucknow earning ₹75,000 a month. Two years ago, he put ₹1 lakh into a healthcare mutual fund through a lump sum.\n\nToday, Nifty Pharma rose 1.4%, and his fund likely rose by around that much, roughly ₹1,500 to ₹2,000 on paper, depending on what the fund holds.\n\nFarhan also buys medicines for his father's diabetes every month. Today's news doesn't change those prices. The Zydus factory in question mainly makes medicines for the US market, and medicine prices in India are set separately.\n\nThe bigger lesson for Farhan: drug companies' shares can jump or fall sharply on a single regulator's report, which is why many people prefer broad funds over single shares."
+      }
+    },
+    {
+      "id": "sebi-tells-firms-to-stop-publishing-ipo-grey-market-premiums",
+      "category": "Regulation",
+      "title": "SEBI tells brokers and other regulated firms to stop publishing IPO 'grey market premiums', as Atomberg and OYO prepare to list on Friday",
+      "tldr": "SEBI has told stock exchanges, brokers and other regulated firms to stop publishing or sharing grey market premium (GMP) figures for IPOs, saying they mislead investors. It follows a similar caution in November. Atomberg Technologies, whose IPO was subscribed about 133 times, and OYO are due to list on Friday.",
+      "what_happened": "SEBI issued an advisory on Wednesday, 16 December, asking stock exchanges, market infrastructure institutions and registered intermediaries, such as brokers, to stop publishing grey market premium (GMP) information on websites, apps, social media or any other channel, Business Today and others reported. The advisory also covers their agents, distributors and employees.\n\nThese firms must not link to or share content from outside GMP publishers, and must make sure their promotions don't present GMP as a reliable guide to listing prices or returns. SEBI said investors have no regulatory protection in disputes over GMP deals. It follows a similar caution on 23 November.\n\nMeanwhile, Atomberg Technologies' ₹1,329.36-crore IPO, priced at ₹120–127 a share, was subscribed about 133 times and is set to list on the NSE and BSE on Friday. OYO's parent, PRISM, is also expected to list on Friday.",
+      "simple_explanation": "When a company sells shares to the public for the first time (an IPO), people want to guess how much the shares will be worth when trading starts.\n\nSome people trade unofficially before listing, outside the stock exchange. The extra price they pay over the IPO price is called the 'grey market premium', or GMP. Many websites and apps show GMP numbers, and some people decide whether to apply based on them.\n\nSEBI, the market regulator, says these numbers can mislead people into expecting easy profits. So it has told brokers, exchanges and other firms it regulates to stop showing GMP numbers or linking to sites that do.\n\nThis doesn't make GMP trading go away, but it means trusted, regulated apps will no longer advertise it.",
+      "analogy": "It's like a school banning teachers from sharing 'guessed' exam results before the real ones are out. Students can still gossip, but the guesses no longer carry the school's stamp.",
+      "why": "SEBI said publishing GMP creates misleading expectations about likely listing prices and returns, reports said. GMP deals happen outside the exchanges with no rules, so if someone backs out, there is nobody to complain to.\n\nThe advisory comes during a busy IPO season with large companies listing and many offers heavily oversubscribed, like Atomberg. In such times, many first-time investors apply for IPOs hoping for a quick profit on the first day.",
+      "implications": {
+        "you": "If you apply for IPOs, you will likely see GMP numbers disappear from your broker's app. That's no great loss: GMP is unofficial, and listing prices can be very different. A company's business, its price and your own goals matter more than a guessed first-day gain. When an IPO is heavily oversubscribed, the chance of getting shares as a small investor is low.",
+        "markets": "Unregulated GMP websites and social media posts will still exist, but regulated firms can no longer amplify them. This may slightly reduce the hype around popular IPOs.",
+        "economy": "No direct effect on the economy. It is part of SEBI's broader push to protect small investors as more Indians enter the stock market.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "How Atomberg and OYO's shares perform on their first day of trading on Friday, and whether brokers' apps remove GMP figures.",
+      "terms": [
+        "SEBI",
+        "Advisory",
+        "Intermediary",
+        "IPO",
+        "Grey market premium (GMP)",
+        "Listing gain",
+        "Oversubscribed",
+        "Allotment"
+      ],
+      "explainers": {
+        "like12": "Imagine a new toy is coming to your school's shop next week for ₹100. Before it arrives, some children start promising to buy it from each other for ₹130. That extra ₹30 is like a 'grey market premium'. It's just a guess about how popular the toy will be.\n\nSome noticeboards started printing these guesses, and lots of children got excited, thinking they'd surely make money.\n\nThe principal, like SEBI, said: 'These guesses aren't official, and if a deal goes wrong, I can't help you. So no noticeboard in school may print them anymore.'\n\nThe children can still gossip, but the official noticeboards will now stay quiet about guessed prices.",
+        "real_life": "Sneha, 25, works as an HR executive in Kolkata earning ₹40,000 a month. Her friends often send her screenshots showing an IPO's GMP and say 'apply, it will list 40% higher!'\n\nAfter SEBI's advisory, her broker's app will no longer show GMP numbers. She can still find them on random websites, but she now knows that nobody regulates those numbers, and listing prices often differ.\n\nFor an IPO like Atomberg, subscribed about 133 times, small investors often get no shares at all, as allotment is done by lottery when demand is huge. If Sneha applies, her money is blocked in her bank account only until allotment and released if she doesn't get shares. Reading the company's business and price matters more than any GMP."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Grey market premium (GMP)",
+    "explanation": "When a company announces an IPO, its shares are not traded on the stock exchange until listing day. But in the gap, some people make informal deals about what the shares will be worth.\n\nSuppose an IPO is priced at ₹100. If people in this informal market are willing to pay ₹130 for shares that will be allotted later, the 'grey market premium' is ₹30, or 30%. A high GMP is taken as a sign that the share will list at a big gain.\n\nThe problem is that this market sits outside all rules. There's no exchange, no regulator and no guarantee. If the other side backs out, you have nowhere to complain. GMP can also change quickly and is easy to push around with a few trades or social media posts. And actual listing prices often differ a lot from the GMP.\n\nThat is why SEBI keeps warning about it, and on Wednesday told brokers and other regulated firms to stop publishing it.",
+    "example": "Atomberg Technologies' IPO was priced at ₹120–127 a share. Different websites reported very different GMPs in the days before listing, from about ₹48 to ₹62. That gap alone shows how rough these guesses are. The real answer comes on Friday, when the shares start trading on the NSE and BSE.",
+    "takeaway": "GMP is an unofficial guess about an IPO's listing price, traded outside any rules. It can be wrong, it can be pushed around, and SEBI has now told regulated firms to stop publishing it."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Thursday?",
+      "options": [
+        "Both rose more than 1%",
+        "Almost unchanged: Sensex up 49.23 points, Nifty down 6.45 points",
+        "Both fell more than 900 points",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 49.23 points (0.06%) to 83,586.55 and the Nifty 50 slipped 6.45 points (0.03%) to 25,660.25, after both hit three-week lows during the day."
+    },
+    {
+      "q": "Why were investors cautious about Indian IT shares this week?",
+      "options": [
+        "India banned software exports",
+        "IT companies cut salaries",
+        "Worries about higher US interest rates and waiting for Accenture's results",
+        "The rupee became much stronger"
+      ],
+      "answer": 2,
+      "why": "Nifty IT fell for a sixth day as investors waited for results from Accenture, a US firm that does similar work, and worried that higher US rates could curb client spending."
+    },
+    {
+      "q": "Why did oil prices rise on Wednesday and Thursday?",
+      "options": [
+        "Reported attacks on oil tankers in the Gulf",
+        "India cut fuel taxes",
+        "OPEC shut down all production",
+        "A new oil field was found in India"
+      ],
+      "answer": 0,
+      "why": "Reported attacks on tankers in the Gulf revived worries about oil supply. Brent rose about 5% over two sessions, to around $87.40."
+    },
+    {
+      "q": "What does a USFDA 'Voluntary Action Indicated' rating for a factory mean?",
+      "options": [
+        "The factory must shut down",
+        "The factory had no issues at all",
+        "Some issues were found, but the company can fix them without formal action",
+        "The factory's medicines are banned in India"
+      ],
+      "answer": 2,
+      "why": "VAI means inspectors found some issues but the USFDA won't take formal action. Zydus shares rose 6.41% after its Ahmedabad plant got this rating."
+    },
+    {
+      "q": "What has SEBI asked brokers and other regulated firms to stop doing?",
+      "options": [
+        "Selling IPOs to small investors",
+        "Publishing IPO grey market premium (GMP) figures",
+        "Offering SIPs",
+        "Trading on Fridays"
+      ],
+      "answer": 1,
+      "why": "SEBI said GMP figures create misleading expectations about listing prices, and told regulated firms not to publish or link to them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 17, 2026: Sensex ends flat, Nifty slips as IT stocks drag",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+    },
+    {
+      "title": "Upstox: Market wrap, Dec 17: Sensex closes higher, Nifty 50 ends flat; TCS, Infosys among top losers",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-17-sensex-closes-0-12-higher-nifty-50-ends-flat-amid-selling-pressure-tcs-infosys-among-top-losers/article-205226/"
+    },
+    {
+      "title": "Liquide: Nifty ends flat, Sensex gains 49 points as banking and pharma stocks offset IT losses",
+      "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-sensex-gains-49-points-as-banking-and-pharma-stocks-offset-it-losses/"
+    },
+    {
+      "title": "Nation Press: Sensex gains 49 points, Nifty ends below 25,700",
+      "url": "https://www.nationpress.com/business/sensex-gains-49-nifty-ends-below-25700"
+    },
+    {
+      "title": "HDFC Sky: India VIX falls 3.29% to 14.11 as pharma and PSU bank stocks recover",
+      "url": "https://hdfcsky.com/news/india-vix-falls-3-29percent-to-14-11-today-as-pharma-and-psu-bank-stocks-recover-dec-17-2026"
+    },
+    {
+      "title": "Upstox: IT stocks fall for 6th straight day ahead of Accenture earnings, Nifty IT down 5% in a week",
+      "url": "https://upstox.com/news/market-news/stocks/it-stocks-fall-for-6th-straight-day-ahead-of-accenture-earnings-nifty-it-down-5-in-a-week-what-s-driving-the-selloff/article-205191/"
+    },
+    {
+      "title": "ThePrint (PTI): Rupee settles 15 paise lower at 92.28 against US dollar",
+      "url": "https://theprint.in/economy/rupee-settles-15-paise-lower-at-92-28-against-us-dollar/3129387/"
+    },
+    {
+      "title": "CNBC: Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "title": "CNBC: Oil prices rise 3% on Middle East tanker attacks",
+      "url": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "title": "BNN Bloomberg (AP): Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+      "url": "https://bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.einpresswire.com/article/963196272/bank-rate-maintained-at-4-december-2026-monetary-policy-summary-and-minutes"
+    },
+    {
+      "title": "Kotak Neo: Zydus Lifesciences shares jump over 8% to 52-week high",
+      "url": "https://www.kotakneo.com/news/stocks/zydus-lifesciences-shares-jumped-over-8-to-52-week-high-after-health-canada-keytruda-biosimilar-accepted-for-review/"
+    },
+    {
+      "title": "Business Standard: Zydus Lifesciences surges 8% on huge volumes; here's why",
+      "url": "https://www.business-standard.com/markets/news/zydus-lifesciences-surges-8-on-huge-volumes-here-s-why-126121700577_1.html"
+    },
+    {
+      "title": "Business Today: Sebi cracks down on IPO grey market premiums, asks regulated entities to stop publishing GMP data",
+      "url": "https://businesstoday.in/markets/ipo-corner/story/sebi-cracks-down-on-ipo-grey-market-premiums-asks-regulated-entities-to-stop-publishing-gmp-data-573842-2026-12-16"
+    },
+    {
+      "title": "The Tribune: SEBI directs regulated entities to stop publishing IPO grey market premiums",
+      "url": "https://www.tribuneindia.com/news/business/sebi-directs-regulated-entities-to-stop-publishing-ipo-grey-market-premiums"
+    },
+    {
+      "title": "Chittorgarh: Atomberg Technologies IPO closes 132.64x subscribed",
+      "url": "https://www.chittorgarh.com/news-detail/ipo/closed-ipo/atomberg-technologies-ipo/32196/"
+    },
+    {
+      "title": "Upstox: Atomberg Technologies IPO listing date",
+      "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-listing-date-key-things-retail-investors-should-know-before-debut-on-nse-bse/article-205210/"
+    },
+    {
+      "title": "European Commission: EU and India sign landmark Free Trade Agreement",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+    },
+    {
+      "title": "QuantsApp: FII DII data (16 Dec)",
+      "url": "https://www.quantsapp.com/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "52-week high",
+      "definition": "The highest price a share or index has reached in the past year.",
+      "more": "Market reports often say a share 'hit a 52-week high', meaning it's trading at its highest price in the last 12 months. It shows strong recent demand, though it doesn't say whether the share is cheap or expensive. Its opposite is the 52-week low. It's like the best score a batsman has made this season: impressive, but no promise about the next innings. Exchanges publish daily counts of how many shares touched 52-week highs and lows, which gives a rough sense of the market's mood."
+    },
+    {
+      "term": "Accenture",
+      "definition": "A large global IT services and consulting company whose quarterly results are closely watched as a guide for Indian IT firms.",
+      "more": "Accenture is listed in the US and is one of the biggest IT services companies in the world. It does similar work to TCS, Infosys and HCLTech: building and running software and systems for large businesses. Because it reports its results a few weeks before Indian IT firms, and because its clients are similar, investors treat its numbers as an early weather forecast for Indian IT. If Accenture says clients are spending less, Indian IT shares often fall; if it sounds upbeat, they often rise. You will see it mentioned in Indian news every quarter around results time."
+    },
+    {
+      "term": "Advisory",
+      "definition": "A formal notice from a regulator telling people or firms what they should or should not do, often as guidance rather than a new law.",
+      "more": "Regulators like SEBI and the RBI sometimes issue advisories to warn about a risk or to tell the firms they oversee how to behave. An advisory may not create a new rule with fixed penalties, but regulated firms usually follow it closely, because ignoring the regulator's clear wishes can lead to trouble later. It's like a school principal's circular to teachers: it may not be in the rulebook, but nobody wants to be the one who ignored it. Advisories also often carry messages for ordinary investors about what to be careful of."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Allotment",
+      "definition": "The step after an IPO closes, when the company decides who gets shares and how many.",
+      "more": "If an IPO receives more bids than shares, not everyone gets what they asked for. Retail investors are usually given shares by a computerised lottery, with each lucky applicant getting at least one lot. If an IPO is not fully subscribed, everyone who applied gets shares. Money for unsuccessful bids, which was only blocked, is released back to the bank account. It's like a housing lottery for flats: you apply, wait for the draw and then learn if you got one. News reports give the allotment date so applicants know when to check."
+    },
+    {
+      "term": "Bank Nifty",
+      "definition": "An index of the largest and most traded bank shares on the NSE, also called Nifty Bank.",
+      "more": "Bank Nifty tracks the biggest and most actively traded banks listed on the NSE, such as HDFC Bank, ICICI Bank, SBI and Kotak Mahindra Bank. Because banks are a large part of India's stock market, this index often moves the Nifty 50 too. It is like checking the health of the main road through a town: if traffic flows there, much of the town moves. News reports often mention Bank Nifty separately, especially on days when banks behave differently from the rest of the market, as they did today."
+    },
+    {
+      "term": "Bank of England",
+      "definition": "The central bank of the United Kingdom, which sets interest rates for the British economy.",
+      "more": "The Bank of England plays the same role in Britain that the RBI plays in India. A committee of nine people, the Monetary Policy Committee, votes on the main interest rate, called Bank Rate. Its decisions matter for India mostly indirectly: together with the US Federal Reserve and the European Central Bank, it shapes global interest rates and the mood of international investors. When several big central banks are raising rates at the same time, money can become more expensive worldwide, which can affect foreign investment flows into countries like India."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Biosimilar",
+      "definition": "A medicine made to be highly similar to an existing biological drug, sold after the original's patent expires.",
+      "more": "Some modern medicines, such as those for cancer or arthritis, are made from living cells rather than simple chemicals. These are called biological drugs. When their patents end, other companies can make close copies called biosimilars. They are harder and costlier to develop than ordinary generic tablets, but they can be very profitable because the original drugs are expensive. It's like a skilled cook recreating a famous restaurant's signature dish: not identical, but close enough to do the same job. Indian drug makers such as Dr Reddy's and Biocon are betting on biosimilars for future growth."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Complete response letter (CRL)",
+      "definition": "A USFDA letter telling a drug company its application cannot be approved in its current form.",
+      "more": "When a company applies to the USFDA to sell a new medicine, the regulator either approves it or sends a complete response letter explaining what is missing or wrong. The company can fix the issues and apply again, but this usually means delays. A CRL is like a college returning your admission form because a document is missing: not a final rejection, but you can't join until it's sorted. Indian pharma shares often fall when a company announces it has received one."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Earnings season",
+      "definition": "The few weeks each quarter when most listed companies announce their results.",
+      "more": "Listed companies must report their profits every three months. Most of them do so within a few weeks of the quarter ending, so results arrive in a rush. That period is called earnings season or results season. Share prices can move sharply as each company reports better or worse than expected. Investors also watch early reporters, such as Accenture for IT, for clues about companies that report later. It's like exam results being announced school by school: early results give a hint of how the whole batch did."
+    },
+    {
+      "term": "European Central Bank",
+      "definition": "The central bank for the countries that use the euro, which sets their interest rates.",
+      "more": "The European Central Bank, or ECB, sets interest rates for the 20-odd European countries that share the euro as their currency, much as the RBI does for India. Its decisions affect the value of the euro and borrowing costs across Europe, which is now a bigger trade partner for India after the new trade deal. When the ECB, the US Federal Reserve and the Bank of England all lean towards raising rates, global money becomes more expensive, which can make international investors more cautious about markets like India."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Fiscal deficit",
+      "definition": "The gap between what a government spends and what it earns in a year, which it fills by borrowing.",
+      "more": "Every year, the government earns money from taxes and other sources and spends it on salaries, roads, subsidies, defence and more. When spending is higher than earnings, the gap is the fiscal deficit, and it is covered by borrowing. It's like a household that spends more than its salary and puts the rest on a loan. Higher oil prices can widen India's fiscal deficit if the government cuts fuel taxes or raises subsidies to keep prices down. News reports usually give it as a share of the country's total economic output (GDP)."
+    },
+    {
+      "term": "Form 483",
+      "definition": "A list of observations the USFDA hands a company at the end of a factory inspection, noting things that may break its rules.",
+      "more": "At the end of an inspection, USFDA inspectors may give the company a Form 483, a written list of things they saw that could break good manufacturing rules. Each item is called an 'observation'. A Form 483 is not a final verdict: the company replies with how it will fix each point, and the USFDA later decides the overall rating. Indian news reports often mention the number of observations, such as 'five observations', as a rough sign of how serious the findings were. Fewer observations are usually seen as better."
+    },
+    {
+      "term": "Generic drugs",
+      "definition": "Cheaper copies of medicines whose patents have expired, with the same active ingredient as the original.",
+      "more": "When a company invents a medicine, a patent gives it the sole right to sell it for many years. After that ends, other companies can make the same medicine and sell it at a much lower price. These are generic drugs. India is one of the world's biggest makers of generics and supplies a large share of the generic medicines sold in the US. It is like a famous biscuit recipe becoming public: other bakers can now make the same biscuit and sell it cheaper. Indian pharma companies' profits depend heavily on US generic sales."
+    },
+    {
+      "term": "Grey market premium (GMP)",
+      "definition": "An unofficial price, traded outside the stock exchange, showing how much above the IPO price people expect a share to list.",
+      "more": "Before a newly offered share starts trading, some people make informal deals on what it will be worth. If an IPO is priced at ₹100 and these informal traders are paying ₹130, the 'grey market premium' is ₹30. This happens outside the stock exchange, with no rules, no regulator and no protection if a deal goes wrong. Many websites and social media posts publish GMP numbers, and some investors apply for IPOs based on them. But GMP is only gossip with a number attached: actual listing prices can be very different."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Intermediary",
+      "definition": "A firm that stands between investors and the market, such as a stockbroker, investment adviser or depository participant.",
+      "more": "When you buy a share, you don't deal with the stock exchange directly. You use a broker, your shares are held through a depository participant, and you may take advice from an investment adviser. All of these are intermediaries. They must register with SEBI and follow its rules, which is how SEBI protects ordinary investors. It's like a property dealer between a buyer and a seller: useful, but needing rules so they don't mislead anyone. News about SEBI orders often mentions 'registered intermediaries', meaning these regulated firms."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Listing gain",
+      "definition": "The profit IPO investors see when a newly listed share starts trading above its issue price.",
+      "more": "When a company's shares start trading after an IPO, the first price can be higher or lower than the price IPO investors paid. If it's higher, the difference is called a listing gain. It's only a gain on paper unless the investor sells. Listing gains attract many small investors to IPOs, but they're not guaranteed, and some shares list below the issue price. It's like buying a concert ticket at face value and finding it's worth more on the day of the show, or less."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Oil tanker",
+      "definition": "A large ship built to carry crude oil or fuel across the sea.",
+      "more": "Most of the world's oil travels by sea in tankers. The biggest can carry around two million barrels at once. Many tankers leave the Persian Gulf through the narrow Strait of Hormuz, so attacks or threats there can quickly raise oil prices. Insurance for ships in danger zones also gets costlier, adding to the cost of oil. It's like trucks carrying vegetables to a city market: if the main highway becomes unsafe, fewer trucks arrive and prices in the market go up."
+    },
+    {
+      "term": "Oversubscribed",
+      "definition": "When investors apply for more shares in an IPO than are on offer.",
+      "more": "In an IPO, a company offers a fixed number of shares. If investors apply for, say, 10 times that number, the issue is 'oversubscribed 10 times'. Not everyone gets what they applied for: shares are shared out, often by lottery for small investors. High oversubscription shows strong demand, and it often leads to a higher first-day price, but not always. It's like 125 people applying for every seat on a popular train: most won't get a ticket."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Plant inspection",
+      "definition": "A visit by a regulator, such as the USFDA, to check that a factory makes medicines safely and to the right standard.",
+      "more": "Drug regulators send inspectors to factories that make medicines for their country. They check cleanliness, record keeping, testing and whether the factory follows its own rules. For Indian drug makers that sell in the US, a USFDA inspection is a big event. A clean result lets the plant keep supplying and getting new products approved. A bad one can stop new approvals for months or years. It is like a surprise visit from a school inspector: a good report lets everything carry on, while a bad one brings extra scrutiny until problems are fixed."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "SEBI",
+      "definition": "The Securities and Exchange Board of India, the regulator of India's stock markets.",
+      "more": "SEBI makes and enforces the rules for stock exchanges, brokers, mutual funds, listed companies and IPOs. Its job is to protect investors and keep markets fair. It can fine companies, ban traders and change how trading or account-opening works. Think of it as the umpire in a cricket match: it doesn't play, but it makes sure everyone follows the rules. SEBI announces changes through documents called circulars, and news reports usually explain who is affected and from when."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "USFDA",
+      "definition": "The US Food and Drug Administration: the American regulator that approves medicines and inspects the factories that make them.",
+      "more": "Many Indian drug companies make generic medicines that are sold in the US, the world's largest drug market. To do that, their factories must pass USFDA inspections. After an inspection, the USFDA gives a rating. 'Official Action Indicated', or OAI, is the most serious: it means the regulator found problems that need fixing, and new approvals from that plant may be held up. It is like a food inspector putting a restaurant on notice. Indian pharma shares often fall when a plant gets a warning, because it can delay new products and sales in the US."
+    },
+    {
+      "term": "Voluntary Action Indicated (VAI)",
+      "definition": "A USFDA inspection result meaning it found some issues, but not serious enough for it to take regulatory action.",
+      "more": "After inspecting a factory, the USFDA gives one of three ratings. 'No Action Indicated' (NAI) is the cleanest. 'Voluntary Action Indicated' (VAI) means inspectors noted some problems, but the company is expected to fix them on its own, and the USFDA will not take formal action. 'Official Action Indicated' (OAI) is the most serious. For investors, VAI is usually treated as a relief, because the plant can generally keep getting new products approved. It's like a doctor's check-up that finds minor issues: you are told to fix them, but you are cleared to carry on."
+    }
+  ]
+}
