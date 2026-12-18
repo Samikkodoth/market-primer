@@ -1,0 +1,760 @@
+{
+  "date": "2026-12-18",
+  "session_label": "Friday 18 December 2026",
+  "prepared_for": "Read tonight or over the weekend",
+  "headline": "The Sensex edged up 68 points to 83,654 and the Nifty rose to 25,729 as government banks jumped 3% on a foreign-investment report and IT shares bounced after Accenture's results; Atomberg listed 31% above its IPO price and the rupee slipped 8 paise to 92.35.",
+  "mood": "Steadier",
+  "mood_note": "A small gain after a bumpy day. Government banks, drug makers and software companies helped, but oil near $89 kept a lid on things, and the week still ended in the red.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Foreign investors bought a net ₹1,472.66 crore of Indian shares on Thursday, their fourth straight day of buying, and domestic institutions bought a net ₹1,350.49 crore, provisional NSE data showed.",
+    "Accenture's results, which we said to watch, came out overnight. They were broadly as expected, and Nifty IT rose 1.35% today, ending a six-day losing run (see story 5).",
+    "Atomberg and OYO's parent PRISM made their stock market debuts as expected. Atomberg listed 30.71% above its IPO price; PRISM listed 3.85% above (see story 3)."
+  ],
+  "one_minute": [
+    "The Sensex rose 67.85 points (0.08%) to 83,654.40 and the Nifty 50 gained 68.30 points (0.27%) to 25,728.55. Both still fell over the week: the Nifty by 0.8% and the Sensex by 1.1%.",
+    "Nifty PSU Bank jumped 3.13% on a report that the government may let foreign investors own up to 49% of state-run banks, up from 20%. The government hasn't confirmed it.",
+    "Atomberg Technologies listed at ₹166 on the NSE against an IPO price of ₹127 and closed at ₹176.30. OYO's parent PRISM listed at ₹13.50 against ₹13.",
+    "Brent crude stayed near $89 after a wave of tanker attacks in the Gulf, the rupee fell 8 paise to 92.35, and Japan raised interest rates to 1.5%, the highest since 1995."
+  ],
+  "big_picture": "Friday ended a nervous week with a small gain. The market swung up and down for most of the day before finishing slightly higher.\n\nThe good news came from three corners. Government-owned banks jumped on a report that foreign investors may be allowed to own much more of them. Software companies bounced after results from Accenture, a US rival, were not as bad as feared. And drug makers rose on hopes that the India-US trade deal will protect them from US tariffs.\n\nThe worry is oil. A wave of attacks on tankers in the Gulf has pushed crude up about 5% this week, to near $89 a barrel. India imports most of its oil, so that weakens the rupee and could eventually feed into prices.\n\nTwo new companies, fan maker Atomberg and OYO's parent PRISM, also started trading, both above their IPO prices.",
+  "chain": [
+    {
+      "label": "Report on foreign investment in state banks",
+      "note": "Limit could rise to 49% from 20%; Nifty PSU Bank jumps 3.13%."
+    },
+    {
+      "label": "Accenture results no worse than feared",
+      "note": "Nifty IT rises 1.35%, ending a six-day fall."
+    },
+    {
+      "label": "Drug makers and BSE Ltd rally",
+      "note": "Sun Pharma up 4.12%, Cipla 4.18%, BSE about 9.2%."
+    },
+    {
+      "label": "Oil near $89 caps gains",
+      "note": "Tanker attacks keep crude high; rupee falls 8 paise to 92.35."
+    },
+    {
+      "label": "A small up day, a down week",
+      "note": "Nifty +0.27% today, but -0.8% for the week."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,654.40",
+      "change": "+67.85 (+0.08%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE. Down 1.1% for the week."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+68.30 (+0.27%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE. Down 0.8% for the week."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "9,575.20",
+      "change": "+3.13%",
+      "direction": "up",
+      "what_it_is": "Government-owned banks. The best sector today, on a foreign-investment report."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "+1.35%",
+      "direction": "up",
+      "what_it_is": "Software and IT services companies. Rose after six straight days of losses."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.83%",
+      "direction": "up",
+      "what_it_is": "100 smaller listed companies. They did slightly better than the big names."
+    },
+    {
+      "name": "India VIX",
+      "value": "13.42",
+      "change": "-5.65%",
+      "direction": "down",
+      "what_it_is": "The market's 'fear gauge'. Lower means traders expect calmer days ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.35",
+      "change": "-8 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee. Provisional close."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $89",
+      "change": "near Thursday's level",
+      "direction": "flat",
+      "what_it_is": "The international oil price, per barrel. Up about 5% this week after tanker attacks."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-up-68-nifty-at-25729-psu-banks-pharma-lead",
+      "category": "Stock market",
+      "title": "Sensex edges up 68 points to 83,654 and the Nifty rises to 25,729 as government banks, drug makers and IT shares gain",
+      "tldr": "The Sensex rose 67.85 points (0.08%) to 83,654.40 and the Nifty 50 gained 68.30 points (0.27%) to 25,728.55 after a choppy day. Nifty PSU Bank jumped 3.13% and Nifty IT rose 1.35%, while realty shares fell the most. Both indices still ended the week lower.",
+      "what_happened": "The Sensex closed at 83,654.40, up 67.85 points or 0.08%, and the Nifty 50 closed at 25,728.55, up 68.30 points or 0.27%, HDFC Sky and Business Standard reported. The indices swung between gains and losses during the day before ending higher. Over the week, the Nifty fell 0.8% and the Sensex 1.1%, according to HDFC Sky.\n\nNifty PSU Bank was the best sector, up 3.13%, and Nifty IT rose 1.35%. Pharma shares also gained. Realty was the weakest sector, down about 1.5% to 1.8% depending on the source. Smaller companies did a little better than big ones: the Nifty Midcap 100 rose 0.57% and the Nifty Smallcap 100 0.83%, Kotak Neo reported.\n\nAmong Nifty 50 shares, BSE Ltd jumped about 9.2%, Sun Pharma rose 4.12% and Cipla 4.18%. InterGlobe Aviation (IndiGo's parent), Bharti Airtel, Axis Bank and ICICI Bank fell the most. More shares fell than rose: 2,025 advanced and 2,221 declined. India VIX, the market's 'fear gauge', fell 5.65% to 13.42, HDFC Sky reported.",
+      "simple_explanation": "The market went up and down all day and finished a little higher. The Nifty gained about a quarter of a percent.\n\nThree groups did the lifting. Government-owned banks rose sharply on a report that foreign investors may be allowed to own more of them (story 2). Software companies bounced back after a week of losses (story 5). And drug makers such as Sun Pharma and Cipla rose about 4% each.\n\nBSE Ltd, the company that runs the Bombay Stock Exchange, jumped about 9% after it raised the fees it charges on some trades. Property developers had a bad day.\n\nEven so, it was a losing week overall. And slightly more shares fell than rose today, so the gains were not spread widely.",
+      "analogy": "It's like a cricket team that limps through a tough week but wins the last match thanks to three players having a good day. The result looks fine, but most of the team didn't do much.",
+      "why": "Reports linked the rise in government banks to a TV news report that the government may raise the limit on foreign investment in them. Kotak Neo reported that Sun Pharma and Cipla rose as the recent interim India-US trade deal eased worries about US tariffs on Indian medicines. IT shares rose after results from US firm Accenture, which analysts saw as roughly neutral for Indian IT (story 5).\n\nBSE Ltd rose after it raised transaction charges on Sensex and Bankex options from 1 January 2027, and brokerages raised their estimates for its earnings, according to market reports.\n\nHolding the market back: Brent crude stayed near $89 a barrel after more attacks on tankers in the Gulf. HDFC Sky also noted that a fresh rally in AI-linked shares abroad could pull some global investors' money away from India. Foreign investors were still net buyers on Thursday, putting in a net ₹1,472.66 crore, provisional NSE data showed.",
+      "implications": {
+        "you": "A Nifty 50 index fund rose about 0.27% today, so a ₹1 lakh holding gained roughly ₹270 on paper. Over the week, it is still down about 0.8%. Small weekly moves like this matter little for a long-term SIP.",
+        "markets": "The Nifty has spent more than three weeks moving in a narrow band. Analysts say the next clear direction may come from company results in January and the Union Budget in February, along with oil prices and foreign investor flows.",
+        "economy": "Today's small rise says little about the economy. Oil near $89 a barrel remains the bigger worry for India's inflation and government finances.",
+        "prices": "No direct effect on everyday prices from today's share market move."
+      },
+      "watch": "Oil prices and more tanker news, SEBI's board meeting on 22 December, and the start of Parliament's Winter Session on 21 December, where a banking bill is expected.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Sectoral index",
+        "Nifty PSU Bank",
+        "Nifty IT",
+        "Nifty Pharma",
+        "Realty",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "India VIX",
+        "Transaction charges",
+        "Derivatives",
+        "Brokerage",
+        "FII",
+        "Net buyer",
+        "Provisional",
+        "Index fund",
+        "SIP",
+        "Union Budget"
+      ],
+      "explainers": {
+        "like12": "Imagine your school has 50 big students who together decide the 'mood' of the playground. Today, the mood went up a little, but it was a bumpy day. Sometimes it looked happy, sometimes grumpy.\n\nThree groups cheered everyone up. The students from government banks got good news and jumped up. The computer club, which had been sad all week, smiled again. And the medicine club had a good day too.\n\nOne student, who runs the school's trading shop, put up the price of one of its services, and it made the student much richer, so he jumped 9%.\n\nBut if you look at the whole week, the playground mood was still lower than last Friday. One good day doesn't fix a bad week.",
+        "real_life": "Sunita, 29, is a software tester in Pune earning ₹55,000 a month. She invests ₹5,000 a month through a SIP in a Nifty 50 index fund, and her holding is worth about ₹1.2 lakh.\n\nToday, the Nifty rose 0.27%, so her fund gained roughly ₹320 on paper. Over the whole week, though, the Nifty fell about 0.8%, so she is about ₹1,000 lower than last Friday.\n\nNeither number changes her life. Her SIP will buy units as usual next month, whatever the market does this week. What would matter more for her monthly budget is oil: if petrol and diesel get costlier because crude stays high, that would show up in her travel and grocery bills long before it shows up in her fund."
+      }
+    },
+    {
+      "id": "psu-banks-jump-3-percent-on-report-of-higher-foreign-investment-limit",
+      "category": "Banking",
+      "title": "Government bank shares jump 3.13% on a report that the foreign investment limit could rise from 20% to 49%",
+      "tldr": "The Nifty PSU Bank index rose 3.13% to 9,575.20 after CNBC-TV18 reported that the government is considering raising the limit on foreign investment in state-run banks to 49% from 20%. The report said voting rights would likely stay capped at 10%. The government has not confirmed the figure.",
+      "what_happened": "Shares of government-owned banks such as SBI, Union Bank of India, Bank of India and Punjab National Bank rose on Friday. The Nifty PSU Bank index closed 3.13% higher at 9,575.20, the best of all sector indices, Zee Business reported. The index had fallen 5.16% the previous week, according to DSIJ.\n\nThe trigger was a CNBC-TV18 report that the government is considering raising the limit on foreign investment in state-run banks to 49% from the current 20%, Upstox reported. According to the report, foreign investors' voting rights would likely stay capped at 10% even if they owned more shares.\n\nA PTI report on Thursday said the government is likely to bring a bill to amend banking laws, including the State Bank of India Act, in Parliament's Winter Session, which starts on 21 December. The government has not publicly confirmed the 49% figure.",
+      "simple_explanation": "The government owns most of banks like SBI and Punjab National Bank. Today, foreigners are allowed to own only up to 20% of such a bank.\n\nA news channel reported that the government may raise that limit to 49%. If that happens, big foreign funds could buy many more shares in these banks. More possible buyers usually means higher demand, so investors bought government bank shares today.\n\nThere's a catch: even if foreigners owned up to 49%, the report said their votes would likely be capped at 10%. So the government would stay firmly in charge.\n\nRemember this is a report, not a final decision. Parliament would still need to pass a law.",
+      "analogy": "It's like a housing society that has always allowed only a few outsiders to buy flats. If the society says it may let in more outside buyers, flat prices tend to rise, even before anyone has bought, because more people can now bid.",
+      "why": "Government banks need large amounts of money to keep growing their loans. Letting foreign investors own more could make it easier for them to raise money without the government having to put in more of its own.\n\nInvestors also bought because these shares had fallen sharply last week, partly on worries about a court ruling on pensions, as we reported on Wednesday. A positive headline gave buyers a reason to return.\n\nCapping voting rights at 10% would mean foreign investors get a bigger share of profits but limited say in how the banks are run, which is how the government would keep control.",
+      "implications": {
+        "you": "If you have a savings account, FD or loan with a government bank, nothing changes. Your deposits and EMIs are not affected by who owns the bank's shares. Deposits up to ₹5 lakh per bank are insured, as always.",
+        "markets": "Government bank shares can move a lot on policy headlines. Today's gain was based on a report, so prices could swing again depending on what the government actually proposes in Parliament.",
+        "economy": "If more foreign money flows into these banks, they could have more capital to lend to businesses and home buyers. That would take time and depend on the final law.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether the government introduces the banking bill in the Winter Session starting 21 December, and what foreign investment limit it actually proposes.",
+      "terms": [
+        "Public sector bank",
+        "Nifty PSU Bank",
+        "Foreign investment cap",
+        "Voting rights",
+        "Stake",
+        "Winter Session",
+        "FPI",
+        "Fixed deposit",
+        "EMI"
+      ],
+      "explainers": {
+        "like12": "Imagine a big school canteen that is mostly owned by the school. The rule says children from other schools can own only a small part of it, at most 20 of every 100 shares.\n\nToday, someone heard that the school may change the rule so outsiders can own up to 49 of every 100 shares. Suddenly, many more people might want to buy a piece, so the price of canteen shares went up.\n\nBut there's a twist. Even if outsiders owned 49 shares, they'd only get to vote as if they owned 10. So the school would still decide the menu.\n\nAnd for now, it's just something people heard. The rule hasn't actually changed yet.",
+        "real_life": "Mohan, 45, is a government school teacher in Patna earning ₹62,000 a month. He has his salary account and a ₹3 lakh FD with SBI, and a home loan EMI of ₹18,000 with Punjab National Bank.\n\nToday's news changes none of that. His FD will earn the rate he locked in. His EMI stays the same, because it depends on interest rates, not on who owns the bank's shares. His deposits are covered by insurance up to ₹5 lakh per bank, as always.\n\nThe only people directly affected today are those who own shares of these banks, whose holdings rose about 3%. If the law does change and more foreign money comes in, Mohan might see the effect years later, through banks having more money to lend."
+      }
+    },
+    {
+      "id": "atomberg-lists-at-31-percent-premium-oyo-at-4-percent",
+      "category": "IPOs",
+      "title": "Atomberg lists 30.71% above its IPO price and closes higher still; OYO's parent PRISM lists at a 3.85% premium",
+      "tldr": "Fan maker Atomberg Technologies listed on the NSE at ₹166, 30.71% above its ₹127 IPO price, and closed at ₹176.30. PRISM, OYO's parent, listed at ₹13.50, a 3.85% premium to its ₹13 IPO price, and settled at ₹14.47.",
+      "what_happened": "Atomberg Technologies, which makes energy-efficient fans and home appliances, started trading on Friday. Its shares opened at ₹166 on the NSE, 30.71% above the IPO price of ₹127, and at ₹164.90 on the BSE. They ended the day at ₹176.30, 6.20% above the listing price, Upstox reported. The ₹1,329.6 crore IPO, which included a ₹425 crore fresh issue, had been subscribed 132.55 times.\n\nSomeone who got one lot of 118 shares for ₹14,986 saw it valued at ₹19,588 at the NSE listing price, a gain of ₹4,602.\n\nPRISM, the parent company of hotel platform OYO, also listed. Its shares opened at ₹13.50 on the NSE and BSE, a 3.85% premium to the ₹13 IPO price, giving it a market value of ₹23,840 crore at listing, Inc42 reported. They rose as much as 24% during the day, Kotak Neo reported, and settled 7.19% above the listing price at ₹14.47, according to Upstox. The ₹3,350 crore IPO was entirely a fresh issue and was subscribed 1.74 times.",
+      "simple_explanation": "When a company first sells shares to the public, it's called an IPO. On 'listing day', those shares start trading on the stock exchange, and their price is set by buyers and sellers.\n\nAtomberg was hugely popular: people asked for about 132 times more shares than were on offer. So when trading began, buyers were willing to pay much more than the IPO price. A share bought for ₹127 opened at ₹166 and closed at ₹176.30.\n\nOYO's parent had much less demand, with its IPO filled only about 1.7 times. Its shares started just 50 paise above the ₹13 IPO price, though they rose later in the day.\n\nListing-day moves are exciting, but they say nothing certain about how a company will do over the years.",
+      "analogy": "It's like two new restaurants opening on the same street. One had a queue around the block before opening day, so its first-day tables were sold at a premium. The other had a decent but smaller crowd. Neither first day tells you which will still be busy in five years.",
+      "why": "Demand during the IPO is the biggest clue to listing day. Atomberg's 132.55-times subscription meant most applicants got few or no shares, so many wanted to buy once trading opened, pushing the price up.\n\nPRISM's issue was much larger, at ₹3,350 crore, and drew less excitement, so there was less pent-up demand. PRISM says it will use ₹2,512.5 crore of the money to repay borrowings of its Singapore subsidiary, Oravel Stays Singapore.\n\nThe two listings came a day after SEBI told brokers and other regulated firms to stop publishing unofficial 'grey market premium' estimates, which we covered on Thursday.",
+      "implications": {
+        "you": "If you applied for these IPOs and got shares, the gains so far are on paper until you sell. Applying for IPOs is a lottery for small investors: in a heavily oversubscribed issue like Atomberg's, most applicants get nothing and their money is refunded.",
+        "markets": "Strong listings tend to encourage more companies to launch IPOs. Analysts often warn that big first-day jumps can fade, and that it can take quarters of results to judge a newly listed company.",
+        "economy": "Money raised through fresh issues goes to the companies. PRISM plans to use most of its money to repay loans, and Atomberg part of its fresh issue to repay debt and spend on marketing and research.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "How Atomberg and PRISM shares trade over the coming weeks, and the IPOs scheduled for the last two weeks of December.",
+      "terms": [
+        "IPO",
+        "Listing",
+        "Issue price",
+        "Premium",
+        "Listing gain",
+        "Subscription",
+        "Oversubscribed",
+        "Fresh issue",
+        "Lot size",
+        "Market capitalisation",
+        "Subsidiary",
+        "Grey market premium (GMP)"
+      ],
+      "explainers": {
+        "like12": "Imagine two new toy shops opening in your town, and both sell tokens that give you a tiny share of the shop.\n\nThe Atomberg shop was so popular that 132 times more children wanted tokens than there were tokens. Most didn't get any. So on the first day of swapping tokens, people paid ₹166 for a token that originally cost ₹127, and by evening it was ₹176.\n\nThe OYO shop was less of a rush. Its ₹13 tokens started swapping at ₹13.50, and ended the day at about ₹14.50.\n\nBoth groups of token holders feel happy today. But whether the shops actually sell lots of toys over the next few years is what really decides what the tokens are worth.",
+        "real_life": "Priya, 31, is an HR executive in Chennai earning ₹60,000 a month. She applied for one lot of Atomberg shares, blocking ₹14,986 in her bank account through UPI.\n\nBecause the issue was subscribed more than 132 times, the chance of getting shares was small. If she did get her lot, it was worth ₹19,588 at the NSE listing price, a paper gain of ₹4,602, roughly a week's salary for her. If she didn't, her ₹14,986 was simply unblocked.\n\nEither way, the gain only becomes real if she sells, and selling within a year means short-term capital gains tax. Listing day is one day. Whether Atomberg's fans keep selling well will matter more over time."
+      }
+    },
+    {
+      "id": "oil-near-89-on-tanker-attacks-rupee-falls-to-92-35-japan-hikes",
+      "category": "Commodities",
+      "title": "Oil stays near $89 after a wave of tanker attacks; the rupee slips 8 paise to 92.35 and Japan raises interest rates to a 31-year high",
+      "tldr": "Brent crude was at $89.04 a barrel in the afternoon after reports of at least eight tanker attacks in a day, and was heading for a weekly gain of about 5%. The rupee fell 8 paise to 92.35 per dollar, its third straight fall. The Bank of Japan raised its key rate to 1.5%, the highest since 1995.",
+      "what_happened": "Brent crude futures were at $89.04 a barrel at about 3:30 pm India time, Kotak Neo reported. Brent had settled just under $90 on Thursday, up about $3.50, after Iran struck at least eight tankers in 24 hours, CNBC reported, the most in a single day since the conflict began in February. Six of the eight were carrying crude. Prices eased slightly on Friday but were set for a weekly gain of about 5%. They are still well below late-October highs of about $118.\n\nThe rupee closed at 92.35 against the US dollar, down 8 paise, provisional data showed, PTI reported. It was the third straight fall, totalling 36 paise, though the rupee still gained 16 paise over the week. Traders cited higher crude prices, a firmer dollar and higher US bond yields.\n\nIn Tokyo, the Bank of Japan raised its key interest rate by 0.25 percentage point to 1.5%, its third hike this year and the highest level since 1995. Core inflation in Japan reached 2.6% in November.",
+      "simple_explanation": "India buys most of its oil from other countries. Tankers carry it by sea, much of it through the Gulf. When tankers are attacked, buyers worry that supplies could be disrupted, so the price goes up.\n\nOil is paid for in dollars. When oil costs more, Indian companies need more dollars to buy it, and that pushes the rupee down. One dollar now costs ₹92.35.\n\nMeanwhile, Japan's central bank raised interest rates because prices there are rising faster than it wants. That matters a little for India because Japanese investors have money all over the world, and higher rates at home can draw some of it back.",
+      "analogy": "It's like the only road to your town's vegetable market becoming risky. Even if most trucks still get through, sellers start charging more because they worry about the next delivery.",
+      "why": "The jump in oil was driven by attacks on tankers in and around the Gulf, including drone strikes near Basra in Iraq and damage off the UAE coast. Analysts say the market is weighing these immediate risks against forecasts of more oil supply than demand in 2027, which is why prices have not shot up further.\n\nThe rupee weakened because India's oil bill rises with crude prices and because US bond yields went up, which makes dollar investments more attractive.\n\nThe Bank of Japan said inflation is above its target, and the yen has been weak at around 161 per dollar, which makes imports costlier for Japan. Governor Kazuo Ueda said the bank will consider a hike at every meeting, including in January.",
+      "implications": {
+        "you": "If crude stays near $90 for weeks, it could add to petrol, diesel and cooking gas costs, though in India pump prices don't change immediately with global prices. A weaker rupee also makes foreign travel, imported gadgets and fees for studying abroad a little costlier.",
+        "markets": "Higher oil is a worry for companies that use a lot of fuel, such as airlines and paint makers. IndiGo's parent was among the biggest Nifty losers today. Exporters, such as IT companies, gain a little from a weaker rupee.",
+        "economy": "Each rise in oil increases India's import bill and can push up inflation and the government's subsidy costs. Analysts at HDFC Sky noted the risk to the fiscal deficit, inflation and company profits.",
+        "prices": "Possibly upward pressure on fuel and transport costs if crude stays high. There's no immediate change in pump prices."
+      },
+      "watch": "Further tanker attacks or signs of calm in the Gulf, and whether the rupee breaks its three-day losing run.",
+      "terms": [
+        "Brent crude",
+        "Barrel",
+        "Oil tanker",
+        "Paise",
+        "Provisional",
+        "Rupee depreciation",
+        "US Treasury yield",
+        "Bank of Japan",
+        "Rate hike",
+        "Core inflation",
+        "Import bill",
+        "Fiscal deficit",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "Imagine India's petrol arrives by giant ships called tankers, sailing across a sea near the Middle East. Recently, some of these ships were attacked. Eight in one day.\n\nEven though most ships still arrive, everyone gets nervous about whether the next one will. So the price of oil goes up, like how mangoes get costlier when people fear a bad harvest.\n\nOil is bought with American dollars. When oil costs more, India needs more dollars, and that makes the rupee a bit weaker. Today one dollar cost ₹92.35.\n\nFar away in Japan, the country's bank raised its interest rate because prices of things there are rising too fast.",
+        "real_life": "Arjun, 38, is a sales manager in Indore earning ₹70,000 a month. He spends about ₹6,000 a month on petrol and is saving to send his daughter on a school trip to Singapore next year.\n\nToday's oil move doesn't change what he pays at the pump yet. Fuel prices in India don't move every day with global oil. But if crude stays near $90 for a long time, prices could rise later.\n\nThe weaker rupee matters for the trip. If the trip costs 1,500 Singapore dollars, a weaker rupee means he needs a few hundred rupees more than he would have a few weeks ago. Each small move is minor, but they add up over months."
+      }
+    },
+    {
+      "id": "it-shares-rebound-after-accenture-results",
+      "category": "Global markets",
+      "title": "IT shares rise 1.35% after Accenture's results, ending a six-day fall, as Wall Street rallies on chip stocks",
+      "tldr": "Nifty IT rose 1.35%, its first gain in seven sessions, after US firm Accenture reported quarterly revenue of $19.4 billion, up 5% in constant currency, and kept its yearly forecast. Analysts called the results neutral to slightly negative for Indian IT. On Thursday, the Nasdaq jumped 4.14%, led by chip stocks.",
+      "what_happened": "Accenture, a large US-listed IT services company that competes with Indian firms such as TCS and Infosys, reported revenue of $19.4 billion for its September-November quarter, up 5% from a year earlier in constant currency. That was within its own forecast range of 2% to 6%, Business Today reported.\n\nAccenture kept its forecast of 3% to 6% revenue growth for the full year, including about 2.5 points from acquisitions. That implies 0.5% to 3.5% growth from its existing business, slower than last year. It said clients' discretionary spending was at about the same level as last year.\n\nIn India, Nifty IT rose 1.35%, Kotak Neo reported. Tech Mahindra rose 2.26%, HDFC Sky reported. On Wall Street on Thursday, the S&P 500 rose 3.19% and the Nasdaq 4.14%, led by chipmakers, while the US 10-year Treasury yield rose to close to 5%.",
+      "simple_explanation": "Indian IT companies earn most of their money from clients in the US and Europe. Accenture does similar work and reports its results before them, so investors treat it as an early clue.\n\nThis time, Accenture's numbers were 'okay': not great, not bad. Its sales grew, and it didn't cut its forecast, but it said clients are still careful about spending on new projects.\n\nIndian IT shares had fallen for six days in a row, partly in fear of bad news. When the news was just 'okay', some investors bought back in, and the sector rose.\n\nSeparately, US stock markets had a very strong day on Thursday, led by companies that make computer chips.",
+      "analogy": "It's like a student who was afraid of failing an exam but gets an average mark. Relief, not celebration.",
+      "why": "Indian IT shares had fallen sharply this week on worries about US interest rates and Accenture's results. Infosys, TCS and Wipro are down between 20% and 30% so far this year, according to a NewsBytes report, so expectations were already low.\n\nAnalysts were divided. Jefferies remained cautious, saying Accenture's slow growth could be a risk for large Indian IT firms. Nuvama called the results neutral for Indian IT, and MOFSL said demand had not worsened further.\n\nThe US rally came after reports that US President Donald Trump would welcome sales of less advanced AI chips to China, which lifted chip companies. HDFC Sky noted that renewed enthusiasm for AI shares abroad could draw some global money away from Indian shares.",
+      "implications": {
+        "you": "If you work in Indian IT, one quarter of a US company's results doesn't decide your appraisal or job. Analysts' cautious tone, though, suggests the industry's hiring may stay slow for a while.",
+        "markets": "Today's bounce came after a six-day fall. Analysts expect the real test to come in January, when TCS, Infosys and others report their own December-quarter results.",
+        "economy": "IT services are one of India's biggest exports and employers. Slow growth in client spending can mean slower hiring in cities like Bengaluru, Hyderabad and Pune.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Indian IT companies' December-quarter results in January, and whether US interest rates and bond yields keep rising.",
+      "terms": [
+        "Nifty IT",
+        "IT services",
+        "Accenture",
+        "Constant currency",
+        "Guidance",
+        "Acquisition",
+        "Discretionary spending",
+        "Year-to-date",
+        "S&P 500",
+        "Nasdaq",
+        "Semiconductor",
+        "US Treasury yield",
+        "AI trade",
+        "Brokerage"
+      ],
+      "explainers": {
+        "like12": "Imagine Indian IT companies are like tuition teachers who teach mostly children from America. Accenture is a big American tuition centre that tells everyone how business went, a few weeks before the Indian teachers do.\n\nThis week, everyone was scared Accenture would say 'parents are spending less on tuition'. So the Indian teachers' shares fell for six days.\n\nThen Accenture said: 'Business is okay. Not booming, but okay.' People felt relieved, and the Indian IT shares went up a bit today.\n\nMeanwhile in America, companies that make computer chips had a super day, and the whole US market jumped.",
+        "real_life": "Karthik, 27, is a software developer at an IT company in Hyderabad, earning ₹75,000 a month. He's been reading worried headlines about his industry all week.\n\nToday's Accenture result doesn't change his job or salary directly. What it suggests is that clients abroad are still spending, but carefully. That usually means slower hiring and modest pay rises rather than layoffs or big bonuses.\n\nIf Karthik has some of his savings in a mutual fund with lots of IT shares, it gained a little today after a bad week. For his career, the more useful signal will be his own company's results in January."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Foreign investment cap",
+    "explanation": "India doesn't let foreigners buy unlimited amounts of every company. In some sectors, the government sets a ceiling on how much of a company foreign investors can own in total. This is called a foreign investment cap or limit.\n\nCaps exist mainly for control and security. The government wants important businesses, such as banks, insurers, defence makers and news media, to stay under Indian control. In government-owned banks, foreign investors together can own only up to 20% today, according to Upstox.\n\nWhen a cap is close to being reached, foreign funds can't buy more even if they want to. Raising the cap opens the door to more buyers, which is why share prices often rise on news of a higher limit, sometimes before anything is decided.\n\nGovernments sometimes pair a higher cap with a limit on voting rights. That way, foreign investors share more in the profits, but control stays with the government or Indian owners.",
+    "example": "On Friday, the Nifty PSU Bank index rose 3.13% after a CNBC-TV18 report that the government is considering raising the foreign investment limit in state-run banks to 49% from 20%, with voting rights likely capped at 10%. The government hasn't confirmed this, and any change would need Parliament to amend banking laws.",
+    "takeaway": "A foreign investment cap limits how much of a company foreigners can own. Raising it can bring in more buyers and money, which is why markets react to such news even before the rules change."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Friday?",
+      "options": [
+        "Both fell more than 1%",
+        "Slightly higher: Sensex up 67.85 points, Nifty up 68.30 points",
+        "Both rose more than 2%",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 67.85 points (0.08%) to 83,654.40 and the Nifty 50 rose 68.30 points (0.27%) to 25,728.55. Both still ended the week lower."
+    },
+    {
+      "q": "Why did government bank shares jump on Friday?",
+      "options": [
+        "The RBI cut interest rates",
+        "A report said the foreign investment limit in state-run banks may rise from 20% to 49%",
+        "The government sold all its bank shares",
+        "Banks raised FD rates"
+      ],
+      "answer": 1,
+      "why": "A CNBC-TV18 report said the government is considering raising the limit to 49%, with voting rights likely capped at 10%. The Nifty PSU Bank index rose 3.13%. The government hasn't confirmed it."
+    },
+    {
+      "q": "Atomberg's IPO price was ₹127. Where did its shares list on the NSE?",
+      "options": [
+        "₹100",
+        "₹127",
+        "₹166",
+        "₹530"
+      ],
+      "answer": 2,
+      "why": "Atomberg listed at ₹166 on the NSE, a 30.71% premium, and closed at ₹176.30. Its IPO had been subscribed 132.55 times."
+    },
+    {
+      "q": "Why does a rise in oil prices tend to weaken the rupee?",
+      "options": [
+        "India exports a lot of oil",
+        "India imports most of its oil and pays for it in dollars, so it needs more dollars",
+        "Oil companies print rupees",
+        "The RBI sets the rupee equal to oil prices"
+      ],
+      "answer": 1,
+      "why": "Costlier oil means India needs more dollars to pay for imports. That extra demand for dollars pushes the rupee down. It fell 8 paise to 92.35 today."
+    },
+    {
+      "q": "What did the Bank of Japan do on Friday?",
+      "options": [
+        "Cut rates to zero",
+        "Raised its key rate to 1.5%, the highest since 1995",
+        "Stopped printing yen",
+        "Kept rates unchanged for the tenth time"
+      ],
+      "answer": 1,
+      "why": "The Bank of Japan raised its key rate by 0.25 percentage point to 1.5%, its third hike this year, as Japan's core inflation reached 2.6%."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 18, 2026: Nifty edges higher, Sensex flatlines as oil surge, AI pivot weigh",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-18-2026-nifty-edges-higher-sensex-flatlines-as-oil-surge-ai-pivot-weigh"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 18 December 2026: BSE Sensex and Nifty 50 end in the positive territory after a volatile session",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+    },
+    {
+      "title": "Zee Business: Closing Bell: Sensex, Nifty extend recovery for 2nd day! PSU Bank index jumps 3%, Pharma gains 1.5%",
+      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-extend-recovery-for-2nd-day-psu-bank-index-jumps-3-pharma-gains-15-407325"
+    },
+    {
+      "title": "Upstox: SBI, Union Bank of India: PSU bank stocks rally, NIFTY PSU Bank index gains; here's why",
+      "url": "https://upstox.com/news/market-news/stocks/sbi-union-bank-shares-jump-as-report-on-higher-foreign-investment-limit-lifts-psu-bank-stocks/article-205273/"
+    },
+    {
+      "title": "DSIJ: Why are PSU bank stocks rising today?",
+      "url": "https://insights.dsij.in/dsijarticledetail/why-are-psu-bank-stocks-rising-today-nifty-psu-bank-gains-24-61083"
+    },
+    {
+      "title": "Upstox: Atomberg Technologies IPO listing highlights: stock settles 6% higher after listing at 31% premium",
+      "url": "https://upstox.com/news/market-news/ipo/atomberg-technologies-ipo-listing-live-updates-share-price-nse-bse-december-18-2026/liveblog-205244/"
+    },
+    {
+      "title": "Angel One: Atomberg Technologies share price: stock lists at ₹166.00 with a 30.71% premium on NSE",
+      "url": "https://www.angelone.in/news/ipos/atomberg-technologies-share-price-stock-lists-at-166-00-with-a-30-71-premium-on-nse"
+    },
+    {
+      "title": "Inc42: OYO parent PRISM makes stock market debut at 3.85% premium to IPO price",
+      "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/"
+    },
+    {
+      "title": "Upstox: OYO shares settle 7% higher after listing at 4% premium",
+      "url": "https://upstox.com/news/market-news/ipo/oyo-shares-list-at-nearly-4-premium-on-nse-bse-here-s-how-much-investors-made-per-lot/article-205258/"
+    },
+    {
+      "title": "Kotak Neo: OYO share price surges up to 24% on debut day",
+      "url": "https://www.kotakneo.com/news/stocks/oyo-share-price-surges-up-to-24-on-debut-day-after-listing-at-a-modest-premium/"
+    },
+    {
+      "title": "The Hans India (PTI): Rupee falls 8 paise to close at 92.35 against US dollar",
+      "url": "https://www.thehansindia.com/business/rupee-falls-8-paise-to-close-at-9235-against-us-dollar-1152974"
+    },
+    {
+      "title": "CNBC: Oil slips but Middle East tanker attacks reboot risk premium",
+      "url": "https://cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "title": "CNBC: Japan raises rates to fresh 31-year high as core inflation surges",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+      "title": "Nikkei Asia: BOJ raises rates to 1.5%; most hikes in a single year since 1989",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+    },
+    {
+      "title": "Business Today: Key takeaways for Indian IT after Accenture's Q1 results, guidance",
+      "url": "https://www.businesstoday.in/markets/stocks/story/infosys-wipro-hcl-tech-tcs-shares-key-takeaways-for-indian-it-after-accentures-q1-results-guidance-574345-2026-12-18"
+    },
+    {
+      "title": "Kotak Neo: Infosys, TCS rise as Nifty IT gains after Accenture results",
+      "url": "https://www.kotakneo.com/news/stocks/infosys-share-price-tcs-share-price-rise-as-nifty-it-gains-after-accenture-results-hal-share-price-under-pressure/"
+    },
+    {
+      "title": "NewsBytes: Indian IT stocks eye reaction after Accenture's weak outlook",
+      "url": "https://www.newsbytesapp.com/news/business/indian-it-stocks-eye-reaction-after-accentures-weak-outlook/tldr"
+    },
+    {
+      "title": "Kotak Neo: Sun Pharma and Cipla shares jump as India-US trade deal eases pharma tariff concerns",
+      "url": "https://www.kotakneo.com/news/sectors/sun-pharma-and-cipla-shares-jump-over-4-5-percent-each-as-india-us-trade-deal-eases-pharma-tariff-concerns/"
+    },
+    {
+      "title": "Equitypandit: BSE shares jump; revised transaction charges trigger rally",
+      "url": "https://www.equitypandit.com/bse-shares-jump-7-revised-transaction-charges-trigger-rally/"
+    },
+    {
+      "title": "Kotak Neo: FII DII data",
+      "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    },
+    {
+      "title": "CEO Economy: S&P 500 jumps 3.19% as Nasdaq surges 4.14% and chipmakers rally",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
+    },
+    {
+      "title": "Business Today: SEBI board to meet on December 22",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Accenture",
+      "definition": "A large global IT services and consulting company whose quarterly results are closely watched as a guide for Indian IT firms.",
+      "more": "Accenture is listed in the US and is one of the biggest IT services companies in the world. It does similar work to TCS, Infosys and HCLTech: building and running software and systems for large businesses. Because it reports its results a few weeks before Indian IT firms, and because its clients are similar, investors treat its numbers as an early weather forecast for Indian IT. If Accenture says clients are spending less, Indian IT shares often fall; if it sounds upbeat, they often rise. You will see it mentioned in Indian news every quarter around results time."
+    },
+    {
+      "term": "Acquisition",
+      "definition": "When one company buys all of another company, a controlling stake in it, or one of its businesses.",
+      "more": "An acquisition is a company purchase. The buyer may pay in cash, in its own shares, or both. Companies buy others to grow faster, enter new markets or gain products and customers. Large deals need approval from regulators such as SEBI and the Competition Commission of India, and can take months to complete. Investors often worry about the price paid, how the deal will be funded and whether the two businesses will fit together. It's like a family buying the shop next door: it can make sense, but only if the price is right."
+    },
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Bank of Japan",
+      "definition": "Japan's central bank, which sets interest rates for the Japanese yen. Often shortened to BoJ.",
+      "more": "The Bank of Japan does for Japan what the RBI does for India: it sets the main interest rate and manages the money supply. For many years it kept rates near zero or even below zero, which made Japan a cheap place to borrow money. Investors around the world borrowed in yen and invested elsewhere, including in India. So when the BoJ raises rates, some of that money can flow back to Japan. It's like a cheap lender in your town raising its rates: borrowers everywhere rethink their plans. News reports watch its guidance on future hikes closely."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "Constant currency",
+      "definition": "Growth measured as if exchange rates had not changed, to show real business growth.",
+      "more": "Indian IT companies earn in dollars, euros and pounds but report in rupees. When the rupee weakens, rupee revenue rises even if business is flat. Constant-currency growth removes this effect. If revenue rose 9% in rupees but 0% in constant currency, the increase came from currency moves, not more work. It's like a shopkeeper whose sales seem higher only because prices rose, not because more customers came. Analysts watch constant-currency figures closely for IT firms."
+    },
+    {
+      "term": "Core inflation",
+      "definition": "Inflation measured without food and fuel prices, which jump around a lot, to show the underlying trend in prices.",
+      "more": "Food and fuel prices can swing sharply because of weather, wars or oil supply. Core inflation leaves them out to show whether price rises are spreading to everything else, like clothes, rent, haircuts and services. It's like judging a cricketer by their average over many matches rather than one lucky or unlucky innings. Central banks such as the RBI and the US Federal Reserve watch core inflation closely. If core inflation is rising, they worry that high prices are becoming widespread and may keep interest rates high for longer."
+    },
+    {
+      "term": "Derivatives",
+      "definition": "Contracts, such as futures and options, whose value depends on the price of something else.",
+      "more": "A derivative is a contract based on an underlying asset, like a share, an index or gold. Futures are agreements to buy or sell at a set price on a future date; options give the right, but not the obligation, to do so. They are used to protect against price swings, and also for speculation. SEBI has warned that most individual traders lose money in futures and options. It's like booking a wedding hall's price today for a date months away."
+    },
+    {
+      "term": "Discretionary spending",
+      "definition": "Spending that is optional and can be delayed, as opposed to essential spending.",
+      "more": "Discretionary spending is money spent on things people or companies want but don't strictly need right away. For a family, that might be a holiday or a new phone, as opposed to rent and groceries. For a company, it might be a new software project instead of keeping existing systems running. When times feel uncertain, discretionary spending is the first thing to be cut. For Indian IT firms, slowdowns in clients' discretionary spending mean fewer new projects, which is why the phrase appears so often in IT news."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Fiscal deficit",
+      "definition": "The gap between what a government spends and what it earns in a year, which it fills by borrowing.",
+      "more": "Every year, the government earns money from taxes and other sources and spends it on salaries, roads, subsidies, defence and more. When spending is higher than earnings, the gap is the fiscal deficit, and it is covered by borrowing. It's like a household that spends more than its salary and puts the rest on a loan. Higher oil prices can widen India's fiscal deficit if the government cuts fuel taxes or raises subsidies to keep prices down. News reports usually give it as a share of the country's total economic output (GDP)."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "Foreign investment cap",
+      "definition": "The maximum share of a company that foreign investors are allowed to own under Indian rules.",
+      "more": "India limits how much foreigners can own in companies in some sectors, such as banking, insurance, defence and media, for reasons of control and security. In government-owned banks the limit is lower than in private banks. When the government raises a cap, foreign funds can buy more shares, which often lifts share prices because there are more possible buyers. It's like a cricket team's rule on how many overseas players can play: raise the limit and the team can pick from a bigger pool. News often reports proposals to raise caps before they become law."
+    },
+    {
+      "term": "FPI",
+      "definition": "Foreign portfolio investor: a foreign fund or investor that buys Indian shares, bonds or similar investments, registered with SEBI.",
+      "more": "FPI is the official term SEBI uses for foreign investors who buy financial investments in India, such as shares and bonds, without taking control of a company. In everyday market news, 'FII' and 'FPI' are often used to mean the same group. Before they can invest, FPIs must register and complete checks, which can take time and paperwork. Think of it as the entry process at a big exhibition: the quicker and simpler the gate, the easier it is for visitors to come in. Their buying and selling can move the Sensex and the rupee."
+    },
+    {
+      "term": "Fresh issue",
+      "definition": "New shares a company creates and sells in an IPO, with the money going to the company itself.",
+      "more": "An IPO can have two parts. In a fresh issue, the company creates new shares and keeps the money raised, usually to repay debt or fund growth. In an offer for sale, existing owners sell some of their shares and keep the money themselves. A 100% fresh issue means all the money goes into the business. It's like a shop owner taking in a new partner who puts cash into the shop, rather than the owner selling part of the shop and pocketing the money."
+    },
+    {
+      "term": "Grey market premium (GMP)",
+      "definition": "An unofficial price, traded outside the stock exchange, showing how much above the IPO price people expect a share to list.",
+      "more": "Before a newly offered share starts trading, some people make informal deals on what it will be worth. If an IPO is priced at ₹100 and these informal traders are paying ₹130, the 'grey market premium' is ₹30. This happens outside the stock exchange, with no rules, no regulator and no protection if a deal goes wrong. Many websites and social media posts publish GMP numbers, and some investors apply for IPOs based on them. But GMP is only gossip with a number attached: actual listing prices can be very different."
+    },
+    {
+      "term": "Guidance",
+      "definition": "A company's own forecast for its future sales or profit growth.",
+      "more": "Many companies, especially IT firms, tell investors roughly how much they expect to grow over the year, for example 'revenue growth of 2.5% to 4%'. This is called guidance. Investors watch it closely because it shows how confident the management is. If a company raises guidance, it signals business is better than expected; if it cuts guidance, shares often fall even when the latest quarter looks good. It's like a shopkeeper telling a lender how much sales they expect this Diwali season. Guidance is a forecast, not a promise."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Issue price",
+      "definition": "The price per share at which a company sold its shares to investors in its IPO.",
+      "more": "In most Indian IPOs, the company announces a price band, say ₹30 to ₹32, and investors bid within it. The final price, usually the top of the band, is the issue price. Everyone who gets shares pays that price. On listing day, the share's trading price is compared with the issue price to see whether IPO investors gained or lost. Think of it as the MRP printed on a new product at launch: once it hits the open market, what people are willing to pay can be higher or lower."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Listing gain",
+      "definition": "The profit IPO investors see when a newly listed share starts trading above its issue price.",
+      "more": "When a company's shares start trading after an IPO, the first price can be higher or lower than the price IPO investors paid. If it's higher, the difference is called a listing gain. It's only a gain on paper unless the investor sells. Listing gains attract many small investors to IPOs, but they're not guaranteed, and some shares list below the issue price. It's like buying a concert ticket at face value and finding it's worth more on the day of the show, or less."
+    },
+    {
+      "term": "Lot size",
+      "definition": "The minimum number of shares you must apply for in an IPO. You can apply only in multiples of it.",
+      "more": "IPO shares are sold in fixed bundles called lots. If the lot size is 49 shares, you must apply for 49, 98, 147 and so on, not 10 or 60. The smallest application therefore costs the lot size multiplied by the price: at ₹305, one lot of 49 shares costs ₹14,945. It's like a shop selling eggs only by the tray, not singly. News reports mention the lot size so readers know the minimum amount needed to apply."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Market capitalisation",
+      "definition": "The total value of all of a company's shares at today's price. Added up across companies, it shows the value of the whole market.",
+      "more": "Market capitalisation, or market cap, is the share price multiplied by the number of shares a company has issued. Add up the market cap of every company on the BSE and you get the value of the whole exchange. When headlines say 'investors lost ₹6 lakh crore', they mean this total fell by that much during the day. It's like the estimated value of every house in your colony falling because prices nearby dropped: nobody paid anyone, and the loss is only on paper unless people sell."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Nifty PSU Bank",
+      "definition": "An NSE index that tracks the share prices of 12 government-owned banks, such as SBI, Punjab National Bank and Canara Bank.",
+      "more": "The Nifty PSU Bank index adds up the share prices of the biggest listed banks in which the government owns a majority stake. Because these banks share the same owner and many of the same rules, news that affects one often moves all of them together, like this week's Supreme Court pension ruling. Think of it as a single report card for a whole family of government banks. When reporters say 'PSU banks dragged the market', they usually mean this index fell sharply. It is one of the most volatile sector indices on the NSE."
+    },
+    {
+      "term": "Oil tanker",
+      "definition": "A large ship built to carry crude oil or fuel across the sea.",
+      "more": "Most of the world's oil travels by sea in tankers. The biggest can carry around two million barrels at once. Many tankers leave the Persian Gulf through the narrow Strait of Hormuz, so attacks or threats there can quickly raise oil prices. Insurance for ships in danger zones also gets costlier, adding to the cost of oil. It's like trucks carrying vegetables to a city market: if the main highway becomes unsafe, fewer trucks arrive and prices in the market go up."
+    },
+    {
+      "term": "Oversubscribed",
+      "definition": "When investors apply for more shares in an IPO than are on offer.",
+      "more": "In an IPO, a company offers a fixed number of shares. If investors apply for, say, 10 times that number, the issue is 'oversubscribed 10 times'. Not everyone gets what they applied for: shares are shared out, often by lottery for small investors. High oversubscription shows strong demand, and it often leads to a higher first-day price, but not always. It's like 125 people applying for every seat on a popular train: most won't get a ticket."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Premium",
+      "definition": "The amount you pay, usually every year or month, to keep an insurance policy active.",
+      "more": "An insurance premium is the price of your cover. For life insurance you might pay it every year for 10 or 20 years. If you stop paying, the policy may lapse and you can lose much of what you've put in, especially in the early years. It's like a gym membership that only works while you keep paying the fee. In news about insurance, 'premium income' means the total money an insurer collects from customers. The word 'premium' is also used differently elsewhere, for example when a share lists above its IPO price."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Realty",
+      "definition": "Short for real estate: companies that build and sell homes, offices and malls.",
+      "more": "Realty companies such as DLF, Godrej Properties and Lodha build housing and commercial property. The Nifty Realty index tracks the listed ones. Their shares are very sensitive to interest rates, because most homebuyers take loans: when EMIs rise, fewer people buy flats. They also swing a lot because their profits arrive in lumps as projects are completed. It's like a mango seller whose income depends on one season. News reports often say 'realty stocks led the fall' on days when worries about rates or inflation rise."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A computer chip, the tiny electronic part that powers phones, computers, cars and AI systems.",
+      "more": "Semiconductors, or chips, are made from materials like silicon that can control electricity very precisely. Memory chips store data, and processors do the calculations. AI data centres need huge numbers of advanced chips, so chip makers in South Korea, Taiwan, Japan and the US have boomed. Think of chips as the engines of the digital world. India mostly imports chips but is building its own factories. When investors worry that AI spending will slow, chip-maker shares are among the first to fall."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Subsidiary",
+      "definition": "A company that is owned or controlled by another company, called its parent.",
+      "more": "Big Indian groups often run different businesses through separate companies. Jio Platforms is a subsidiary of Reliance Industries, and Reliance Jio Infocomm, the telecom company, is in turn a subsidiary of Jio Platforms. It's like a joint family where each son runs his own shop, but the head of the family still has the final say. When a subsidiary is listed through an IPO, outsiders can buy a piece of it directly, while the parent usually keeps control. News reports often discuss whether listing a subsidiary 'unlocks value' for the parent's shareholders."
+    },
+    {
+      "term": "Transaction charges",
+      "definition": "Fees that a stock exchange charges brokers for every trade carried out on it.",
+      "more": "Every time you buy or sell shares or derivatives, the exchange collects a small fee, usually charged per crore of value traded, and your broker passes it on to you in the contract note. For an exchange like the NSE or BSE, these charges are a main source of income, so a change in them can move the exchange's own share price. It's like a toll on a highway: each car pays a tiny amount, but with lakhs of cars a day, the toll operator earns a lot. News about exchanges' earnings often mentions changes to these charges."
+    },
+    {
+      "term": "Union Budget",
+      "definition": "The central government's yearly plan for how it will earn and spend money, presented by the Finance Minister, usually on 1 February.",
+      "more": "The Budget sets out tax rates, spending on things like roads, defence and subsidies, and how much the government will borrow. It's like a family sitting down at the start of the year to decide how much they expect to earn, what they will spend on rent, school fees and festivals, and how much they may need to borrow. Changes to income tax, capital gains tax and STT are usually announced in the Budget, which is why markets watch it closely and why talk about it starts months earlier."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Voting rights",
+      "definition": "The power shareholders have to vote on company decisions, usually in proportion to the shares they own.",
+      "more": "Owning shares normally gives you votes at company meetings, on matters such as electing directors or approving big deals. Sometimes the law caps voting rights below ownership. For example, someone might own 20% of a bank's shares but be allowed to vote as if they owned only 10%. This lets investors share in profits without gaining control. It's like a housing society where a person owning several flats still gets a limited number of votes at the general meeting. Banking laws in India use such caps to keep control in safe hands."
+    },
+    {
+      "term": "Winter Session",
+      "definition": "The sitting of India's Parliament held in November-December, when new laws are debated and passed.",
+      "more": "Parliament usually meets three times a year: the Budget Session early in the year, the Monsoon Session in July-August and the Winter Session towards the end of the year. Bills, which are proposed laws, are introduced, debated and voted on during these sessions. A bill must be passed by both the Lok Sabha and the Rajya Sabha and signed by the President to become law. Markets watch session agendas because bills on banking, taxes or company rules can affect businesses. News often says a bill is 'likely to be introduced' before the government formally does so."
+    },
+    {
+      "term": "Year-to-date",
+      "definition": "The period from 1 January of this year up to today. A 'year-to-date loss' compares today's level with the start of the year.",
+      "more": "Year-to-date, often written YTD, measures change from the first trading day of the calendar year to now. If the Nifty is down 1.5% year-to-date, it means it is 1.5% lower than where it began in January. It is like checking how much your weight has changed since New Year's Day, rather than since last week. News reports use it to give a longer view than daily moves. Note that India's financial year starts in April, so 'year-to-date' in market news usually means the calendar year unless stated otherwise."
+    }
+  ]
+}
