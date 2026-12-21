@@ -1,0 +1,667 @@
+{
+  "date": "2026-12-21",
+  "session_label": "Monday 21 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex fell 377 points to 83,278 and the Nifty slipped to 25,563 as government banks dropped 4.3% on worries that a foreign-investment plan may be delayed; HAL hit a record on the Tejas jet clearance, oil topped $90 and the rupee slipped 4 paise to 92.42.",
+  "mood": "Cautious",
+  "mood_note": "A broad but orderly fall. Nearly two shares fell for every one that rose, with costly oil, a strong dollar and high US interest rates in the background. Defence shares were the one bright spot.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Friday's 3.13% jump in government bank shares, which we covered in our last briefing, more than reversed today as reports said the foreign investment plan may go to a parliamentary standing committee (see story 2).",
+    "Foreign investors bought a net ₹4,126.17 crore of Indian shares on Friday, according to exchange data reported by PTI. The rupee's final close on Friday was 92.38, slightly weaker than the provisional 92.35 we reported.",
+    "Parliament's Winter Session, which we said to watch, began today. It runs until 30 December with only seven sittings, and a banking bill is on the list."
+  ],
+  "one_minute": [
+    "The Sensex fell 376.58 points (0.45%) to 83,277.82 and the Nifty 50 lost 166 points (0.65%) to 25,562.55. Smaller companies fell more: the Nifty Midcap 100 lost 1.29%.",
+    "Nifty PSU Bank dropped 4.3% on reports that the plan to raise the foreign investment limit in state-run banks from 20% to 49% may go to a parliamentary committee, delaying it.",
+    "Dr Reddy's fell after the USFDA said its arthritis biosimilar can't be approved in its current form. HAL rose as much as 7.32% to a record on reports the Air Force cleared the Tejas Mk1A.",
+    "Brent crude rose to about $90.60 on more tanker attacks, and the rupee fell 4 paise to 92.42, its fourth straight fall."
+  ],
+  "big_picture": "Monday started the last full trading week before Christmas on a soft note. The big indices fell about half a percent, but the damage was wider than that: nearly two shares fell for every one that rose.\n\nThe biggest hit came from government-owned banks. On Friday they had jumped on hopes that foreigners would soon be allowed to own more of them. Today, reports said the plan may be sent to a committee of MPs for study first, which could take months, so those gains vanished.\n\nThe background worries haven't changed: oil is above $90 because of attacks on tankers in the Gulf, the US dollar is strong, and US interest rates are high. All three make global investors more careful about India.\n\nThe bright spot was defence. HAL hit a record after reports that the Air Force is finally ready to accept its Tejas fighter jets.",
+  "chain": [
+    {
+      "label": "Foreign investment plan may be delayed",
+      "note": "Reports say it could go to a standing committee; Nifty PSU Bank falls 4.3%."
+    },
+    {
+      "label": "USFDA setback for Dr Reddy's",
+      "note": "Biosimilar can't be approved as filed; Nifty Pharma falls 1.5%."
+    },
+    {
+      "label": "Oil above $90, US yields near 5%",
+      "note": "Tanker attacks lift Brent; a strong dollar pushes the rupee to 92.42."
+    },
+    {
+      "label": "Broad selling",
+      "note": "2,781 shares fall and 1,467 rise; Nifty Midcap 100 down 1.29%."
+    },
+    {
+      "label": "Defence the lone gainer",
+      "note": "HAL hits a record on the Tejas Mk1A clearance; Nifty -0.65% overall."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "83,277.82",
+      "change": "-376.58 (-0.45%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,562.55",
+      "change": "-166 (-0.65%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "62,906.95",
+      "change": "-1.57%",
+      "direction": "down",
+      "what_it_is": "The biggest banks listed on the NSE, both private and government-owned."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "",
+      "change": "-4.3%",
+      "direction": "down",
+      "what_it_is": "Government-owned banks. The worst sector today."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "61,653.45",
+      "change": "-1.29%",
+      "direction": "down",
+      "what_it_is": "100 mid-sized listed companies. They fell more than the big names."
+    },
+    {
+      "name": "India VIX",
+      "value": "13.62",
+      "change": "+1.66%",
+      "direction": "up",
+      "what_it_is": "The market's 'fear gauge'. Higher means traders expect bumpier days ahead."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.42",
+      "change": "-4 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee. Provisional close."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90.60",
+      "change": "+0.7%",
+      "direction": "up",
+      "what_it_is": "The international oil price, per barrel. Pushed up by attacks on tankers in the Middle East."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-down-377-nifty-at-25563-psu-banks-pharma-drag",
+      "category": "Stock market",
+      "title": "Sensex falls 377 points to 83,278 and the Nifty slips to 25,563 as government banks and drug makers drag",
+      "tldr": "The Sensex fell 376.58 points (0.45%) to 83,277.82 and the Nifty 50 lost 166 points (0.65%) to 25,562.55. Fifteen of 16 major sectors ended lower, with government banks the worst. Oil above $90, a firm dollar and US bond yields near 5% kept investors cautious.",
+      "what_happened": "The Sensex closed at 83,277.82, down 376.58 points or 0.45%, and the Nifty 50 closed at 25,562.55, down 166 points or 0.65%, HDFC Sky and Business Standard reported. Nifty Bank fell 1.57% to 62,906.95.\n\nSmaller companies fell harder than big ones. The Nifty Midcap 100 lost 1.29% to 61,653.45 and the Nifty Smallcap 100 about 0.9%. The fall was broad: on the NSE, 2,781 shares fell and only 1,467 rose. India VIX, the market's 'fear gauge', rose 1.66% to 13.62.\n\nNifty PSU Bank was the worst sector, down 4.3% (story 2). Pharma, metal, FMCG and consumer durables shares each fell about 1% to 1.6%. Defence was the only sector to rise (story 4). Among Nifty 50 shares, Adani Enterprises fell nearly 5%, and Cipla, UltraTech Cement, Dr Reddy's and SBI also fell about 3% to 4%. Titan, Trent, Bharat Electronics and Infosys rose between about 1.5% and 2%.",
+      "simple_explanation": "It was a down day for most of the market. The two big indices fell by about half a percent, but the number of falling shares was almost twice the number of rising ones, so the mood was weaker than the headline numbers suggest.\n\nGovernment-owned banks gave back the gains they made on Friday, after reports that a plan to let foreigners own more of them could be delayed. Drug makers fell after one company got bad news from US regulators.\n\nIn the background, three familiar worries hung over the market: costly oil, a strong US dollar and high US interest rates. Defence companies were the bright spot after the Air Force cleared a home-made fighter jet.",
+      "analogy": "It's like a busy market street where prices of most goods dip on a rainy day. A few stalls still do well, but most shopkeepers go home with less than they hoped.",
+      "why": "HDFC Sky reported that analysts saw 'more headwinds than tailwinds' for Indian shares: Brent crude near $90.60 a barrel, a stronger US dollar and higher US bond yields. The US 10-year Treasury yield was near 4.98%, according to market reports. High US yields can make US bonds more attractive than Indian shares for global investors.\n\nHDFC Sky also noted that the market is going through a quiet phase after its strongest monthly gains in more than six years in November, with no fresh local triggers. Analysts expect this to continue until December-quarter company results start in January.\n\nForeign investors were still buyers last week: they bought a net ₹4,126.17 crore of Indian shares on Friday, according to exchange data reported by PTI. Asian markets rose on Monday, with Japan's Nikkei and Korea's Kospi up, so today's fall was mostly about local worries.",
+      "implications": {
+        "you": "A Nifty 50 index fund fell about 0.65% today, so a ₹1 lakh holding lost roughly ₹650 on paper. Midcap and smallcap funds probably fell more. For a long-term SIP, one day like this makes little difference.",
+        "markets": "The Nifty has been stuck in a narrow range for about a month. Analysts expect it to keep moving sideways until company results in January, with oil prices, US yields and foreign flows deciding the day-to-day mood.",
+        "economy": "Today's fall says little about India's economy by itself. Oil above $90 a barrel is the bigger concern because it raises India's import bill and can push up inflation.",
+        "prices": "No direct effect on everyday prices from today's share market move."
+      },
+      "watch": "Oil prices and Gulf shipping news, SEBI's board meeting on 22 December, and three mainboard IPOs opening on 22 December.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Nifty Bank",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "India VIX",
+        "Sectoral index",
+        "Nifty PSU Bank",
+        "Pharma",
+        "Brent crude",
+        "US Treasury yield",
+        "Market consolidation",
+        "FII",
+        "Net buyer",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Imagine 50 big students whose moods decide how the whole school feels. Today, most of them were a bit grumpy, so the 'school mood' dropped a little.\n\nThe students from government banks were the grumpiest. On Friday they had heard they might get a big gift from new friends abroad, but today they heard the gift could take much longer to arrive. The medicine club was also sad because a teacher in America said one of its projects was not good enough yet.\n\nOne group was happy: the students who build fighter planes, because the Air Force finally said yes to their jet.\n\nAnd outside the school, the weather was cloudy: petrol was costly and the US dollar was strong. That made everyone a little nervous.",
+        "real_life": "Rohit, 34, works in sales in Indore and earns ₹60,000 a month. He has ₹2 lakh in a Nifty 50 index fund and ₹50,000 in a midcap fund, and puts ₹6,000 a month into SIPs.\n\nToday his index fund fell about 0.65%, or roughly ₹1,300 on paper. His midcap fund fell more, about 1.3%, or around ₹650. Together that is about ₹2,000 lower than on Friday.\n\nThat sounds like a lot, but it is a paper loss. He has not sold anything, and his SIPs will keep buying units next month whatever happens this week. What would affect his monthly budget more directly is oil: if crude stays above $90 and fuel prices eventually rise, his bike and bus costs would go up."
+      }
+    },
+    {
+      "id": "psu-banks-fall-4-3-pct-on-foreign-investment-delay-worries",
+      "category": "Banking",
+      "title": "Government bank shares fall 4.3% on reports that a plan to raise the foreign investment limit may be delayed",
+      "tldr": "The Nifty PSU Bank index fell 4.3%, wiping out Friday's 3.13% jump. Reports said the government may send its proposal to raise the foreign investment limit in state-run banks from 20% to 49% to a parliamentary standing committee, which could delay it. Worries about microfinance loans in drought-hit Maharashtra added to the pressure.",
+      "what_happened": "The Nifty PSU Bank index fell 4.3% and was the worst-performing sector on the NSE, HDFC Sky reported. All 12 shares in the index fell, according to Moneycontrol. Bank of Maharashtra and Bank of India fell about 6.5% each, Indian Bank 5.8%, Union Bank of India 5.5% and Punjab National Bank 5%. State Bank of India, the largest, fell 2.79% and was among the biggest drags on the Nifty 50.\n\nThe fall followed reports that the government may refer its proposal to raise the foreign investment limit in state-owned banks from 20% to 49% to a parliamentary standing committee. That would mean more study and likely a delay. On Friday, the same index had jumped 3.13% on a report about the plan.\n\nParliament's Winter Session began today and is scheduled to end on 30 December, with only seven sittings, according to reports. A banking bill aimed at governance in public sector banks is on its list. Outlets have given it different names, and opposition parties have criticised the higher foreign investment limit, saying it could open the way to privatisation.",
+      "simple_explanation": "On Friday, government bank shares jumped on hopes that foreign investors would soon be allowed to own much more of them. More buyers usually means higher demand for the shares.\n\nToday, that hope cooled. Reports said the plan may be sent to a group of MPs for detailed study first. That doesn't mean the plan is dead, but it could take months. So investors who had bought on Friday's excitement sold.\n\nThere was a second worry too. Some of these banks have given small loans to poor borrowers in Maharashtra, where a drought has hit farm incomes. If those borrowers can't repay, the banks could lose money.",
+      "analogy": "It's like hearing on Friday that your society will get a new lift, then hearing on Monday that the plan has gone to a sub-committee first. The lift may still come, but not as soon as you hoped.",
+      "why": "Markets often price in good news before it happens. Friday's jump reflected hopes for a quick change; a referral to a standing committee pushes that further away, so some of the gain reversed.\n\nHDFC Sky also pointed to worries about asset quality, especially stress in microfinance loans linked to drought conditions in Maharashtra. Last week, Maharashtra announced a large drought-relief package, which had already raised concerns about farm-related loans at Bank of Maharashtra.\n\nGovernment banks had already fallen 2.8% the week before, HDFC Sky noted, so sentiment towards the sector was fragile.",
+      "implications": {
+        "you": "If you have a savings account or FD in a government bank, nothing changes. Your deposits are not affected by the bank's share price, and deposits up to ₹5 lakh per bank are insured. Only people who own these banks' shares, or funds holding them, saw a loss today.",
+        "markets": "Government bank shares have swung sharply on news about the foreign investment limit. Further moves are likely as Parliament's short session goes on and the bill's path becomes clearer.",
+        "economy": "If the limit is raised eventually, it could help state banks raise money from abroad and reduce their need for government funds. Any change would need Parliament to amend banking laws, and the government hasn't confirmed the timing.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether the banking bill is introduced in Parliament this week, and whether the government confirms it will go to a standing committee.",
+      "terms": [
+        "Nifty PSU Bank",
+        "Public sector bank",
+        "Foreign investment cap",
+        "Parliamentary standing committee",
+        "Winter Session",
+        "Microfinance",
+        "Asset quality",
+        "Drought relief package",
+        "Priced in",
+        "Fixed deposit"
+      ],
+      "explainers": {
+        "like12": "Imagine your class wants a new sports kit, and on Friday the head teacher says some rich families from another city might help pay for it. Everyone gets excited.\n\nThen on Monday, you hear the head teacher wants a small group of teachers to study the idea carefully first. That could take months. The excitement fades, and the kids who were bragging on Friday go quiet.\n\nThat is what happened to government banks. On Friday, people hoped foreigners would soon be allowed to buy much more of them. Today, news said the idea may go to a group of MPs to study first. So the shares fell back.\n\nThere was also another worry: some poor farmers in Maharashtra, hit by a drought, might not be able to repay small loans from these banks.",
+        "real_life": "Kavita, 41, is a schoolteacher in Nagpur. She keeps ₹3 lakh in an FD with Bank of Maharashtra and her salary account is with SBI. She also bought ₹20,000 of a PSU bank fund last year because a colleague recommended it.\n\nToday's fall doesn't touch her FD or salary account at all. Her deposit earns the same interest, and deposits up to ₹5 lakh per bank are insured under the deposit insurance scheme.\n\nHer PSU bank fund is different. If it fell about 4%, like the index, it lost roughly ₹800 on paper today. Friday's rise had added about ₹600, so she is roughly back where she was on Thursday. Sector funds like this can swing a lot on a single news report."
+      }
+    },
+    {
+      "id": "dr-reddys-falls-after-usfda-letter-on-abatacept-biosimilar",
+      "category": "Companies",
+      "title": "Dr Reddy's and Cipla lead a 1.5% fall in drug makers after the USFDA declines to approve a Dr Reddy's biosimilar in its current form",
+      "tldr": "The Nifty Pharma index fell 1.5%. Dr Reddy's fell about 3% to 4% after the US Food and Drug Administration sent it a complete response letter for its proposed biosimilar of the arthritis drug Orencia, meaning the drug can't be approved as filed. Cipla fell about 4%.",
+      "what_happened": "Dr Reddy's Laboratories said the US Food and Drug Administration (USFDA) issued a complete response letter on 18 December for its application to sell a proposed biosimilar of abatacept, a treatment for rheumatoid arthritis sold in the US as Orencia. A complete response letter means the drug cannot be approved in its current form. The company disclosed this in a filing dated 19 December.\n\nDr Reddy's said the letter has no impact on its other approved or pipeline products, and that it will work with the USFDA to resolve the concerns. The search results did not say what the regulator's specific concerns were.\n\nDr Reddy's shares fell about 3.3% to 4.4%, depending on the time of the reading, HDFC Sky reported. Cipla fell 3.82%. The Nifty Pharma index fell 1.5%. The reports did not give a specific reason for Cipla's fall.",
+      "simple_explanation": "Dr Reddy's has been trying to sell a cheaper copy of an expensive arthritis medicine in the US. This kind of copy, made from living cells, is called a biosimilar.\n\nThe US drug regulator has now said 'not yet': the application can't be approved as it stands. The company can fix the problems and try again, but that takes time, and sales the market had hoped for are pushed back.\n\nShare prices reflect expected future profits. When a hoped-for product is delayed, the share price usually falls.\n\nOther drug makers fell too, partly because they had risen strongly last week on hopes linked to the India-US trade deal.",
+      "analogy": "It's like a student submitting a big project and the teacher returning it with comments: 'Good effort, but fix these points and resubmit.' The project isn't rejected forever, but the marks won't come this term.",
+      "why": "Biosimilars are a growth area for Indian drug makers because the original medicines are expensive and big markets like the US want cheaper versions. Investors had factored some future US sales of this product into Dr Reddy's share price; the letter delays those sales.\n\nPharma shares had also rallied last week, with Sun Pharma and Cipla rising about 4% each on Friday, so some investors may have sold to lock in gains.",
+      "implications": {
+        "you": "If you own a pharma or healthcare fund, it may have dipped today. For patients in India, there is no direct effect: this is about a US approval.",
+        "markets": "Investors will watch for how quickly Dr Reddy's can respond to the regulator. Repeated US regulatory setbacks can weigh on a company's shares for a while; one letter on one product usually matters less.",
+        "economy": "No meaningful effect on India's economy. Pharma remains one of India's biggest export industries.",
+        "prices": "No effect on medicine prices in India."
+      },
+      "watch": "Any update from Dr Reddy's on the regulator's concerns and a timeline to reapply.",
+      "terms": [
+        "USFDA",
+        "Complete response letter (CRL)",
+        "Biosimilar",
+        "Nifty Pharma",
+        "Pharma",
+        "Profit booking"
+      ],
+      "explainers": {
+        "like12": "Imagine a famous chef in America makes a special, very expensive cake. A cook in India learns to make an almost identical cake and wants to sell it in America for a lower price.\n\nBut in America, a food inspector must check every new cake first. Today, the inspector told the Indian cook, 'This isn't ready yet. Fix a few things and bring it back.'\n\nThe cook is Dr Reddy's, the cake is a medicine for painful joints, and the inspector is the USFDA. The cook can try again, but it will take time before the cake can be sold. That's why people who own a share of Dr Reddy's felt a bit disappointed, and the share price fell.",
+        "real_life": "Arjun, 27, is a pharmacist in Hyderabad and earns ₹35,000 a month. He owns 10 shares of Dr Reddy's that he bought through his brokerage app, and he also invests ₹2,000 a month in a healthcare fund.\n\nToday his Dr Reddy's shares fell about 3% to 4%, a paper loss of a few hundred rupees. His healthcare fund probably dipped slightly, since pharma shares fell about 1.5% on average.\n\nAt work, nothing changes: the medicine in question is about US approval, not Indian shelves. For Arjun, today's news is a reminder that a single company's share can swing on one regulator's letter, while a fund spreads that risk across many companies."
+      }
+    },
+    {
+      "id": "hal-and-defence-shares-rally-on-tejas-mk1a-clearance",
+      "category": "Companies",
+      "title": "HAL jumps as much as 7% to a record after reports the Air Force cleared the Tejas Mk1A; defence is the only sector to rise",
+      "tldr": "Hindustan Aeronautics (HAL) rose as much as 7.32% to a record ₹5,967.25 during the day after reports that the Indian Air Force has cleared the Tejas Mk1A fighter jet for induction after a long delay. The Nifty India Defence index hit a record high of 10,102.05 during the day and ended about 1.4% higher.",
+      "what_happened": "HAL shares rose as much as 7.32% to a record ₹5,967.25 during Monday's trade, Business Standard reported, after reports that the Indian Air Force (IAF) had cleared the Tejas Mk1A for induction. Reports said the jet was accepted with some concessions, mainly on its radar, after a delay of two to nearly three years.\n\nAccording to reports, the plan is to induct five aircraft by December 2026, with a first squadron targeted by March 2027. The Ministry of Defence also said the IAF would formally induct HAL's HTT-40 trainer aircraft on 22 December.\n\nThe Nifty India Defence index rose as much as 3% to a record 10,102.05 during the day and ended about 1.4% higher, the only sector to gain, HDFC Sky reported. Paras Defence rose 8.5% and Mishra Dhatu Nigam 5.4%. In the Nifty 50, Bharat Electronics rose 1.53%. Several brokerages raised their target prices for HAL, according to reports.",
+      "simple_explanation": "HAL is a government-owned company that builds aircraft for India's armed forces. One of its most important orders is for the Tejas Mk1A, a light fighter jet designed in India.\n\nThe Air Force had been slow to accept these jets, partly because some parts arrived late. For HAL, that meant planes sitting in the factory instead of being delivered and paid for.\n\nToday, reports said the Air Force is ready to take them. That means HAL can start turning a big order into actual money, which is why its shares jumped. Other defence companies rose with it.",
+      "analogy": "It's like a builder who has finished a row of flats but couldn't hand them over because the occupancy certificate was stuck. Once the certificate comes, buyers move in and final payments start.",
+      "why": "Orders only become revenue when products are delivered. Reports said the Tejas Mk1A makes up a large part of HAL's order book, so a clearance to induct the jet improves the outlook for HAL's future earnings.\n\nDefence shares have also been in demand: the Nifty India Defence index had risen about 14% in a month before today, according to Business Standard. On a day when most sectors fell, investors moved money into the few areas with good news.",
+      "implications": {
+        "you": "If you own a defence fund or an index fund that includes HAL or BEL, it got a small lift today. Defence shares can be volatile after big rallies, so sharp swings in both directions are common.",
+        "markets": "Analysts will watch whether deliveries actually begin on the reported timeline. Defence shares have run up quickly, and any further delay could hurt them.",
+        "economy": "Faster delivery of home-built fighter jets supports the government's push to make more defence equipment in India and depend less on imports.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "The HTT-40 trainer induction on 22 December, and the IPO of Sagar Defence Engineering, which opens on 22 December.",
+      "terms": [
+        "Tejas Mk1A",
+        "Induction",
+        "Order book",
+        "Record high",
+        "Intraday",
+        "Nifty India Defence",
+        "Defence stocks",
+        "Target price",
+        "Brokerage"
+      ],
+      "explainers": {
+        "like12": "Imagine your uncle runs a workshop that builds bicycles for a big cycling club. The club ordered a hundred bikes, but for two years it kept saying, 'Wait, we're still checking them.' So the bikes sat in the workshop and your uncle didn't get paid.\n\nToday, the club finally said, 'Okay, we'll start taking them.' Now your uncle will get paid for the bikes he already built. Of course he's happy!\n\nThe workshop is HAL, the club is the Indian Air Force, and the bikes are Tejas fighter jets. People who own a small part of HAL were happy too, so they paid more for its shares today.",
+        "real_life": "Meena, 38, is an accountant in Bengaluru, a city where HAL has big factories. She earns ₹75,000 a month and has ₹1.5 lakh in a Nifty 50 index fund, plus ₹30,000 in a defence-themed fund she started last year.\n\nToday her index fund fell about 0.65% with the market, a paper loss of roughly ₹1,000. But her defence fund probably rose about 1% to 1.5%, a gain of a few hundred rupees.\n\nFor her neighbourhood, steady jet deliveries could mean more work for HAL and its local suppliers. But the effect on any one family is small and slow. Her own budget is shaped far more by her salary, rent and EMIs than by today's defence rally."
+      }
+    },
+    {
+      "id": "oil-tops-90-rupee-falls-4-paise-to-92-42",
+      "category": "Commodities",
+      "title": "Oil rises above $90 as tanker attacks widen; the rupee falls 4 paise to 92.42 for a fourth losing day",
+      "tldr": "Brent crude rose about 0.7% to around $90.60 a barrel after more attacks on tankers and oil facilities in the Middle East. The rupee fell 4 paise to 92.42 per dollar (provisional), its fourth straight fall, as costly oil, weak shares and a firm dollar weighed on it.",
+      "what_happened": "Brent crude, the international oil benchmark, rose about 0.7% to around $90.60 a barrel, HDFC Sky reported. Reports said Iran stepped up attacks over the weekend on tankers transferring crude outside the Persian Gulf. A drone also struck a tanker near Basra in Iraqi waters, and Houthi strikes targeted a pumping station on a Saudi oil pipeline.\n\nThe rupee opened stronger, gaining 14 paise to 92.24 in early trade, but gave up those gains to close 4 paise lower at 92.42 (provisional) against the US dollar, PTI reported. It was the rupee's fourth straight losing session, with a total fall of 43 paise. On Friday, it had closed at 92.38.\n\nForex traders pointed to high crude prices, weak Indian shares, a firm dollar and tighter year-end liquidity. Expectations of further US interest rate hikes also pushed the dollar up. Separately, RBI data released on Friday showed India's forex reserves rose by $3.454 billion to $702.042 billion in the week ended 11 December.",
+      "simple_explanation": "India buys most of its oil from abroad and pays in dollars. When oil gets more expensive, India needs more dollars, so the dollar's price in rupees tends to go up. That is what 'the rupee weakened' means.\n\nOil is rising because ships carrying it in the Middle East are being attacked. Traders worry that supply could be disrupted, so they pay more for oil now.\n\nToday's rupee fall was small, just 4 paise. But it is the fourth fall in a row. India's foreign currency savings, called forex reserves, are large at over $700 billion, which gives the RBI room to calm sharp moves if needed.",
+      "analogy": "It's like a family whose gas cylinder price keeps rising. They need to set aside more of their monthly income for it, leaving less for other things, and over time that pinch adds up.",
+      "why": "Attacks on tankers and oil facilities raise the risk that oil supply could be disrupted, so traders add a 'risk premium' to the price. With Brent above $90, India's oil import bill rises.\n\nThe rupee is also under pressure from the US side. The US 10-year Treasury yield is near 5%, and markets expect more US rate hikes. High US interest rates make the dollar attractive to hold, which tends to push most emerging market currencies down.\n\nOn the plus side, foreign investors were buying Indian shares last week, which brings in dollars and has cushioned the rupee somewhat.",
+      "implications": {
+        "you": "A weaker rupee makes imported things costlier: phones, laptops, foreign travel and fees for studying abroad. A 4-paise move is tiny, but the rupee has fallen 43 paise in four days. If you send or receive money from abroad, the rate matters.",
+        "markets": "Oil companies, airlines and paint makers are sensitive to crude prices. Exporters such as IT firms can benefit slightly from a weaker rupee, since they earn in dollars.",
+        "economy": "Oil above $90 raises India's import bill and can push up inflation over time. That makes it harder for the RBI to cut interest rates.",
+        "prices": "Petrol and diesel prices in India don't change daily with crude, but if oil stays high for long, fuel and transport costs could eventually rise, along with prices of goods moved by truck."
+      },
+      "watch": "More news on tanker attacks in the Gulf, the rupee's level near 92.4, and US inflation data later this week.",
+      "terms": [
+        "Brent crude",
+        "Barrel",
+        "Oil tanker",
+        "Houthis",
+        "Paise",
+        "Provisional",
+        "Forex market",
+        "Liquidity",
+        "Forex reserves",
+        "RBI",
+        "Risk premium",
+        "US Treasury yield",
+        "Emerging market",
+        "Import bill",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "India needs a lot of oil to run cars, buses and factories, but it doesn't have enough of its own. So it buys oil from other countries and pays in US dollars.\n\nRight now, some ships carrying oil in the Middle East are being attacked. People worry there might not be enough oil, so the price has gone up to more than $90 for one barrel.\n\nWhen oil costs more, India needs more dollars. When many people want dollars, the dollar becomes 'more expensive' in rupees. Today, one dollar cost ₹92.42, a little more than on Friday. It's like when everyone in class wants the same sticker: its price in marbles goes up.",
+        "real_life": "Faisal, 45, runs a small courier business in Kochi with four vans. He spends about ₹80,000 a month on diesel. His daughter is applying to a university in Canada.\n\nToday's 4-paise rupee fall makes almost no difference on its own. But the rupee has now fallen four days in a row, and over time a weaker rupee makes foreign fees costlier. On a fee of $20,000, every 1-rupee fall in the rupee adds ₹20,000 to the bill.\n\nFor his vans, the bigger question is oil. Diesel prices in India don't change every day with crude, but if Brent stays above $90 for months, fuel prices could rise, and he may have to raise his delivery charges."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Parliamentary standing committee",
+    "explanation": "India's Parliament has hundreds of members, and it can't study every detail of every new law in full session. So it uses smaller, permanent groups of MPs called standing committees. Each one covers a subject area, such as finance, defence or health, and includes MPs from both houses and from many parties.\n\nWhen a bill is referred to a standing committee, the committee can call officials, experts and the public to give their views. It then writes a report suggesting changes. The government doesn't have to accept every suggestion, but the process usually adds weeks or months before the bill is voted on.\n\nThat is why markets treat a referral as a signal of delay. If investors have bought shares expecting a law to pass quickly, news that it is going to a committee can make them sell, even though the plan itself hasn't been dropped.\n\nReferral isn't automatic: the Speaker of the Lok Sabha or the Chairman of the Rajya Sabha decides, often after the government and opposition discuss it.",
+    "example": "On Monday, the Nifty PSU Bank index fell 4.3% after reports that the government may refer its proposal to raise the foreign investment limit in state-run banks from 20% to 49% to a parliamentary standing committee. On Friday, the same index had risen 3.13% on hopes of a quick change. The government hasn't confirmed the referral.",
+    "takeaway": "A standing committee is a small group of MPs that studies a bill closely before Parliament votes. Sending a bill there usually means more scrutiny and more time, which is why markets can react as if good news has been postponed."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Monday?",
+      "options": [
+        "Both rose more than 1%",
+        "Lower: Sensex down 376.58 points, Nifty down 166 points",
+        "Both were unchanged",
+        "The market was closed for a holiday"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 376.58 points (0.45%) to 83,277.82 and the Nifty 50 lost 166 points (0.65%) to 25,562.55. Nearly two shares fell for every one that rose."
+    },
+    {
+      "q": "Why did government bank shares fall 4.3%?",
+      "options": [
+        "The RBI raised interest rates",
+        "Reports said the plan to raise the foreign investment limit may go to a parliamentary standing committee, delaying it",
+        "The banks reported big losses",
+        "The government sold its stake in all of them"
+      ],
+      "answer": 1,
+      "why": "Reports said the proposal to raise the limit from 20% to 49% may be referred to a standing committee. Worries about microfinance loans in drought-hit Maharashtra added to the fall."
+    },
+    {
+      "q": "What does a 'complete response letter' from the USFDA mean?",
+      "options": [
+        "The drug has been approved",
+        "The drug can't be approved in its current form and the company must address concerns",
+        "The company has been fined",
+        "The drug has been banned in India"
+      ],
+      "answer": 1,
+      "why": "Dr Reddy's received one for its proposed biosimilar of the arthritis drug abatacept. It can address the regulator's concerns and try again, but approval is delayed."
+    },
+    {
+      "q": "Why did HAL shares hit a record high?",
+      "options": [
+        "It reported record profits",
+        "Reports said the Air Force cleared the Tejas Mk1A fighter jet for induction",
+        "It was added to the Sensex",
+        "It announced bonus shares"
+      ],
+      "answer": 1,
+      "why": "HAL rose as much as 7.32% to ₹5,967.25 during the day. Clearance means HAL can start delivering jets it has built, turning a big order into revenue."
+    },
+    {
+      "q": "If you have an FD in a government bank, what did today's 4.3% fall in PSU bank shares do to it?",
+      "options": [
+        "It lost 4.3%",
+        "Nothing: deposits are not affected by the bank's share price",
+        "Its interest rate was cut",
+        "It was frozen"
+      ],
+      "answer": 1,
+      "why": "Share prices affect only people who own the shares or funds holding them. Your FD earns its agreed interest, and deposits up to ₹5 lakh per bank are insured."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 21, 2026: Nifty, Sensex decline as PSU banks, pharma stocks drag",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-21-2026-nifty-sensex-decline-as-psu-banks-pharma-stocks-drag"
+    },
+    {
+      "title": "HDFC Sky: Sectoral snapshot, December 21, 2026: PSU bank stocks plunge 4.3%, pharma shares slide 1.5%, defence stocks buck market sell-off",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-21-2026-psu-bank-stocks-plunge-4-3percent-pharma-shares-slide-1-5percent-defence-stocks-buck-market-sell-off"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 21 December 2026: Domestic and global headwinds pull down BSE Sensex and Nifty 50",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-21-december-2026-domestic-and-global-headwinds-pull-down-bse-sensex-and-nifty-50-in-todays-trade/"
+    },
+    {
+      "title": "Moneycontrol via TradingView: PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike",
+      "url": "https://www.tradingview.com/news/moneycontrol:f106f2b49094b:0-psu-bank-stocks-crash-up-to-6-5-amid-concerns-over-delay-in-fii-limit-hike-sbi-among-top-nifty-losers/"
+    },
+    {
+      "title": "BusinessToday: Parliament winter session 2026: GST, banking reforms among 6 bills to be taken up",
+      "url": "https://www.businesstoday.in/india/story/parliament-winter-session-2026-gst-banking-reforms-among-6-bills-to-be-taken-up-574188-2026-12-18"
+    },
+    {
+      "title": "Business Standard: HAL shares jump 7% to fresh high amid reports of Tejas Mk1A's IAF induction",
+      "url": "https://www.business-standard.com/markets/news/hal-shares-jump-7-to-fresh-high-amid-reports-of-tejas-mk1a-s-iaf-induction-126122100132_1.html"
+    },
+    {
+      "title": "BusinessToday: Nifty India Defence index hits record; Paras Defence, Midhani, HAL shares rally",
+      "url": "https://www.businesstoday.in/markets/stocks/story/nifty-india-defence-index-hits-record-paras-defence-midhani-hal-zen-mazagon-grse-shares-rally-574693-2026-12-21"
+    },
+    {
+      "title": "TipRanks: Dr Reddy's faces USFDA hurdle for biosimilar",
+      "url": "https://www.tipranks.com/news/company-announcements/dr-reddys-faces-usfda-hurdle-for-biosimilar"
+    },
+    {
+      "title": "National Herald (PTI): Rupee falls for fourth straight session, closes at 92.42 against US dollar",
+      "url": "https://www.nationalheraldindia.com/business/rupee-falls-for-fourth-straight-session-closes-at-9242-against-us-dollar"
+    },
+    {
+      "title": "Daijiworld (PTI): Rupee gains 14 paise to 92.24 against US dollar",
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=1338535"
+    },
+    {
+      "title": "Nation Thailand: Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
+      "url": "https://www.nationthailand.com/news/world/40074861"
+    },
+    {
+      "title": "Saxo: Asia Market Quick Take, 21 December 2026",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+    },
+    {
+      "title": "Business Standard: Sebi board to take up FPI relief, SME IPO reforms, fund-use norms on Dec 22",
+      "url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html"
+    },
+    {
+      "title": "Outlook Money: Upcoming IPOs this week: Sagar Defence, Supreet Chemicals and Krishna Buildspace among six IPOs",
+      "url": "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-sagar-defence-supreet-chemicals-and-krishna-buildspace-among-six-ipos-issue"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Asset quality",
+      "definition": "How likely a bank's loans are to be repaid. Poor asset quality means more loans are at risk of going bad.",
+      "more": "For a bank, loans are its 'assets', because they earn interest. Asset quality measures how healthy those loans are. Analysts track it through numbers like gross NPAs (loans where repayments have stopped for 90 days) and new slippages (loans turning bad in a quarter). When asset quality worsens, a bank has to set aside more money as provisions, which cuts its profit. It is like lending money to friends: if most pay you back on time your 'asset quality' is good; if several stop paying, it is poor."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Biosimilar",
+      "definition": "A medicine made to be highly similar to an existing biological drug, sold after the original's patent expires.",
+      "more": "Some modern medicines, such as those for cancer or arthritis, are made from living cells rather than simple chemicals. These are called biological drugs. When their patents end, other companies can make close copies called biosimilars. They are harder and costlier to develop than ordinary generic tablets, but they can be very profitable because the original drugs are expensive. It's like a skilled cook recreating a famous restaurant's signature dish: not identical, but close enough to do the same job. Indian drug makers such as Dr Reddy's and Biocon are betting on biosimilars for future growth."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "Complete response letter (CRL)",
+      "definition": "A USFDA letter telling a drug company its application cannot be approved in its current form.",
+      "more": "When a company applies to the USFDA to sell a new medicine, the regulator either approves it or sends a complete response letter explaining what is missing or wrong. The company can fix the issues and apply again, but this usually means delays. A CRL is like a college returning your admission form because a document is missing: not a final rejection, but you can't join until it's sorted. Indian pharma shares often fall when a company announces it has received one."
+    },
+    {
+      "term": "Defence stocks",
+      "definition": "Shares of companies that make weapons, radars, ships, aircraft or electronics for the armed forces.",
+      "more": "In India, many defence companies are government-owned, such as Bharat Electronics (BEL), Hindustan Aeronautics (HAL) and Mazagon Dock. Their main customer is the Ministry of Defence, so their business depends on government orders, which come in large contracts that take years to deliver. Investors watch the size of these orders closely. Defence shares often rise when the government announces bigger defence budgets or a push to make more equipment in India. Like a contractor with a few huge clients, one big order, or a delay, can move the share price sharply."
+    },
+    {
+      "term": "Drought relief package",
+      "definition": "Government money and help given to farmers and villages hit by a shortage of rain.",
+      "more": "When rains fail, crops dry up and farmers lose their income, but many still have loans and daily expenses. State governments then announce relief packages: direct cash to farmers, compensation for lost crops, fodder for cattle and sometimes help with loans. Think of it as an emergency fund a family uses when the main earner falls ill. Such packages help households in trouble, but markets also watch them because they can raise questions about farm loan repayments and about the state's own finances."
+    },
+    {
+      "term": "Emerging market",
+      "definition": "A country whose economy and financial markets are growing but not yet considered fully developed.",
+      "more": "Emerging markets include countries like India, China, Brazil and Indonesia. Their economies often grow faster than rich countries, but their markets can be riskier and swing more. Global funds often have a set amount for 'emerging markets', so being in that group brings steady foreign investment. Losing that status can mean big outflows, as Indonesia feared on Friday. It's like a school being listed among 'top schools' in a guide; parents pay more attention to those."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "Foreign investment cap",
+      "definition": "The maximum share of a company that foreign investors are allowed to own under Indian rules.",
+      "more": "India limits how much foreigners can own in companies in some sectors, such as banking, insurance, defence and media, for reasons of control and security. In government-owned banks the limit is lower than in private banks. When the government raises a cap, foreign funds can buy more shares, which often lifts share prices because there are more possible buyers. It's like a cricket team's rule on how many overseas players can play: raise the limit and the team can pick from a bigger pool. News often reports proposals to raise caps before they become law."
+    },
+    {
+      "term": "Forex market",
+      "definition": "The market where currencies are bought and sold, such as rupees for dollars.",
+      "more": "The foreign exchange, or forex, market is where banks, companies, investors and the RBI swap one currency for another. An oil importer needs dollars to pay for crude, so it buys dollars with rupees. A foreign investor buying Indian shares does the opposite. These deals set the exchange rate you see in the news, such as 94.58 rupees per dollar. For you, it shows up when you pay for a foreign trip, an overseas course or an imported phone. The RBI oversees India's forex market and sometimes trades in it to smooth sharp moves."
+    },
+    {
+      "term": "Forex reserves",
+      "definition": "The foreign currencies, gold and similar assets held by the RBI, which it can use to steady the rupee and pay for imports.",
+      "more": "Foreign exchange reserves are India's national savings in other currencies, mostly US dollars, plus gold and some IMF holdings. The RBI publishes the total every Friday, usually with a one-week delay. When the rupee is falling quickly, the RBI can sell some dollars from the reserves to slow the fall, so the total can drop. Think of it as a household's emergency fund kept in a safe: the bigger it is, the more confident everyone feels. News reports often say how many months of imports the reserves could cover."
+    },
+    {
+      "term": "Houthis",
+      "definition": "An armed group that controls much of Yemen and has attacked ships and Saudi targets.",
+      "more": "The Houthis are an armed movement that controls large parts of Yemen, including its capital. They are opposed to Saudi Arabia and are widely reported to be backed by Iran. Over the years they have fired missiles and drones at Saudi oil sites and at ships in the Red Sea. Because Saudi Arabia is one of the world's largest oil exporters, any attack on its facilities can push oil prices up, even if supply is not actually cut. For India, which imports most of its oil, such news matters for fuel prices and the rupee."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Induction",
+      "definition": "When the armed forces formally accept a new aircraft, ship or weapon into service.",
+      "more": "In defence news, induction means the military has checked a new system and taken it into active use. For a manufacturer like HAL, induction usually comes after testing and acceptance trials, and it allows deliveries, and so payments, to move ahead. Sometimes the forces accept a system with 'concessions', meaning some features will be improved later. A delay in induction can hold up a company's revenue for months or years, so the news often moves defence shares."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "Liquidity",
+      "definition": "How much money is easily available in the financial system, or how easily something can be bought or sold without moving its price.",
+      "more": "Liquidity has two common meanings in the news. In banking, it means how much spare cash banks have to lend; when liquidity is 'tight', loans can become costlier. In markets, it means how easily you can buy or sell. A big company's shares are liquid because there are always buyers and sellers. Think of a busy vegetable market versus a single stall in a quiet lane: in the busy market you can sell quickly at a fair price. When analysts mention a 'lack of liquidity', they mean less money flowing in to support prices."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Market consolidation",
+      "definition": "A period when prices move sideways in a narrow range after a big rise or fall, as investors wait for new reasons to act.",
+      "more": "After a strong rally, markets often pause rather than keep climbing. Prices go up and down a little but stay within a band, sometimes for weeks. Analysts call this consolidation. It can end with a fresh rise or a fall, depending on what news arrives next, such as company results, the Budget, oil prices or foreign investor flows. Think of a cricket team that scored quickly early in an innings and now rotates the strike, taking singles while it decides when to attack again."
+    },
+    {
+      "term": "Microfinance",
+      "definition": "Small loans, often without collateral, given mainly to low-income borrowers, many of them women in rural areas.",
+      "more": "Microfinance loans are usually small, sometimes ₹30,000 to ₹50,000, and are often given to groups of borrowers who guarantee each other. They help people run small businesses such as tailoring, dairy or a village shop. Because borrowers have little savings, repayment depends heavily on their incomes. A drought, flood or crop failure can make many borrowers miss payments at once. Banks, NBFCs and specialised microfinance lenders all give these loans, so stress in this segment can show up in several lenders' results."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Nifty India Defence",
+      "definition": "An NSE index that tracks listed Indian companies making equipment, ships, electronics and explosives for the armed forces.",
+      "more": "The Nifty India Defence index groups together defence-related companies such as Bharat Electronics (BEL), Hindustan Aeronautics (HAL), Bharat Dynamics, BEML and Solar Industries. Many are government-owned and depend on orders from the Ministry of Defence, which come as large contracts delivered over several years. Think of it as a scoreboard for one team of specialised factories. The index can swing sharply on news about defence budgets, export deals or brokerages' recommendations, and it often moves quite differently from the Sensex, as it did today when it rose more than 3% while the Sensex fell over 1%."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Nifty PSU Bank",
+      "definition": "An NSE index that tracks the share prices of 12 government-owned banks, such as SBI, Punjab National Bank and Canara Bank.",
+      "more": "The Nifty PSU Bank index adds up the share prices of the biggest listed banks in which the government owns a majority stake. Because these banks share the same owner and many of the same rules, news that affects one often moves all of them together, like this week's Supreme Court pension ruling. Think of it as a single report card for a whole family of government banks. When reporters say 'PSU banks dragged the market', they usually mean this index fell sharply. It is one of the most volatile sector indices on the NSE."
+    },
+    {
+      "term": "Oil tanker",
+      "definition": "A large ship built to carry crude oil or fuel across the sea.",
+      "more": "Most of the world's oil travels by sea in tankers. The biggest can carry around two million barrels at once. Many tankers leave the Persian Gulf through the narrow Strait of Hormuz, so attacks or threats there can quickly raise oil prices. Insurance for ships in danger zones also gets costlier, adding to the cost of oil. It's like trucks carrying vegetables to a city market: if the main highway becomes unsafe, fewer trucks arrive and prices in the market go up."
+    },
+    {
+      "term": "Order book",
+      "definition": "The total value of work a company has signed contracts for but not yet completed.",
+      "more": "An order book is the pile of pending work a company has already won. New orders add to it; finished work moves out of it and becomes revenue. A tailor with 200 unstitched orders waiting has a bigger order book than one with 20, and can be surer of income in coming months. For companies like L&T, the order book is often several times a year's revenue, which gives investors visibility into future earnings. News reports quote it as a figure in crore or lakh crore at the end of a quarter."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Parliamentary standing committee",
+      "definition": "A small, permanent group of MPs from different parties that studies a bill in detail before Parliament votes on it.",
+      "more": "India's Parliament has standing committees for different subjects, such as finance, defence or health. Each has MPs from both the Lok Sabha and the Rajya Sabha, drawn from many parties. When a bill is sent to one, the committee can invite experts, officials and the public to give views, and then writes a report with suggested changes. This often takes weeks or months, so markets read a referral as a likely delay. It is a bit like a housing society sending a big repair plan to a sub-committee before the full members vote: slower, but more carefully checked."
+    },
+    {
+      "term": "Pharma",
+      "definition": "Short for pharmaceuticals: companies that make medicines, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "Pharma companies research, make and sell medicines. India is one of the world's biggest makers of generic medicines, which are cheaper copies of drugs whose patents have expired, and many Indian pharma firms earn a large part of their money from the US. The Nifty Pharma index tracks the big listed ones. Investors often treat these shares as 'defensive', because people need medicines in good times and bad, a bit like the neighbourhood chemist who stays busy whatever the economy is doing. News reports often mention pharma shares rising on days when investors are nervous about other sectors."
+    },
+    {
+      "term": "Priced in",
+      "definition": "When investors already expect an event and have adjusted share prices for it before it happens.",
+      "more": "Markets look ahead. If most people expect the RBI to raise rates, many will have sold or bought shares already, so prices reflect the expected hike before it's announced. When the news finally arrives, prices may barely move, because it's no longer a surprise. If the decision differs from expectations, prices can jump or fall sharply. It's like a train ticket price on a festival weekend: everyone knows demand will be high, so the price is already higher when you book. Analysts say 'priced in' to explain why big news sometimes causes little reaction."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "RBI",
+      "definition": "The Reserve Bank of India, the country's central bank. It sets interest rates, regulates banks and manages the rupee.",
+      "more": "The RBI is like the bank of all banks. It decides the repo rate, the interest rate at which banks borrow from it, which shapes the rates on your home loan EMI and fixed deposit. It also supervises banks, prints currency notes, manages India's foreign exchange reserves and steps in when the rupee moves too sharply. It runs markets for government bonds and money markets too. When the RBI changes a rule, it usually issues a circular on its website, so a 'circular' shared on WhatsApp should be checked there."
+    },
+    {
+      "term": "Record high",
+      "definition": "The highest level a share price or index has ever reached, also called an all-time high.",
+      "more": "When reports say an index hit a record high, it means its number has never been higher since it was created. A 'record closing high' means the highest level at the end of a trading day, while an 'intraday record' means the highest point touched during trading, even if it slipped back before the close. It's like a batsman's highest-ever score. A record high shows how far prices have come, but it does not tell you whether they will keep rising. Markets often pause or fall back after records as some investors take profits."
+    },
+    {
+      "term": "Risk premium",
+      "definition": "The extra amount buyers pay, or sellers demand, because of the fear that something bad might happen, even before it actually does.",
+      "more": "A risk premium is the part of a price that comes from worry rather than from today's facts. In oil, if attacks threaten supply, traders bid prices up in case barrels go missing later, even when every barrel is still flowing. It is like vegetable prices rising in a market when people hear a truckers' strike might start: nothing has run out yet, but buyers pay extra to be safe. News reports say the premium 'eases' when the fear fades, and prices can then drop quickly."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Target price",
+      "definition": "The price an analyst expects a share to reach, usually within about a year.",
+      "more": "Brokerage firms study companies and publish a target price along with a rating like 'buy', 'outperform' or 'sell'. A target is an educated guess, not a promise, and analysts often change targets as news changes. Different firms can have very different targets for the same share. It's like a weather forecast: useful to know, but it can be wrong. News reports quote target prices often, for example 'Macquarie sees the stock reaching ₹1,965'. Market Primer reports these views but never recommends buying or selling."
+    },
+    {
+      "term": "Tejas Mk1A",
+      "definition": "An upgraded version of India's home-made light fighter jet, built by Hindustan Aeronautics (HAL) for the Indian Air Force.",
+      "more": "The Tejas is a small, single-engine fighter designed in India. The Mk1A version adds newer radar, electronic-warfare equipment and other improvements over the original. The Air Force has ordered well over a hundred of them from HAL, making the jet a big part of HAL's order book. Deliveries have been delayed for years, partly because of late engine supplies from the US. So news that the Air Force is ready to accept the jets matters to HAL's shareholders: delivered planes turn orders into revenue."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "USFDA",
+      "definition": "The US Food and Drug Administration: the American regulator that approves medicines and inspects the factories that make them.",
+      "more": "Many Indian drug companies make generic medicines that are sold in the US, the world's largest drug market. To do that, their factories must pass USFDA inspections. After an inspection, the USFDA gives a rating. 'Official Action Indicated', or OAI, is the most serious: it means the regulator found problems that need fixing, and new approvals from that plant may be held up. It is like a food inspector putting a restaurant on notice. Indian pharma shares often fall when a plant gets a warning, because it can delay new products and sales in the US."
+    },
+    {
+      "term": "Winter Session",
+      "definition": "The sitting of India's Parliament held in November-December, when new laws are debated and passed.",
+      "more": "Parliament usually meets three times a year: the Budget Session early in the year, the Monsoon Session in July-August and the Winter Session towards the end of the year. Bills, which are proposed laws, are introduced, debated and voted on during these sessions. A bill must be passed by both the Lok Sabha and the Rajya Sabha and signed by the President to become law. Markets watch session agendas because bills on banking, taxes or company rules can affect businesses. News often says a bill is 'likely to be introduced' before the government formally does so."
+    }
+  ]
+}
