@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-23",
+  "session_label": "Wednesday 23 December 2026",
+  "prepared_for": "Read tonight or tomorrow morning",
+  "headline": "The Sensex rose 134 points to 82,965 and the Nifty ended at 25,526, snapping a two-day fall, as oil slipped back towards $91 after Trump ruled out immediate action against Iran; smallcaps jumped 1.22% while IT shares fell, and the rupee eased 1 paisa to 92.83.",
+  "mood": "Steadier",
+  "mood_note": "A small recovery after two weak days. The market fell early but finished higher, more shares rose than fell, and smaller companies did best. IT shares were the one big drag.",
+  "reading_minutes": 13,
+  "since_yesterday": [
+    "Foreign investors sold a net ₹2,534.31 crore of Indian shares on Tuesday, much less than Monday's ₹9,430 crore, while domestic institutions bought ₹3,331.44 crore (story 4).",
+    "The rupee's final close on Tuesday was 92.82, slightly weaker than the provisional 92.79 we reported. Today it ended at 92.83 (story 4).",
+    "The three IPOs we covered yesterday finished their second day with very different demand (story 6)."
+  ],
+  "one_minute": [
+    "The Sensex rose 133.77 points (0.16%) to 82,965.33 and the Nifty 50 gained 60.80 points (0.24%) to 25,526. The Nifty Smallcap 100 rose 1.22%.",
+    "Brent crude fell back to about $90.76 after Trump said there were no immediate plans for military action against Iran, having settled at $93.90 on Tuesday after new Gulf attacks.",
+    "Nifty IT fell 1.28%, the only major sector down, as chip shares slid on Wall Street over a US bill curbing AI chip exports to China.",
+    "Electric bus makers JBM Auto and Olectra Greentech jumped up to 20% on reports of Delhi's plan for more than 6,130 electric buses."
+  ],
+  "big_picture": "After two down days, the market found its feet. It fell in the morning, then recovered as oil prices slipped back towards $91 a barrel when US President Donald Trump said there were no immediate plans for military action against Iran.\n\nThe main indices rose only a little, but the broader picture was healthier: more shares rose than fell, and smaller companies gained more than 1%. Property, car and bank shares led.\n\nThe weak spot was IT. Investors around the world are chasing AI chip makers, and Indian IT services firms are being left behind for now. A US bill restricting AI chip exports to China added to the nerves.\n\nFor most savers with SIPs and FDs, today changes nothing. Oil, the rupee and foreign investor flows remain the things to watch, and the market is closed on Friday for Christmas.",
+  "chain": [
+    {
+      "label": "Gulf attacks lift oil to $93.90",
+      "note": "Houthi strikes on Saudi sites and tanker fires in Hormuz push Brent up on Tuesday."
+    },
+    {
+      "label": "Trump: no immediate Iran action",
+      "note": "Brent falls back to about $90.76 by 4:05 pm India time."
+    },
+    {
+      "label": "Market recovers from early fall",
+      "note": "Sensex up from an intraday low of 82,630.11; buying in the closing auction."
+    },
+    {
+      "label": "Smallcaps, realty and autos lead",
+      "note": "Smallcap 100 +1.22%; Realty +1.02%; Auto +0.97%."
+    },
+    {
+      "label": "IT drags; rupee nearly flat",
+      "note": "Nifty IT -1.28%; Nifty ends +0.24%; rupee at 92.83, down 1 paisa."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,965.33",
+      "change": "+133.77 (+0.16%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,526.00",
+      "change": "+60.80 (+0.24%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "61,446.25",
+      "change": "+0.30%",
+      "direction": "up",
+      "what_it_is": "100 mid-sized listed companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+1.22%",
+      "direction": "up",
+      "what_it_is": "100 smaller listed companies. They rose about five times as much as the Nifty 50."
+    },
+    {
+      "name": "Nifty Realty",
+      "value": "",
+      "change": "+1.02%",
+      "direction": "up",
+      "what_it_is": "Property developers. The best sector today."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "-1.28%",
+      "direction": "down",
+      "what_it_is": "IT services companies like TCS and Infosys. The only major sector to fall."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "92.83",
+      "change": "-1 paisa",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee. Provisional close; sixth straight fall."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90.76",
+      "change": "-3.3%",
+      "direction": "down",
+      "what_it_is": "The international oil price, per barrel, at 4:05 pm India time. Fell after Trump said there were no immediate plans to strike Iran."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-up-134-nifty-at-25526-snaps-two-day-fall",
+      "category": "Stock market",
+      "title": "Sensex rises 134 points to 82,965 and the Nifty ends at 25,526, ending a two-day fall; smaller companies jump more than 1%",
+      "tldr": "The Sensex gained 133.77 points (0.16%) to 82,965.33 and the Nifty 50 rose 60.80 points (0.24%) to 25,526, after falling early in the day. The Nifty Smallcap 100 rose 1.22%. Property and car shares led, while IT shares fell 1.28%.",
+      "what_happened": "The Sensex closed at 82,965.33, up 133.77 points or 0.16%, and the Nifty 50 closed at 25,526, up 60.80 points or 0.24%, according to HDFC Sky and DSIJ. That ended a two-day losing run.\n\nIt was a bumpy day. Early on, the Sensex fell as low as 82,630.11 and the Nifty to 25,390.50 before buyers stepped in. Upstox said much of the buying came in the closing auction session at the end of the day.\n\nSmaller companies did better than the big ones: the Nifty Smallcap 100 rose 1.22% and the Nifty Midcap 100 rose 0.30%. On the NSE, 1,968 shares rose and 1,662 fell.\n\nNifty Realty (+1.02%) and Nifty Auto (+0.97%) were the best sectors. Nifty IT (-1.28%) was the only major sector to fall. Among the Nifty 50, Eternal and Cipla rose about 3%, while Tech Mahindra fell about 3%.",
+      "simple_explanation": "After two down days, the market managed a small gain. The big indices rose only a quarter of a percent or less, which is a quiet day.\n\nThe more interesting part is what happened inside. Shares of smaller companies rose more than 1%, and more shares rose than fell. Property, car, bank and consumer goods shares did well. IT company shares were the one big group that fell, and they held the indices back.\n\nThis is also a short week, with markets shut on Friday for Christmas, so many big investors are taking it easy.",
+      "analogy": "It's like a family's monthly budget after two bad weeks: one decent day doesn't fix the month, but it stops the slide. December is still about 2.8% in the red for the Sensex and Nifty.",
+      "why": "HDFC Sky and IANS linked the recovery mainly to a fall in oil prices during the day, after US President Donald Trump said there were no immediate plans for military action against Iran (story 2). Cheaper oil eased worries about inflation and the rupee.\n\nBuying in property, auto, banking, FMCG and pharma shares offset the weakness in IT. IANS said investors were being selective, buying in some areas and taking profits in others.\n\nHDFC Sky noted that the Sensex and Nifty are down about 2.8% so far in December, after their biggest monthly gains in more than six years in November.",
+      "implications": {
+        "you": "A Nifty 50 index fund rose about 0.24% today, so a ₹1 lakh holding gained roughly ₹240 on paper. Smallcap funds probably did better, around 1%. Over the past three days, the Nifty 50 is still a little lower. For a long-term SIP, a few days like this make very little difference.",
+        "markets": "Analysts quoted by IANS said the Nifty held above 25,400 and named 25,700 as the next level to watch on the upside. Upstox reported experts expect the market to move sideways for a while. Oil and foreign investor flows remain the main swing factors.",
+        "economy": "A small rise in share prices tells us little about the economy. The bigger economic question is still oil, which affects India's import bill, inflation and the rupee.",
+        "prices": "No direct effect on everyday prices from today's share market move."
+      },
+      "watch": "The market is shut on Friday 25 December for Christmas. Watch US inflation data (the PCE index) due tonight India time, and whether oil stays near $90.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Closing auction session",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "Nifty Realty",
+        "Nifty Auto",
+        "Nifty IT",
+        "FMCG",
+        "Profit booking",
+        "Index fund",
+        "SIP",
+        "PCE inflation"
+      ],
+      "explainers": {
+        "like12": "Think of the Sensex and Nifty as scoreboards for India's biggest companies. On Monday and Tuesday the scores went down. Today they went up a little.\n\nIt started badly. In the morning the scores dropped, but by the end of the day lots of people were buying again, and the scoreboards finished slightly higher.\n\nThe smaller companies had a better day than the giants. Their scoreboard went up more than 1%. Companies that build flats and make cars did well. Computer services companies, like TCS and Infosys, had a bad day and stopped the scoreboards from rising more.\n\nOne small win after two losses doesn't change much. It's like your team winning one match after losing two: nice, but the season is long.",
+        "real_life": "Ritu, 32, works in HR at a company in Pune and earns ₹65,000 a month. She has a ₹4,000 monthly SIP in a Nifty 50 index fund and ₹2,000 in a smallcap fund, with about ₹3 lakh built up in total.\n\nOn Monday and Tuesday her app showed small losses. Today it showed a small gain, more on the smallcap fund than the index fund. Over the three days, her total has moved by only a few hundred rupees either way.\n\nNone of this changes anything for her. Her SIPs keep buying each month, whether the market is up or down, and she plans to keep the money invested for more than ten years. Checking the app daily would only make her anxious about moves this small."
+      }
+    },
+    {
+      "id": "oil-swings-gulf-attacks-trump-no-immediate-iran-action",
+      "category": "Commodities",
+      "title": "Oil jumps above $93 on new Gulf attacks, then slips back towards $91 after Trump says there are no immediate plans for military action against Iran",
+      "tldr": "Brent crude settled at $93.90 a barrel on Tuesday, near a three-week high, after Yemen's Houthis said they attacked Saudi energy facilities and four tankers caught fire in the Strait of Hormuz. On Wednesday it fell back to about $90.76 by 4:05 pm India time after Trump said there were no immediate plans to strike Iran.",
+      "what_happened": "Oil prices rose more than 3% on Tuesday. Yemen's Houthi group said it had attacked Saudi energy facilities, and Iran's Revolutionary Guards said four tankers were on fire after explosions in the Strait of Hormuz. Brent crude, the global benchmark, settled at $93.90 a barrel, near a three-week high, according to reports citing Reuters.\n\nOn Wednesday, US President Donald Trump said the US had no immediate plans for new military action against Iran. Oil fell back. Upstox reported Brent at $90.76 at 4:05 pm India time, down 3.3% from Tuesday's close. HDFC Sky put it at about $90.70.\n\nReports said thin holiday trading and a stronger dollar also pushed prices lower. Brent is still up about 55% this year, according to one report.",
+      "simple_explanation": "Oil prices swing on news from the Gulf, the region that supplies a large share of the world's oil and the narrow sea route, the Strait of Hormuz, that much of it passes through.\n\nOn Tuesday, new attacks on Saudi oil sites and on tankers made traders worry that supply could be disrupted, so prices rose. On Wednesday, the US president said he was not planning an immediate strike on Iran, which calmed some of those worries, so prices fell back.\n\nFor India, which buys most of its oil from abroad, a fall in oil prices is good news, even when it is only a day's relief.",
+      "analogy": "It's like the price of onions at your local market. A rumour of flooding in Nashik sends it up overnight; news that the trucks are moving brings it down again. The underlying risk hasn't gone away, but the panic eases.",
+      "why": "Traders price in the risk that oil supplies from the Gulf could be cut. Attacks on energy facilities and tankers raise that risk; signs of de-escalation lower it.\n\nAnalysts quoted in the reports cautioned that the problems with shipping through the region remain, noting that a US naval blockade is in force and tankers have been hit this week.\n\nHDFC Sky pointed out that India is the world's third-largest oil importer and consumer, so higher crude can widen the import bill, add to inflation, weaken the rupee and complicate the RBI's interest-rate decisions.",
+      "implications": {
+        "you": "Petrol and diesel prices at the pump in India are not changed daily in line with global oil, so today's swing doesn't affect what you pay this week. If oil stays above $90 for months, though, it could eventually show up in fuel, transport and airline ticket prices.",
+        "markets": "Lower oil helped Indian shares recover today, and oil-sensitive sectors like paints, airlines and tyres usually benefit when crude falls. Oil marketing companies also gain when crude eases.",
+        "economy": "India imports most of the oil it uses. Every lasting rise in crude makes the import bill bigger, puts pressure on the rupee and can push up inflation. One day's fall gives only short-term relief.",
+        "prices": "No immediate change in petrol, diesel or LPG prices. A long period of $90-plus oil would raise the risk of higher prices later."
+      },
+      "watch": "Any new attacks in the Gulf or the Strait of Hormuz, and whether Brent stays near $90 or climbs back above $93.",
+      "terms": [
+        "Brent crude",
+        "Barrel",
+        "Houthis",
+        "Oil tanker",
+        "Strait of Hormuz",
+        "Import bill",
+        "Dollar index"
+      ],
+      "explainers": {
+        "like12": "Oil is like the food that keeps cars, trucks, planes and factories running, and India has to buy most of its oil from other countries.\n\nA lot of that oil comes from the Gulf, a region far to India's west, and sails through a narrow sea passage called the Strait of Hormuz. On Tuesday there were attacks on oil sites and ships there, so people worried oil might run short, and the price went up.\n\nOn Wednesday the US president said he wasn't planning to attack Iran right away. People calmed down a bit and the price went back down.\n\nWhen oil is cheaper, India spends less money buying it. That's why the share market liked today's news.",
+        "real_life": "Sanjay, 41, drives a delivery van for a logistics company in Chennai and earns ₹28,000 a month. He hears on the radio that oil prices jumped on Tuesday and worries about what that means for diesel.\n\nIn India, pump prices are not changed every time global oil moves, so his diesel cost this week stays the same. Today's fall in oil also eases the pressure a little.\n\nIf global oil stayed above $90 for many months, though, companies like his could face higher fuel bills, and that can lead to higher delivery charges and slower pay rises. For now, a one-day jump followed by a fall makes no difference to his monthly budget."
+      }
+    },
+    {
+      "id": "it-shares-fall-wall-street-chips-slide-us-chip-bill",
+      "category": "Global markets",
+      "title": "Indian IT shares fall 1.28% while chip stocks slide on Wall Street over a US bill curbing AI chip exports to China",
+      "tldr": "Nifty IT fell 1.28%, the only major sector to drop, with Tech Mahindra, TCS and Infosys among the losers. Overnight, the Nasdaq fell 1.08% and Nvidia 4.6% as a US bill to curb AI chip exports to China awaits President Trump's signature. US 10-year bond yields stayed around 5.02%.",
+      "what_happened": "The Nifty IT index fell 1.28%, according to DSIJ, the only one of the main sector indices to end lower. Tech Mahindra fell about 3%, TCS about 1.3% to 1.4% and Infosys about 1.1%, according to DSIJ and HDFC Sky.\n\nOn Tuesday in the US, the Nasdaq fell 1.08% to 24,745.98 and the S&P 500 fell 0.42% to 7,318.07, ending a run of gains. Chip shares led the fall after Congress approved a bill restricting exports of advanced AI chips and chipmaking tools to China. Nvidia fell 4.6% after an analyst downgrade.\n\nThe bill now awaits Trump's signature. He has said it could hurt the US chip industry. Asian markets were mixed on Wednesday: Japan's Nikkei fell more than 1% and Taiwan's market dropped sharply, while Hong Kong rose. US 10-year Treasury yields held around 5.02%.",
+      "simple_explanation": "Indian IT companies like TCS, Infosys and Tech Mahindra earn most of their money doing technology work for clients in the US and Europe. Their shares fell today while most other sectors rose.\n\nThere was no single piece of bad news about these companies. IANS said foreign investors were moving money out of Indian IT shares, and HDFC Sky suggested some of that money may be going to AI-linked companies elsewhere in Asia.\n\nMeanwhile, in the US, a new law to stop advanced AI chips being sold to China has worried investors in chip companies, and their shares fell.",
+      "analogy": "It's like guests at a wedding buffet all crowding around the new live counter. The old favourite dishes are still good, but for now everyone's attention, and appetite, is elsewhere.",
+      "why": "Investors' focus has shifted to artificial intelligence. Many global funds want to own companies making AI chips and hardware, and Indian IT firms, which mostly provide services, are seen as less direct winners, and possibly losers if AI tools replace some of their work. This moving of money from one sector to another is called sector rotation (see today's concept).\n\nHDFC Sky described the shift towards Asian AI stocks as a possible explanation rather than a confirmed one.",
+      "implications": {
+        "you": "If you own an IT sector fund or IT shares, they fell about 1% today and have lagged recently. Broad index funds hold IT shares too, so they were held back a little. If you work in IT, a fall in share prices doesn't by itself mean changes to jobs or salaries.",
+        "markets": "IT is one of the largest sectors in the Nifty 50, so continued weakness can hold back the whole index even when other sectors rise. Global chip news and US interest rates are likely to keep moving these shares.",
+        "economy": "IT services are one of India's biggest export earners and employers. Share prices reflect investors' worries about future growth; companies' actual revenues and hiring will show up in their quarterly results in January.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Whether Trump signs or vetoes the chip export bill, and the December-quarter results of TCS and Infosys due in January.",
+      "terms": [
+        "Nifty IT",
+        "IT services",
+        "FII",
+        "AI trade",
+        "Sector rotation",
+        "Nasdaq",
+        "S&P 500",
+        "Semiconductor",
+        "Export controls",
+        "Downgrade",
+        "US Treasury yield"
+      ],
+      "explainers": {
+        "like12": "Some big Indian companies, like TCS and Infosys, earn money by building and running computer systems for businesses in America and Europe. Their shares went down today, even though most other shares went up.\n\nWhy? Right now, investors around the world are excited about AI, the clever computer programs that can write and chat. They want to own the companies making the special chips that AI needs. Some of them are taking money out of Indian computer services companies to do that.\n\nAt the same time, America is making a new rule that stops some of these special chips being sold to China. That made chip company shares in America fall too.\n\nIt's a bit like everyone rushing to the newest toy shop and walking past the old favourite.",
+        "real_life": "Pooja, 27, is a software tester at an IT company in Bengaluru, earning ₹70,000 a month. She also gets a few company shares each year as part of her pay, now worth about ₹1.5 lakh.\n\nShe sees her company's share price fall again and wonders if her job is at risk. A falling share price shows what investors feel about the future; it isn't an announcement about jobs. Her company's actual business, and any hiring plans, will be clearer when it reports results in January.\n\nIt might be a reminder for Pooja not to keep too much of her savings tied to her own employer, since her salary already depends on it. Her SIP in a broad index fund spreads the risk across many sectors."
+      }
+    },
+    {
+      "id": "fiis-sell-2534-crore-rupee-ends-at-92-83",
+      "category": "Money flows",
+      "title": "Foreign investors sold a net ₹2,534 crore on Tuesday while Indian funds bought ₹3,331 crore; the rupee slips 1 paisa to 92.83, its sixth straight fall",
+      "tldr": "Provisional exchange data showed foreign institutional investors (FIIs) sold a net ₹2,534.31 crore of Indian shares on Tuesday, and domestic institutions (DIIs) bought ₹3,331.44 crore. The rupee ended 1 paisa lower at 92.83 against the dollar (provisional), its sixth fall in a row, though cheaper oil limited the damage.",
+      "what_happened": "Foreign institutional investors sold a net ₹2,534.31 crore of Indian shares on Tuesday, according to provisional exchange data reported by Anand Rathi and others. Domestic institutional investors, such as Indian mutual funds and insurers, bought a net ₹3,331.44 crore.\n\nHDFC Sky said foreign portfolio investors have put in about $3.6 billion so far in December, much less than a record $16.7 billion in November.\n\nThe rupee ended 1 paisa lower at 92.83 against the US dollar (provisional) on Wednesday, its sixth straight fall, PTI reported via Deccan Herald. In early trade it had dropped to 92.95. Another report put the close at 92.84.",
+      "simple_explanation": "Two big groups of investors move the Indian market: foreign funds and Indian funds. On Tuesday, foreign funds sold more Indian shares than they bought, and Indian funds bought more than they sold, cushioning the fall.\n\nWhen foreign investors sell Indian shares, they usually convert their rupees back into dollars. That increases demand for dollars and weakens the rupee. That's one reason the rupee keeps slipping.\n\nToday the rupee fell only slightly, because cheaper oil means Indian companies need fewer dollars to pay for imports.",
+      "analogy": "It's like a tug of war at a school sports day. Foreign funds are pulling one way and Indian mutual funds, fed by everyone's monthly SIPs, are pulling the other. On Tuesday the Indian side pulled harder.",
+      "why": "Reports linked the rupee's weakness to foreign fund selling, a firm dollar and high US bond yields, which make dollar investments more attractive. Positive Indian share markets and easing crude oil prices helped limit its fall today.\n\nHDFC Sky said the slowdown in foreign money this month is linked to the oil surge and the US rate increase earlier in December.",
+      "implications": {
+        "you": "Your monthly SIP is part of the money Indian funds use to buy shares when foreigners sell. A weaker rupee makes foreign holidays, imported gadgets and studying abroad slightly costlier, but a 1 paisa move makes no practical difference.",
+        "markets": "Steady buying by Indian funds has been softening the impact of foreign selling. If foreign selling picks up again, the rupee and share prices could come under more pressure.",
+        "economy": "A weaker rupee makes imports such as oil costlier, which can add to inflation, while helping exporters like IT and pharma companies earn more in rupees.",
+        "prices": "Little immediate effect. Over time, a weaker rupee can make imported items such as electronics and fuel a little dearer."
+      },
+      "watch": "Wednesday's provisional FII and DII figures, due after the close, and whether the rupee stays below 93 per dollar.",
+      "terms": [
+        "FII",
+        "DII",
+        "Provisional",
+        "Net seller",
+        "Net buyer",
+        "FPI",
+        "Mutual fund",
+        "Paise",
+        "Rupee depreciation",
+        "US Treasury yield"
+      ],
+      "explainers": {
+        "like12": "Imagine the Indian share market is a big shop. Two kinds of customers come in: visitors from abroad, and local shoppers.\n\nOn Tuesday, the visitors from abroad sold more things back to the shop than they bought. The local shoppers, including mutual funds that collect money from families every month, bought more than they sold.\n\nWhen the foreign visitors leave, they swap their rupees for US dollars to take home. Lots of people wanting dollars makes the dollar more expensive and the rupee a little weaker.\n\nToday the rupee lost just 1 paisa, which is one-hundredth of a rupee. That's tiny, but it was the sixth day in a row it slipped.",
+        "real_life": "Farhan, 35, a pharmacist in Lucknow, earns ₹55,000 a month and is saving to send his younger sister to study in Australia next year. Her fees will be paid in Australian dollars, which, like the US dollar, have become costlier in rupees.\n\nThe rupee falling 1 paisa today barely matters. But a steady slide over months adds up: a fee of 10,000 US dollars, for example, costs ₹10,000 more in rupees for every ₹1 the rupee weakens against the dollar.\n\nFarhan could consider converting some money in stages rather than all at once, so he isn't hit by one bad rate. His SIP, meanwhile, is part of the domestic money that has been buying Indian shares while foreigners sell."
+      }
+    },
+    {
+      "id": "jbm-auto-olectra-jump-delhi-electric-bus-plan",
+      "category": "Companies",
+      "title": "Electric bus makers JBM Auto and Olectra Greentech jump up to 20% after reports that Delhi plans to add more than 6,130 electric buses",
+      "tldr": "JBM Auto rose 19.99% to ₹492.45 and Olectra Greentech about 16% on the NSE. Upstox reported the Delhi government plans to add more than 6,130 electric buses by 2028-29, and Kotak Neo said electric buses make up about 10% of new bus sales so far this financial year.",
+      "what_happened": "Shares of JBM Auto rose 19.99% to ₹492.45 and Olectra Greentech about 16% to around ₹1,042, according to Business Standard and DSIJ. Kotak Neo said it was the biggest one-day gain for both since March.\n\nUpstox reported that the Delhi government plans to add more than 6,130 electric buses by 2028-29: 2,800 under the first phase of the PM E-Drive scheme and 3,330 under the second.\n\nKotak Neo also said electric buses account for about 10% of new bus sales in India so far in 2026-27. Both companies make electric buses. Reports noted both shares had still fallen this year before today's rally.",
+      "simple_explanation": "JBM Auto and Olectra Greentech make electric buses, which run on batteries instead of diesel or CNG. Their shares shot up today.\n\nThe trigger was news that Delhi wants to put more than 6,000 extra electric buses on its roads over the next few years, with help from a central government scheme. Investors expect companies like these to win some of those orders.\n\nA big jump in one day doesn't mean the companies are suddenly worth that much more. It means investors have raised their hopes for future sales.",
+      "analogy": "It's like a sweet shop hearing that a big wedding season is coming. Nothing has been sold yet, but everyone expects the order book to fill up, so the shop suddenly looks more valuable.",
+      "why": "Large government orders matter a lot to electric bus makers, because state transport bodies are their main customers. A plan for thousands of buses in Delhi signals a big pool of possible orders.\n\nThe rally also came after both shares had fallen during 2026, so some of the jump is a rebound. Business Standard noted the move came on high trading volumes.",
+      "implications": {
+        "you": "If you own these shares directly, today was a big day. If you hold a smallcap or auto fund, it may hold small amounts of them. A 20% one-day jump also shows how much smaller companies' shares can swing, in both directions.",
+        "markets": "The rally helped the Nifty Smallcap 100 rise 1.22%. Shares of other companies linked to electric vehicles may get attention as states announce bus purchases.",
+        "economy": "More electric buses would cut diesel use and city pollution, and support domestic manufacturing. The effect builds slowly as buses are actually delivered.",
+        "prices": "No effect on bus fares from today's news."
+      },
+      "watch": "Whether Delhi's plans turn into actual orders, and which companies win them.",
+      "terms": [
+        "Electric bus",
+        "PM E-Drive",
+        "Trading volume",
+        "Smallcap",
+        "Order book"
+      ],
+      "explainers": {
+        "like12": "Some companies build buses that run on big batteries, like a giant electric toy car, instead of diesel. They don't puff out smoke.\n\nToday people heard that Delhi wants to buy more than 6,000 of these buses in the next few years, with help from the central government. Two companies that make them, JBM Auto and Olectra Greentech, saw their share prices jump by up to 20%.\n\nWhy? Because investors think these companies might sell lots of buses to Delhi, earn more money, and grow bigger. They haven't sold the buses yet; people are buying the shares because of what might happen.\n\nIf the orders don't come, the shares could fall again.",
+        "real_life": "Neha, 29, a bank clerk in Delhi earning ₹45,000 a month, takes a DTC bus to work every day. She has noticed more of the quiet blue electric buses on her route.\n\nFor her, the plan for 6,000 more electric buses could mean cleaner air and quieter, more frequent buses over the next few years, though fares are set by the government and won't change because of today's news.\n\nHer colleague mentions the shares jumping 20% and asks whether she should buy. Neha decides not to chase a share after a big one-day jump based on a tip. Her ₹3,000 monthly SIP in a diversified fund already gives her a small slice of many companies, without betting on one."
+      }
+    },
+    {
+      "id": "ipo-day-two-supreet-chemicals-krishna-buildspace-sagar-defence",
+      "category": "IPOs",
+      "title": "Day two of three IPOs: Supreet Chemicals bid 2.59 times over, Krishna Buildspace fully booked, Sagar Defence only about a quarter subscribed",
+      "tldr": "By about 5 pm on day two, Supreet Chemicals' IPO had bids for 2.59 times the shares on offer and Krishna Buildspace 1.01 times. Sagar Defence Engineering was about 0.27 times subscribed, with no bids yet from big institutions. All three close on Thursday 24 December.",
+      "what_happened": "Three mainboard IPOs that opened on Tuesday got very different responses on their second day, according to HDFC Sky.\n\nSupreet Chemicals was subscribed 2.59 times as of 5:07 pm, with qualified institutional buyers (QIBs) at 2.03 times, non-institutional investors (NIIs) at 4.65 times and retail investors at 2.03 times.\n\nKrishna Buildspace was subscribed 1.01 times as of 4:54 pm, with retail at 1.18 times. Its price band is ₹129 to ₹136 per share.\n\nSagar Defence Engineering was subscribed 0.27 times as of 4:54 pm. Its retail portion was fully booked at 1.00 times, but QIBs had not bid. Its price band is ₹93 to ₹98. All three close on 24 December, and Sagar Defence is due to list on 30 December.",
+      "simple_explanation": "An IPO is when a company sells shares to the public for the first time. 'Subscribed 2.59 times' means people asked for 2.59 times as many shares as were on offer.\n\nSupreet Chemicals is drawing strong interest. Krishna Buildspace has just enough bids. Sagar Defence has bids for only about a quarter of its shares so far, and big institutions haven't bid at all.\n\nMany investors, especially institutions, bid on the last day, so these numbers can change a lot by Thursday.",
+      "analogy": "It's like three new restaurants opening on the same street. One has a queue out the door, one is comfortably full, and one has a few tables taken, with the big group bookings still to come, if they come at all.",
+      "why": "Investors weigh each company's business, price and growth prospects. Demand also depends on the wider market mood, which has been shaky this month.\n\nInstitutions often bid late in the IPO window, after studying the company and watching demand, so a low QIB number on day two isn't final.",
+      "implications": {
+        "you": "If you've applied, the money stays blocked in your bank account until allotment. In a heavily oversubscribed IPO, small investors may get few or no shares. Subscription numbers show demand, not whether the company is a good long-term investment.",
+        "markets": "Weak demand for an IPO can mean a dull listing, while strong demand often, but not always, leads to a listing gain.",
+        "economy": "IPOs help companies raise money to expand, repay debt or let early owners sell. The effect on the wider economy is small.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Final subscription figures on Thursday 24 December, allotment status, and listing on 30 December.",
+      "terms": [
+        "IPO",
+        "Mainboard",
+        "Subscription",
+        "QIB",
+        "NII",
+        "Retail investor",
+        "Price band",
+        "Listing gain"
+      ],
+      "explainers": {
+        "like12": "When a company wants to raise money from lots of people for the first time, it holds an IPO, like a big sale of tiny pieces of the company.\n\nThis week, three companies are doing this at the same time. People can put in a request to buy pieces until Thursday.\n\nFor one company, Supreet Chemicals, people have asked for more than two and a half times the pieces on sale, so not everyone will get what they asked for. Another, Krishna Buildspace, has just enough requests. The third, Sagar Defence, has requests for only about a quarter of its pieces so far.\n\nThe big investors often wait until the last day, so things could still change.",
+        "real_life": "Kavita, 34, an accountant in Indore earning ₹60,000 a month, sees IPO alerts on her trading app and is tempted to bid in Supreet Chemicals because it is already oversubscribed.\n\nShe would need to apply for at least one lot, and that money would be blocked in her account until allotment. Because the issue is heavily oversubscribed, she might not get any shares at all.\n\nShe reminds herself that popularity on day two doesn't tell her whether the company is a good business for the long term. She decides to read the company's offer document summary first, and to use only money she won't need soon, not her emergency savings."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Sector rotation",
+    "explanation": "Big investors don't just decide whether to buy shares; they also decide which kinds of companies to own. When they sell shares in one sector, such as IT, and use the money to buy another, such as banks, property or AI chip makers, that is called sector rotation.\n\nIt happens because investors' views change. If interest rates look set to fall, they may move into banks and property developers, which benefit from cheaper loans. If the economy looks shaky, they may move into 'defensive' sectors like FMCG and pharma, whose sales hold up in bad times. A new trend, like AI, can pull money towards companies seen as its winners.\n\nSector rotation is why the Sensex can be flat while some sectors rise sharply and others fall. The total money in the market hasn't changed much; it has just moved around.\n\nIt can also go on for months, which is why a sector can lag the market for a long stretch and then suddenly come back into favour.",
+    "example": "On Wednesday, Nifty IT fell 1.28% while Nifty Realty rose 1.02% and Nifty Auto 0.97%. IANS said foreign investors were moving money out of Indian IT shares, and HDFC Sky suggested some of it may be going to AI-linked stocks elsewhere in Asia.",
+    "takeaway": "Sector rotation is money moving from one group of companies to another as investors' views change. It explains why some sectors can rise while others fall on the same day, and why a diversified fund spreads your risk across sectors."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Wednesday?",
+      "options": [
+        "Both fell about 1%",
+        "Slightly higher: Sensex up 133.77 points, Nifty up 60.80 points",
+        "Both were unchanged",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 133.77 points (0.16%) to 82,965.33 and the Nifty 50 gained 60.80 points (0.24%) to 25,526, ending a two-day losing run after an early fall."
+    },
+    {
+      "q": "Why did oil prices fall back on Wednesday?",
+      "options": [
+        "OPEC announced a big production increase",
+        "Trump said there were no immediate plans for military action against Iran",
+        "India cut fuel taxes",
+        "A new oil field was found in the Gulf"
+      ],
+      "answer": 1,
+      "why": "Brent had settled at $93.90 on Tuesday after new Gulf attacks. It fell to about $90.76 by 4:05 pm India time on Wednesday after Trump's comments eased fears of supply disruption."
+    },
+    {
+      "q": "Which was the only major sector index to fall on Wednesday?",
+      "options": [
+        "Nifty Realty",
+        "Nifty Auto",
+        "Nifty IT",
+        "Nifty FMCG"
+      ],
+      "answer": 2,
+      "why": "Nifty IT fell 1.28%, with Tech Mahindra, TCS and Infosys among the losers. Realty, auto and FMCG all rose."
+    },
+    {
+      "q": "What is sector rotation?",
+      "options": [
+        "When a company changes its business",
+        "When investors move money from one group of companies to another",
+        "When the Sensex adds new companies",
+        "When the stock exchange changes its trading hours"
+      ],
+      "answer": 1,
+      "why": "Sector rotation is money moving from one sector to another, such as out of IT and into property or banks, as investors' views change."
+    },
+    {
+      "q": "Why did JBM Auto and Olectra Greentech shares jump?",
+      "options": [
+        "They reported record profits",
+        "Reports said Delhi plans to add more than 6,130 electric buses",
+        "They announced a merger",
+        "SEBI approved their IPOs"
+      ],
+      "answer": 1,
+      "why": "Upstox reported the Delhi government plans to add more than 6,130 electric buses by 2028-29 under the PM E-Drive scheme. Both companies make electric buses."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 23, 2026: Sensex, Nifty snap two-day losing streak as crude oil reverses gains",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "title": "DSIJ: Closing Bell: Nifty and Sensex end higher; realty stocks gain 1.02%, IT falls 1.28%",
+      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+    },
+    {
+      "title": "Upstox: Market wrap, Dec 23: NIFTY50 ends at 25,526, SENSEX closes 130 points higher; Cipla, Eternal lead top gainers",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-23-nifty-50-ends-at-25-526-sensex-closes-130-points-higher-cipla-eternal-lead-top-gainers/article-205548/"
+    },
+    {
+      "title": "IANS via Social News XYZ: Sensex gains 134 points, Nifty settles above 25,500 amid cautious trading",
+      "url": "https://www.socialnews.xyz/2026/12/23/sensex-gains-134-points-nifty-settles-above-25500-amid-cautious-trading/"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex ends volatile trade 134 pts up, Nifty at 25,526; small-cap index jumps 1%",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell 23 December 2026: Sensex snaps two-day losing streak, gains 134 points; Nifty above 25,500",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+    },
+    {
+      "title": "HDFC Sky: Sectoral snapshot, December 23, 2026: IT stocks fall 1.3%, smallcaps rally 1.2% as crude retreat lifts sentiment",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-23-2026-it-stocks-fall-1-3percent-smallcaps-rally-1-2percent-as-crude-retreat-lifts-sentiment"
+    },
+    {
+      "title": "AOL (Reuters): Oil prices fall after Trump says no immediate plan on Iran",
+      "url": "https://www.aol.co.uk/articles/oil-prices-fall-slightly-trump-015358000.html"
+    },
+    {
+      "title": "MarineLink: Oil prices slide as Trump signals no immediate action against Iran",
+      "url": "https://www.marinelink.com/news/oil-prices-slide-trump-signals-immediate-545298"
+    },
+    {
+      "title": "Deccan Herald (PTI): Rupee ends 1 paisa lower at 92.83 against US dollar",
+      "url": "https://www.deccanherald.com/business/markets/rupee-ends-1-paisa-lower-at-9283-against-us-dollar-4265041"
+    },
+    {
+      "title": "Metrovaartha: Rupee ends 1 paisa lower at 92.83 against US dollar",
+      "url": "https://english.metrovaartha.com/economy/market/rupee-ends-1-paisa-lower-at-9283-against-us-dollar"
+    },
+    {
+      "title": "Anand Rathi: FII DII data",
+      "url": "https://anandrathi.com/share-market-today/fii-dii-data"
+    },
+    {
+      "title": "Squawk News: FIIs sell ₹2,534 crore worth of equities, DIIs buy ₹3,331 crore",
+      "url": "https://squawknews.com/news/1133408-fiis-sell-2-534-crore-worth-of-equities-diis-buy-3-331-crore-as-sensex-nifty-extend-lo"
+    },
+    {
+      "title": "Eurasia Business News: Stock market today, December 22, 2026: chip export curbs and Nvidia downgrade end Wall Street's winning streak",
+      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    },
+    {
+      "title": "Regional Media News (Reuters): Stocks stumble as sweeping US chip curbs rattle sentiment",
+      "url": "https://www.regionalmedianews.com/news/national/business/stocks-stumble-as-sweeping-us-chip-curbs-rattle-sentiment/"
+    },
+    {
+      "title": "Business Standard: JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
+      "url": "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html"
+    },
+    {
+      "title": "Upstox: JBM Auto, Olectra Greentech shares rally up to 19%: Delhi plans to add 6,130 electric buses by FY29",
+      "url": "https://upstox.com/news/market-news/stocks/jbm-auto-olectra-greentech-shares-rally-up-to-19-delhi-plans-to-add-6-130-electric-buses-by-fy-29/article-205521/"
+    },
+    {
+      "title": "Kotak Neo: JBM Auto, Olectra Greentech share price rally up to 19% as electric bus registrations gain momentum",
+      "url": "https://www.kotakneo.com/news/sectors/jbm-auto-olectra-greentech-share-price-rallies-up-to-19-as-electric-bus-registrations-gain-momentum/"
+    },
+    {
+      "title": "HDFC Sky: Supreet Chemicals IPO subscription status, day 2",
+      "url": "https://hdfcsky.com/news/supreet-chemicals-ipo-subscription-status-day-2"
+    },
+    {
+      "title": "HDFC Sky: Krishna Buildspace IPO subscription status, day 2",
+      "url": "https://hdfcsky.com/news/krishna-buildspace-ipo-subscription-status-day-2"
+    },
+    {
+      "title": "HDFC Sky: Sagar Defence Engineering IPO subscription status, day 2",
+      "url": "https://hdfcsky.com/news/sagar-defence-engineering-ipo-subscription-status-day-2"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AI trade",
+      "definition": "Market shorthand for investors buying shares of companies expected to profit from artificial intelligence, such as chipmakers and big tech firms.",
+      "more": "For the past few years, many global investors put large sums into companies linked to AI: chip designers, chipmakers, memory makers, data-centre builders and the big US technology firms. This crowd of money is called the 'AI trade'. When it is popular, those shares rise fast. When doubts appear, they can fall together. It is like a crowded restaurant: when people start leaving, the queue disappears quickly. India has few large AI-linked listed companies, so money leaving the AI trade sometimes flows towards Indian shares instead."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Closing auction session",
+      "definition": "A short window at the end of the trading day when orders are collected and one official closing price is set.",
+      "more": "In a closing auction, buyers and sellers place orders during a fixed window. The exchange then finds the single price at which the most shares can change hands, and that becomes the closing price. Many big markets abroad use this method. India's version, which started on 7 December, runs from 3:30 pm to 3:40 pm, and order entry stops at a random moment near the end so nobody can game the final second. It's like a mandi's end-of-day auction, where all the remaining buyers and sellers agree on one fair price."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Downgrade",
+      "definition": "When a brokerage lowers its rating on a share, for example from 'buy' to 'hold' or 'sell'.",
+      "more": "Brokerages publish research reports with ratings like buy, add, hold, reduce or sell, plus a target price. A downgrade means the analyst has become less positive, perhaps because demand is weakening or the share already looks expensive. A 'double downgrade' skips a step, such as going straight from buy to sell. It's like a food critic cutting a restaurant from four stars to two. Shares often fall on downgrade news because many investors read these reports, but ratings are opinions and analysts are often wrong."
+    },
+    {
+      "term": "Electric bus",
+      "definition": "A bus that runs on a large battery charged from the power grid instead of diesel or CNG.",
+      "more": "Electric buses have no exhaust, so they cut air pollution and noise in cities. They cost more to buy than diesel buses but less to run, because electricity is cheaper per kilometre than fuel. In India most electric buses are bought by state transport bodies, often with help from central government schemes, and many are leased from manufacturers who are paid per kilometre driven. Think of it like a Metro on wheels: costly to set up, cheaper to operate. When a city announces big electric bus plans, the shares of bus makers often jump, because it signals future orders."
+    },
+    {
+      "term": "Export controls",
+      "definition": "Government rules that limit or require licences for selling certain goods or technology to other countries.",
+      "more": "Governments use export controls to stop sensitive goods, such as weapons parts or advanced computer chips, from reaching countries they see as rivals. The US has used them for several years to limit China's access to the most powerful AI chips, made by companies like Nvidia. New rules can also cover indirect routes, such as data centres in other countries renting computing power to Chinese firms. It's like a shop being told it cannot sell a certain product to one customer, or to anyone who might pass it on to them. When such rules tighten, chipmakers' shares often fall."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "FMCG",
+      "definition": "Fast-moving consumer goods: everyday items like soap, biscuits, tea, toothpaste and cigarettes.",
+      "more": "FMCG companies sell things families buy again and again, often every week. In India, big FMCG names include ITC, Hindustan Unilever, Nestle India and Britannia. Their sales tend to be steady because people keep buying soap and tea even when times are hard, so investors often treat these shares as 'defensive'. It's a bit like the corner kirana shop that keeps doing business in every season. The Nifty FMCG index tracks these companies, and news reports often mention it when worried investors move money into safer-feeling shares."
+    },
+    {
+      "term": "FPI",
+      "definition": "Foreign portfolio investor: a foreign fund or investor that buys Indian shares, bonds or similar investments, registered with SEBI.",
+      "more": "FPI is the official term SEBI uses for foreign investors who buy financial investments in India, such as shares and bonds, without taking control of a company. In everyday market news, 'FII' and 'FPI' are often used to mean the same group. Before they can invest, FPIs must register and complete checks, which can take time and paperwork. Think of it as the entry process at a big exhibition: the quicker and simpler the gate, the easier it is for visitors to come in. Their buying and selling can move the Sensex and the rupee."
+    },
+    {
+      "term": "Houthis",
+      "definition": "An armed group that controls much of Yemen and has attacked ships and Saudi targets.",
+      "more": "The Houthis are an armed movement that controls large parts of Yemen, including its capital. They are opposed to Saudi Arabia and are widely reported to be backed by Iran. Over the years they have fired missiles and drones at Saudi oil sites and at ships in the Red Sea. Because Saudi Arabia is one of the world's largest oil exporters, any attack on its facilities can push oil prices up, even if supply is not actually cut. For India, which imports most of its oil, such news matters for fuel prices and the rupee."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Listing gain",
+      "definition": "The profit IPO investors see when a newly listed share starts trading above its issue price.",
+      "more": "When a company's shares start trading after an IPO, the first price can be higher or lower than the price IPO investors paid. If it's higher, the difference is called a listing gain. It's only a gain on paper unless the investor sells. Listing gains attract many small investors to IPOs, but they're not guaranteed, and some shares list below the issue price. It's like buying a concert ticket at face value and finding it's worth more on the day of the show, or less."
+    },
+    {
+      "term": "Mainboard",
+      "definition": "The main section of the BSE and NSE, where most large and well-known companies are listed.",
+      "more": "When news reports call an IPO a 'mainboard IPO', they mean the company is listing on the regular, main part of the stock exchange, with the strictest rules on size, profit history and disclosure. This is where companies like Reliance, TCS and HDFC Bank trade, and where index funds invest. The other route is the SME platform, meant for smaller firms. A company that starts on the SME platform can move up to the mainboard once it grows and meets the rules, a bit like a school student moving from the junior team to the senior team."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Mutual fund",
+      "definition": "A pool of money from many investors that a professional manager invests in shares, bonds or both.",
+      "more": "A mutual fund collects money from thousands of people and invests it on their behalf. Each investor owns 'units' whose value rises or falls with the fund's investments. It's like a group of friends pooling money to buy a big box of sweets and sharing them in proportion to what each paid. Most Indian SIPs go into mutual funds. Funds charge a small yearly fee. When you move money from one fund to another, the tax system usually treats it as selling one investment and buying another, which can create a tax bill."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Auto",
+      "definition": "An index that tracks India's biggest vehicle and vehicle-parts makers.",
+      "more": "The Nifty Auto index includes carmakers like Maruti Suzuki, Mahindra & Mahindra and Tata Motors, two-wheeler makers like Bajaj Auto and Hero MotoCorp, and parts suppliers. These shares are sensitive to fuel prices, interest rates on vehicle loans, festive demand and monthly sales figures. Cheaper oil helps them twice: it can make running a vehicle cheaper, and it lowers the cost of some raw materials. It's like a barometer for how keen Indians are to buy scooters, cars and trucks. News reports quote it when vehicle shares lead or drag the market."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Realty",
+      "definition": "An NSE index that tracks the share prices of large listed property developers.",
+      "more": "The Nifty Realty index follows companies that build and sell homes, offices and shopping centres. Property shares are sensitive to interest rates, because most buyers take home loans: when EMIs look likely to fall, these shares often rise, and when rates go up they tend to suffer. Think of it as a thermometer for how investors feel about the housing business. In the news you will see lines like 'realty was the top sector', which simply means property developers' shares rose more than other groups on that day. One day's move says little about house prices."
+    },
+    {
+      "term": "NII",
+      "definition": "Non-institutional investor: a wealthy individual or company that bids more than ₹2 lakh in an IPO, also called an HNI.",
+      "more": "In an Indian IPO, shares are split into separate portions for big institutions (QIBs), ordinary retail investors who bid up to ₹2 lakh, and non-institutional investors, who bid more than that. NIIs are often high-net-worth individuals, family offices or companies investing their own money. Each portion's demand is reported separately. It's like a concert with VIP, general and corporate ticket counters, each with its own queue. When a report says 'the NII portion was 35% subscribed', it means bids in that queue covered about a third of the shares kept for it."
+    },
+    {
+      "term": "Oil tanker",
+      "definition": "A large ship built to carry crude oil or fuel across the sea.",
+      "more": "Most of the world's oil travels by sea in tankers. The biggest can carry around two million barrels at once. Many tankers leave the Persian Gulf through the narrow Strait of Hormuz, so attacks or threats there can quickly raise oil prices. Insurance for ships in danger zones also gets costlier, adding to the cost of oil. It's like trucks carrying vegetables to a city market: if the main highway becomes unsafe, fewer trucks arrive and prices in the market go up."
+    },
+    {
+      "term": "Order book",
+      "definition": "The total value of work a company has signed contracts for but not yet completed.",
+      "more": "An order book is the pile of pending work a company has already won. New orders add to it; finished work moves out of it and becomes revenue. A tailor with 200 unstitched orders waiting has a bigger order book than one with 20, and can be surer of income in coming months. For companies like L&T, the order book is often several times a year's revenue, which gives investors visibility into future earnings. News reports quote it as a figure in crore or lakh crore at the end of a quarter."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "PCE inflation",
+      "definition": "A US measure of how fast the prices of the things American households buy are rising; it is the US central bank's preferred inflation gauge.",
+      "more": "PCE stands for personal consumption expenditures, which means everything people spend money on, from food to doctor's visits. The PCE price index tracks how fast those prices are rising. The US Federal Reserve uses it as its main inflation guide, with a goal of about 2% a year. If PCE inflation comes in higher than expected, investors worry the Fed will keep interest rates high for longer, which can hurt share prices around the world. It is like India's consumer price inflation figure, but for America. News reports watch it closely before Fed meetings."
+    },
+    {
+      "term": "PM E-Drive",
+      "definition": "A central government scheme that gives financial support for electric vehicles, including electric buses for cities.",
+      "more": "PM E-Drive is the Centre's programme to speed up the switch to electric vehicles. It supports electric two-wheelers, three-wheelers, trucks, ambulances and buses, and helps build charging stations. For buses, the scheme helps state transport bodies afford electric buses, which are expensive to buy. Think of it like a government discount coupon that makes a costly but cleaner option more affordable. In the news it appears when cities announce how many electric buses they will get, or when bus makers win orders under the scheme. The exact amounts and rules can change over time."
+    },
+    {
+      "term": "Price band",
+      "definition": "The range of prices, from lowest to highest, within which investors can bid for shares in an IPO.",
+      "more": "Before an IPO opens, the company announces a price band, such as ₹290–305 per share. Investors bid for shares at a price inside that range. Once bidding closes, the company fixes the final issue price, usually at the top of the band if demand is strong. It's like a seller saying a used bike will go for somewhere between ₹29,000 and ₹30,500 depending on interest. Most small investors simply bid at the top price (called the 'cut-off') to improve their chance of getting shares."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "QIB",
+      "definition": "Qualified institutional buyer: a large professional investor, such as a mutual fund, bank or insurer, that gets a separate share of an IPO.",
+      "more": "In an Indian IPO, the shares on offer are divided into portions for different kinds of investors. QIBs are big, regulated institutions like mutual funds, insurance companies, banks and foreign funds. Retail investors, who apply for smaller amounts, get their own portion, and wealthy individuals (NIIs or HNIs) get another. Reports on IPO demand usually break down subscription by category. It's like a cinema holding separate queues for bulk bookings, families and single tickets. Strong QIB demand is often read as a sign that professionals like the issue."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Sector rotation",
+      "definition": "Moving money out of one group of shares and into another, without much changing the overall market.",
+      "more": "Big investors rarely sit still. When they think one group of shares has run its course or looks risky, they sell some of it and buy another group instead. Money might move out of banks and IT companies and into smaller companies or pharma firms. The headline index can then barely move, even though many individual shares move a lot. It's like shoppers at a mela leaving the crowded sweets stall for the chaat stall: the total crowd stays the same, but one stall gets busier. News reports call this rotation when sectors move in opposite directions on a flat day."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A computer chip, the tiny electronic part that powers phones, computers, cars and AI systems.",
+      "more": "Semiconductors, or chips, are made from materials like silicon that can control electricity very precisely. Memory chips store data, and processors do the calculations. AI data centres need huge numbers of advanced chips, so chip makers in South Korea, Taiwan, Japan and the US have boomed. Think of chips as the engines of the digital world. India mostly imports chips but is building its own factories. When investors worry that AI spending will slow, chip-maker shares are among the first to fall."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Trading volume",
+      "definition": "The number of shares bought and sold in a stock during a day.",
+      "more": "Volume tells you how busy trading in a share was. If a company's shares usually change hands a few lakh times a day and suddenly several times that number trade, reporters call it a 'volume surge'. It is like a quiet shop suddenly filling with customers: something has drawn attention. A big price move with high volume is usually seen as more meaningful than the same move on thin trading, because many more buyers and sellers took part. Volume alone does not tell you why people were buying."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    }
+  ]
+}
