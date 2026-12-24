@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-24",
+  "session_label": "Thursday 24 December 2026",
+  "prepared_for": "Read tonight or over the Christmas weekend",
+  "headline": "The Sensex fell 786 points to 82,179 and the Nifty ended at 25,280 as stubborn US inflation revived fears of another Federal Reserve rate hike; every sector closed lower, IT and FMCG fell about 2%, Carlsberg India listed at a 20% premium and the rupee slipped to about 92.93.",
+  "mood": "Nervous",
+  "mood_note": "A broad, holiday-thinned sell-off. Every sector fell, more shares fell than rose, and IT and consumer goods companies took the biggest hit on worries about higher US interest rates.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Foreign investors bought a net ₹14.33 crore of Indian shares on Wednesday, almost flat after Tuesday's ₹2,534 crore of selling, while domestic institutions bought ₹160.50 crore (story 5).",
+    "The US PCE inflation data we flagged yesterday came out overnight: core inflation rose to 3.4%, and it drove today's fall (story 2).",
+    "Brent settled at $90.65 on Wednesday after Trump's Iran comments and stayed near $90 today (story 5)."
+  ],
+  "one_minute": [
+    "The Sensex fell 786.13 points (0.95%) to 82,179.20 and the Nifty 50 lost 245.60 points (0.96%) to 25,280.40. Every sectoral index ended lower.",
+    "US core PCE inflation rose to 3.4% in November, raising bets on another Fed rate hike in January. Nifty IT fell 2.38% and Tech Mahindra 3.61%.",
+    "Carlsberg India opened at ₹510 on the BSE, 20% above its IPO price of ₹425, after an IPO subscribed about 64.75 times.",
+    "Reliance Industries bought a 50.94% stake in Network18 for about ₹1,779 crore from its own promoter-group companies; no open offer is needed.",
+    "The rupee slipped about 8 paise to around 92.93 a dollar. Markets are closed on Friday for Christmas."
+  ],
+  "big_picture": "The last trading day before Christmas turned sour. New figures from the US showed that underlying inflation there is still climbing, so traders now expect the US Federal Reserve to raise interest rates again in January.\n\nThat hit Indian IT companies hardest, because they earn much of their money from American clients. But the selling spread widely: consumer goods giants, property developers and carmakers also fell about 2%, and not one sector ended higher.\n\nThin holiday trading made the fall look sharper. Bright spots were few: Carlsberg India had a strong stock market debut, and oil stayed near $90 after easing on Wednesday.\n\nFor most savers, a one-day fall of about 1% changes nothing. The market reopens on Monday 28 December.",
+  "chain": [
+    {
+      "label": "US core inflation rises to 3.4%",
+      "note": "November PCE data, released Wednesday in the US, shows underlying prices still climbing."
+    },
+    {
+      "label": "Bets grow on a January Fed hike",
+      "note": "US 10-year yield near 5.02%; markets price a high chance of another 0.25 point rise."
+    },
+    {
+      "label": "IT shares sold first",
+      "note": "Nifty IT -2.38%; Tech Mahindra -3.61%, Infosys -2.03%."
+    },
+    {
+      "label": "Selling spreads in thin holiday trade",
+      "note": "FMCG -2.09%, Realty -1.95%, Auto -1.63%; every sector red."
+    },
+    {
+      "label": "Indices fall nearly 1%; rupee slips",
+      "note": "Sensex 82,179.20, Nifty 25,280.40; rupee about 92.93."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,179.20",
+      "change": "-786.13 (-0.95%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-245.60 (-0.96%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "60,868.90",
+      "change": "-0.94%",
+      "direction": "down",
+      "what_it_is": "100 mid-sized listed companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "about -0.5%",
+      "direction": "down",
+      "what_it_is": "100 smaller listed companies. They fell less than the big indices."
+    },
+    {
+      "name": "Nifty IT",
+      "value": "",
+      "change": "-2.38%",
+      "direction": "down",
+      "what_it_is": "IT services companies like TCS and Infosys. The worst sector today."
+    },
+    {
+      "name": "Nifty FMCG",
+      "value": "",
+      "change": "-2.09%",
+      "direction": "down",
+      "what_it_is": "Makers of everyday goods like soap and biscuits, such as HUL and ITC."
+    },
+    {
+      "name": "Nifty Bank",
+      "value": "",
+      "change": "-0.02%",
+      "direction": "flat",
+      "what_it_is": "Large banks. The sector that held up best."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "about 92.93",
+      "change": "-8 paise",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee. One report put the provisional close at 93.00."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90",
+      "change": "about -0.5%",
+      "direction": "down",
+      "what_it_is": "The international oil price, per barrel. Settled at $90.65 on Wednesday and hovered near $90 on Thursday."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-786-nifty-ends-at-25280-all-sectors-red",
+      "category": "Stock market",
+      "title": "Sensex falls 786 points to 82,179 and the Nifty ends at 25,280 ahead of the Christmas break; every sector closes lower, led by IT and FMCG",
+      "tldr": "The Sensex lost 786.13 points (0.95%) to 82,179.20 and the Nifty 50 fell 245.60 points (0.96%) to 25,280.40. All sectoral indices ended lower. IT and FMCG shares fell about 2% each, and midcaps dropped 0.94%.",
+      "what_happened": "The Sensex closed at 82,179.20, down 786.13 points or 0.95%, and the Nifty 50 closed at 25,280.40, down 245.60 points or 0.96%, according to Business Standard, HDFC Sky and IANS. That wiped out Wednesday's small gain and more.\n\nThe market opened slightly lower and the selling deepened through the day. By about 2 pm the Nifty was down more than 1%, at around 25,264, before ending just above that.\n\nEvery sectoral index ended in the red. According to DSIJ, Nifty IT fell 2.38%, Nifty FMCG 2.09%, Nifty Realty 1.95% and Nifty Auto 1.63%. Nifty Bank held up best, slipping just 0.02%. The Nifty Midcap 100 fell 0.94% and the Nifty Smallcap 100 about 0.5%. On the NSE, 2,100 shares fell and 1,518 rose.\n\nAmong the Nifty 50, Tech Mahindra fell 3.61%, Hindustan Unilever 2.92%, Bharti Airtel 2.51%, ITC 2.44% and Infosys 2.03%. Adani Enterprises (+1.19%), Grasim (+0.66%) and Bajaj Auto (+0.34%) were among the few gainers.",
+      "simple_explanation": "Today was a clearly bad day, the kind where almost everything falls together. The big indices lost nearly 1%, and not a single sector finished higher.\n\nThe main worry came from America. New US inflation figures suggested prices there are still rising too fast, so traders now expect the US central bank to raise interest rates again in January (story 2). That hurts Indian IT companies most, because they earn much of their money from American clients.\n\nIt was also a quiet, holiday-thinned day. With many big investors away for Christmas, a modest wave of selling can push prices down further than usual.",
+      "analogy": "It's like a cold wind sweeping through a market street: some stalls feel it more than others, but every shopkeeper pulls their jacket a little tighter.",
+      "why": "HDFC Sky and IANS linked the fall mainly to stubborn US inflation data released overnight, which raised expectations of another Federal Reserve rate hike in January (story 2). IT shares, which depend on US clients, fell the most.\n\nIANS said worries about higher interest rates also hit property developers, because costlier loans can hurt both their borrowing and home demand. FMCG giants Hindustan Unilever and ITC were among the biggest losers, though no source gave a specific reason for their fall.\n\nThe sources also pointed to thin trading before the Christmas holiday, and Thursday was the weekly expiry day for Sensex derivatives, which can add to swings. HDFC Sky noted that NSE cash turnover on Wednesday was the lowest for a full session since 19 October.",
+      "implications": {
+        "you": "A Nifty 50 index fund fell about 0.96% today, so a ₹1 lakh holding lost roughly ₹960 on paper. That more than wipes out Wednesday's small gain. For a long-term SIP, one bad day matters very little; your next instalment simply buys units at a slightly lower price.",
+        "markets": "Analysts quoted by IANS and HDFC Sky said the Nifty closed with a bearish candle below 25,400 and named 25,200 and then 25,000 as support levels, with 25,500 as resistance. They described the near-term outlook as cautious or rangebound. Some analysts told IANS the weakness reflects outside pressure more than problems in India.",
+        "economy": "A one-day fall says little about India's economy. The bigger concern is whether higher US interest rates keep pulling foreign money away from markets like India, which can weaken the rupee.",
+        "prices": "No direct effect on everyday prices from today's share market fall."
+      },
+      "watch": "Markets are shut on Friday 25 December for Christmas and reopen on Monday 28 December. Watch whether the Nifty holds 25,200, oil prices, and how foreign investors trade in the last week of the year.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Nifty IT",
+        "Nifty FMCG",
+        "FMCG",
+        "Nifty Realty",
+        "Nifty Auto",
+        "Nifty Bank",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "Weekly expiry",
+        "Derivatives",
+        "Thin trading",
+        "Bearish",
+        "Support and resistance",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Imagine a scoreboard that shows how India's biggest companies are doing. Today the score dropped by almost 1 out of every 100 points, which is a fairly big fall for one day.\n\nThe reason started far away, in America. Prices of things there are still rising quickly, so America's central bank, which is like the country's money manager, may make loans more expensive again. That worries people everywhere.\n\nIndian computer service companies like Infosys and Tech Mahindra do a lot of work for American companies, so their scores fell the most. Companies that make soap, biscuits and cigarettes also fell.\n\nIt's like a bad report card day for the whole class. One bad day doesn't mean the year is ruined.",
+        "real_life": "Sameer, 29, is a software tester in Hyderabad earning ₹55,000 a month. He has a ₹3,000 monthly SIP in a Nifty 50 index fund and about ₹1.2 lakh built up.\n\nTonight his app shows a loss of roughly ₹1,150 for the day. Because he works in IT, the headlines about IT shares falling on US rate worries also make him wonder about his job.\n\nThe honest answer is that one day's share prices don't decide hiring. IT companies plan jobs based on client orders over months. For his SIP, nothing changes: the next instalment simply buys a few more units if prices stay lower. He has no need to act on a single day's move."
+      }
+    },
+    {
+      "id": "us-inflation-revives-fed-hike-fears-it-shares-fall",
+      "category": "Global",
+      "title": "US inflation stays high, with core PCE at 3.4%, raising bets on another Federal Reserve rate hike in January; Indian IT shares fall 2.38%",
+      "tldr": "US core PCE inflation rose to 3.4% in November, its highest since 2023, while headline PCE eased slightly to 3.8%. Traders now see a high chance that the Federal Reserve raises rates again in January. Nifty IT fell 2.38%, with Tech Mahindra down 3.61%.",
+      "what_happened": "On Wednesday, US time, the US released its November figures for PCE inflation, the Federal Reserve's preferred measure of price rises. Headline PCE inflation eased to 3.8% from 3.9% in October, but core PCE, which leaves out food and energy, rose to 3.4% from 3.3%. Reports said that is the highest core reading since 2023.\n\nThe Fed raised its key interest rate in December to a range of 4.00% to 4.25%. Even before the data, DSIJ said markets were pricing in an 82.7% chance of a further 0.25 percentage point hike at the Fed's 26–27 January meeting. The US 10-year Treasury yield was about 5.02%.\n\nIn India, Nifty IT fell 2.38%. Tech Mahindra lost 3.61% to ₹890.70, the biggest fall in the Nifty 50, and Infosys fell 2.03% to ₹1,083.50. HCL Tech was also among the day's losers.",
+      "simple_explanation": "In America, prices are still rising faster than the central bank wants. Its target is about 2% a year; the measure it watches most closely is at 3.4% once you remove food and fuel, and that number went up, not down.\n\nWhen inflation stays high, central banks tend to raise interest rates to cool spending. The US Federal Reserve has already been raising rates, and this data makes another rise in January look likely.\n\nIndian IT companies earn much of their money from American firms. If borrowing in the US gets costlier, those firms may cut back on technology spending, which could mean fewer new projects for Indian IT companies. So investors sold IT shares.",
+      "analogy": "It's like a city where traffic police keep raising fines because people still drive too fast. Shops that depend on visitors from that city, like Indian IT firms with US clients, worry that fewer customers will make the trip.",
+      "why": "HDFC Sky said underlying US inflation stayed high even though monthly price rises slowed, raising expectations of a January rate hike. Higher US rates can slow American companies' technology budgets, and Indian IT firms earn much of their revenue from US clients.\n\nHigh US bond yields, near 5%, also make US government bonds attractive to global investors compared with emerging markets like India. That can pull foreign money out of Indian shares.\n\nInterestingly, Wall Street rose on Wednesday, with the Nasdaq up 1.14%, as AI-linked tech shares gained. IANS noted that this global strength in AI stocks did not lift Indian markets.",
+      "implications": {
+        "you": "If you hold an IT sector fund or IT shares, today was painful, and Nifty IT has been weak for weeks. If you work in IT, a single data release won't change hiring decisions, but a long stretch of high US rates can slow new projects. Your home loan EMI is set by the RBI and your bank, not the Fed, so it doesn't change directly.",
+        "markets": "Analysts quoted by IANS said prolonged US rate rises could slow any recovery in Indian shares, and that December-quarter results starting next month will test how well Indian companies are holding up. TCS has scheduled its results for 12 January.",
+        "economy": "Higher US rates tend to strengthen the dollar and can pull foreign money out of India, which weakens the rupee and makes imports like oil and electronics costlier. The RBI has to weigh this when setting Indian rates.",
+        "prices": "No immediate effect on prices in India. Over time, a weaker rupee caused by higher US rates can make imported goods slightly costlier."
+      },
+      "watch": "The Fed's next decision is on 26–27 January. Watch US jobs data in early January and TCS's results on 12 January for a read on IT demand.",
+      "terms": [
+        "PCE inflation",
+        "Core inflation",
+        "Federal Reserve",
+        "Rate hike",
+        "Basis point",
+        "US Treasury yield",
+        "Nifty IT",
+        "IT services",
+        "Nasdaq",
+        "EMI"
+      ],
+      "explainers": {
+        "like12": "In America, things like rent, food and services keep getting more expensive faster than the government's money managers want. These money managers work at a place called the Federal Reserve.\n\nTo slow price rises down, they can make borrowing money more expensive. That makes people and companies spend a bit less. New numbers this week showed prices are still rising fast, so people think the Fed will make loans more expensive again in January.\n\nWhy does India care? Many Indian computer companies, like Infosys and Tech Mahindra, do work for American companies. If American companies have to pay more on their loans, they might spend less on computer projects. So people sold shares of Indian IT companies today, and their prices fell.",
+        "real_life": "Kavya, 34, is a project manager at an IT services firm in Bengaluru, earning ₹1.4 lakh a month. Her company does most of its work for US banks.\n\nShe hears that US inflation is high and the Fed may raise rates again. For her personally, nothing changes tomorrow: her salary, her ₹28,000 home loan EMI and her SIPs stay the same, because her EMI follows the RBI and her bank, not the Fed.\n\nWhat could matter over the next year is whether her firm's US clients slow down new projects. That might show up in smaller pay rises or slower hiring. It is a reason to keep an emergency fund of a few months' expenses, not a reason to panic over one day's headlines."
+      }
+    },
+    {
+      "id": "carlsberg-india-lists-at-20-percent-premium",
+      "category": "IPO",
+      "title": "Carlsberg India shares list at about a 20% premium to the IPO price of ₹425, opening at ₹510 on the BSE",
+      "tldr": "Carlsberg India's shares opened at ₹510 on the BSE and ₹509 on the NSE, about 20% above the IPO price of ₹425. They rose as high as ₹525 before profit booking. The ₹3,672.8 crore IPO was an offer for sale and was subscribed about 64.75 times.",
+      "what_happened": "Carlsberg India, the Indian arm of the Danish beer maker, began trading on the stock exchanges on Thursday. Its shares opened at ₹510 on the BSE, 20% above the IPO price of ₹425, and at ₹509 on the NSE, a 19.76% premium, according to Business Standard and India TV.\n\nDuring the day the share touched ₹525, 23.52% above the issue price, before some investors sold to lock in gains and it slipped to ₹505.15 at one point. We could not confirm the closing price.\n\nThe IPO raised ₹3,672.8 crore. It was entirely an offer for sale of 8.64 crore shares by the existing owner, South Asian Breweries, so the company itself received none of the money. It was subscribed about 64.75 times. Several brokerages started covering the stock on listing day, Business Today reported.",
+      "simple_explanation": "An IPO is when a company first sells its shares to the public. People who applied paid ₹425 per share. On the first day of trading, the price opened at around ₹510, so those who got shares were sitting on a gain of about ₹85 per share, or 20%.\n\nDemand was huge: investors asked for about 65 times as many shares as were on offer, so most applicants got few or no shares.\n\nRemember that this money went to the seller, the existing owner, not to Carlsberg India for building breweries. A good listing tells you investors were keen on day one; it doesn't tell you how the share will do over the years.",
+      "analogy": "It's like a popular new restaurant where only a few people got reservations at the opening-week price. On opening night, people outside were willing to pay more for those seats.",
+      "why": "Strong demand during the IPO, at 64.75 times subscription, meant many investors who missed out wanted to buy on the first day, pushing the price up. Beer is a well-known consumer business, and Carlsberg is a familiar global brand.\n\nThe listing came on a weak day for the overall market, so the share held up better than most. After touching ₹525, some IPO investors sold to book quick profits, which brought the price down from its high.",
+      "implications": {
+        "you": "If you applied and got shares, you have a paper gain of about 20% at the opening price. If you didn't get shares, there's nothing you missed out on in a lasting sense: the share's future depends on the company's profits, not its first day. IPO allotment is largely a lottery when demand is this high.",
+        "markets": "A strong listing for a large IPO helps keep investor interest in new share sales alive into 2027. Business Today reported that eight brokerages initiated coverage on listing day.",
+        "economy": "A successful sale by a foreign-owned company's parent shows global firms can find strong demand in India's market, which encourages more such listings.",
+        "prices": "No effect on beer prices or other everyday prices."
+      },
+      "watch": "Watch how Carlsberg India trades over the coming weeks once the listing excitement fades, and its first quarterly results as a listed company.",
+      "terms": [
+        "IPO",
+        "Issue price",
+        "Offer for sale",
+        "Subscription",
+        "Listing gain",
+        "Profit booking",
+        "Brokerage"
+      ],
+      "explainers": {
+        "like12": "Imagine a famous juice company letting kids buy tiny pieces of it, called shares, for ₹425 each. So many kids wanted them that there were 65 kids asking for every one piece available. Most kids got nothing.\n\nOn the first day those pieces could be traded freely, kids who missed out were willing to pay about ₹510 for a piece. So the lucky kids who bought at ₹425 saw their pieces become worth about ₹85 more.\n\nThe money from selling the pieces went to the company's old owner, not to the company itself.\n\nA great first day is fun, but what really matters is whether the company keeps doing well for years.",
+        "real_life": "Pooja, 31, a bank clerk in Kolkata earning ₹48,000 a month, applied for the minimum lot of Carlsberg India shares through her banking app, blocking about ₹15,000. Because the IPO was subscribed about 65 times, she didn't get any shares, and the blocked money returned to her account.\n\nHer colleague did get one lot. At the opening price, his ₹15,000 or so was worth roughly 20% more on paper, a gain of around ₹3,000.\n\nNeither outcome changes much for either of them. The gain is only real if sold, and the share can rise or fall from here. Pooja's regular SIP, which she runs alongside, matters far more for her long-term savings than any single IPO."
+      }
+    },
+    {
+      "id": "reliance-takes-direct-50-94-percent-stake-in-network18",
+      "category": "Companies",
+      "title": "Reliance Industries buys a 50.94% stake in Network18 for about ₹1,779 crore from its own promoter-group companies",
+      "tldr": "Reliance Industries bought 78.56 crore Network18 shares, a 50.94% stake, at ₹22.65 each, for about ₹1,779 crore. The shares came from six companies in Reliance's own promoter group, so control of Network18 does not change and no open offer is needed.",
+      "what_happened": "Exchange block deal data showed that six promoter-group entities sold 78.56 crore shares of Network18 Media & Investments, a 50.94% stake, to Reliance Industries at ₹22.65 per share, worth about ₹1,779 crore, DSIJ and other outlets reported.\n\nReliance had not previously held Network18 shares directly. It now holds them in its own name rather than through other group companies. Reports said the price was based on Network18's average share price over the previous 60 trading days.\n\nBecause the shares moved within the same promoter group, the combined promoter holding is unchanged. Reliance had disclosed the plan in advance on 16 December under SEBI's takeover rules, which is why it does not have to make an open offer to other shareholders. Separately, a Reliance subsidiary bought Web18 Digital Services from Network18 for ₹1 lakh.",
+      "simple_explanation": "Network18, a media company, was already controlled by the Reliance group, but the shares sat with several smaller group companies. Now Reliance Industries itself holds them directly.\n\nThink of it as tidying up ownership. Nothing changes about who controls Network18, which is why ordinary shareholders don't get a special offer to sell their shares.\n\nThe deal showed up as a large 'block deal' on the exchange, which is why some headlines made it sound like a big new purchase. In reality, the money mainly moved from one pocket of the group to another.",
+      "analogy": "It's like a joint family moving a shop's ownership papers from three cousins' names into the family business's name. The family still owns the shop; only the paperwork changes.",
+      "why": "Companies reorganise ownership like this to simplify their structure, so it's clearer who owns what. The reports did not give Reliance's specific reasons beyond the restructuring.\n\nUnder SEBI's Takeover Code, a buyer crossing large ownership levels usually has to offer to buy shares from the public. Transfers within the same promoter group can be exempt if they meet conditions and are disclosed in advance, as Reliance did.",
+      "implications": {
+        "you": "If you own Reliance or Network18 shares, or a fund that holds them, this changes very little: the same group controls Network18 as before. Small shareholders will not get an open offer.",
+        "markets": "Simplifying group structures can make it easier for investors to understand a company. Network18's trading did not show a big reaction in the reports we found.",
+        "economy": "No real economic effect; this is an internal reorganisation.",
+        "prices": "No effect on everyday prices or media subscriptions."
+      },
+      "watch": "Watch for any further restructuring of Reliance's media businesses.",
+      "terms": [
+        "Promoter",
+        "Promoter group",
+        "Inter-se transfer",
+        "Block deal",
+        "Takeover Code",
+        "Open offer",
+        "Subsidiary",
+        "SEBI"
+      ],
+      "explainers": {
+        "like12": "Imagine your family owns a cricket club, but the club's papers are split between your uncles and aunts. One day, the family decides to put all the papers in your grandfather's name instead.\n\nThat's what happened here. Reliance, a giant company, already controlled a media company called Network18 through several smaller family companies. Now Reliance holds those shares itself. It paid them about ₹1,779 crore, but mostly to companies in its own group.\n\nBecause the same family still controls the club, the other members don't get a special chance to sell their shares. Nothing really changes about who's in charge.",
+        "real_life": "Arjun, 40, a school teacher in Lucknow earning ₹60,000 a month, holds 200 shares of Network18 that he bought years ago. He sees a headline saying Reliance bought half of Network18 and wonders if he'll be offered a good price for his shares.\n\nHe won't. Because the shares moved within the Reliance group, SEBI's rules don't require an open offer. His 200 shares are still worth whatever the market price is, and the same group still runs the company.\n\nFor Arjun, the lesson is to read past the headline: a big number in a block deal doesn't always mean a change of owner."
+      }
+    },
+    {
+      "id": "rupee-slips-to-about-92-93-oil-near-90-flows-flat",
+      "category": "Money and flows",
+      "title": "Rupee slips about 8 paise to around 92.93 a dollar as shares fall; oil hovers near $90 and foreign investors were roughly flat on Wednesday",
+      "tldr": "The rupee fell about 8 paise to around 92.93 against the dollar, with one report putting the provisional close at 93.00. Brent crude stayed near $90 a barrel. On Wednesday, foreign investors bought a net ₹14.33 crore of shares and domestic institutions ₹160.50 crore.",
+      "what_happened": "The rupee closed about 8 paise lower at 92.93 against the US dollar, according to HDFC Sky and The Hawk, as Indian shares fell and the dollar stayed firm. A PTI report published by Deccan Herald gave a provisional close of 93.00. Final figures can differ slightly.\n\nBrent crude oil traded around $90 a barrel on Thursday, after settling at $90.65 on Wednesday when it fell about 3.5% after US President Donald Trump said there were no immediate plans for military action against Iran. Attacks on tankers and Saudi energy sites earlier in the week limited the fall.\n\nProvisional exchange data showed foreign institutional investors bought a net ₹14.33 crore of Indian shares on Wednesday, close to zero, and domestic institutions bought ₹160.50 crore. Figures for Thursday were not yet available.",
+      "simple_explanation": "The rupee weakened a little again. It now takes about ₹92.93 to buy one US dollar, close to the ₹93 mark. When the dollar is strong and shares are falling, the rupee usually slips.\n\nOil, which India imports in huge amounts, stayed around $90 a barrel after falling sharply on Wednesday. That's better than earlier in the week, but still high.\n\nForeign investors, who had been big sellers on Monday, were nearly neutral on Wednesday. With Christmas and New Year coming, many are on holiday, so trading is quiet.",
+      "analogy": "The rupee is like the price of a ticket to buy things from abroad. Today the ticket got a few paise costlier, a small change but part of a steady slide.",
+      "why": "Sources said the rupee was weighed down by a firm dollar, the fall in Indian shares and worries about foreign money leaving after the US inflation data (story 2). Higher US interest rates tend to make the dollar more attractive.\n\nOil eased after Trump's comments about Iran reduced fears of supply disruption in the Gulf. A forex analyst told PTI that trading volumes may stay thin over the Christmas and New Year holidays.",
+      "implications": {
+        "you": "A weaker rupee makes foreign travel, overseas education and imported gadgets a little costlier. If you send money abroad or pay a foreign fee, ₹93 per dollar means each $1,000 costs about ₹92,930. Day-to-day, an 8 paise move is too small to notice.",
+        "markets": "Steady foreign selling has been a worry this month, so near-zero flows on Wednesday were a calmer sign. But low holiday volumes mean the figures say little about a lasting change.",
+        "economy": "Oil near $90 keeps India's import bill high. A weaker rupee makes that oil costlier in rupee terms, which can feed into inflation over time.",
+        "prices": "Petrol and diesel prices are not changed daily for such small moves. If oil and the rupee stay at these levels for months, fuel, transport and imported goods could become costlier."
+      },
+      "watch": "Watch whether the rupee crosses 93 a dollar after the holiday, and oil prices over the weekend as Gulf tensions continue.",
+      "terms": [
+        "Rupee depreciation",
+        "Paise",
+        "Provisional",
+        "Brent crude",
+        "Barrel",
+        "FII",
+        "DII",
+        "Net buyer",
+        "Import bill",
+        "Trading volume"
+      ],
+      "explainers": {
+        "like12": "Think of the rupee and the dollar as two kinds of money. Today you needed about ₹92.93 to get one dollar, a tiny bit more than yesterday. So the rupee got a little weaker.\n\nOil is something India buys a lot of from other countries, and it's paid for in dollars. Its price stayed around $90 for a big barrel today, after dropping on Wednesday.\n\nForeign investors are like visitors from abroad who buy Indian company shares. On Wednesday they bought only a tiny bit, almost nothing, because many are on holiday.\n\nSmall changes like these happen every day. They matter when they keep going in the same direction for a long time.",
+        "real_life": "Neha, 27, is a nurse in Kochi earning ₹42,000 a month. She's saving to pay a $500 fee for a nursing licence exam abroad next year.\n\nAt today's rate of about ₹92.93 per dollar, that fee costs her about ₹46,465. A few months ago, when the rupee was stronger, it would have cost noticeably less.\n\nShe can't control the exchange rate. What she can do is keep a small buffer in her savings, say an extra ₹2,000–3,000, in case the rupee weakens further by the time she pays. Today's 8 paise move alone changes her bill by just ₹40."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Promoter group",
+    "explanation": "Most big Indian companies are controlled by a founder, a family or a parent company. SEBI calls these controlling owners 'promoters'. But the shares are rarely held in one name. They are often spread across family members, private holding companies and trusts. All of these together form the 'promoter group'.\n\nListed companies must tell the stock exchanges every quarter how much the promoter group owns. Investors watch this closely. If promoters are buying more shares, it can signal confidence. If they are selling, or pledging shares to borrow money, it can be a warning sign.\n\nShares can also move within the promoter group without control changing. This is called an inter-se transfer. Because the same people stay in charge, SEBI's takeover rules usually don't require an open offer to ordinary shareholders, as long as the deal is disclosed in advance.\n\nUnderstanding the promoter group helps you read headlines correctly: a huge share transfer can be a change of owner, or just a family reshuffling its own paperwork.",
+    "example": "On Thursday, Reliance Industries bought a 50.94% stake in Network18 for about ₹1,779 crore from six companies in its own promoter group. Because the combined promoter holding did not change, no open offer to other Network18 shareholders was needed.",
+    "takeaway": "The promoter group is everyone who together controls a company. Watch whether its stake is rising or falling, and remember that transfers inside the group don't change who is in charge."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Thursday?",
+      "options": [
+        "Both rose about 1%",
+        "Both fell nearly 1%: Sensex down 786.13 points, Nifty down 245.60 points",
+        "Both were unchanged",
+        "The market was closed for Christmas"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 786.13 points (0.95%) to 82,179.20 and the Nifty 50 fell 245.60 points (0.96%) to 25,280.40. The market is closed on Friday, not Thursday."
+    },
+    {
+      "q": "Why did Indian IT shares fall the most?",
+      "options": [
+        "The RBI raised interest rates",
+        "US inflation stayed high, raising bets on another US rate hike that could slow US clients' tech spending",
+        "A big IT company reported a loss",
+        "India banned software exports"
+      ],
+      "answer": 1,
+      "why": "US core PCE inflation rose to 3.4%, raising expectations that the Federal Reserve will hike again in January. Indian IT firms earn much of their revenue from US clients."
+    },
+    {
+      "q": "How much above the IPO price did Carlsberg India's shares open on the BSE?",
+      "options": [
+        "About 5%",
+        "About 20%",
+        "About 64%",
+        "They opened below the IPO price"
+      ],
+      "answer": 1,
+      "why": "The shares opened at ₹510 on the BSE, 20% above the IPO price of ₹425. The 64.75 figure was how many times over the IPO was subscribed."
+    },
+    {
+      "q": "Why don't Network18's small shareholders get an open offer after Reliance bought 50.94%?",
+      "options": [
+        "Reliance paid too little",
+        "The shares moved within the same promoter group, so control did not change",
+        "SEBI has scrapped open offers",
+        "Network18 is not listed"
+      ],
+      "answer": 1,
+      "why": "The stake came from six entities in Reliance's own promoter group. Such inter-se transfers can be exempt from the open offer rule if disclosed in advance, as Reliance did on 16 December."
+    },
+    {
+      "q": "What happens to your home loan EMI in India if the US Federal Reserve raises rates?",
+      "options": [
+        "It rises the next day",
+        "It doesn't change directly; Indian loan rates follow the RBI and your bank",
+        "It falls",
+        "It is converted into dollars"
+      ],
+      "answer": 1,
+      "why": "Indian home loan rates are linked to the RBI's decisions and bank benchmarks, not the Fed. US rates can affect India indirectly, through the rupee and foreign money flows."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Business Standard: Stock Market Close: Sensex tanks 786 pts, Nifty at 25,280; IT, FMCG indices slump 2% each",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+    },
+    {
+      "title": "HDFC Sky: Market close report, December 24, 2026: Nifty, Sensex plunge as oil, Fed scare stocks",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+    },
+    {
+      "title": "DSIJ: Closing Bell: Sensex falls over 800 points, Nifty 50 ends below 25,300; IT and FMCG stocks lead losses",
+      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+    },
+    {
+      "title": "IANS via Social News XYZ: Sensex crashes 786 points, Nifty slips below 25,300",
+      "url": "https://www.socialnews.xyz/2026/12/24/sensex-crashes-786-points-nifty-slips-below-25300"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 24 December 2026: Sensex and Nifty 50 tumble ahead of Christmas",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/"
+    },
+    {
+      "title": "Nation Press: Sensex tanks 786 points, Nifty ends below 25,300 on rate fears",
+      "url": "https://www.nationpress.com/business/sensex-sheds-786-as-us-rate-fears-bite"
+    },
+    {
+      "title": "Stock Analysis: US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%",
+      "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+    },
+    {
+      "title": "Babypips: U.S. Core PCE Nov. 2026 rose to 3.4% y/y",
+      "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+    },
+    {
+      "title": "Business Standard: Carlsberg India shares make strong D-Street debut, list at 20% premium",
+      "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+    },
+    {
+      "title": "India TV: Carlsberg India shares make strong debut on bourses, list at 20% premium over issue price",
+      "url": "https://www.indiatvnews.com/business/markets/carlsberg-india-shares-make-strong-debut-on-bourses-list-at-20-premium-over-issue-price-2026-12-24-1062700"
+    },
+    {
+      "title": "Business Today: Carlsberg India shares: Anand Rathi, Elara & 6 others initiate coverage",
+      "url": "https://www.businesstoday.in/markets/trending-stocks/story/carlsberg-india-shares-anand-rathi-elara-6-others-initiate-coverage-check-price-targets-575536-2026-12-24"
+    },
+    {
+      "title": "PSU Watch: RIL acquires 50.94% stake in Network18 for Rs 1,779 crore, consolidates promoter holding",
+      "url": "https://psuwatch.com/newsupdates/ril-acquires-5094-stake-in-network18-for-rs-1779-crore-consolidates-promoter-holding"
+    },
+    {
+      "title": "Broadcast and CableSat: Reliance acquires 50.94% stake in Network18 for Rs 1,779 crore",
+      "url": "https://www.broadcastandcablesat.co.in/reliance-acquires-50-94-stake-in-network18-for-rs-1779-crore/"
+    },
+    {
+      "title": "Deccan Herald (PTI): Rupee falls to close at 93.00 against US dollar",
+      "url": "https://www.deccanherald.com/business/markets/rupee-falls-21-paise-to-close-at-9300-against-us-dollar-4266321"
+    },
+    {
+      "title": "The Hawk: Rupee slips 8 paise against US dollar",
+      "url": "https://www.thehawk.in/news/economy-and-business/market/rupee-slips-8-paise-against-us-dollar-weakens-broadly-against-major-global-currencies"
+    },
+    {
+      "title": "HDFC Sky: Brent crude oil price today, December 24, 2026: Brent falls to $90.2 as concerns over Iran conflict ease",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"
+    },
+    {
+      "title": "BBN Times: Brent falls 3.5% to $90.65 as Trump cools Iran fears",
+      "url": "https://www.bbntimes.com/financial/oil-price-today-brent-90-65-iran-petrol-prices"
+    },
+    {
+      "title": "Quantsapp: FII DII data (23 Dec)",
+      "url": "https://www.quantsapp.com/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of one percentage point. 100 basis points equal 1 percentage point.",
+      "more": "Basis points are used to describe small changes in interest rates and bond yields precisely. If a yield falls from 5.19% to 5.085%, that is a drop of 10.5 basis points. Saying '10.5 basis points' avoids confusion between a change in percentage points and a percentage change. It's like measuring medicine in millilitres instead of spoonfuls: more exact for small amounts. News about RBI rate decisions often uses basis points too, as in a '25 basis point' cut or hike."
+    },
+    {
+      "term": "Bearish",
+      "definition": "A view that prices will fall. A 'bearish' signal or mood suggests more weakness ahead.",
+      "more": "In market language, a bear is someone who expects prices to fall, and a bull expects them to rise. A 'bearish' day is one where prices fall, and a 'bearish candlestick' is a chart pattern that technical analysts read as a sign of weakness. These are views, not facts: a bearish signal can easily be wrong. It's like dark clouds in the morning; rain is more likely but not certain. You'll see the word in phrases like 'the Nifty formed a bearish candle' or 'analysts turned bearish on IT stocks'."
+    },
+    {
+      "term": "Block deal",
+      "definition": "A single large trade of shares between a few big investors, done in a special window on the stock exchange.",
+      "more": "When a big investor wants to buy or sell a very large number of shares, doing it bit by bit on the regular market could swing the price sharply. A block deal lets them do it in one go, usually at a small discount, with large buyers lined up in advance. Exchanges run special windows for these trades, with minimum sizes set by rules that can change. Block deals are publicly reported, so everyone can see who sold. It's like selling a whole truckload of mangoes to one wholesaler rather than basket by basket at the market."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Brokerage",
+      "definition": "A firm that buys and sells shares for clients and publishes research and forecasts on companies.",
+      "more": "Brokerages such as Jefferies, Nomura or Motilal Oswal do two jobs. They carry out trades for investors, and their analysts study companies and publish reports with forecasts and views. When news reports say 'Jefferies expected sales of 585,000 units', they are quoting one of these forecasts. Brokerage forecasts are educated guesses, not guarantees, and different brokerages often disagree. For an ordinary reader, it helps to think of them as expert commentators, like cricket analysts predicting a score before an innings."
+    },
+    {
+      "term": "Core inflation",
+      "definition": "Inflation measured without food and fuel prices, which jump around a lot, to show the underlying trend in prices.",
+      "more": "Food and fuel prices can swing sharply because of weather, wars or oil supply. Core inflation leaves them out to show whether price rises are spreading to everything else, like clothes, rent, haircuts and services. It's like judging a cricketer by their average over many matches rather than one lucky or unlucky innings. Central banks such as the RBI and the US Federal Reserve watch core inflation closely. If core inflation is rising, they worry that high prices are becoming widespread and may keep interest rates high for longer."
+    },
+    {
+      "term": "Derivatives",
+      "definition": "Contracts, such as futures and options, whose value depends on the price of something else.",
+      "more": "A derivative is a contract based on an underlying asset, like a share, an index or gold. Futures are agreements to buy or sell at a set price on a future date; options give the right, but not the obligation, to do so. They are used to protect against price swings, and also for speculation. SEBI has warned that most individual traders lose money in futures and options. It's like booking a wedding hall's price today for a date months away."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "FMCG",
+      "definition": "Fast-moving consumer goods: everyday items like soap, biscuits, tea, toothpaste and cigarettes.",
+      "more": "FMCG companies sell things families buy again and again, often every week. In India, big FMCG names include ITC, Hindustan Unilever, Nestle India and Britannia. Their sales tend to be steady because people keep buying soap and tea even when times are hard, so investors often treat these shares as 'defensive'. It's a bit like the corner kirana shop that keeps doing business in every season. The Nifty FMCG index tracks these companies, and news reports often mention it when worried investors move money into safer-feeling shares."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Inter-se transfer",
+      "definition": "A transfer of shares between members of the same promoter group. Control of the company does not change.",
+      "more": "'Inter se' is a Latin phrase meaning 'among themselves'. An inter-se transfer is when one member of a promoter group passes shares to another member, for example from a family holding company to the parent company. Because the same group stays in control, SEBI's takeover rules usually do not require the buyer to make an open offer to ordinary shareholders, as long as conditions are met and the deal is disclosed in advance. It's like moving a family flat from an uncle's name to the family company's name: the family still owns it. Such deals often show up in exchange data as large block deals."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Issue price",
+      "definition": "The price per share at which a company sold its shares to investors in its IPO.",
+      "more": "In most Indian IPOs, the company announces a price band, say ₹30 to ₹32, and investors bid within it. The final price, usually the top of the band, is the issue price. Everyone who gets shares pays that price. On listing day, the share's trading price is compared with the issue price to see whether IPO investors gained or lost. Think of it as the MRP printed on a new product at launch: once it hits the open market, what people are willing to pay can be higher or lower."
+    },
+    {
+      "term": "IT services",
+      "definition": "Companies that write software, run computer systems and provide tech support for clients, mostly abroad.",
+      "more": "India's IT services firms, such as TCS, Infosys, Wipro, HCLTech and Tech Mahindra, do technology work for banks, shops, airlines and governments around the world. Most of their revenue comes in dollars or euros, while most of their staff are paid in rupees. So a weaker rupee usually helps their profits. It's like a tailor in Tiruppur stitching for foreign buyers: paid in dollars, spending in rupees. IT firms are big parts of the Sensex and Nifty, so their results can move the whole market."
+    },
+    {
+      "term": "Listing gain",
+      "definition": "The profit IPO investors see when a newly listed share starts trading above its issue price.",
+      "more": "When a company's shares start trading after an IPO, the first price can be higher or lower than the price IPO investors paid. If it's higher, the difference is called a listing gain. It's only a gain on paper unless the investor sells. Listing gains attract many small investors to IPOs, but they're not guaranteed, and some shares list below the issue price. It's like buying a concert ticket at face value and finding it's worth more on the day of the show, or less."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Auto",
+      "definition": "An index that tracks India's biggest vehicle and vehicle-parts makers.",
+      "more": "The Nifty Auto index includes carmakers like Maruti Suzuki, Mahindra & Mahindra and Tata Motors, two-wheeler makers like Bajaj Auto and Hero MotoCorp, and parts suppliers. These shares are sensitive to fuel prices, interest rates on vehicle loans, festive demand and monthly sales figures. Cheaper oil helps them twice: it can make running a vehicle cheaper, and it lowers the cost of some raw materials. It's like a barometer for how keen Indians are to buy scooters, cars and trucks. News reports quote it when vehicle shares lead or drag the market."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Nifty FMCG",
+      "definition": "An NSE index that tracks the biggest listed makers of everyday consumer goods, such as Hindustan Unilever, ITC and Nestle India.",
+      "more": "FMCG stands for fast-moving consumer goods: soap, shampoo, biscuits, tea, noodles and other things households buy every week. The Nifty FMCG index adds up the share prices of the biggest companies that make them. Because people keep buying these items even in hard times, investors often treat this index as a steady, defensive part of the market. It is like the kirana shop on your street: business rarely booms, but it rarely collapses either. News reports mention it when consumer shares move sharply or when companies report sales in towns and villages."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Realty",
+      "definition": "An NSE index that tracks the share prices of large listed property developers.",
+      "more": "The Nifty Realty index follows companies that build and sell homes, offices and shopping centres. Property shares are sensitive to interest rates, because most buyers take home loans: when EMIs look likely to fall, these shares often rise, and when rates go up they tend to suffer. Think of it as a thermometer for how investors feel about the housing business. In the news you will see lines like 'realty was the top sector', which simply means property developers' shares rose more than other groups on that day. One day's move says little about house prices."
+    },
+    {
+      "term": "Offer for sale",
+      "definition": "The part of an IPO where existing shareholders sell some of their own shares to the public. The company itself gets no money from this part.",
+      "more": "An IPO can have two parts. In the 'fresh issue', the company creates new shares and keeps the money to spend on its business. In the 'offer for sale' (OFS), existing owners, such as founders or early investors, sell shares they already hold, and the money goes to them. Investors read this split closely: a large OFS can mean early backers want to cash out. It's like the difference between a shop owner raising money to open a new branch, and a partner selling their stake in the existing shop."
+    },
+    {
+      "term": "Open offer",
+      "definition": "An offer that a buyer of a big stake in a listed company must make to buy more shares from ordinary shareholders, at a set price.",
+      "more": "Under SEBI's takeover rules, a buyer who crosses a set ownership level in a listed company must also offer to buy more shares from the public. Ordinary shareholders can choose to sell into the offer or keep their shares. The idea is fairness: if control of the company is changing hands, small shareholders should get a chance to exit at a fair price too. It's like a new owner buying a housing society's biggest flat and being required to offer to buy other flats as well. News reports give the offer price and how much it would cost if every eligible share were tendered."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "PCE inflation",
+      "definition": "A US measure of how fast the prices of the things American households buy are rising; it is the US central bank's preferred inflation gauge.",
+      "more": "PCE stands for personal consumption expenditures, which means everything people spend money on, from food to doctor's visits. The PCE price index tracks how fast those prices are rising. The US Federal Reserve uses it as its main inflation guide, with a goal of about 2% a year. If PCE inflation comes in higher than expected, investors worry the Fed will keep interest rates high for longer, which can hurt share prices around the world. It is like India's consumer price inflation figure, but for America. News reports watch it closely before Fed meetings."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "Promoter group",
+      "definition": "All the people and companies that together control a listed company, such as a founder, their family and their holding companies.",
+      "more": "A listed company's controlling owners often hold their shares through several entities: the founder, family members, private holding companies and trusts. SEBI rules treat all of these together as the 'promoter group', and the company must disclose their combined stake every quarter. It's like a joint family that owns a building through different members' names: the shares can be in different names, but the family as a whole controls it. In the news, you'll see phrases like 'promoter group holding unchanged at 75%' or 'shares transferred within the promoter group'."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "SEBI",
+      "definition": "The Securities and Exchange Board of India, the regulator of India's stock markets.",
+      "more": "SEBI makes and enforces the rules for stock exchanges, brokers, mutual funds, listed companies and IPOs. Its job is to protect investors and keep markets fair. It can fine companies, ban traders and change how trading or account-opening works. Think of it as the umpire in a cricket match: it doesn't play, but it makes sure everyone follows the rules. SEBI announces changes through documents called circulars, and news reports usually explain who is affected and from when."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Subsidiary",
+      "definition": "A company that is owned or controlled by another company, called its parent.",
+      "more": "Big Indian groups often run different businesses through separate companies. Jio Platforms is a subsidiary of Reliance Industries, and Reliance Jio Infocomm, the telecom company, is in turn a subsidiary of Jio Platforms. It's like a joint family where each son runs his own shop, but the head of the family still has the final say. When a subsidiary is listed through an IPO, outsiders can buy a piece of it directly, while the parent usually keeps control. News reports often discuss whether listing a subsidiary 'unlocks value' for the parent's shareholders."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Takeover Code",
+      "definition": "SEBI's rules on what must happen when someone buys a large stake in, or gains control of, a listed company.",
+      "more": "The SEBI Substantial Acquisition of Shares and Takeovers Regulations, usually called the Takeover Code, protect ordinary shareholders when big stakes change hands. If a buyer crosses certain ownership levels or gains control, they generally must make an open offer to buy more shares from the public at a fair price. The code also lists exemptions, such as transfers within the same promoter group, provided they are disclosed in advance. Think of it as the rulebook for when a new owner arrives in a housing society: residents must be told and given a fair chance to exit. News reports cite specific regulation numbers when explaining why an offer is or isn't needed."
+    },
+    {
+      "term": "Thin trading",
+      "definition": "A session in which fewer shares than usual change hands, often around holidays.",
+      "more": "Trading is 'thin' when many big investors are away, for example in the days around Christmas and New Year when foreign fund managers take holidays. With fewer buyers and sellers, even modest orders can move prices more than usual, in either direction. It's like a vegetable market late in the evening: with only a few shoppers left, one big purchase or one vendor's clearance sale can swing prices. Analysts often warn that moves during thin trading may not reflect a lasting change in mood, and news reports mention low turnover or 'holiday-thinned volumes'."
+    },
+    {
+      "term": "Trading volume",
+      "definition": "The number of shares bought and sold in a stock during a day.",
+      "more": "Volume tells you how busy trading in a share was. If a company's shares usually change hands a few lakh times a day and suddenly several times that number trade, reporters call it a 'volume surge'. It is like a quiet shop suddenly filling with customers: something has drawn attention. A big price move with high volume is usually seen as more meaningful than the same move on thin trading, because many more buyers and sellers took part. Volume alone does not tell you why people were buying."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Weekly expiry",
+      "definition": "The day each week when certain Nifty derivative contracts end, which can make trading busier and swings bigger.",
+      "more": "Derivatives are contracts whose value depends on something else, such as the Nifty 50. Some of these contracts run for just a week and end on a fixed weekday, which is currently Tuesday for Nifty contracts on the NSE. On that day traders close out or settle their positions, so trading volumes rise and prices can jump around more than usual. It's like the last day to return books to a library: there's always a rush at the counter. Most ordinary investors in mutual funds don't need to worry about it."
+    }
+  ]
+}
