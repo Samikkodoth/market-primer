@@ -1,0 +1,795 @@
+{
+  "date": "2026-12-28",
+  "session_label": "Monday 28 December 2026",
+  "prepared_for": "Read tonight or before Tuesday's open",
+  "headline": "The Sensex rose 340 points to 82,519 and the Nifty ended at 25,390 as banks recovered from an early dip, but the rupee had its sharpest fall since July, to about 93.49, after a US strike on Cuba lifted the dollar; Bank of India fell on a cyber incident and Yes Bank jumped on takeover reports.",
+  "mood": "Cautious",
+  "mood_note": "The big indices rose, but more shares fell than rose, smaller companies slipped, the rupee fell sharply and the fear gauge edged up. A thin, nervous start to the last week of the year.",
+  "reading_minutes": 13,
+  "since_yesterday": [
+    "Thursday's final flow figures: foreign investors sold a net ₹1,855 crore of Indian shares and domestic institutions bought ₹2,211 crore. Over the four-day Christmas week, foreign investors sold about ₹13,805 crore (story 2).",
+    "We asked whether the rupee would cross 93 after the holiday. It did, ending at about 93.49, from about 92.93 on Thursday (story 2).",
+    "The US bill curbing AI chip exports to China, which hit chip stocks last week, will become law on 1 January without Trump's signature (story 2)."
+  ],
+  "one_minute": [
+    "The Sensex rose 339.88 points (0.41%) to 82,519.08 and the Nifty 50 gained 110.25 points (0.44%) to 25,390.65, led by banks, realty and IT. But more shares fell than rose, and smallcaps slipped about 0.4%.",
+    "The rupee fell about 0.6% to around 93.49 a dollar, its sharpest one-day drop since July, as the dollar rose after a US strike on Cuba. Foreign investors sold about ₹13,805 crore of shares in Christmas week.",
+    "Bank of India fell as much as 4.7% after a cyber incident paused some online transfers; Axis Bank and SBI Life also disclosed security incidents.",
+    "Yes Bank rose about 7.7% on reports that Japan's SMFG wants to lift its 24.99% stake above 51%. Nothing is confirmed.",
+    "Industrial output grew just 2.8% in November. Three IPOs opened: Transline was bid 1.63 times on day one, Oswal Cables about 0.33 times."
+  ],
+  "big_picture": "The market came back from the Christmas break with a modest rise. The Sensex and Nifty recovered from an early dip to end about 0.4% higher, helped mostly by big private banks and finance companies.\n\nUnderneath, the mood was nervous. A US military strike on Cuba sent investors rushing to the US dollar, and the rupee had its worst day since July. Foreign investors have also been selling Indian shares steadily.\n\nAt home, a run of cyber incidents at banks unsettled investors, with Bank of India the hardest hit. Yes Bank was the day's standout after reports that its Japanese shareholder wants to take control.\n\nFactory output growth slowed sharply in November, though partly because of festival timing. For most savers, today changes nothing; the rupee's slide matters most for anyone paying for things abroad.",
+  "chain": [
+    {
+      "label": "US strikes military sites in Cuba",
+      "note": "Trump says US forces hit a naval shipyard and military facilities in Havana."
+    },
+    {
+      "label": "Investors rush to the dollar",
+      "note": "Dollar index rises to about 106.4; emerging-market currencies fall; gold drops about 1%."
+    },
+    {
+      "label": "Rupee has its worst day since July",
+      "note": "Falls about 0.6% to around 93.49, also hit by month-end dollar buying by oil companies."
+    },
+    {
+      "label": "Early dip in Indian shares",
+      "note": "Nifty falls to 25,163.55 as bank cyber incidents add to worries."
+    },
+    {
+      "label": "Big banks lead a recovery",
+      "note": "ICICI Bank, Bajaj Finance and Kotak help the Nifty end 0.44% higher at 25,390.65."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,519.08",
+      "change": "+339.88 (+0.41%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,390.65",
+      "change": "+110.25 (+0.44%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Bank Nifty",
+      "value": "63,391.75",
+      "change": "+0.66%",
+      "direction": "up",
+      "what_it_is": "Tracks the biggest bank shares on the NSE."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "about +0.3%",
+      "direction": "up",
+      "what_it_is": "Tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "about -0.4%",
+      "direction": "down",
+      "what_it_is": "Tracks 100 smaller companies."
+    },
+    {
+      "name": "India VIX",
+      "value": "12.95",
+      "change": "+2.29%",
+      "direction": "up",
+      "what_it_is": "The market's 'fear gauge': it rises when traders expect bigger swings."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "about 93.49",
+      "change": "about -0.6%",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $91",
+      "change": "little changed",
+      "direction": "flat",
+      "what_it_is": "The global benchmark price for a barrel of oil."
+    },
+    {
+      "name": "Industrial output (Nov)",
+      "value": "2.8%",
+      "change": "slowed from October",
+      "direction": "down",
+      "what_it_is": "Year-on-year growth in output of factories, mines and power plants (IIP)."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-rises-340-nifty-ends-at-25390-banks-realty-lead",
+      "category": "Stock market",
+      "title": "Sensex rises 340 points to 82,519 and the Nifty ends at 25,390 after an early dip; banks, property and IT shares lead, but more shares fall than rise",
+      "tldr": "The Sensex gained 339.88 points (0.41%) to 82,519.08 and the Nifty 50 rose 110.25 points (0.44%) to 25,390.65, recovering from an early fall. Banks, realty and IT led. Smaller companies were weaker, and more shares fell than rose.",
+      "what_happened": "The Sensex closed at 82,519.08, up 339.88 points or 0.41%, and the Nifty 50 closed at 25,390.65, up 110.25 points or 0.44%, according to IANS (via Nation Press) and Marketcalls. HDFC Sky gave a very slightly different Sensex figure, but the same Nifty close.\n\nThe Nifty opened almost flat at 25,280.80, slid to 25,163.55 in the first hour, and then climbed about 227 points from that low into the close. Bank Nifty rose 0.66% to 63,391.75.\n\nAccording to Marketcalls, 13 of 16 sector indices rose. Nifty IT gained 0.92%, Nifty Realty 0.91% and Nifty Private Bank 0.60%. Nifty Media was the weakest, down 1.37%, and Nifty Metal slipped 0.22%. ICICI Bank, Bajaj Finance, Kotak Mahindra Bank and Adani Ports helped lift the Nifty, while Tata Consumer Products, Shriram Finance and Adani Enterprises weighed on it.\n\nSmaller companies did not join in. The Nifty Midcap 100 rose about 0.3% but the Nifty Smallcap 100 fell about 0.4%. HDFC Sky said 2,655 shares fell on the NSE and only 1,656 rose. The India VIX fear gauge rose 2.29% to 12.95.",
+      "simple_explanation": "After Thursday's sharp fall, the big indices bounced back a little. The day started badly, then buyers stepped in and pushed prices up by the close.\n\nThe gains came mostly from a handful of large banks and finance companies, which carry a lot of weight in the Sensex and Nifty. When they rise, the whole index rises, even if many smaller shares fall.\n\nThat's what happened today. The headline numbers were green, but if you looked at all listed shares, more of them ended lower than higher. Analysts called it a cautious, uneven day.",
+      "analogy": "It's like a class average going up because a few toppers scored well, while more than half the class actually did a little worse.",
+      "why": "HDFC Sky said bank shares came under pressure early because several lenders disclosed cyber incidents (story 3), but buying in big private banks and finance companies later pulled the market up.\n\nThe mood was held back by worries from abroad: a stronger dollar after a US strike on Cuba, US bond yields above 5%, uncertainty over the US Federal Reserve's next move, continued selling by foreign investors and oil near $91 a barrel (story 2). Domestic institutions' buying helped cushion this, HDFC Sky said.\n\nNo source gave a clear reason for the rise in IT shares or the fall in media shares. Analysts quoted by IANS expect the market to stay in a range in the near term, saying a lasting recovery needs better company earnings, a return of foreign money and clarity on interest rates.",
+      "implications": {
+        "you": "If you invest through a SIP in a Nifty index fund, today's 0.44% rise roughly reverses part of Thursday's fall. On a ₹1 lakh holding, that's about ₹440. Day-to-day moves like this matter little for long-term savings.",
+        "markets": "Analysts quoted by IANS see support for the Nifty around 25,200 and resistance at 25,500–25,600. Weak breadth and falling smallcaps suggest investors are still cautious.",
+        "economy": "One day's market move has no direct effect on jobs or growth. It mostly reflects how investors feel about global interest rates and foreign money flows.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Tuesday 29 December is the Nifty weekly expiry, and Thursday 31 December is the last trading day of 2026. Watch whether the Nifty holds 25,200 and whether smaller companies join any recovery.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Intraday",
+        "Nifty Bank",
+        "Sectoral index",
+        "Nifty IT",
+        "Nifty Realty",
+        "Nifty Media",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Market breadth",
+        "India VIX",
+        "Heavyweight stock",
+        "Support and resistance",
+        "Weekly expiry",
+        "SIP",
+        "Index fund"
+      ],
+      "explainers": {
+        "like12": "Imagine the Sensex and Nifty as scoreboards that show how India's biggest companies are doing. Today both scoreboards went up a little, by less than half a percent.\n\nThe morning started badly, with prices falling. But then some big banks became popular with buyers, and their prices rose. Because those banks are so big, they pulled the whole scoreboard up.\n\nHere's the twist: many smaller companies actually went down today. It's like a team winning a match because two star players scored a lot, even though most of the others had an off day.\n\nSo the market was 'up', but not everyone was happy.",
+        "real_life": "Arjun, 31, is a bank clerk in Lucknow earning ₹45,000 a month. He puts ₹3,000 every month into a Nifty index fund SIP and has about ₹1.2 lakh saved in it.\n\nOn Thursday his fund value fell by roughly ₹1,150. Today, with the Nifty up 0.44%, it gained back about ₹530.\n\nHe also has a small amount in a smallcap fund, which slipped today even though the Nifty rose. That's a useful lesson: different parts of the market can move in different directions on the same day.\n\nFor Arjun, none of this changes his plan. His SIP goes in on the 5th of every month regardless of what the index did today."
+      }
+    },
+    {
+      "id": "us-strike-on-cuba-lifts-dollar-rupee-falls-to-one-month-low",
+      "category": "Global and money",
+      "title": "A US strike on Cuba lifts the dollar; the rupee has its sharpest fall since July, to about 93.49, and foreign investors sold ₹13,805 crore in Christmas week",
+      "tldr": "The rupee fell about 0.6% to around 93.49–93.50 a dollar, a one-month low and its biggest one-day drop since July, as the dollar strengthened after a US strike on Cuba. Gold fell, oil stayed near $91, and a US law tightening AI chip exports to China takes effect on 1 January.",
+      "what_happened": "The rupee ended at about 93.4950 per dollar, down roughly 0.6% from Thursday's close of about 92.93, according to Reuters figures reported by Marketcalls and others. Business Today put the close at 93.49. It was the rupee's weakest close in over a month and its sharpest single-day fall since July.\n\nThe trigger was abroad. US President Donald Trump said US forces had struck military facilities and a naval shipyard in Havana, Cuba, and warned of a tougher response if Cuba retaliated. Investors moved into the US dollar: the dollar index rose about 0.2% to around 106.4, and emerging-market currencies fell as a group. Reports also cited month-end dollar buying by state-run oil companies.\n\nOther markets: Brent crude was around $91 a barrel, up only slightly. Spot gold fell more than 1% to about $3,600 an ounce. US stock futures fell, and the US 10-year bond yield stayed around 5.02%.\n\nSeparately, Trump said he would let a bill tightening US exports of advanced AI chips to China become law without his signature; reports say it takes effect on 1 January. Chipmaker Nvidia's shares fell 2.9% in overnight trading.\n\nOn flows: provisional data show foreign institutional investors sold a net ₹1,855 crore of Indian shares on Thursday 24 December, while domestic institutions bought ₹2,211 crore. Over 21–24 December, foreign investors sold about ₹13,805 crore, the most in a week in two months, Zee Business reported. Monday's figures were not yet available.",
+      "simple_explanation": "When something scary happens in the world, many investors rush to the US dollar because they see it as the safest money to hold. That makes the dollar stronger and most other currencies, including the rupee, weaker.\n\nToday's scare was a US military strike on Cuba. It isn't a big direct threat to India, and Cuba isn't an oil producer of note, so oil barely moved. But the dollar rose, and the rupee had its worst day in about five months.\n\nAt the same time, foreign investors keep selling Indian shares. When they sell, they convert rupees back into dollars, which also pushes the rupee down.",
+      "analogy": "When a storm warning goes out, everyone rushes to buy umbrellas, and umbrella prices jump. The dollar is the world's umbrella; when nervous investors all reach for it, it gets pricier in rupees.",
+      "why": "Reports linked the rupee's fall mainly to the stronger dollar after the Cuba strike, plus month-end dollar demand from oil companies and other importers. Reuters reported that state-run banks used currency swaps to ease tight rupee liquidity, reportedly with RBI support.\n\nThe dollar was already strong because US interest rates are high and traders expect the Federal Reserve to raise rates again in January. Vijay Valecha of Century Financial told The National that markets were pricing about an 85% chance of a January hike, and that any Cuba-related boost to oil prices was likely to be small and short-lived unless shipping or US Gulf Coast energy production was disrupted.\n\nGold fell even though the news was tense, because a stronger dollar and high US interest rates make gold less attractive to hold.",
+      "implications": {
+        "you": "A weaker rupee makes foreign travel, overseas fees and imported phones or laptops costlier. At about ₹93.49 a dollar, a $1,000 bill costs roughly ₹93,490, around ₹560 more than on Thursday. For most daily spending, the effect is small.",
+        "markets": "Steady foreign selling, ₹13,805 crore in a four-day week, is one of the main things holding Indian shares back. A weaker rupee can make foreign investors more cautious, because it shrinks their returns when converted back to dollars.",
+        "economy": "India buys most of its oil abroad in dollars, so a weaker rupee raises the import bill even if oil prices don't change. Exporters such as IT and pharma companies gain a little, because their dollar earnings convert into more rupees.",
+        "prices": "Petrol and diesel prices don't change daily for moves like this. But if the rupee stays weak and oil stays near $91 for months, fuel, transport and imported goods could get costlier over time."
+      },
+      "watch": "The minutes of the US Federal Reserve's last meeting are due on Wednesday 30 December. Watch whether the rupee holds near 93.50, any response from Cuba, and the US chip export law taking effect on 1 January.",
+      "terms": [
+        "Rupee depreciation",
+        "Paise",
+        "Safe haven",
+        "Dollar index",
+        "Emerging market",
+        "Liquidity",
+        "Brent crude",
+        "Barrel",
+        "Federal Reserve",
+        "Rate hike",
+        "US Treasury yield",
+        "Export controls",
+        "Semiconductor",
+        "FII",
+        "DII",
+        "Net seller",
+        "Provisional",
+        "Import bill",
+        "Exporter"
+      ],
+      "explainers": {
+        "like12": "Imagine the US dollar is the most trusted money in the world. When something frightening happens, lots of people want to hold dollars, just to be safe.\n\nToday, America attacked military sites in Cuba, a small island country. That made investors nervous, so they bought dollars. When everyone wants dollars, a dollar costs more of every other money.\n\nSo now you need about ₹93.49 to buy one dollar, compared with about ₹92.93 on Thursday. That's the rupee's biggest one-day drop since July.\n\nIt doesn't change what you pay for samosas or bus tickets. But things India buys from abroad, like oil and phones, can slowly become a bit costlier.",
+        "real_life": "Kavya, 29, is a software tester in Pune earning ₹70,000 a month. Her younger brother is starting a master's course in the US, and the family must pay a $10,000 fee deposit in January.\n\nAt Thursday's rate of about ₹92.93 a dollar, that was about ₹9.29 lakh. At today's rate of about ₹93.49, it is about ₹9.35 lakh, roughly ₹5,600 more, from one day's move.\n\nKavya can't predict where the rupee goes next. What helps is keeping a buffer of a few thousand rupees above the expected fee, and checking the rate a week before paying, rather than being surprised on the deadline day."
+      }
+    },
+    {
+      "id": "bank-of-india-falls-on-cyber-incident-axis-bank-discloses-one",
+      "category": "Banking",
+      "title": "Bank of India shares fall as much as 4.7% after a cyber incident halts some online transfers; Axis Bank and SBI Life also disclose security incidents",
+      "tldr": "Bank of India fell as much as 4.7% during the day after disclosing that some customers' login details may have been compromised; it ended about 1.8% lower. Axis Bank disclosed a cyber incident on Sunday, and SBI Life reported a suspected security event. Several banks have reported similar incidents this month.",
+      "what_happened": "Bank of India's shares opened at ₹158 on the BSE and fell as much as 4.7% to ₹154.70, against Thursday's close of ₹162.35, the Free Press Journal reported. HDFC Sky said the stock ended about 1.8% lower.\n\nIn a stock exchange filing on 24 December, the government-owned bank said it had detected an attempted cyber incident in the transaction flow of its main banking application, and that the login credentials of a few customers were suspected to have been compromised. It suspended fund transfers and the adding of new beneficiaries on retail internet banking, retail mobile banking and corporate internet banking until further notice. The bank said the incident had no material impact on its operations, finances or business continuity. It did not say how many customers were affected.\n\nAxis Bank disclosed a cybersecurity incident in a filing on Sunday 27 December, saying its operations and business continuity were not affected. Its shares ended about flat. SBI Life Insurance reported a suspected security event affecting one of its internet-facing applications, and its shares slipped about 1.6% during the day.\n\nCSB Bank, Punjab & Sind Bank and Bank of Maharashtra have also disclosed cyber incidents this month. One report counted at least 10 Indian banks reporting such incidents in the past two weeks.",
+      "simple_explanation": "Banks run on computer systems, and criminals keep trying to break into them. Bank of India says someone tried to misuse its app and may have got hold of a few customers' passwords.\n\nTo be safe, the bank switched off the parts of its online banking that let you send money or add someone new to send money to. It's a bit like a shop pulling down its shutter while police check a break-in attempt.\n\nWhen a company tells the stock exchange about something like this, investors worry about losses, fines or customers leaving, so the share price often falls. Bank of India's shares fell sharply in the morning, then recovered some ground.",
+      "analogy": "It's like your housing society finding that a few residents' gate passes were copied. The guards temporarily stop letting anyone bring in new visitors until they've changed the locks.",
+      "why": "Under SEBI's Regulation 30, listed companies must tell the stock exchanges quickly about events that could matter to investors, including cyber incidents. That's why these disclosures are public.\n\nInvestors sold Bank of India because the full scale of the problem isn't yet known: the bank hasn't said how many customers were affected or when services will return. A string of similar disclosures across banks in December also made investors nervous about the whole sector early in the day, HDFC Sky said, though bank shares recovered later.",
+      "implications": {
+        "you": "If you bank with Bank of India, you may be unable to transfer money or add new payees through its internet banking or app for now; the bank has not given a date for restoring these services. Whatever your bank, it's a good time to change your net banking password, never share an OTP, and check your account statements.",
+        "markets": "Repeated cyber incidents can make investors wary of bank shares, especially if any bank reports actual money lost. So far the banks involved say there is no material impact.",
+        "economy": "There is no measurable effect on the wider economy yet. But trust in digital banking matters a great deal in a country where most payments are now made online.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Watch for Bank of India to restore its online services and say how many customers were affected, and for any statement or guidance from the RBI on the run of bank cyber incidents.",
+      "terms": [
+        "Cybersecurity incident",
+        "Public sector bank",
+        "Regulation 30",
+        "Beneficiary",
+        "Intraday",
+        "SEBI",
+        "RBI"
+      ],
+      "explainers": {
+        "like12": "Banks keep your money safe, and these days most of that happens on computers and phone apps. Bank of India found that some bad people tried to sneak into its app and might have learned a few customers' passwords.\n\nSo the bank quickly locked one door: for now, its customers can't send money online or add a new person to send money to. That way, even if a thief has someone's password, they can't move the money out.\n\nThe bank had to tell everyone about this, because that's the rule for big companies. People who own the bank's shares got worried and sold some, so the share price dropped.\n\nOther banks, like Axis Bank, also reported problems this month.",
+        "real_life": "Ramesh, 52, runs a small hardware shop in Bhopal and keeps his business account with Bank of India. He usually pays his suppliers through internet banking.\n\nThis week he found he couldn't add a new supplier as a payee or send transfers online. The bank has paused those services while it investigates a suspected cyber incident.\n\nHe still has options: he can pay existing suppliers by cheque or visit his branch, and smaller payments can go through UPI from another bank account if he has one. He also changed his net banking password and turned on SMS alerts for every transaction.\n\nHis money in the account is not affected by the pause. What changes is how easily he can move it for a few days."
+      }
+    },
+    {
+      "id": "yes-bank-rises-on-reports-smfg-wants-majority-control",
+      "category": "Companies",
+      "title": "Yes Bank shares jump about 7.7% on reports that Japan's SMFG wants to raise its stake above 51%",
+      "tldr": "Yes Bank rose about 7.7%, HDFC Sky said, on reports that Japan's Sumitomo Mitsui Financial Group (SMFG), which owns 24.99%, wants majority control and could put in up to ₹40,000 crore. Nothing is final, and the deal would need RBI approval.",
+      "what_happened": "Yes Bank's shares rose about 7.7% on Monday, according to HDFC Sky. They had also closed 7% higher at ₹19.70 on Thursday, Business Today reported.\n\nThe gains followed a report in The Economic Times, cited by Business Today, that SMFG wants to more than double its stake in Yes Bank to over 51%. SMFG currently holds 24.99% through its banking arm, Sumitomo Mitsui Banking Corporation (SMBC). According to the report, SMFG could put up to ₹40,000 crore of fresh capital into Yes Bank, and SMBC would be expected to make an open offer to buy another 26% from other shareholders.\n\nThe plan would need approval from the Reserve Bank of India and the Competition Commission of India. Neither SMFG nor Yes Bank has confirmed a deal. A Yes Bank board meeting on a possible fund raise is scheduled for Wednesday 30 December, Marketcalls reported.\n\nEarlier, on 22 December, SMFG's chief executive told Bloomberg the group did not see 25% as a ceiling for its holding, but that any increase would depend on what Yes Bank wants.",
+      "simple_explanation": "Yes Bank is a private Indian bank that nearly collapsed in 2020 and was rescued by a group of Indian banks. Since 2025, Japanese banking giant SMFG has become its biggest shareholder, with about a quarter of the bank.\n\nNow reports say SMFG wants to own more than half. That would make it the boss, with the power to run the bank. It might also bring in a large amount of fresh money, which would make Yes Bank financially stronger.\n\nShare buyers liked the idea of a big, well-funded foreign parent, so the price rose. But this is still a report, not a signed deal.",
+      "analogy": "It's like a large, well-known restaurant chain that already owns a quarter of a local eatery saying it might buy most of it and pay for a full renovation. The eatery's other partners suddenly feel their share is worth more.",
+      "why": "Investors expect that a strong owner with deep pockets could help Yes Bank grow faster, borrow more cheaply and lend more. Fresh capital also acts as a cushion against bad loans.\n\nAn open offer matters too. Under SEBI's takeover rules, a buyer crossing certain ownership levels must offer to buy shares from ordinary shareholders, which can give them a chance to sell at a set price.\n\nForeign control of an Indian bank is unusual and needs careful approval. Business Today, citing The Economic Times, said the plan had received an 'informal nod' from the RBI, but there is no official confirmation.",
+      "implications": {
+        "you": "If you have a savings account or FD with Yes Bank, nothing changes for now. A stronger owner would generally be good for the bank's safety. Bank deposits are also insured by DICGC up to a set limit per depositor per bank.",
+        "markets": "Share prices can swing sharply on unconfirmed reports and fall back if a deal is delayed or changed. Watch for official statements from the companies.",
+        "economy": "A large foreign investment in an Indian bank would bring in fresh capital and show foreign confidence in Indian banking. It would also be a test of how the RBI treats foreign control of private banks.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Yes Bank's board meeting on Wednesday 30 December, and any official statement from SMFG, Yes Bank or the RBI.",
+      "terms": [
+        "Stake",
+        "Majority stake",
+        "Capital infusion",
+        "Open offer",
+        "Takeover Code",
+        "Competition Commission of India (CCI)",
+        "RBI",
+        "SEBI",
+        "Fixed deposit"
+      ],
+      "explainers": {
+        "like12": "Imagine a cricket club where one rich member already owns a quarter of the club. Now there's news that this member wants to own more than half, which would let them make all the big decisions.\n\nThat member is a huge Japanese bank called SMFG. The club is Yes Bank, an Indian bank.\n\nIf SMFG becomes the owner, it might also give Yes Bank a lot of new money, like buying new bats, pads and a better ground. People think that would make the bank stronger, so the price of Yes Bank's shares went up today.\n\nBut nothing is signed yet. India's banking referee, the RBI, has to say yes first.",
+        "real_life": "Sunita, 38, is a teacher in Jaipur earning ₹55,000 a month. She has her salary account and a ₹2 lakh FD with Yes Bank, and she remembers the scare in 2020 when withdrawals were briefly limited.\n\nToday's news doesn't change her FD rate or her account. If the deal happens, a large, well-funded owner would generally make the bank sturdier, which is reassuring for depositors like her.\n\nShe also knows that bank deposits are insured by DICGC up to a set limit per depositor, which covers most small savers.\n\nShe doesn't own Yes Bank shares, so the 7.7% price jump doesn't affect her directly."
+      }
+    },
+    {
+      "id": "factory-output-growth-slows-to-2-8-in-november",
+      "category": "Economy",
+      "title": "India's factory and mining output grows just 2.8% in November, down from double-digit growth in October",
+      "tldr": "The Index of Industrial Production (IIP) grew 2.8% in November from a year earlier, a sharp slowdown from October. Mining fell 4.7%, manufacturing grew 2.8% and electricity 9.8%. For April to November, growth was 7.1%.",
+      "what_happened": "Industrial output grew 2.8% in November 2026 compared with November 2025, according to quick estimates released by the Ministry of Statistics on Monday. The index stood at 117.8, against 114.6 a year earlier.\n\nThat was much slower than October, when growth was first reported at 13.2%; one report said October was revised to 14.2%. By sector, mining and quarrying shrank 4.7%, manufacturing grew 2.8%, electricity grew 9.8% and water supply and waste management 5.1%.\n\nWithin manufacturing, motor vehicles, electrical equipment and machinery contributed most to growth, and electrical equipment output rose 15.3%. For April to November, industrial output grew 7.1%, compared with 4.1% in the same months of 2025.\n\nThese are early figures and will be revised. December's data is due on 28 January 2027.",
+      "simple_explanation": "The IIP is a monthly report card for India's factories, mines and power plants. It tells us whether they produced more or less than a year earlier.\n\nIn November they produced only 2.8% more, a big slowdown from October's very strong jump. Mines produced less than a year ago. Factories grew slowly. Power plants did well.\n\nOne month can look odd because of holidays. Festivals change the number of working days, which can make one month look very strong and the next look weak. Looking at April to November together, growth has been healthy at 7.1%.",
+      "analogy": "It's like comparing a student's marks month by month. A month with Diwali holidays might show fewer pages studied, but the term average tells you more about how they're really doing.",
+      "why": "Reports linked part of the slowdown to fewer working days because of the festive calendar. When October has a big jump, partly because of when festivals fell, November can look weaker in comparison.\n\nThe IIP matters because factories and mines employ millions of people and use loans, power and raw materials. Investors and the RBI watch it for signs of whether the economy is speeding up or slowing down. The data was released after the stock market closed, so it did not affect today's share prices.",
+      "implications": {
+        "you": "One weak month has no direct effect on your salary or EMIs. If factory growth stayed slow for several months, it could eventually mean slower hiring and smaller pay rises in manufacturing jobs.",
+        "markets": "Investors in carmakers, capital goods and metal companies watch IIP for clues about demand. The strong rise in electrical equipment and motor vehicles is a positive sign for those sectors.",
+        "economy": "The April–November growth of 7.1% is much faster than last year's 4.1%, so the bigger picture is still solid. The fall in mining output is worth watching.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "December's IIP data is due on 28 January 2027. Watch whether November's figure is revised and whether mining output recovers.",
+      "terms": [
+        "Index of Industrial Production (IIP)",
+        "Year-on-year",
+        "Quick estimate",
+        "EMI"
+      ],
+      "explainers": {
+        "like12": "Think of India's factories, mines and power stations as one giant kitchen. Every month, the government checks how much more food the kitchen cooked compared with the same month last year.\n\nIn November, it cooked 2.8% more. That's a small increase. In October, it had cooked a lot more, over 13% more, so November looks slow next to it.\n\nSome parts did badly: mines dug out less than last year. Some did well: power stations made almost 10% more electricity.\n\nPart of the reason is holidays. When there are more festival days, people work fewer days, so less gets made that month. That's why experts look at several months together, not just one.",
+        "real_life": "Prakash, 34, works on the assembly line at an auto parts factory near Chennai and earns ₹28,000 a month. His company supplies carmakers.\n\nToday's report showed motor vehicles were among the strongest parts of factory growth in November, which is good news for businesses like his employer.\n\nThe overall slowdown to 2.8% sounds worrying, but much of it is about mining and festival timing. For Prakash, what really matters is whether car sales stay strong over the next few months, because that decides overtime shifts and bonuses.\n\nOne month's data doesn't change his job. A long slowdown across several months would be a bigger warning sign."
+      }
+    },
+    {
+      "id": "three-ipos-open-transline-fully-booked-oswal-cables-slow",
+      "category": "IPOs",
+      "title": "Three IPOs open: Transline Technologies is bid 1.63 times on day one, while Oswal Cables gets about a third of the bids it needs",
+      "tldr": "Transline Technologies' ₹429 crore IPO was subscribed 1.63 times on day one, per NSE data. Oswal Cables' ₹435 crore IPO was about 0.33 times subscribed by 5 pm. Rice exporter Shriram Food Industry's ₹150.43 crore IPO also opened. All three close on 30 December.",
+      "what_happened": "Three mainboard IPOs opened on Monday and close on Wednesday 30 December. Shares are tentatively due to list on 4 January 2027.\n\nTransline Technologies, which provides video surveillance and biometric systems, is raising ₹429 crore at ₹252–265 per share. The whole issue is an offer for sale, so the money goes to existing shareholders, not the company. It was subscribed 1.63 times on day one, according to NSE data reported by The Hans India, with the portion for non-institutional investors booked about 3.3 times, Kotak Neo said.\n\nOswal Cables is raising ₹435 crore at ₹100–106 per share, through a mix of new shares and an offer for sale by promoters. The minimum bid is 141 shares, about ₹14,946 at the top price. By about 5 pm it was subscribed 0.33 times, with the retail portion at 0.55 times and institutional buyers at 0.04 times, HDFC Sky reported.\n\nShriram Food Industry, a rice exporter, is raising ₹150.43 crore at ₹52–57 per share, through new shares and an offer for sale by its promoters. No day-one subscription figures were found for it.",
+      "simple_explanation": "An IPO is when a company sells its shares to the public for the first time. People apply over a few days, and the company then decides who gets shares.\n\n'Subscribed 1.63 times' means people asked for 1.63 times as many shares as were on offer. 'Subscribed 0.33 times' means only a third of the shares on offer had been asked for so far.\n\nDay one is usually the slowest day; many big investors bid on the last day. So these numbers can change a lot by Wednesday.",
+      "analogy": "It's like a sweet shop putting out 100 boxes of a new sweet. If 163 people ask for one on the first day, it's over-booked. If only 33 do, the shop hopes more customers turn up before closing time.",
+      "why": "IPOs give ordinary investors a way to buy into new companies, and they are one of the main ways Indian companies and their early owners raise money.\n\nDemand can differ a lot between issues depending on the company's business, its price and the market mood. With markets nervous and the year ending, some investors may be holding back. The final subscription figures on Wednesday will give a clearer picture.",
+      "implications": {
+        "you": "To apply for an IPO you need a demat account and can bid through your bank or broking app using UPI. A minimum bid in Oswal Cables would block about ₹14,946 in your account until allotment. IPO shares can list below their price as well as above it.",
+        "markets": "Weak demand for some IPOs can be an early sign of fading investor appetite, while strong demand shows money is still available for new listings.",
+        "economy": "Money raised through new shares can fund factories and expansion. Money from an offer for sale goes to existing owners instead, so it doesn't add to the company's capacity.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Final subscription figures on Wednesday 30 December; share allotment is expected on 31 December and listing on 4 January 2027.",
+      "terms": [
+        "IPO",
+        "Mainboard",
+        "Price band",
+        "Offer for sale",
+        "Promoter",
+        "Subscription",
+        "NII",
+        "Retail investor",
+        "QIB",
+        "Lot size",
+        "Listing",
+        "Demat account",
+        "UPI"
+      ],
+      "explainers": {
+        "like12": "When a company wants lots of people to own a small piece of it, it holds an IPO. It's like a new shop letting the public buy tiny slices of the business for the first time.\n\nToday, three companies opened their doors. One makes security cameras and fingerprint systems. One makes electric cables. One sells rice abroad.\n\nFor the camera company, people asked for more pieces than were available, about 1.6 times as many. For the cable company, people had asked for only about a third of the pieces so far.\n\nThey still have two more days to collect requests. After that, people find out if they got any pieces, and on 4 January the pieces start trading on the stock market.",
+        "real_life": "Divya, 26, is a junior accountant in Hyderabad earning ₹38,000 a month. Her friends at work are talking about applying for the new IPOs.\n\nShe checks what applying would mean. For Oswal Cables, the smallest bid is 141 shares at up to ₹106, about ₹14,946. That money would be blocked in her bank account through UPI until shares are allotted on 31 December, and returned if she gets none.\n\nShe notices that IPO shares sometimes list below their price, so she could lose money. She also remembers her emergency fund isn't complete yet.\n\nWhatever she decides, she knows a day-one subscription number is not a guarantee of how the share will perform."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Material disclosure (Regulation 30)",
+    "explanation": "When something important happens at a listed company, SEBI's rules say the company must tell the stock exchanges promptly, so every investor hears it at the same time. These rules sit in SEBI's listing regulations, and the key section is called Regulation 30.\n\n'Material' means important enough that it could change what a reasonable investor thinks the company is worth. Examples include big orders, mergers and acquisitions, the resignation of a top executive, a fraud, a large legal case, or a cyber incident. Some events must always be disclosed; others only if they cross certain size limits.\n\nThe filing appears on the NSE and BSE websites, usually as a PDF, and news reports pick it up from there. That's why you often read that a company 'informed the exchanges' or 'said in a regulatory filing'.\n\nDisclosures protect small investors. Without them, insiders and big players could trade on news that ordinary people only hear about later.",
+    "example": "On 24 December, Bank of India told the exchanges that it had found an attempted cyber incident and that a few customers' login details may have been compromised. Axis Bank filed a similar disclosure on Sunday 27 December. When the market opened on Monday, investors reacted to this public information, and Bank of India's shares fell as much as 4.7%.",
+    "takeaway": "A material disclosure is a company's official announcement of important news to the stock exchanges. Reading the filing itself is the best way to know exactly what a company has said, rather than relying on rumours."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Monday?",
+      "options": [
+        "Both fell about 1%",
+        "Both rose about 0.4%: the Sensex by 339.88 points and the Nifty by 110.25 points",
+        "Both were unchanged",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex rose 339.88 points (0.41%) to 82,519.08 and the Nifty 50 rose 110.25 points (0.44%) to 25,390.65, after recovering from an early dip."
+    },
+    {
+      "q": "The Nifty rose, but more shares fell than rose. How is that possible?",
+      "options": [
+        "The exchange made an error",
+        "A few very large companies, mainly banks, rose enough to lift the index even though many smaller shares fell",
+        "Only the Sensex counts large companies",
+        "The Nifty only includes shares that rose"
+      ],
+      "answer": 1,
+      "why": "The Nifty is weighted by company size, so big banks like ICICI Bank can pull it up. Across the NSE, 2,655 shares fell and 1,656 rose, and the Smallcap 100 slipped about 0.4%."
+    },
+    {
+      "q": "Why did the rupee have its sharpest fall since July?",
+      "options": [
+        "The RBI cut interest rates",
+        "Investors rushed to the US dollar after a US strike on Cuba, and oil companies bought dollars at month-end",
+        "Oil prices doubled",
+        "India's factory output shrank"
+      ],
+      "answer": 1,
+      "why": "The dollar strengthened as a safe haven after the US strike on Cuba, and month-end dollar demand from oil companies added to the pressure. The rupee fell about 0.6% to around 93.49."
+    },
+    {
+      "q": "Why did Bank of India's shares fall during the day?",
+      "options": [
+        "It reported a big loss",
+        "It disclosed a cyber incident in which some customers' login details may have been compromised, and paused some online transfers",
+        "The RBI fined it",
+        "It announced a merger"
+      ],
+      "answer": 1,
+      "why": "The bank disclosed a suspected cyber incident and suspended fund transfers and new beneficiary additions online. Its shares fell as much as 4.7% before recovering part of the loss."
+    },
+    {
+      "q": "What does it mean that Transline Technologies' IPO was 'subscribed 1.63 times' on day one?",
+      "options": [
+        "Its share price rose 1.63%",
+        "Investors bid for 1.63 times the number of shares on offer",
+        "It raised ₹1.63 crore",
+        "It will list 1.63 days later"
+      ],
+      "answer": 1,
+      "why": "Subscription compares shares bid for with shares on offer. 1.63 times means demand was higher than supply on day one. Oswal Cables, at 0.33 times, had bids for only a third of its shares."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nation Press (IANS): Sensex up 340 points, Nifty tops 25,390 as banks, realty rally",
+      "url": "https://www.nationpress.com/business/sensex-climbs-340-as-banks-realty-lead"
+    },
+    {
+      "title": "HDFC Sky: Market close report, December 28, 2026: Sensex, Nifty recover from early losses",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-28-2026-sensex-nifty-recover-from-early-losses-rise-0-4percent-each"
+    },
+    {
+      "title": "Marketcalls: Post-market report 28 December 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"
+    },
+    {
+      "title": "Marketcalls: Pre-market report 28 December 2026",
+      "url": "https://marketcalls.in/futures-and-options/pre-market-report-28-december-2026.html"
+    },
+    {
+      "title": "Business Standard: Rupee falls to over one-month closing low amid strong demand for dollar",
+      "url": "https://www.business-standard.com/amp/finance/news/rupee-falls-to-over-one-month-closing-low-amid-strong-demand-for-dollar-126122800881_1.html"
+    },
+    {
+      "title": "The National: Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+    },
+    {
+      "title": "Bloomberg via Swissinfo: Dollar gains, equity futures fall as US hits Cuba",
+      "url": "https://www.swissinfo.ch/eng/dollar-gains%2C-equity-futures-fall-as-us-hits-cuba%3A-markets-wrap/92602665"
+    },
+    {
+      "title": "Zee Business: FIIs sell Rs 13,805 crore in Christmas week, highest in 2 months",
+      "url": "https://www.zeebiz.com/market-news/news-fii-dii-data-fiis-sell-rs-13805-crore-in-christmas-week-highest-in-2-months-diis-step-in-407672"
+    },
+    {
+      "title": "Squawk News: FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore",
+      "url": "https://squawknews.com/news/1155902-fiis-sell-1-855-crore-worth-of-equities-on-december-24-diis-buy-2-211-crore"
+    },
+    {
+      "title": "Free Press Journal: Bank of India shares fall nearly 5% after suspected cyberattack",
+      "url": "https://www.freepressjournal.in/business/bank-of-india-shares-fall-nearly-5-after-suspected-cyberattack"
+    },
+    {
+      "title": "Business Standard: Bank of India shares fall 5% after cyber incident",
+      "url": "https://www.business-standard.com/amp/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    },
+    {
+      "title": "Business Today: Japan's SMFG wants to double stake in Yes Bank to over 51%, infuse up to Rs 40,000 crore",
+      "url": "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25"
+    },
+    {
+      "title": "Free Press Journal: Japan's SMFG open to raising stake in Yes Bank beyond 25%",
+      "url": "https://freepressjournal.in/business/japans-smfg-open-to-raising-stake-in-yes-bank-beyond-25-eyes-expansion-of-indian-financial-services-business"
+    },
+    {
+      "title": "ANI: India's index of industrial production grows 2.8% YoY in November 2026",
+      "url": "https://www.aninews.in/news/business/indias-index-of-industrial-production-grows-28-yoy-in-november-202620261228163013/"
+    },
+    {
+      "title": "The Hans India: Transline Technologies' IPO subscribed 1.63 times on Day 1",
+      "url": "https://www.thehansindia.com/business/transline-technologies-ipo-subscribed-163-times-on-day-1-1156877"
+    },
+    {
+      "title": "Kotak Neo: Transline Technologies IPO subscription status day 1",
+      "url": "https://www.kotakneo.com/news/ipos/transline-technologies-ipo-subscription-status/"
+    },
+    {
+      "title": "HDFC Sky: Oswal Cables IPO subscription status day 1",
+      "url": "https://hdfcsky.com/news/oswal-cables-ipo-subscription-status-day-1-issue-subscribed-0-33-times"
+    },
+    {
+      "title": "Business Today: Oswal Cables IPO to open on December 28",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/oswal-cables-ipo-to-open-on-december-28-check-price-band-issue-size-more-574907-2026-12-22"
+    },
+    {
+      "title": "Free Press Journal: Transline Technologies ₹429 crore IPO opens on December 28",
+      "url": "https://freepressjournal.in/business/transline-technologies-eyes-stock-market-debut-429-crore-ipo-opens-on-december-28-at-252-265-per-share"
+    },
+    {
+      "title": "The Daily Guardian: Shriram Food Industry IPO opens on December 28",
+      "url": "https://thedailyguardian.com/business/shriram-food-industry-limited-ipo-opens-on-monday-december-28-2026-785811/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Beneficiary",
+      "definition": "In banking, a person or account you add to your net banking or app so you can send them money.",
+      "more": "Before you can transfer money to someone through net banking or a bank app (other than by UPI), you usually add them as a beneficiary with their name, account number and IFSC code. Banks often add a cooling-off period or extra OTP checks for new beneficiaries, because fraudsters who steal login details typically add their own account first. It's like a building guard who lets regular visitors in freely but checks new visitors' ID carefully. When a bank blocks 'adding beneficiaries' during an incident, it is closing that route for misuse."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Capital infusion",
+      "definition": "Fresh money put into a company, usually in exchange for new shares, to strengthen its finances.",
+      "more": "When a company issues new shares to an investor, the money goes into the company itself, not to existing shareholders. For a bank, this extra capital acts as a cushion against bad loans and lets it lend more. It's like a family business where a relative puts in new savings to expand the shop, rather than buying someone's existing share. Because new shares are created, each old share then represents a slightly smaller slice of the company, which is called dilution. Headlines may say a bank 'raised capital' or got a 'capital infusion'."
+    },
+    {
+      "term": "Competition Commission of India (CCI)",
+      "definition": "The government body that checks whether mergers and big deals could reduce competition and hurt consumers.",
+      "more": "The CCI reviews large acquisitions and mergers before they happen to make sure no single company gets so big that it can push up prices or squeeze out rivals. It also investigates cartels and unfair business practices. Think of it as a referee in a cricket match who makes sure no team bends the rules to win. Big deals often need a nod from the CCI as well as from the sector regulator, such as the RBI for banks or SEBI for listed companies. News reports say a deal is 'subject to CCI approval'."
+    },
+    {
+      "term": "Cybersecurity incident",
+      "definition": "Any attempt, successful or not, by outsiders to break into a company's computer systems, steal data or misuse customer accounts.",
+      "more": "A cybersecurity incident can range from a failed hacking attempt to stolen passwords or money moved out of accounts. Banks are frequent targets because they hold money and personal data. When one happens, a bank may switch off some online services while it investigates, much like a housing society shutting the main gate after a break-in attempt until the guards have checked every floor. Listed companies must tell the stock exchanges about serious incidents, and the RBI expects banks to report them quickly. In the news you'll see words like 'suspected compromise', 'breach' or 'no material impact'."
+    },
+    {
+      "term": "Demat account",
+      "definition": "An electronic account that holds your shares and other securities, like a bank account for investments.",
+      "more": "'Demat' is short for dematerialised. Shares used to be paper certificates; now they are held electronically in a demat account, opened through a broker with a depository such as NSDL or CDSL. You need one to buy shares or apply for an IPO. When you are allotted IPO shares, they are credited to this account before listing day. It's like a bank locker, but for shares instead of jewellery. News reports about IPOs mention the date shares will be 'credited to demat accounts'."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Emerging market",
+      "definition": "A country whose economy and financial markets are growing but not yet considered fully developed.",
+      "more": "Emerging markets include countries like India, China, Brazil and Indonesia. Their economies often grow faster than rich countries, but their markets can be riskier and swing more. Global funds often have a set amount for 'emerging markets', so being in that group brings steady foreign investment. Losing that status can mean big outflows, as Indonesia feared on Friday. It's like a school being listed among 'top schools' in a guide; parents pay more attention to those."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Export controls",
+      "definition": "Government rules that limit or require licences for selling certain goods or technology to other countries.",
+      "more": "Governments use export controls to stop sensitive goods, such as weapons parts or advanced computer chips, from reaching countries they see as rivals. The US has used them for several years to limit China's access to the most powerful AI chips, made by companies like Nvidia. New rules can also cover indirect routes, such as data centres in other countries renting computing power to Chinese firms. It's like a shop being told it cannot sell a certain product to one customer, or to anyone who might pass it on to them. When such rules tighten, chipmakers' shares often fall."
+    },
+    {
+      "term": "Exporter",
+      "definition": "A company that sells its goods or services to buyers in other countries.",
+      "more": "An exporter earns money from customers abroad, usually in foreign currency like US dollars, and changes it into rupees. Indian exporters include garment makers in Tiruppur, gem polishers in Surat, IT companies in Bengaluru and drug makers in Hyderabad. When another country cuts its tariffs on Indian goods, exporters can price their products more competitively there. It's like a Diwali sweet shop getting permission to sell in a neighbouring city without paying a toll. A weaker rupee also helps exporters, because each dollar earned converts into more rupees."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Index of Industrial Production (IIP)",
+      "definition": "A government index that measures how much India's factories, mines and power plants produced in a month.",
+      "more": "The IIP is published by the statistics ministry and compares each month's industrial output with the same month a year earlier. It has three parts: manufacturing (the biggest), mining, and electricity. A 13% rise means industry produced 13% more than a year ago. It is like comparing this Diwali's sweet-shop output with last Diwali's. Because festival dates shift from year to year, a single month can look unusually strong or weak, so economists often look at several months together. The first estimate is usually revised later."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Liquidity",
+      "definition": "How much money is easily available in the financial system, or how easily something can be bought or sold without moving its price.",
+      "more": "Liquidity has two common meanings in the news. In banking, it means how much spare cash banks have to lend; when liquidity is 'tight', loans can become costlier. In markets, it means how easily you can buy or sell. A big company's shares are liquid because there are always buyers and sellers. Think of a busy vegetable market versus a single stall in a quiet lane: in the busy market you can sell quickly at a fair price. When analysts mention a 'lack of liquidity', they mean less money flowing in to support prices."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Lot size",
+      "definition": "The minimum number of shares you must apply for in an IPO. You can apply only in multiples of it.",
+      "more": "IPO shares are sold in fixed bundles called lots. If the lot size is 49 shares, you must apply for 49, 98, 147 and so on, not 10 or 60. The smallest application therefore costs the lot size multiplied by the price: at ₹305, one lot of 49 shares costs ₹14,945. It's like a shop selling eggs only by the tray, not singly. News reports mention the lot size so readers know the minimum amount needed to apply."
+    },
+    {
+      "term": "Mainboard",
+      "definition": "The main section of the BSE and NSE, where most large and well-known companies are listed.",
+      "more": "When news reports call an IPO a 'mainboard IPO', they mean the company is listing on the regular, main part of the stock exchange, with the strictest rules on size, profit history and disclosure. This is where companies like Reliance, TCS and HDFC Bank trade, and where index funds invest. The other route is the SME platform, meant for smaller firms. A company that starts on the SME platform can move up to the mainboard once it grows and meets the rules, a bit like a school student moving from the junior team to the senior team."
+    },
+    {
+      "term": "Majority stake",
+      "definition": "Owning more than half (over 50%) of a company's shares, which usually brings control over its decisions.",
+      "more": "Whoever holds a majority stake can usually appoint most of the board of directors and decide the company's direction. Below 50%, a large shareholder has influence but not full control. Think of a housing society vote: a family owning more than half the flats can win every vote on its own. For banks in India, a foreign company taking a majority stake needs approval from the RBI and often the Competition Commission of India. News reports talk about someone 'seeking majority control' or 'crossing 51%'."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Nifty IT",
+      "definition": "An index of the biggest information technology companies listed on the NSE, such as TCS and Infosys.",
+      "more": "The Nifty IT index tracks India's largest software and IT services companies, including TCS, Infosys, HCLTech, Wipro and Tech Mahindra. These companies earn most of their money from clients in the US and Europe, so the index often moves on news from abroad, the dollar-rupee rate and quarterly results, rather than on Indian events. It is like a team of exporters inside the market: when foreign customers are spending, they do well. News reports mention it as one of the 'sectoral indices', for example 'Nifty IT rose 2.88%, the only sector in the green'."
+    },
+    {
+      "term": "Nifty Media",
+      "definition": "An NSE index that tracks the biggest listed media and entertainment companies, such as TV broadcasters and film firms.",
+      "more": "The Nifty Media index follows companies that run TV channels, make and distribute films, operate cinemas and publish content, for example Zee Entertainment, Sun TV and PVR INOX. It is a small index with only a handful of companies, so a big move in one or two of them can make the whole index jump or fall sharply. Think of it like a small class of ten students: if two toppers do brilliantly, the class average rises a lot. When news says 'media shares surged 5%', it usually refers to this index."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Realty",
+      "definition": "An NSE index that tracks the share prices of large listed property developers.",
+      "more": "The Nifty Realty index follows companies that build and sell homes, offices and shopping centres. Property shares are sensitive to interest rates, because most buyers take home loans: when EMIs look likely to fall, these shares often rise, and when rates go up they tend to suffer. Think of it as a thermometer for how investors feel about the housing business. In the news you will see lines like 'realty was the top sector', which simply means property developers' shares rose more than other groups on that day. One day's move says little about house prices."
+    },
+    {
+      "term": "NII",
+      "definition": "Non-institutional investor: a wealthy individual or company that bids more than ₹2 lakh in an IPO, also called an HNI.",
+      "more": "In an Indian IPO, shares are split into separate portions for big institutions (QIBs), ordinary retail investors who bid up to ₹2 lakh, and non-institutional investors, who bid more than that. NIIs are often high-net-worth individuals, family offices or companies investing their own money. Each portion's demand is reported separately. It's like a concert with VIP, general and corporate ticket counters, each with its own queue. When a report says 'the NII portion was 35% subscribed', it means bids in that queue covered about a third of the shares kept for it."
+    },
+    {
+      "term": "Offer for sale",
+      "definition": "The part of an IPO where existing shareholders sell some of their own shares to the public. The company itself gets no money from this part.",
+      "more": "An IPO can have two parts. In the 'fresh issue', the company creates new shares and keeps the money to spend on its business. In the 'offer for sale' (OFS), existing owners, such as founders or early investors, sell shares they already hold, and the money goes to them. Investors read this split closely: a large OFS can mean early backers want to cash out. It's like the difference between a shop owner raising money to open a new branch, and a partner selling their stake in the existing shop."
+    },
+    {
+      "term": "Open offer",
+      "definition": "An offer that a buyer of a big stake in a listed company must make to buy more shares from ordinary shareholders, at a set price.",
+      "more": "Under SEBI's takeover rules, a buyer who crosses a set ownership level in a listed company must also offer to buy more shares from the public. Ordinary shareholders can choose to sell into the offer or keep their shares. The idea is fairness: if control of the company is changing hands, small shareholders should get a chance to exit at a fair price too. It's like a new owner buying a housing society's biggest flat and being required to offer to buy other flats as well. News reports give the offer price and how much it would cost if every eligible share were tendered."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Price band",
+      "definition": "The range of prices, from lowest to highest, within which investors can bid for shares in an IPO.",
+      "more": "Before an IPO opens, the company announces a price band, such as ₹290–305 per share. Investors bid for shares at a price inside that range. Once bidding closes, the company fixes the final issue price, usually at the top of the band if demand is strong. It's like a seller saying a used bike will go for somewhere between ₹29,000 and ₹30,500 depending on interest. Most small investors simply bid at the top price (called the 'cut-off') to improve their chance of getting shares."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "QIB",
+      "definition": "Qualified institutional buyer: a large professional investor, such as a mutual fund, bank or insurer, that gets a separate share of an IPO.",
+      "more": "In an Indian IPO, the shares on offer are divided into portions for different kinds of investors. QIBs are big, regulated institutions like mutual funds, insurance companies, banks and foreign funds. Retail investors, who apply for smaller amounts, get their own portion, and wealthy individuals (NIIs or HNIs) get another. Reports on IPO demand usually break down subscription by category. It's like a cinema holding separate queues for bulk bookings, families and single tickets. Strong QIB demand is often read as a sign that professionals like the issue."
+    },
+    {
+      "term": "Quick estimate",
+      "definition": "An early, first-round government figure that is published quickly and revised later when more data arrives.",
+      "more": "Official statistics take time to collect fully. To give a timely picture, the government first releases a quick estimate based on the data it has so far, then updates it in later months. India's Index of Industrial Production is first published as a quick estimate about four weeks after the month ends. It's like a cricket scorer's early total that is corrected after the third umpire checks a close boundary. So a figure like '2.8% growth' can change later, sometimes noticeably. News reports often say the previous month's number was 'revised'."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "RBI",
+      "definition": "The Reserve Bank of India, the country's central bank. It sets interest rates, regulates banks and manages the rupee.",
+      "more": "The RBI is like the bank of all banks. It decides the repo rate, the interest rate at which banks borrow from it, which shapes the rates on your home loan EMI and fixed deposit. It also supervises banks, prints currency notes, manages India's foreign exchange reserves and steps in when the rupee moves too sharply. It runs markets for government bonds and money markets too. When the RBI changes a rule, it usually issues a circular on its website, so a 'circular' shared on WhatsApp should be checked there."
+    },
+    {
+      "term": "Regulation 30",
+      "definition": "The SEBI rule that makes listed companies quickly tell the stock exchanges about important events that could affect their share price.",
+      "more": "Regulation 30 is part of SEBI's listing rules (called LODR). It lists events a listed company must disclose promptly, such as big orders, mergers, fraud, top-level resignations and cyber incidents. The idea is fairness: every investor, big or small, should learn important news at the same time, from the company itself, rather than through rumours. It's like a school notice board where the principal must pin every important announcement for all students, not just whisper it to a few. News reports often say a company 'disclosed under Regulation 30' or 'informed the exchanges'."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "Safe haven",
+      "definition": "An investment people buy in uncertain times because they expect it to hold its value, such as gold.",
+      "more": "When people are worried, about war, inflation or a crisis, they often move money into things they trust to keep their value. Gold is the classic safe haven, especially in India, where families have kept gold for generations. US government bonds and the US dollar are also seen as safe havens. But a safe haven can still fall in price. When interest rates rise, for example, investors can earn a good return on safe bonds instead, and gold, which pays no interest, can become less attractive."
+    },
+    {
+      "term": "SEBI",
+      "definition": "The Securities and Exchange Board of India, the regulator of India's stock markets.",
+      "more": "SEBI makes and enforces the rules for stock exchanges, brokers, mutual funds, listed companies and IPOs. Its job is to protect investors and keep markets fair. It can fine companies, ban traders and change how trading or account-opening works. Think of it as the umpire in a cricket match: it doesn't play, but it makes sure everyone follows the rules. SEBI announces changes through documents called circulars, and news reports usually explain who is affected and from when."
+    },
+    {
+      "term": "Sectoral index",
+      "definition": "An index that tracks shares from one industry only, such as IT, banks or carmakers.",
+      "more": "A sectoral index shows how one part of the market is doing. The Nifty IT tracks big technology companies; the Nifty Bank tracks banks; the Nifty FMCG tracks consumer-goods makers. It helps you see which industries are driving a day's move. Think of it like a school report that shows marks by subject, not just the overall total. News reports often say things like 'Nifty IT rose 3.9%, the best sector', which tells you where most of the buying happened."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A computer chip, the tiny electronic part that powers phones, computers, cars and AI systems.",
+      "more": "Semiconductors, or chips, are made from materials like silicon that can control electricity very precisely. Memory chips store data, and processors do the calculations. AI data centres need huge numbers of advanced chips, so chip makers in South Korea, Taiwan, Japan and the US have boomed. Think of chips as the engines of the digital world. India mostly imports chips but is building its own factories. When investors worry that AI spending will slow, chip-maker shares are among the first to fall."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Takeover Code",
+      "definition": "SEBI's rules on what must happen when someone buys a large stake in, or gains control of, a listed company.",
+      "more": "The SEBI Substantial Acquisition of Shares and Takeovers Regulations, usually called the Takeover Code, protect ordinary shareholders when big stakes change hands. If a buyer crosses certain ownership levels or gains control, they generally must make an open offer to buy more shares from the public at a fair price. The code also lists exemptions, such as transfers within the same promoter group, provided they are disclosed in advance. Think of it as the rulebook for when a new owner arrives in a housing society: residents must be told and given a fair chance to exit. News reports cite specific regulation numbers when explaining why an offer is or isn't needed."
+    },
+    {
+      "term": "UPI",
+      "definition": "Unified Payments Interface: India's system for instant phone-to-phone payments, used by apps like PhonePe, Google Pay and Paytm.",
+      "more": "UPI lets you send money from your bank account in seconds by scanning a QR code or entering a phone number or UPI ID. It runs on computers, not branch staff, so it usually keeps working on bank holidays and strike days. It is run by the National Payments Corporation of India. Think of it as a digital counter that never closes, unlike the cashier's window at a branch. News reports often say 'UPI, ATMs and net banking will work as usual' when a bank strike or holiday is announced."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Weekly expiry",
+      "definition": "The day each week when certain Nifty derivative contracts end, which can make trading busier and swings bigger.",
+      "more": "Derivatives are contracts whose value depends on something else, such as the Nifty 50. Some of these contracts run for just a week and end on a fixed weekday, which is currently Tuesday for Nifty contracts on the NSE. On that day traders close out or settle their positions, so trading volumes rise and prices can jump around more than usual. It's like the last day to return books to a library: there's always a rush at the counter. Most ordinary investors in mutual funds don't need to worry about it."
+    },
+    {
+      "term": "Year-on-year",
+      "definition": "A comparison with the same period one year earlier.",
+      "more": "Year-on-year, often written YoY, compares a figure with the same period last year, such as July–September 2026 against July–September 2025. This removes seasonal effects: many businesses naturally earn more in festive months, so comparing with the previous quarter can mislead. It's like comparing this Diwali's sweet-shop sales with last Diwali's, not with a quiet month. Company results, inflation and GDP are usually reported year-on-year."
+    }
+  ]
+}
