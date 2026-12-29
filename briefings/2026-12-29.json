@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-29",
+  "session_label": "Tuesday 29 December 2026",
+  "prepared_for": "Read tonight or before Wednesday's open",
+  "headline": "The Sensex fell 337 points to 82,182 and the Nifty ended at 25,275 on expiry day as government banks slid on cyber worries and fresh tanker attacks near Hormuz lifted oil; the rupee slipped to 93.57, and new RBI rules on digital fraud compensation start on 1 January.",
+  "mood": "Cautious",
+  "mood_note": "A small fall that erased Monday's gain. More shares fell than rose, bank shares stayed under pressure from cyber incidents, and oil and the rupee both moved the wrong way for India. Nothing dramatic, but no relief either.",
+  "reading_minutes": 13,
+  "since_yesterday": [
+    "Monday's provisional flow figures: foreign investors bought a net ₹1,298 crore of Indian shares and domestic institutions sold ₹442 crore, a break after ₹13,805 crore of foreign selling in Christmas week.",
+    "We said to watch whether the Nifty held 25,200 on expiry day. It dipped towards 25,150 in the afternoon but closed at 25,274.85 (story 1).",
+    "After Monday's bank cyber incidents, the finance ministry asked government banks to review their cyber defences, and Bandhan Bank disclosed an incident of its own (story 2)."
+  ],
+  "one_minute": [
+    "The Sensex fell 337.10 points (0.41%) to 82,181.98 and the Nifty 50 lost 115.80 points (0.46%) to 25,274.85 on monthly expiry day. Government banks fell about 1.5%; pharma shares rose.",
+    "Bandhan Bank disclosed a cyber incident but said its services were unaffected; its shares fell about 3%. The finance ministry asked public sector banks to review their cyber preparedness.",
+    "From 1 January, new RBI rules let eligible fraud victims claim up to ₹25,000 for small losses, once in a lifetime, if they report within five days.",
+    "Fresh tanker attacks near the Strait of Hormuz pushed Brent to around $90.50; the rupee slipped 7 paise to 93.57 a dollar and gold rose 0.63%.",
+    "BSE will charge an extra 15% margin on some stock derivatives from 1 January, and Transline Technologies' IPO was bid about 3.3 times on day two."
+  ],
+  "big_picture": "The market gave back Monday's small gain. The Sensex and Nifty each fell a little under half a percent, with most of the selling in the afternoon of the monthly expiry day, when December's futures and options contracts ended.\n\nTwo worries weighed on investors. First, more attacks on oil tankers near the Strait of Hormuz nudged oil prices up, which is bad news for a country that imports most of its oil, and the rupee slipped again. Second, the run of cyber incidents at Indian banks continued, with Bandhan Bank the latest, and the government asked its banks to tighten their defences.\n\nFor ordinary savers, the most useful news of the day is about protection: new RBI rules starting on 1 January make it easier to get money back after a digital fraud, as long as you report it quickly.\n\nWith two trading days left, both indices are on course for their first losing year in more than a decade.",
+  "chain": [
+    {
+      "label": "Tanker attacks near Hormuz",
+      "note": "Reports say two tankers were hit off Oman on Tuesday; at least nine vessels attacked since 24 December."
+    },
+    {
+      "label": "Oil edges up",
+      "note": "Brent rises about 0.4% to around $90.50 a barrel."
+    },
+    {
+      "label": "Rupee slips",
+      "note": "Falls 7 paise to about 93.57 a dollar, its weakest in more than a month during the day."
+    },
+    {
+      "label": "Bank worries add to pressure",
+      "note": "Bandhan Bank reports a cyber incident; Nifty PSU Bank falls about 1.5%."
+    },
+    {
+      "label": "Expiry-day afternoon slide",
+      "note": "Sensex down nearly 700 points at worst, closes 337 points lower at 82,181.98."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,181.98",
+      "change": "-337.10 (-0.41%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,274.85",
+      "change": "-115.80 (-0.46%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Bank Nifty",
+      "value": "",
+      "change": "-0.86%",
+      "direction": "down",
+      "what_it_is": "Tracks the biggest bank shares on the NSE."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "",
+      "change": "-1.49%",
+      "direction": "down",
+      "what_it_is": "Tracks government-owned banks listed on the NSE."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "-0.22%",
+      "direction": "down",
+      "what_it_is": "Tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "-0.14%",
+      "direction": "down",
+      "what_it_is": "Tracks 100 smaller companies."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "about 93.57",
+      "change": "7 paise weaker",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90.50",
+      "change": "about +0.4%",
+      "direction": "up",
+      "what_it_is": "The global benchmark price for a barrel of oil."
+    },
+    {
+      "name": "Gold (24-carat, India)",
+      "value": "₹1,25,380 per 10 g",
+      "change": "+0.63%",
+      "direction": "up",
+      "what_it_is": "The price of pure gold in India."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-337-nifty-ends-at-25274-psu-banks-drag",
+      "category": "Stock market",
+      "title": "Sensex falls 337 points to 82,182 and the Nifty ends at 25,275 on expiry day, as government banks, Reliance and HDFC Bank weigh; drug makers rise",
+      "tldr": "The Sensex lost 337.10 points (0.41%) to 82,181.98 and the Nifty 50 fell 115.80 points (0.46%) to 25,274.85, wiping out Monday's gain. Government banks fell the most, Bharat Electronics was the biggest Nifty loser, and pharma shares were the main bright spot. More shares fell than rose.",
+      "what_happened": "The Sensex closed at 82,181.98, down 337.10 points or 0.41%, and the Nifty 50 closed at 25,274.85, down 115.80 points or 0.46%, according to HDFC Sky and Nation Press (IANS). Selling picked up in the afternoon: at one point the Sensex was down nearly 700 points and the Nifty slipped towards 25,150, before both recovered part of the fall.\n\nReliance Industries and HDFC Bank, two of the biggest companies in the indices, were among the stocks that pulled the market down, Kotak Neo reported. The Nifty PSU Bank index fell about 1.5%, the Nifty Bank index lost 0.86%, Nifty Metal fell 0.63% and Nifty IT slipped 0.37%. HDFC Sky said 14 of 16 major sector indices ended lower. Nifty Pharma, up about 0.5%, was the clearest gainer.\n\nAmong Nifty 50 shares, Bharat Electronics fell about 3.3% and Tata Consumer Products about 2.6%, with Hindalco, Cipla and SBI also among the losers. Trent, Bajaj Auto, Sun Pharma and JSW Steel were among the gainers.\n\nSmaller companies held up a little better: the Nifty Midcap 100 fell 0.22% and the Nifty Smallcap 100 0.14%. On the NSE, 1,783 shares rose and 2,398 fell.\n\nHDFC Sky noted that the Sensex is down about 3.6% and the Nifty about 3.3% so far in 2026, which would be their first yearly loss in 11 years if it holds through Thursday.",
+      "simple_explanation": "The market gave back Monday's gain. The big indices fell a little under half a percent, which is a normal-sized move.\n\nThree things weighed on it. Oil prices rose after more attacks on ships in the Gulf (story 4). Government-owned bank shares were sold as worries about cyber attacks on banks continued (story 2). And Tuesday was the day December's futures and options contracts ended, which often makes prices jumpy.\n\nDrug company shares were the main exception. Investors often turn to them when they feel cautious, because people buy medicines whatever the economy is doing.",
+      "analogy": "It's like a cricket team that scored well on Monday and then lost a couple of quick wickets on Tuesday. The total is still respectable, but the scoreboard went backwards for the day.",
+      "why": "Market reports pointed to higher crude oil prices after attacks on ships in the Strait of Hormuz, which raise worries about India's import bill and inflation. Cyber incidents at several banks kept pressure on bank shares, especially government-owned ones.\n\nTuesday was also the monthly expiry of December futures and options contracts. On expiry days, traders close or roll over large bets, which can cause sharp swings unrelated to news. The afternoon slide and partial recovery fit that pattern.\n\nHDFC Sky also said investors were cautious ahead of year-end because of high global bond yields and uncertainty over interest rates.",
+      "implications": {
+        "you": "If you invest through a SIP in a Nifty index fund, today's 0.46% fall roughly cancels Monday's rise. On a ₹1 lakh holding, that's a drop of about ₹460. For someone investing for years, one day's move like this makes very little difference.",
+        "markets": "Analysts quoted by IANS see 25,000 as an important support level for the Nifty and 25,500 as the nearest resistance. They said a more positive view would need the Nifty to climb back above 25,800. Thursday 31 December is the last trading day of 2026.",
+        "economy": "One day's market fall has no direct effect on jobs or growth. The bigger concern behind it, high oil prices, does matter for India's economy if it lasts.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Wednesday 30 December brings the minutes of the US Federal Reserve's last meeting. Thursday 31 December is the last session of the year: watch whether the Nifty holds above 25,000 and whether 2026 ends as a losing year for the indices.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Monthly expiry",
+        "Futures and options",
+        "Nifty PSU Bank",
+        "Nifty Bank",
+        "Nifty Pharma",
+        "Heavyweight stock",
+        "Market breadth",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Support and resistance",
+        "Year-to-date",
+        "Intraday",
+        "Brent crude",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Think of the Sensex and Nifty as scoreboards that show how India's biggest companies are doing. On Monday both scoreboards went up a little. On Tuesday they came down by about the same amount.\n\nWhy? Oil got a bit more expensive because some ships carrying oil near the Middle East were attacked. India buys most of its oil from other countries, so that worries people. Some banks have also had computer security problems, so people sold some bank shares.\n\nOne group did well: companies that make medicines. People keep buying medicines in good times and bad, so investors see them as safe.\n\nAll in all, it was a small step down, not a big fall.",
+        "real_life": "Kavya, 29, is a software tester in Pune earning ₹60,000 a month. She puts ₹5,000 every month into a Nifty 50 index fund through a SIP and has about ₹2 lakh invested so far.\n\nToday's 0.46% fall means her fund's value dropped by roughly ₹900. On Monday it had risen by about the same amount, so over two days she is back near where she started.\n\nHer SIP buys units on a fixed date each month, so a small dip like this just means that month's ₹5,000 buys slightly more units.\n\nNothing about her plan changes. The more useful thing she can do is check her fund's one-year and five-year returns now and then, rather than daily moves."
+      }
+    },
+    {
+      "id": "bandhan-bank-cyber-incident-psu-banks-fall-finmin-review",
+      "category": "Banking",
+      "title": "Bandhan Bank reports a cyber incident and its shares slide about 3%; government bank shares fall as the finance ministry asks them to review their cyber defences",
+      "tldr": "Bandhan Bank told the stock exchanges it had detected a cybersecurity incident on 28 December, though it said its services were unaffected. Its shares fell about 3%. The Nifty PSU Bank index lost about 1.5% after the finance ministry asked government-owned banks to review their cyber preparedness at the highest level.",
+      "what_happened": "In a filing dated 28 December, Bandhan Bank said it had detected a cybersecurity incident and immediately taken the necessary steps. It said a preliminary assessment found no impact on its operations or business continuity, and that its banking, digital banking and payment services remained unaffected. A detailed assessment is under way. The bank did not say what caused the incident.\n\nBandhan Bank's shares fell as much as 3.26% to ₹145.20 during the day, from a previous close of ₹150.10, Business Today reported.\n\nOn Monday 28 December, Department of Financial Services (DFS) Secretary Sanjay Lohiya met the heads of public sector banks. According to reports, banks were told to stay alert, review their preparedness, response and recovery plans at the highest level, and follow cyber security advisories from the government and the RBI. The ministry stressed that protecting customers' financial and personal data is a key duty of banks. The meeting also covered other subjects such as liquidity and export credit.\n\nAbout a dozen financial firms have reported cyber incidents this month, including Axis Bank, Kotak Mahindra Bank, Bank of Maharashtra, Bank of India and Indian Bank, according to reports. Saraswat Bank suspended its mobile and internet banking as a precaution.\n\nThe Nifty PSU Bank index fell 1.49% on Tuesday, with Indian Bank, Punjab National Bank and Canara Bank under selling pressure, Kotak Neo reported.",
+      "simple_explanation": "Over the past few weeks, one bank after another has told the stock exchanges that hackers tried to break into its systems. Bandhan Bank is the latest. It says nothing stopped working and customers are not affected, but it is still checking.\n\nThe government, which owns the public sector banks, has now asked their bosses to make sure their defences and backup plans are strong.\n\nInvestors sold bank shares because they worry about what they don't yet know: whether any money was lost, whether customers might leave, and whether fixing things will be expensive. So far, none of the banks involved has reported a big loss.",
+      "analogy": "It's like several shops on the same street reporting attempted break-ins in a month. Even shops that weren't touched get a visit from the market association asking them to check their locks and alarms.",
+      "why": "SEBI's Regulation 30 requires listed companies to tell the exchanges promptly about events that could matter to investors, and cyber incidents are one of them. That's why each incident becomes public, and why share prices react.\n\nA run of incidents across many banks raises a bigger question for investors: is the whole sector's security strong enough? The finance ministry's meeting shows the government is taking the issue seriously. Market reports linked part of Tuesday's fall in PSU bank shares to these cybersecurity worries, though no single filing explained the fall.",
+      "implications": {
+        "you": "Bandhan Bank says its services, including digital banking and payments, are working normally. Whatever bank you use, it's sensible to keep your net banking password strong, never share an OTP or PIN, turn on SMS alerts and check your statements. If you see a transaction you didn't make, report it at once (story 3).",
+        "markets": "Repeated incidents can keep bank shares under pressure, especially if any bank reports real money lost or a long outage. So far the banks involved say there is no material impact.",
+        "economy": "There is no measurable effect on the economy yet. But most payments in India are now digital, so trust in bank systems matters a lot.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Watch for the results of Bandhan Bank's detailed assessment, any new disclosures by other banks, and whether Bank of India restores the online services it paused last week.",
+      "terms": [
+        "Cybersecurity incident",
+        "Regulation 30",
+        "Public sector bank",
+        "Nifty PSU Bank",
+        "Department of Financial Services (DFS)",
+        "RBI",
+        "SEBI",
+        "Liquidity",
+        "Intraday"
+      ],
+      "explainers": {
+        "like12": "Banks keep track of everyone's money on computers. Bandhan Bank found that someone tried to get into its computer systems without permission. The bank says everything is still working and customers can use their accounts normally. It is still checking what happened.\n\nThis has happened at quite a few banks this month. So the government, which owns many big banks, called their bosses for a meeting and told them to check their defences and have a plan ready if something goes wrong.\n\nPeople who own bank shares got a little nervous and sold some, so the prices went down. Nobody has said that customers lost money.",
+        "real_life": "Imran, 38, is a delivery supervisor in Kolkata earning ₹32,000 a month. His salary comes into a Bandhan Bank account, and he pays his EMI and bills through the bank's app and UPI.\n\nWhen he read about the cyber incident, he worried about his money. The bank says its services and payments are unaffected, so his salary and EMI payments should go through as usual.\n\nHe did a few simple things anyway: he changed his app password, made sure SMS alerts were on, and checked last month's statement for anything strange.\n\nHe also learnt that from 1 January, new RBI rules make it easier to claim money back if he is ever hit by a fraud, as long as he reports it quickly."
+      }
+    },
+    {
+      "id": "rbi-new-digital-fraud-rules-from-january-1",
+      "category": "Your money",
+      "title": "New RBI rules on digital banking fraud start on 1 January, including compensation of up to ₹25,000 for small losses; banks reported 4.44 lakh digital frauds in three years",
+      "tldr": "The RBI's revised rules protecting customers from fraudulent electronic transactions take effect on 1 January 2027. Eligible individuals who lose up to ₹50,000 can get 85% of the loss or ₹25,000, whichever is lower, once in a lifetime, if they report it within five days. The government told the Rajya Sabha that banks reported 4,44,090 digital frauds worth ₹2,918.49 crore over three financial years.",
+      "what_happened": "In a written reply in the Rajya Sabha on Tuesday, Minister of State for Finance Pankaj Chaudhary said commercial banks and all-India financial institutions reported 4,44,090 digital fraud cases involving ₹2,918.49 crore from 2023-24 to 2025-26. The government said the much lower figure for 2025-26 (5,996 cases) was linked to a change in how frauds are reported after the RBI revised its fraud rules in July 2024, according to reports.\n\nThe RBI's revised customer protection directions, issued on 24 June 2026, come into effect on 1 January 2027. They cover customers of commercial banks, small finance banks, payments banks, regional rural banks, local area banks and cooperative banks.\n\nAccording to reports on the rules: if a loss happens because of the bank's own lapse, such as a security breach or system fault, the customer's liability is zero and the money must be returned. Where the customer's own negligence played a part, eligible individuals who lose up to ₹50,000 can claim compensation of 85% of the net loss or ₹25,000, whichever is lower. For example, a ₹20,000 loss would bring ₹17,000. This compensation can be claimed only once in a lifetime.\n\nTo qualify, the customer must report the fraud both to the bank and on the National Cyber Crime Reporting Portal (or the 1930 helpline) within five calendar days.",
+      "simple_explanation": "Sometimes money disappears from a bank account through online fraud. The RBI has updated its rules on who pays when that happens.\n\nIf the bank's systems were at fault, the bank must give all the money back. If the customer made a mistake, they used to be on their own in many cases. Now, for small losses, they can get most of the money back once in their life, up to ₹25,000.\n\nThe catch is speed. You must tell your bank and the cyber crime portal within five days. That's why reporting quickly matters so much.",
+      "analogy": "It's like a housing society deciding that if a theft happens because the guard left the gate open, the society pays in full. If a resident left their own door open, the society will still help cover part of a small loss, but only once, and only if it's reported straight away.",
+      "why": "Digital payments have grown very fast in India, and so have scams. Many victims of small frauds lost money because they were tricked, and had little chance of getting it back.\n\nThe new rules aim to share the burden more fairly and to make banks responsible when their own systems fail. They also push customers to report fraud quickly, which gives banks and police a better chance of freezing stolen money.\n\nThe timing is notable because several banks have reported cyber incidents this month (story 2), though those incidents are a separate matter.",
+      "implications": {
+        "you": "From 1 January, if you lose money to an online fraud, act fast: call your bank, block your card or UPI if needed, and report on cybercrime.gov.in or call 1930, all within five days. Keep the complaint reference number. Exact terms can change, so check your bank's notice or the RBI's website for the latest rules.",
+        "markets": "Little direct effect on share prices. Over time, banks may spend more on fraud prevention, and some compensation costs will fall on them.",
+        "economy": "Stronger protection can build trust in digital payments, which helps more people use them, including in smaller towns.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Watch for banks to send customers notices explaining the new rules, and for the first reports of how many compensation claims are made after 1 January.",
+      "terms": [
+        "RBI",
+        "Zero liability",
+        "National Cyber Crime Reporting Portal",
+        "Financial year",
+        "UPI",
+        "Payments bank"
+      ],
+      "explainers": {
+        "like12": "Imagine someone tricks you into giving away the password to your piggy bank app, and they take some of your money. Who should pay you back?\n\nThe RBI, which makes the rules for banks, has new rules starting on 1 January. If the bank's own computers were the problem, the bank must give back all your money. If you made a mistake, you can still get back most of a small loss, up to ₹25,000, but only once in your whole life.\n\nThere's one important rule: you must tell your bank and the police cyber crime website within five days. If you wait too long, you might not get anything back. So tell a grown-up and report it fast!",
+        "real_life": "Sunita, 45, is a school teacher in Jaipur. Say that in February she gets a call from someone pretending to be from her bank, and she ends up sharing a code. ₹30,000 disappears from her savings account.\n\nUnder the new rules, she should call her bank straight away and also file a complaint on cybercrime.gov.in or by calling 1930, all within five days. She keeps the complaint numbers.\n\nIf she qualifies, she could get 85% of ₹30,000, which is ₹25,500, but the limit is ₹25,000, so she would get ₹25,000 back. She can use this only once in her life.\n\nIf the fraud had happened because of a fault in the bank's own systems, she would get the full amount back."
+      }
+    },
+    {
+      "id": "hormuz-tanker-attacks-lift-oil-rupee-slips-to-93-57",
+      "category": "Global and money",
+      "title": "More tanker attacks near the Strait of Hormuz push Brent crude to around $90.50; the rupee slips 7 paise to 93.57 a dollar",
+      "tldr": "Oil prices edged up after reports of fresh attacks on tankers near the Strait of Hormuz, with Brent around $90.50 a barrel in Indian evening trade. The rupee weakened 7 paise to about 93.57 a dollar, touching its weakest level in more than a month. Gold rose about 0.6% in India.",
+      "what_happened": "Two tankers were hit near the Strait of Hormuz off Oman on Tuesday, according to reports citing the UK Maritime Trade Operations agency (UKMTO); one sailor was injured. Reports said at least nine vessels have been attacked in and around the Gulf since 24 December, amid the conflict between the US and Iran.\n\nBrent crude was up 0.39% at around $90.50 a barrel at 4:44 pm India time, Kotak Neo reported. Some reports quoted the nearest Brent contract above $91, while the next month's contract was lower, near $88.\n\nThe rupee closed about 7 paise weaker at 93.57 to the dollar, from 93.50, HDFC Sky reported, citing high crude prices and worries about foreign money flows. Kotak Neo said it touched its weakest level in more than a month during the day.\n\nIn India, 24-carat gold rose 0.63% to ₹1,25,380 per 10 grams, Kotak Neo reported.\n\nOverseas, US shares slipped on Monday: the S&P 500 fell 0.2% to 7,418.97, according to AP. Asian markets including Japan's Nikkei and Hong Kong's Hang Seng mostly rose on Tuesday. US 10-year bond yields are close to 5%.\n\nFinal figures for Tuesday's foreign investor flows were not available when this was written.",
+      "simple_explanation": "A lot of the world's oil travels by ship through a narrow sea passage near Iran called the Strait of Hormuz. When ships there are attacked, traders worry that oil supplies could be disrupted, so the price goes up.\n\nIndia buys most of its oil from abroad and pays in dollars. When oil costs more, India needs more dollars, which pushes the rupee down a little. Today's moves in both oil and the rupee were small.\n\nGold often rises when the world feels risky, because people see it as a safe place to keep wealth.",
+      "analogy": "It's like the only highway bringing vegetables into your city having a few accidents. Even if most trucks still get through, sellers raise prices a little because they're worried about tomorrow.",
+      "why": "The attacks keep alive the fear that oil supplies from the Gulf could be cut. Iran has said it will not negotiate with the US until the US lifts its naval blockade of Iranian ports and sanctions on Iranian oil, according to reports, so traders see no quick end.\n\nFor India, higher oil means a bigger import bill and more demand for dollars, which weighs on the rupee. High US interest rates and bond yields also keep the dollar strong. Foreign investors have been net sellers of Indian shares for most of 2026, which adds to the pressure.",
+      "implications": {
+        "you": "A rupee at 93.57 makes things priced in dollars slightly costlier: foreign travel, overseas study fees, imported phones and laptops. Today's 7-paise change is tiny on its own. If you were planning to buy gold, note that prices rose today; gold moves daily and no one can reliably predict it.",
+        "markets": "Oil companies, airlines and paint makers usually feel higher crude prices, because oil is a big cost for them. Exporters such as IT companies earn more rupees when the dollar is strong.",
+        "economy": "If oil stays around $90 for long, India's import bill and inflation can rise, which makes it harder for the RBI to cut interest rates.",
+        "prices": "Petrol and diesel prices are not changed daily in line with crude, so there's no immediate effect at the pump. A long period of high oil prices can eventually raise transport and goods prices."
+      },
+      "watch": "The US Federal Reserve's meeting minutes on Wednesday 30 December, any further attacks on shipping in the Gulf, and whether the rupee moves past 93.60.",
+      "terms": [
+        "Strait of Hormuz",
+        "Oil tanker",
+        "Brent crude",
+        "Barrel",
+        "Paise",
+        "Rupee depreciation",
+        "Import bill",
+        "Safe haven",
+        "S&P 500",
+        "Nikkei 225",
+        "Hang Seng",
+        "US Treasury yield",
+        "Federal Reserve",
+        "Fed minutes",
+        "FII",
+        "Exporter"
+      ],
+      "explainers": {
+        "like12": "India gets most of its oil from other countries. Much of it comes on huge ships that sail through a narrow strip of sea near Iran, called the Strait of Hormuz.\n\nRecently, some ships there have been attacked. When that happens, people worry there might not be enough oil, so the price of oil goes up a bit.\n\nIndia pays for oil in US dollars. When oil costs more, India needs more dollars, and the rupee becomes a little weaker. Today one dollar cost about ₹93.57, just a few paise more than yesterday.\n\nGold also went up. When the world feels scary, many people like to buy gold because it feels safe.",
+        "real_life": "Deepak, 41, works in sales in Kochi and is saving to send his daughter to study in Canada next year. The college fees are set in Canadian dollars, which move closely with the US dollar.\n\nA weaker rupee means each dollar of fees costs him more rupees. Today's 7-paise change barely matters: on fees worth $20,000, it adds roughly ₹1,400.\n\nBut over the past year, the rupee's slide has added much more to his costs. So he is putting aside a little extra each month as a cushion, rather than trying to guess where the rupee will go.\n\nHigher oil prices haven't changed what he pays for petrol yet, since pump prices aren't changed daily."
+      }
+    },
+    {
+      "id": "bse-15-percent-extra-margin-select-derivatives-january",
+      "category": "Markets and rules",
+      "title": "BSE's clearing arm will charge traders an extra 15% margin on some stock futures and options from 1 January, where a few big traders hold too many positions",
+      "tldr": "BSE Clearing will levy an additional 15% exposure margin on selected stock derivatives from 1 January 2027. It applies where the top 10 clients together hold more than 20% of the market-wide position limit. One report said 22 stocks are affected.",
+      "what_happened": "BSE Clearing Limited, the BSE's clearing corporation, said in a notice on Tuesday that it will impose an additional 15% exposure margin on selected securities in the equity derivatives segment from 1 January 2027, according to reports.\n\nThe extra margin applies to stocks where the top 10 clients together hold more than 20% of the market-wide position limit (MWPL), the maximum number of open futures and options positions allowed in that stock across the market. It starts after December 2026 contracts expire and runs until the January 2027 expiry. The list is reviewed every month using three months of rolling data.\n\nFor stocks that already carry an additional surveillance margin, whichever of the two is higher will apply. Nation Press (IANS) said 22 stocks are on the list; the full list is in an annexure to BSE's circular.",
+      "simple_explanation": "When traders bet on future share prices using futures and options, they must put down a deposit, called a margin, in case their bet goes wrong.\n\nBSE has found that in some stocks, a handful of big traders hold a very large share of all these bets. If those few traders got into trouble at once, it could cause wild price swings.\n\nSo for those stocks, BSE is asking for a bigger deposit. Bigger deposits make it costlier to pile up huge bets, and give a bigger cushion if something goes wrong.",
+      "analogy": "It's like a cricket ground asking for a bigger security deposit from the few groups who have booked most of the seats. If one big group cancels or causes trouble, the ground is better protected.",
+      "why": "Exchanges and their clearing corporations guarantee that every trade will be settled, even if one side can't pay. To do that safely, they collect margins. When positions in a stock are concentrated in a few hands, the risk of a sudden default or sharp price moves is higher, so they ask for more money upfront.\n\nSEBI and the exchanges have been tightening rules on futures and options trading because of concerns about risk and losses among traders.",
+      "implications": {
+        "you": "If you don't trade futures and options, this doesn't affect you. If you invest in shares, mutual funds or SIPs, nothing changes. Traders in the affected stocks will need to keep more money with their broker to hold the same positions.",
+        "markets": "Higher margins can reduce trading volumes in the affected stocks' derivatives, because each position ties up more money. Some big traders may cut their positions.",
+        "economy": "No direct effect on the economy. The aim is to reduce risk in the market system.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "BSE's monthly review of the list, and whether NSE, the bigger derivatives exchange, takes any similar step.",
+      "terms": [
+        "Exposure margin",
+        "Clearing corporation",
+        "Market-wide position limit (MWPL)",
+        "Futures and options",
+        "Derivatives",
+        "Additional surveillance margin",
+        "Concentration risk",
+        "SEBI"
+      ],
+      "explainers": {
+        "like12": "Some people in the stock market make bets on whether a share's price will go up or down in the future. To make these bets, they have to leave some money with the exchange as a safety deposit, in case they lose.\n\nBSE, one of India's two big stock exchanges, noticed that in a few companies' shares, just a handful of people have made most of the bets. That's risky. If they all lost at once, it could cause a big mess.\n\nSo from 1 January, BSE will ask for a bigger safety deposit, 15% extra, for bets on those shares. It's like asking for a bigger deposit when someone borrows a lot of things at once.",
+        "real_life": "Ravi, 34, is an accountant in Ahmedabad. He invests ₹4,000 a month in a mutual fund SIP and also owns a few shares directly. He has never traded futures and options.\n\nFor him, BSE's new rule changes nothing. His SIP, his shares and his demat account work exactly as before.\n\nHis colleague Nikhil trades stock options on the side. If he holds positions in one of the affected stocks, his broker will ask him to keep more money in his trading account from 1 January. That would tie up cash he might otherwise use.\n\nRules on futures and options change often, so Nikhil checks his broker's notices regularly."
+      }
+    },
+    {
+      "id": "transline-technologies-ipo-bid-3-times-on-day-two",
+      "category": "IPOs",
+      "title": "Transline Technologies' IPO is bid about 3.3 times by the evening of day two, ahead of Wednesday's close",
+      "tldr": "The ₹429.07 crore IPO of Transline Technologies received bids for about 3.30 times the shares on offer by 5:05 pm on its second day, HDFC Sky reported. It is entirely an offer for sale, so the company itself gets none of the money. The issue closes on Wednesday 30 December.",
+      "what_happened": "Transline Technologies' initial public offering was subscribed about 3.30 times by 5:05 pm on Tuesday, its second day, HDFC Sky reported. On Monday, the first day, it was bid 1.63 times.\n\nThe ₹429.07 crore issue is entirely an offer for sale of 1.61 crore shares by existing shareholders, so the company will not receive any of the money raised. The price band is ₹252 to ₹265 a share, and investors must bid for at least 56 shares, one lot, which costs ₹14,840 at the top of the band.\n\nThe issue closes on Wednesday 30 December. Share allotment is expected on 31 December, and the shares are scheduled to list on the BSE and NSE on 4 January 2027.",
+      "simple_explanation": "An IPO is when a company first sells its shares to the public. Investors apply for shares, and if more people apply than there are shares, it's 'oversubscribed'.\n\nBy Tuesday evening, investors had asked for more than three times the number of shares on offer. That means many applicants will get fewer shares than they asked for, or none.\n\nIn this case, the shares on sale come from existing owners who are selling part of their holding. The company itself doesn't raise new money.",
+      "analogy": "It's like a popular new restaurant opening with 100 seats and 330 people asking for a table. Most people won't get in, and the ones who do are picked by a lucky draw.",
+      "why": "Investors bid for IPOs hoping the shares will list above the issue price. Demand can also reflect interest in the company's business and how the price compares with similar listed companies.\n\nWhether the sale is an offer for sale or a fresh issue matters: in an offer for sale, the money goes to the selling shareholders, not into growing the company.",
+      "implications": {
+        "you": "If you applied, you'll know on or around 31 December whether you got shares. If you didn't, the blocked money in your bank account is released. A strong subscription does not guarantee a gain on listing day, and IPO shares can fall as well as rise.",
+        "markets": "A busy IPO calendar at year-end shows companies and shareholders still find demand for new shares, even though the main indices are down for 2026.",
+        "economy": "No direct effect on the economy.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "The final subscription figure on Wednesday 30 December, allotment on 31 December, and the listing on 4 January 2027.",
+      "terms": [
+        "IPO",
+        "Subscription",
+        "Offer for sale",
+        "Price band",
+        "Lot size",
+        "Allotment",
+        "Listing",
+        "Oversubscribed"
+      ],
+      "explainers": {
+        "like12": "Sometimes a company lets ordinary people buy its shares for the first time. This is called an IPO. Transline Technologies is doing this right now.\n\nBy Tuesday evening, people had asked for more than three times as many shares as were available. So not everyone who applied will get shares. It's decided by a kind of lucky draw.\n\nHere, the shares being sold belong to people who already own the company. They are selling some of their shares, so the money goes to them, not to the company.\n\nOn 4 January, the shares will start trading on the stock market, and their price could go up or down.",
+        "real_life": "Meena, 27, is a graphic designer in Chennai earning ₹40,000 a month. A friend told her about the Transline IPO, and she applied for one lot of 56 shares at ₹265, which blocked ₹14,840 in her bank account through UPI.\n\nBecause the issue is oversubscribed overall, she may not get any shares. If she doesn't, the ₹14,840 is simply unblocked.\n\nIf she does get shares, their price on listing day on 4 January could be higher or lower than ₹265. She has decided to only use money she won't need soon, so that a fall wouldn't hurt her monthly budget."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Exposure margin",
+    "explanation": "When people trade futures and options, they don't pay the full value of what they're betting on. Instead, they put down a deposit called margin, held by the clearing corporation, which guarantees every trade.\n\nMargin comes in layers. The first part covers normal price swings over a day or two. The exposure margin is an extra layer on top, a cushion for bigger, unexpected moves. Both are set as a percentage of the value of the position.\n\nExchanges can raise margins when they see more risk, for example when prices are very volatile or when a few traders hold a large share of all positions in a stock. Higher margins make it costlier to hold big bets, so traders tend to hold fewer of them.\n\nMargins protect everyone else in the market. If a trader can't cover a loss, the margin they deposited absorbs it first, so the problem doesn't spread to others.",
+    "example": "On 29 December, BSE Clearing said it would charge an additional 15% exposure margin from 1 January 2027 on selected stock derivatives where the top 10 clients hold more than 20% of the market-wide position limit. A trader holding a ₹10 lakh position in one of those stocks would need to keep roughly ₹1.5 lakh more with their broker, on top of the usual margin.",
+    "takeaway": "Exposure margin is an extra safety deposit for futures and options trades. When an exchange raises it, it's signalling that it sees higher risk and wants a bigger cushion."
+  },
+  "quiz": [
+    {
+      "q": "How did the Sensex and Nifty end on Tuesday?",
+      "options": [
+        "Both rose about 1%",
+        "Both fell a little under 0.5%: the Sensex by 337.10 points and the Nifty by 115.80 points",
+        "Both were unchanged",
+        "The market was closed"
+      ],
+      "answer": 1,
+      "why": "The Sensex fell 337.10 points (0.41%) to 82,181.98 and the Nifty 50 fell 115.80 points (0.46%) to 25,274.85."
+    },
+    {
+      "q": "Under the RBI's new rules from 1 January, what must a fraud victim do to be eligible for compensation?",
+      "options": [
+        "Wait 30 days before telling the bank",
+        "Report to the bank and the cyber crime portal or 1930 within five calendar days",
+        "Write to the RBI Governor",
+        "Nothing; compensation is automatic"
+      ],
+      "answer": 1,
+      "why": "Reports on the rules say the fraud must be reported to both the bank and the National Cyber Crime Reporting Portal (or helpline 1930) within five calendar days."
+    },
+    {
+      "q": "Why did oil prices edge up on Tuesday?",
+      "options": [
+        "OPEC+ announced a big output cut",
+        "India raised petrol prices",
+        "Fresh attacks on tankers near the Strait of Hormuz",
+        "The US dollar collapsed"
+      ],
+      "answer": 2,
+      "why": "Reports of new attacks on tankers near the Strait of Hormuz kept fears about Gulf oil supplies alive, and Brent rose to around $90.50."
+    },
+    {
+      "q": "What does BSE's extra 15% exposure margin mean for someone who only invests through mutual fund SIPs?",
+      "options": [
+        "Their SIP amount rises by 15%",
+        "Nothing changes for them",
+        "They must open a trading account",
+        "Their fund units are frozen"
+      ],
+      "answer": 1,
+      "why": "The extra margin applies only to traders holding futures and options in selected stocks. SIPs, mutual funds and ordinary share investments are unaffected."
+    },
+    {
+      "q": "In Transline Technologies' IPO, who receives the money raised?",
+      "options": [
+        "The company, to build new factories",
+        "The government",
+        "Existing shareholders selling their shares, because it's an offer for sale",
+        "SEBI"
+      ],
+      "answer": 2,
+      "why": "The ₹429.07 crore issue is entirely an offer for sale, so the money goes to the selling shareholders, not the company."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 29, 2026: Sensex, Nifty end lower as oil, expiry day weigh",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+    },
+    {
+      "title": "Nation Press (IANS): Sensex sheds 337 points, Nifty below 25,300 as PSU banks drag",
+      "url": "https://www.nationpress.com/business/sensex-slips-337-as-psu-banks-realty-drag"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 29 December 2026: Sensex falls 337 points, Nifty ends lower",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-29-december-2026-sensex-falls-337-points-nifty-ends-lower-as-selling-hits-banking-and-it-stocks/"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Banks, RIL drag Sensex 337 pts lower, Nifty below 25,300",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    },
+    {
+      "title": "HDFC Sky: Sectoral indices today: banks, realty and media decline",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-29-2026-psu-banks-lead-decline"
+    },
+    {
+      "title": "Business Standard: Nifty PSU Bank tanks amid cybersecurity woes",
+      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-tanks-2-amid-cybersecurity-woes-pnb-canara-bank-down-3-126122900468_1.html"
+    },
+    {
+      "title": "Business Today: Bandhan Bank shares fall 3% after lender reports cyber security incident",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bandhan-bank-shares-fall-3-after-lender-reports-cyber-security-incident-heres-what-the-bank-said-576154-2026-12-29"
+    },
+    {
+      "title": "Business Today: Finance Ministry urges state-run banks to strengthen cybersecurity",
+      "url": "https://www.businesstoday.in/technology/news/story/finance-ministry-urges-state-run-banks-to-strengthen-cybersecurity-amid-rising-cyberattacks-576086-2026-12-29"
+    },
+    {
+      "title": "ANI: DFS Secretary asks public sector banks to review cybersecurity preparedness",
+      "url": "https://www.aninews.in/news/business/dfs-secretary-asks-public-sector-banks-to-review-cybersecurity-preparedness-at-highest-level-amid-recent-incidents20261228210404"
+    },
+    {
+      "title": "ANI: Banks report 4.44 lakh digital frauds involving Rs 2,918 crore in three years: Govt",
+      "url": "https://www.aninews.in/news/business/banks-financial-institutions-report-444-lakh-digital-frauds-involving-rs-2918-crore-in-three-years-govt20261229180531/"
+    },
+    {
+      "title": "India.com: RBI's new fraud framework from January 1: what you can claim",
+      "url": "https://www.india.com/business/rbis-new-fraud-framework-from-january-1-what-you-can-claim-if-you-lose-money-in-a-cyber-fraud-8556262/"
+    },
+    {
+      "title": "Zee Business: Lost money in digital banking fraud? Compensation under RBI's new rules",
+      "url": "https://www.zeebiz.com/personal-finance/banking/news-lost-money-in-digital-banking-fraud-check-if-you-can-get-compensation-under-rbis-new-rules-407829"
+    },
+    {
+      "title": "The420: RBI revised digital fraud rules to take effect on January 1, 2027",
+      "url": "https://the420.in/rbi-revised-digital-fraud-rules-and-compensation-mechanism-to-take-effect-on-january-1-2027/"
+    },
+    {
+      "title": "Garowe Online: Brent climbs above $91 as Hormuz vessel attacks keep supply fears alive",
+      "url": "https://www.garoweonline.com/en/business/markets/brent-climbs-above-91-as-hormuz-vessel-attacks-keep-supply-fears-alive"
+    },
+    {
+      "title": "The Company Chronicle: Two tankers hit in Hormuz, yet March Brent is up just 0.2%",
+      "url": "https://thecompanychronicle.com/story/oil-brent-steady-hormuz-tanker-strikes-december-29-2026"
+    },
+    {
+      "title": "Greenwich Time (AP): How major US stock indexes fared Monday 12/28/2026",
+      "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+    },
+    {
+      "title": "The Tribune: BSE to levy 15% additional margin on select equity derivatives from January 1",
+      "url": "https://www.tribuneindia.com/news/bse-clearing-limited/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1"
+    },
+    {
+      "title": "Nation Press: BSE to levy 15% extra margin on 22 F&O stocks from 1 January",
+      "url": "https://www.nationpress.com/business/bse-slaps-15percent-extra-margin-on-22-fando-stocks"
+    },
+    {
+      "title": "HDFC Sky: Transline Technologies IPO subscription status day 2: subscribed 3.30x",
+      "url": "https://hdfcsky.com/news/transline-technologies-ipo-subscription-status-day-2-issue-subscribed-3-30-times"
+    },
+    {
+      "title": "Quantsapp: FII DII data (28 December)",
+      "url": "https://www.quantsapp.com/fii-dii"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Additional surveillance margin",
+      "definition": "An extra margin the exchanges charge on shares showing unusual price moves or risk, under their surveillance rules.",
+      "more": "Stock exchanges watch for shares whose prices or trading look unusual, for example very sharp swings or heavy concentration among a few traders. For such shares, they can demand an additional surveillance margin, so traders must put down more money to buy or hold them. This discourages speculation and protects the system. It's like a shop asking for a bigger deposit on items that are often returned damaged. In the news, you'll read that a stock has been put under the ASM framework or had its surveillance margin raised. The lists and rates are reviewed regularly."
+    },
+    {
+      "term": "Allotment",
+      "definition": "The step after an IPO closes, when the company decides who gets shares and how many.",
+      "more": "If an IPO receives more bids than shares, not everyone gets what they asked for. Retail investors are usually given shares by a computerised lottery, with each lucky applicant getting at least one lot. If an IPO is not fully subscribed, everyone who applied gets shares. Money for unsuccessful bids, which was only blocked, is released back to the bank account. It's like a housing lottery for flats: you apply, wait for the draw and then learn if you got one. News reports give the allotment date so applicants know when to check."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Clearing corporation",
+      "definition": "An organisation linked to a stock exchange that makes sure every trade is settled, collecting money and shares from each side.",
+      "more": "When you buy a share, you don't know who sold it. The clearing corporation steps in the middle, guaranteeing that the buyer gets the shares and the seller gets paid, even if one side fails to pay. To protect itself, it collects margins from traders. In India, NSE Clearing and BSE Clearing (formerly Indian Clearing Corporation) do this job. It's like an escrow agent in a property deal who holds the money until both sides have done their part. In the news, you'll see clearing corporations announcing margin changes or new risk rules."
+    },
+    {
+      "term": "Concentration risk",
+      "definition": "The danger of having too much money tied up in one company, sector or country, so a single shock hurts a lot.",
+      "more": "Concentration risk is the opposite of spreading your eggs across many baskets. If most of an investor's money sits in one area, a bad turn there can cause big losses. Some Asian markets, such as South Korea and Taiwan, are heavily weighted towards a few chip companies that depend on the artificial intelligence boom. When AI shares fall, those whole markets fall hard. A household that keeps all its savings in one cooperative bank faces the same kind of risk. Global funds reduce this risk by spreading money across countries, which can mean more money flowing to India."
+    },
+    {
+      "term": "Cybersecurity incident",
+      "definition": "Any attempt, successful or not, by outsiders to break into a company's computer systems, steal data or misuse customer accounts.",
+      "more": "A cybersecurity incident can range from a failed hacking attempt to stolen passwords or money moved out of accounts. Banks are frequent targets because they hold money and personal data. When one happens, a bank may switch off some online services while it investigates, much like a housing society shutting the main gate after a break-in attempt until the guards have checked every floor. Listed companies must tell the stock exchanges about serious incidents, and the RBI expects banks to report them quickly. In the news you'll see words like 'suspected compromise', 'breach' or 'no material impact'."
+    },
+    {
+      "term": "Department of Financial Services (DFS)",
+      "definition": "The part of the finance ministry that oversees government-owned banks, insurers and financial schemes.",
+      "more": "The Department of Financial Services is a department of the Union finance ministry. It looks after public sector banks, government-owned insurance companies and schemes such as Jan Dhan accounts. Because the government is the main owner of public sector banks, the DFS often calls meetings with their heads to review performance or push priorities, like lending to small businesses or cybersecurity. Think of it as the owner's office for the government's banks. In the news, you'll see it when the DFS secretary meets bank chiefs, issues instructions or reviews schemes. It is separate from the RBI, which regulates all banks."
+    },
+    {
+      "term": "Derivatives",
+      "definition": "Contracts, such as futures and options, whose value depends on the price of something else.",
+      "more": "A derivative is a contract based on an underlying asset, like a share, an index or gold. Futures are agreements to buy or sell at a set price on a future date; options give the right, but not the obligation, to do so. They are used to protect against price swings, and also for speculation. SEBI has warned that most individual traders lose money in futures and options. It's like booking a wedding hall's price today for a date months away."
+    },
+    {
+      "term": "Exporter",
+      "definition": "A company that sells its goods or services to buyers in other countries.",
+      "more": "An exporter earns money from customers abroad, usually in foreign currency like US dollars, and changes it into rupees. Indian exporters include garment makers in Tiruppur, gem polishers in Surat, IT companies in Bengaluru and drug makers in Hyderabad. When another country cuts its tariffs on Indian goods, exporters can price their products more competitively there. It's like a Diwali sweet shop getting permission to sell in a neighbouring city without paying a toll. A weaker rupee also helps exporters, because each dollar earned converts into more rupees."
+    },
+    {
+      "term": "Exposure margin",
+      "definition": "An extra deposit, on top of the basic margin, that traders must keep to hold futures and options positions.",
+      "more": "When you trade futures or options, the clearing corporation asks for a deposit called margin to cover possible losses. The basic part covers normal price moves; the exposure margin is an additional cushion for bigger, unexpected swings. It is usually set as a percentage of the value of the position. It's like a landlord asking for one month's rent as a deposit and then an extra amount for a tenant who brings heavy furniture. In the news, you'll read that an exchange has raised or imposed additional exposure margin on certain stocks when it sees higher risk."
+    },
+    {
+      "term": "Fed minutes",
+      "definition": "The detailed written record of a US Federal Reserve rate-setting meeting, released about three weeks later.",
+      "more": "When the Fed announces a decision, it gives only a short statement and a press conference. About three weeks later it publishes the minutes, which summarise what the officials discussed, how many worried about inflation and what they thought might come next. Traders read them for hints about future interest rates. It's like reading the full notes of a family meeting after hearing only the final decision: you learn who argued for what. India's RBI publishes similar minutes for its Monetary Policy Committee. Hawkish minutes can push the dollar up and weigh on shares."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Financial year",
+      "definition": "The 12-month period used for accounts and budgets; in India it runs from 1 April to 31 March.",
+      "more": "Companies, the government and taxpayers in India keep their accounts for a financial year, also called a fiscal year, that starts on 1 April and ends on 31 March. So the current financial year, written as FY27 or 2026-27, ends on 31 March 2027. Your income tax return is filed for a financial year too. It is a bit like a school's academic year, which does not match the calendar year. News reports use it for things like 'the rupee's fall this financial year' or 'company profits in the first half of the financial year'."
+    },
+    {
+      "term": "Futures and options",
+      "definition": "Contracts whose value depends on the price of a share or index. They are used for hedging and for short-term betting on price moves. Often called F&O.",
+      "more": "A future is an agreement to buy or sell at a fixed price on a later date. An option gives the right, but not the duty, to buy or sell at a set price. Because you only put down a small amount to control a large position, gains and losses can be big and fast. It's like paying a small token amount to book a flat at today's price: if prices rise, the booking becomes valuable; if they fall, you can lose the token. SEBI studies have found that most individual F&O traders lose money."
+    },
+    {
+      "term": "Hang Seng",
+      "definition": "Hong Kong's main stock market index, which tracks large companies listed there, including many big Chinese firms.",
+      "more": "The Hang Seng is to Hong Kong what the Sensex is to India. Because it includes many large Chinese technology and property companies, it is often read as a gauge of investor mood about China. Indian market reports list it with Japan's Nikkei and South Korea's Kospi under 'Asian cues', since a big fall across Asia in the morning often makes Indian investors cautious too. Like any index, its percentage change matters more than its points."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Liquidity",
+      "definition": "How much money is easily available in the financial system, or how easily something can be bought or sold without moving its price.",
+      "more": "Liquidity has two common meanings in the news. In banking, it means how much spare cash banks have to lend; when liquidity is 'tight', loans can become costlier. In markets, it means how easily you can buy or sell. A big company's shares are liquid because there are always buyers and sellers. Think of a busy vegetable market versus a single stall in a quiet lane: in the busy market you can sell quickly at a fair price. When analysts mention a 'lack of liquidity', they mean less money flowing in to support prices."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Lot size",
+      "definition": "The minimum number of shares you must apply for in an IPO. You can apply only in multiples of it.",
+      "more": "IPO shares are sold in fixed bundles called lots. If the lot size is 49 shares, you must apply for 49, 98, 147 and so on, not 10 or 60. The smallest application therefore costs the lot size multiplied by the price: at ₹305, one lot of 49 shares costs ₹14,945. It's like a shop selling eggs only by the tray, not singly. News reports mention the lot size so readers know the minimum amount needed to apply."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Market-wide position limit (MWPL)",
+      "definition": "The maximum number of open futures and options positions allowed in a stock across all traders in the market.",
+      "more": "To stop any stock's derivatives from getting too crowded, exchanges set a ceiling on the total open positions across the whole market, called the market-wide position limit. It is based on how many shares of the company are freely traded. If open positions cross 95% of the limit, the stock enters a 'ban period', when traders can only reduce positions, not add new ones. It's like a hall with a fire safety limit on how many people can be inside. In the news, you'll see stocks entering or leaving the F&O ban list because of MWPL."
+    },
+    {
+      "term": "Monthly expiry",
+      "definition": "The last trading day of the month for a batch of futures and options contracts, when they are settled.",
+      "more": "Futures and options are contracts that let traders bet on where an index or share will be on a set date. Each month's main batch of contracts ends on a fixed day, called monthly expiry. On that day, traders close their bets or move them to next month's contracts. That can mean lots of buying and selling, and sudden swings in prices, especially in the last hour. It's like the last day of a sale, when everyone rushes to settle up. News reports often say 'volatile trade on expiry day' to explain jumpy moves that may not reflect any real news."
+    },
+    {
+      "term": "National Cyber Crime Reporting Portal",
+      "definition": "The government website, cybercrime.gov.in, for reporting online fraud and cyber crimes; the 1930 helpline does the same by phone.",
+      "more": "The National Cyber Crime Reporting Portal is run by the Ministry of Home Affairs. Anyone who is a victim of online fraud, such as UPI scams, card fraud or fake calls, can file a complaint there, or call the 1930 helpline. Reporting quickly helps because police and banks can sometimes freeze money before fraudsters move it. It's like calling the police control room right after a theft rather than a week later. In the news, it comes up in stories about rising digital fraud, and the RBI's new compensation rules require victims to report there within five calendar days."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Bank",
+      "definition": "An index of the biggest banks listed on the NSE. People also call it Bank Nifty.",
+      "more": "The Nifty Bank index tracks around a dozen of India's largest listed banks, both private and government-owned, weighted by size. Because banks such as HDFC Bank and ICICI Bank are huge, this index is closely watched as a reading of how investors feel about lending and the economy. Think of it as the 'banking class' report card inside the wider school. News reports often quote it next to the Sensex and Nifty, for example 'Bank Nifty fell below 55,000', because banks make up a large slice of both headline indices."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Nifty PSU Bank",
+      "definition": "An NSE index that tracks the share prices of 12 government-owned banks, such as SBI, Punjab National Bank and Canara Bank.",
+      "more": "The Nifty PSU Bank index adds up the share prices of the biggest listed banks in which the government owns a majority stake. Because these banks share the same owner and many of the same rules, news that affects one often moves all of them together, like this week's Supreme Court pension ruling. Think of it as a single report card for a whole family of government banks. When reporters say 'PSU banks dragged the market', they usually mean this index fell sharply. It is one of the most volatile sector indices on the NSE."
+    },
+    {
+      "term": "Nikkei 225",
+      "definition": "Japan's best-known stock market index, made up of 225 large companies.",
+      "more": "The Nikkei 225 tracks 225 big companies listed in Tokyo, including carmakers, electronics firms and chip-equipment makers. As one of Asia's biggest markets, Japan's moves often set the tone for the region in the morning, before Indian markets open. It's like the weather in the next town: if a storm hits there, you may see clouds soon. Indian news reports often mention the Nikkei when they describe 'Asian cues' at the start of the day."
+    },
+    {
+      "term": "Offer for sale",
+      "definition": "The part of an IPO where existing shareholders sell some of their own shares to the public. The company itself gets no money from this part.",
+      "more": "An IPO can have two parts. In the 'fresh issue', the company creates new shares and keeps the money to spend on its business. In the 'offer for sale' (OFS), existing owners, such as founders or early investors, sell shares they already hold, and the money goes to them. Investors read this split closely: a large OFS can mean early backers want to cash out. It's like the difference between a shop owner raising money to open a new branch, and a partner selling their stake in the existing shop."
+    },
+    {
+      "term": "Oil tanker",
+      "definition": "A large ship built to carry crude oil or fuel across the sea.",
+      "more": "Most of the world's oil travels by sea in tankers. The biggest can carry around two million barrels at once. Many tankers leave the Persian Gulf through the narrow Strait of Hormuz, so attacks or threats there can quickly raise oil prices. Insurance for ships in danger zones also gets costlier, adding to the cost of oil. It's like trucks carrying vegetables to a city market: if the main highway becomes unsafe, fewer trucks arrive and prices in the market go up."
+    },
+    {
+      "term": "Oversubscribed",
+      "definition": "When investors apply for more shares in an IPO than are on offer.",
+      "more": "If a company offers 1 crore shares and investors apply for 3 crore, the issue is oversubscribed three times. Then not everyone gets what they asked for: small investors are usually chosen by a lottery, and big investors get a proportion of their bids. It's like more students applying for a college than there are seats. In the news, you'll see subscription figures like 'subscribed 3.3 times'. Heavy oversubscription shows strong demand, but it does not guarantee that the share price will rise after listing."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Payments bank",
+      "definition": "A limited type of bank that can accept small deposits and handle payments, but cannot give loans.",
+      "more": "Payments banks were created in India to bring basic banking to more people. They can open savings accounts up to a deposit limit, issue debit cards and handle money transfers, but they are not allowed to lend. Airtel Payments Bank and India Post Payments Bank are examples. Think of a post office counter that accepts and sends money but does not hand out loans. Paytm Payments Bank was one, until the RBI stopped it from taking new customers and later cancelled its licence. In the news, payments banks come up mostly around rules and licences."
+    },
+    {
+      "term": "Price band",
+      "definition": "The range of prices, from lowest to highest, within which investors can bid for shares in an IPO.",
+      "more": "Before an IPO opens, the company announces a price band, such as ₹290–305 per share. Investors bid for shares at a price inside that range. Once bidding closes, the company fixes the final issue price, usually at the top of the band if demand is strong. It's like a seller saying a used bike will go for somewhere between ₹29,000 and ₹30,500 depending on interest. Most small investors simply bid at the top price (called the 'cut-off') to improve their chance of getting shares."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "RBI",
+      "definition": "The Reserve Bank of India, the country's central bank. It sets interest rates, regulates banks and manages the rupee.",
+      "more": "The RBI is like the bank of all banks. It decides the repo rate, the interest rate at which banks borrow from it, which shapes the rates on your home loan EMI and fixed deposit. It also supervises banks, prints currency notes, manages India's foreign exchange reserves and steps in when the rupee moves too sharply. It runs markets for government bonds and money markets too. When the RBI changes a rule, it usually issues a circular on its website, so a 'circular' shared on WhatsApp should be checked there."
+    },
+    {
+      "term": "Regulation 30",
+      "definition": "The SEBI rule that makes listed companies quickly tell the stock exchanges about important events that could affect their share price.",
+      "more": "Regulation 30 is part of SEBI's listing rules (called LODR). It lists events a listed company must disclose promptly, such as big orders, mergers, fraud, top-level resignations and cyber incidents. The idea is fairness: every investor, big or small, should learn important news at the same time, from the company itself, rather than through rumours. It's like a school notice board where the principal must pin every important announcement for all students, not just whisper it to a few. News reports often say a company 'disclosed under Regulation 30' or 'informed the exchanges'."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Safe haven",
+      "definition": "An investment people buy in uncertain times because they expect it to hold its value, such as gold.",
+      "more": "When people are worried, about war, inflation or a crisis, they often move money into things they trust to keep their value. Gold is the classic safe haven, especially in India, where families have kept gold for generations. US government bonds and the US dollar are also seen as safe havens. But a safe haven can still fall in price. When interest rates rise, for example, investors can earn a good return on safe bonds instead, and gold, which pays no interest, can become less attractive."
+    },
+    {
+      "term": "SEBI",
+      "definition": "The Securities and Exchange Board of India, the regulator of India's stock markets.",
+      "more": "SEBI makes and enforces the rules for stock exchanges, brokers, mutual funds, listed companies and IPOs. Its job is to protect investors and keep markets fair. It can fine companies, ban traders and change how trading or account-opening works. Think of it as the umpire in a cricket match: it doesn't play, but it makes sure everyone follows the rules. SEBI announces changes through documents called circulars, and news reports usually explain who is affected and from when."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "UPI",
+      "definition": "Unified Payments Interface: India's system for instant phone-to-phone payments, used by apps like PhonePe, Google Pay and Paytm.",
+      "more": "UPI lets you send money from your bank account in seconds by scanning a QR code or entering a phone number or UPI ID. It runs on computers, not branch staff, so it usually keeps working on bank holidays and strike days. It is run by the National Payments Corporation of India. Think of it as a digital counter that never closes, unlike the cashier's window at a branch. News reports often say 'UPI, ATMs and net banking will work as usual' when a bank strike or holiday is announced."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Year-to-date",
+      "definition": "The period from 1 January of this year up to today. A 'year-to-date loss' compares today's level with the start of the year.",
+      "more": "Year-to-date, often written YTD, measures change from the first trading day of the calendar year to now. If the Nifty is down 1.5% year-to-date, it means it is 1.5% lower than where it began in January. It is like checking how much your weight has changed since New Year's Day, rather than since last week. News reports use it to give a longer view than daily moves. Note that India's financial year starts in April, so 'year-to-date' in market news usually means the calendar year unless stated otherwise."
+    },
+    {
+      "term": "Zero liability",
+      "definition": "A rule that a customer loses nothing from a fraudulent transaction and gets the full amount back.",
+      "more": "Zero liability means the customer does not have to bear any loss from an unauthorised transaction: the bank must return the money. Under RBI rules, this applies, for example, when a fraud happens because of the bank's own lapse, such as a security breach or system fault, and in some other cases if the customer reports it quickly. It's like a courier company paying in full when a parcel is lost in its own warehouse. In the news, you'll see it in stories about banking fraud rules and customer protection. The exact conditions are set by the RBI and can change, so check the latest rules."
+    }
+  ]
+}
