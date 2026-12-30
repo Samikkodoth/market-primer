@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-30",
+  "session_label": "Wednesday 30 December 2026",
+  "prepared_for": "Read tonight or before Thursday's open",
+  "headline": "The Sensex fell 636 points to 81,546 and the Nifty ended at 25,079 as an early rally on cheaper oil faded into broad selling; Japan's SMBC plans to raise its Yes Bank stake to about 62% with up to ₹53,180 crore, and Patanjali Foods slumped on buyback doubts.",
+  "mood": "Nervous",
+  "mood_note": "A second day of losses, and a frustrating one: the market rose almost 1% in the morning, then reversed. Smaller companies fell about 2%, most sectors closed lower, and the Nifty is now just above 25,000 with one session left in the year.",
+  "reading_minutes": 14,
+  "since_yesterday": [
+    "Tuesday's provisional flow figures: foreign investors bought a net ₹4,731 crore of Indian shares and domestic institutions sold a net ₹2,094 crore, a second day of foreign buying.",
+    "We said to watch whether the Nifty held 25,000. It broke below 25,200 but closed just above, at 25,078.65 (story 1).",
+    "Monday's reports that SMBC might raise its stake in Yes Bank turned into a formal plan on Wednesday (story 2), and the run of cyber incidents at financial firms continued, this time at Jio Payments Bank (story 3)."
+  ],
+  "one_minute": [
+    "The Sensex fell 635.56 points (0.77%) to 81,546.42 and the Nifty 50 lost 196.20 points (0.78%) to 25,078.65, after rising about 0.9% early. Metal, FMCG and financial shares led the fall; the Nifty Smallcap 100 lost 1.94%.",
+    "Japan's SMBC plans to invest up to ₹53,180 crore in Yes Bank at ₹22.10 a share, raising its stake from 24.9% to about 62%, subject to regulatory approvals.",
+    "Jio Financial shares hit a 52-week low after a cyber incident at a vendor system used by Jio Payments Bank; the company says it has no material impact.",
+    "Patanjali Foods shares fell as much as 26% on doubts over its ₹965 crore buyback; its board meets on 4 January 2027.",
+    "Brent fell to around $87 a barrel, while the rupee slipped 5 paise to about 93.68 a dollar. Transline Technologies' IPO closed about 12.2 times subscribed."
+  ],
+  "big_picture": "Wednesday looked like a good day at first. Oil prices fell on hopes that the US and Iran might talk directly, and the market rose almost 1% in the morning. By the afternoon, though, sellers were in control, and both main indices ended down about 0.8%, their second fall in a row.\n\nThe selling was wide, hitting metal companies, consumer goods makers and lenders, and smaller companies fell hardest. Thin holiday trading made the swing sharper. Analysts also pointed to high US interest rates and bond yields, which make it harder for India to attract foreign money.\n\nThe biggest company news was a planned deal that would put Japan's SMBC in charge of Yes Bank with a large injection of fresh capital. Meanwhile, another cyber incident, at Jio Payments Bank, kept financial shares under pressure.\n\nThursday is the last trading day of 2026. The Sensex and Nifty are down about 4% for the year, on course for their first annual loss in 11 years.",
+  "chain": [
+    {
+      "label": "Oil falls in the morning",
+      "note": "Brent drops about 2.4% to around $87 on hopes of US–Iran talks and higher US stockpiles."
+    },
+    {
+      "label": "Early rally",
+      "note": "Sensex touches 82,940.27 and the Nifty 25,496.30, up about 0.9%."
+    },
+    {
+      "label": "Selling spreads",
+      "note": "Metal, FMCG and financial shares fall; a cyber incident at Jio Payments Bank adds to worries about lenders."
+    },
+    {
+      "label": "Thin trade, sharp reversal",
+      "note": "Year-end holiday trading and caution ahead of US Fed minutes amplify the fall."
+    },
+    {
+      "label": "Lower close",
+      "note": "Sensex ends 635.56 points down at 81,546.42; Nifty closes at 25,078.65, just above 25,000."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "81,546.42",
+      "change": "-635.56 (-0.77%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,078.65",
+      "change": "-196.20 (-0.78%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "-0.87%",
+      "direction": "down",
+      "what_it_is": "Tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "-1.94%",
+      "direction": "down",
+      "what_it_is": "Tracks 100 smaller companies."
+    },
+    {
+      "name": "Nifty Metal",
+      "value": "",
+      "change": "-2.24%",
+      "direction": "down",
+      "what_it_is": "Tracks steel, aluminium and other metal companies."
+    },
+    {
+      "name": "India VIX",
+      "value": "13.39",
+      "change": "about +2.2%",
+      "direction": "up",
+      "what_it_is": "A measure of how much traders expect the Nifty to swing. Higher means more nervousness."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "about 93.68",
+      "change": "5 paise weaker",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $87",
+      "change": "about -2.4%",
+      "direction": "down",
+      "what_it_is": "The global benchmark price for a barrel of oil."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-falls-636-nifty-ends-at-25079-metals-financials-drag",
+      "category": "Stock market",
+      "title": "Sensex falls 636 points to 81,546 and the Nifty ends at 25,079 as an early rally fades; metal, FMCG and financial shares drag and smallcaps fall about 2%",
+      "tldr": "The Sensex lost 635.56 points (0.77%) to 81,546.42 and the Nifty 50 fell 196.20 points (0.78%) to 25,078.65, a second day of losses. Both indices had risen about 0.9% in the morning as oil prices fell, but selling in metal, FMCG and financial shares wiped out the gains. Smaller company shares fell harder, and the Nifty finished just above 25,000.",
+      "what_happened": "The Sensex closed at 81,546.42, down 635.56 points or 0.77%, and the Nifty 50 closed at 25,078.65, down 196.20 points or 0.78%, according to Business Today and Nation Press (IANS). It was a sharp turnaround: early in the day the Sensex touched 82,940.27 and the Nifty 25,496.30, so the Sensex ended about 1,394 points below its high.\n\nMost sectors fell. Marketcalls' data show Nifty Metal down 2.24%, Nifty FMCG down 1.81% and Nifty Financial Services down 1.46%. Realty shares were the main bright spot, and HDFC Sky said 15 of 16 major sector indices ended lower.\n\nAmong Nifty 50 shares, BSE Ltd (the company that runs the Bombay Stock Exchange) fell about 6.3%, Shriram Finance about 4.1%, Tata Consumer Products about 3.5% and Hindalco about 3%, according to Marketcalls. HDFC Bank, down about 2%, was one of the biggest drags because it is so large. Power Grid, UltraTech Cement and Bajaj Finance were among the few gainers.\n\nSmaller companies fell more: the Nifty Midcap 100 lost 0.87% and the Nifty Smallcap 100 1.94%. India VIX, a gauge of expected swings, rose about 2.2% to 13.39.\n\nWith one session left in 2026, HDFC Sky says the Sensex is down about 4.3% and the Nifty about 4% for the year.",
+      "simple_explanation": "The day started well and ended badly. In the morning, oil prices dropped, which is usually good news for India, and the market rose almost 1%. By the afternoon, sellers had taken over and the indices closed lower than where they started.\n\nThe selling was wide. Metal companies fell because world metal prices weakened. Food and household goods companies and lenders also fell. Smaller companies were hit hardest.\n\nIt's the last week of the year, when many big investors are on holiday and fewer shares change hands. With fewer buyers around, a wave of selling can push prices further than usual.",
+      "analogy": "It's like a cricket team that races to 50 without loss in the first few overs, then loses a cluster of wickets after lunch and ends the day behind where it began.",
+      "why": "Analysts quoted by Business Today pointed to year-end adjustments by big investors, weak appetite for risk, worries about foreign money flows, stubborn US inflation and rising US bond yields. Higher US yields shrink the gap between what investors earn in the US and in India, which can make India less attractive to foreign funds.\n\nVinod Nair of Geojit said investors were cautious ahead of the minutes of the US Federal Reserve's last meeting, due after Indian markets closed. HDFC Sky linked the metal fall to weaker global metal prices and expectations of surplus supply next year.\n\nThin year-end trading made the reversal sharper, several reports said.",
+      "implications": {
+        "you": "If you invest through a SIP in a Nifty index fund, today's 0.78% fall means a ₹1 lakh holding is worth about ₹780 less than on Tuesday. If you own a smallcap fund, the fall was likely bigger. For anyone investing for years, a day like this makes little difference.",
+        "markets": "Vatsal Bhuva of LKP Securities said the Nifty broke a support level at 25,200. He sees support at 25,000–24,950 and then 24,700–24,800, with resistance at 25,250 and 25,500, and said a decisive move above 25,650 would be needed for a more positive view.",
+        "economy": "One day's fall has no direct effect on jobs or growth. A losing year for shares mostly reflects high global interest rates and oil prices, which matter more for the economy than the index level.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Thursday 31 December is the last trading day of 2026: watch whether the Nifty holds 25,000. The US Federal Reserve's meeting minutes come out late on Wednesday night, India time. The government is expected to announce interest rates on PPF and other small savings schemes for January–March 2027 on Thursday; PPF currently pays 7.1%.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Intraday",
+        "Nifty Metal",
+        "Nifty FMCG",
+        "Nifty Financial Services",
+        "Nifty Realty",
+        "Heavyweight stock",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "India VIX",
+        "Year-to-date",
+        "US Treasury yield",
+        "Fed minutes",
+        "Thin trading",
+        "Support and resistance",
+        "Index fund",
+        "SIP",
+        "Small savings schemes",
+        "PPF"
+      ],
+      "explainers": {
+        "like12": "Imagine a class running race where everyone sprints off fast, then gets tired halfway and finishes slower than expected. That's what the market did today.\n\nIn the morning, oil got cheaper. India buys most of its oil from abroad, so cheaper oil is good news, and share prices rose. But by afternoon, lots of people were selling shares, especially in companies that make metals like steel and aluminium, companies that make soaps and snacks, and lenders.\n\nIt's the last week of the year and many big investors are on holiday. When fewer people are buying, even a normal amount of selling pushes prices down further.\n\nSo the scoreboards, the Sensex and Nifty, ended a little lower than yesterday.",
+        "real_life": "Rohit, 34, is an accountant in Lucknow earning ₹70,000 a month. He has two SIPs: ₹4,000 a month into a Nifty 50 index fund, now worth about ₹2.5 lakh, and ₹2,000 into a smallcap fund, worth about ₹1 lakh.\n\nToday his index fund dropped by about ₹1,950, in line with the Nifty's 0.78% fall. His smallcap fund probably fell more, around ₹2,000 if it moved like the smallcap index.\n\nThat's roughly ₹4,000 in one day, which feels unpleasant. But his SIPs keep buying each month, and lower prices mean the next instalment buys more units.\n\nWhat matters more for Rohit is whether his funds suit his goals over five or ten years, not one day's move."
+      }
+    },
+    {
+      "id": "smbc-to-raise-yes-bank-stake-to-62-percent-53180-crore",
+      "category": "Banking",
+      "title": "Japan's SMBC plans to raise its Yes Bank stake from 24.9% to about 62% and put in up to ₹53,180 crore of fresh money, becoming the bank's promoter",
+      "tldr": "Yes Bank's board has approved a plan for Japan's Sumitomo Mitsui Banking Corporation (SMBC) to invest up to ₹53,180 crore in new Yes Bank shares at ₹22.10 each, lifting its stake to about 62%. SMBC will also merge its four Indian branches into Yes Bank and make an open offer to other shareholders. The deal still needs several regulatory approvals.",
+      "what_happened": "On Wednesday, Yes Bank said SMBC will invest up to ₹53,180 crore (about $5.7 billion) of fresh equity capital, buying new shares at ₹22.10 each, Nation Press (IANS) reported. That price is 1.30 times Yes Bank's book value as of 30 September 2026. SMBC's stake would rise from 24.9% to about 62%, and it would become the bank's promoter.\n\nUnder a scheme of amalgamation, SMBC's four branches in India will also be merged into Yes Bank, with Yes Bank issuing 757.8 crore shares to SMBC in return. Including this, the total deal is worth up to ₹69,928 crore (about $7.5 billion).\n\nSMBC will make an open offer to buy up to 26% of the enlarged bank from other shareholders at ₹22.10 a share, subject to regulations. Yes Bank's net worth would rise, on paper, from ₹53,268 crore to about ₹1.2 lakh crore, and the bank expects to become India's fifth-largest private bank by assets.\n\nReports say approvals are needed from the Competition Commission of India, the central government (for a foreign stake of up to 74%), SEBI and Japan's Financial Services Agency. Yes Bank shares rose about 1.6%, Kotak Neo reported. On Monday they had jumped on reports that SMBC might raise its stake.",
+      "simple_explanation": "Yes Bank nearly collapsed in 2020 and was rescued by a group of Indian banks led by SBI. In 2025, SMBC, one of Japan's biggest banks, bought a large stake, which now stands at 24.9%.\n\nNow SMBC wants to take charge. It will pour in a large amount of new money, which makes the bank much stronger financially, and own nearly two-thirds of it.\n\nMore capital means Yes Bank can lend more and absorb losses more easily. Shareholders who don't sell will own a smaller share of a much bigger bank.",
+      "analogy": "It's like a business partner who already owns a quarter of your restaurant offering to put in a lot more money to open new branches, in return for becoming the main owner.",
+      "why": "Banks need capital, their own money, to grow their loans safely. A large fresh infusion lets Yes Bank expand without worrying about its cushion against losses.\n\nFor SMBC, it's a way to build a big presence in India's fast-growing banking market quickly, rather than slowly expanding its own four branches.\n\nThe price, ₹22.10 a share, sets a reference point for the open offer to other shareholders, which is required under SEBI's takeover rules when someone buys a large stake.",
+      "implications": {
+        "you": "If you have a savings account, FD or loan with Yes Bank, nothing changes now. Your account, deposits and EMIs continue as before. If you own Yes Bank shares, you may be able to sell some to SMBC in the open offer at ₹22.10, once it's formally launched.",
+        "markets": "This would be one of the largest foreign investments in an Indian bank. Analysts will watch the approval process, which reports say depends on several regulators, and how the new shares affect earnings per share.",
+        "economy": "A large foreign investment in an Indian bank brings in dollars and adds lending capacity. It also shows that foreign banks are willing to commit big sums to India's banking sector.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Watch for approvals from the CCI, the government, SEBI and Japan's regulator, and for the formal open offer document, which will set out dates and terms.",
+      "terms": [
+        "Promoter",
+        "Stake",
+        "Book value",
+        "Amalgamation",
+        "Open offer",
+        "Net worth",
+        "Private bank",
+        "Competition Commission of India (CCI)",
+        "SEBI",
+        "Dilution",
+        "Controlling stake"
+      ],
+      "explainers": {
+        "like12": "Imagine your school canteen is run by a few owners. A few years ago it nearly shut down, and some neighbours chipped in to keep it running. Then a big company from Japan bought a quarter of it.\n\nNow that Japanese company wants to put in a huge pile of new money, enough to own about two-thirds of the canteen and become the main boss. With more money, the canteen can serve more students and survive a bad month more easily.\n\nThe canteen here is Yes Bank, and the Japanese company is a bank called SMBC. Before it can happen, several government rule-makers in India and Japan have to say yes.\n\nPeople who keep their pocket money at the canteen don't lose anything.",
+        "real_life": "Ankita, 31, is a nurse in Navi Mumbai earning ₹45,000 a month. Her salary account and a ₹1.5 lakh FD are with Yes Bank, and she bought 2,000 Yes Bank shares a few years ago.\n\nFor her accounts, nothing changes: her FD keeps earning the same rate and her debit card works as usual. A stronger bank with more capital is, if anything, reassuring.\n\nFor her shares, SMBC's open offer means she may get a chance to sell some at ₹22.10 each, once the offer formally opens and if she wants to. Or she can keep them.\n\nShe doesn't need to do anything now. When the open offer is launched, details will be published by the bank."
+      }
+    },
+    {
+      "id": "jio-financial-hits-52-week-low-after-jio-payments-bank-cyber-incident",
+      "category": "Banking",
+      "title": "Jio Financial Services shares hit a 52-week low after its payments bank unit discloses a cyber incident at a vendor system",
+      "tldr": "Jio Financial Services said a cyber incident hit a vendor system that Jio Payments Bank uses to manage its business correspondent network, and it was identified on 19 December. The company said it shut the system within 32 minutes, has completed its investigation and repairs, and sees no material impact. Its shares fell as much as about 4% to a 52-week low.",
+      "what_happened": "In a regulatory filing, Jio Financial Services said a cyber incident had affected a vendor's system used to manage Jio Payments Bank's business correspondent network. The incident was identified on 19 December 2026 and reported to CERT-In and to the RBI's cyber security unit, according to Upstox and Business Today.\n\nThe company said the affected system was shut down within 32 minutes of detection, and that a forensic investigation, root cause analysis and fixes have all been completed. It said the incident has no material impact on Jio Financial Services.\n\nSome media reports have said about ₹3.63 crore was stolen, but the company has not confirmed or disclosed any amount.\n\nJio Financial shares fell as much as about 4% to ₹194.40, a 52-week low, Upstox reported. The stock has fallen about 34% since the start of the year.\n\nThis follows a string of cyber incidents at Indian lenders this month, including Bandhan Bank, Axis Bank, Bank of India and Bank of Maharashtra.",
+      "simple_explanation": "Jio Payments Bank works with thousands of local agents who help people deposit and withdraw cash. A company that supplied the software to manage those agents was hacked.\n\nJio says it noticed quickly, switched the system off within about half an hour, and has fixed the problem. It says the damage to the company is not significant.\n\nInvestors sold the shares anyway because this is one more cyber incident in a month full of them, and because the full details, like how much money if any was lost, are not yet public.",
+      "analogy": "It's like a housing society learning that the security agency it hired had a guard's keys copied. The society changed the locks quickly, but residents still worry until they know exactly what happened.",
+      "why": "Banks and payment firms depend on outside vendors for many systems. If a vendor is weak, hackers can use it as a back door, even if the bank's own systems are secure.\n\nInvestors are nervous because there have been about a dozen cyber incidents at Indian financial firms in December. Each new one raises questions about costs, customer trust and possible regulatory action.",
+      "implications": {
+        "you": "If you use Jio Payments Bank or a business correspondent agent, check your statements and SMS alerts. Never share an OTP or PIN with anyone, including agents. If you see a transaction you didn't make, report it to your bank and to the cyber crime helpline 1930 at once.",
+        "markets": "Cyber incidents are becoming a regular source of pressure on financial shares. Business Today said this added to worries already weighing on the sector.",
+        "economy": "No measurable effect on the economy. But trust in digital payments matters a lot in a country where most small payments are now made by phone.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Watch whether Jio Financial or the RBI shares more detail about any money lost, and whether more financial firms report incidents.",
+      "terms": [
+        "Payments bank",
+        "Subsidiary",
+        "Cybersecurity incident",
+        "Business correspondent",
+        "CERT-In",
+        "RBI",
+        "52-week low",
+        "Regulation 30"
+      ],
+      "explainers": {
+        "like12": "Some banks have helpers in villages and small towns, like a shopkeeper with a small machine who can take your deposit or give you cash. The bank uses a computer program, made by another company, to keep track of all these helpers.\n\nAt Jio Payments Bank, hackers broke into that outside company's program. The bank says it spotted the problem fast and switched the program off in about half an hour, then fixed it.\n\nIt's like someone sneaking in through the side gate of your school because the watchman's company left it open. The school locked it quickly, but parents still want to know what happened.\n\nThe company's share price fell because people are worried about all the hacking at banks lately.",
+        "real_life": "Suresh, 40, is a delivery supervisor in Indore earning ₹28,000 a month. He sometimes sends money to his parents in a village through a local agent who works for a payments bank.\n\nThis news doesn't mean his money is gone. But it's a reminder to be careful. He checks the SMS he gets after every transaction to be sure the amount and account are right. He never tells the agent his OTP or PIN, even if asked.\n\nIf he ever sees a debit he didn't make, he calls the bank and the 1930 cyber helpline straight away. Under new RBI rules starting on 1 January, reporting quickly can make him eligible for compensation on small losses."
+      }
+    },
+    {
+      "id": "patanjali-foods-shares-plunge-on-buyback-uncertainty",
+      "category": "Companies",
+      "title": "Patanjali Foods shares plunge as much as 26% as doubts grow over its ₹965 crore share buyback",
+      "tldr": "Patanjali Foods shares fell as much as 26% during the day to ₹222.75, from ₹301.00, as investors worried about its planned ₹965 crore buyback. The company had said proceeding on the original terms may not be in shareholders' best interests, and its board will meet on 4 January 2027 to consider revised terms.",
+      "what_happened": "Patanjali Foods' board approved a buyback on 16 December, proposing to buy its own shares worth up to ₹965 crore from the open market at a price of up to ₹400 each, according to Business Today.\n\nTwo days later, the company's buyback committee said that going ahead on the existing terms may not be in shareholders' best interests. It cited sudden volatility, the fall in the share price and a SEBI rule requiring companies to use a minimum portion of the money set aside for an open market buyback.\n\nOn Wednesday, the shares fell as much as 26% to ₹222.75 from the previous close of ₹301.00, Business Today reported, a record intraday fall according to Kotak Neo. The board is due to meet on 4 January 2027 to consider revised buyback terms. Kotak Neo reported that CEO Sanjeev Asthana said the company was keeping shareholders' interests in mind.",
+      "simple_explanation": "A buyback is when a company uses its own cash to buy its shares back from investors. People often see it as a good sign, and the company becomes a steady buyer of its shares.\n\nPatanjali Foods announced one, then said the original plan might not work as intended, and that it would look at the terms again. Investors who had bought expecting the buyback to support the price rushed to sell.\n\nWhen many people try to sell at once and few want to buy, prices can fall very fast, as they did today.",
+      "analogy": "It's like a shop announcing a big festival sale, then putting up a notice saying the sale is 'under review'. Customers who planned around it lose confidence and walk away.",
+      "why": "A buyback gives a share price support because the company itself is buying. When that support becomes uncertain, investors who were counting on it sell.\n\nThe committee's reference to SEBI's minimum utilisation rule matters: in an open market buyback, the company must spend at least a set share of the planned amount. If the share price has fallen a lot, the company may end up buying many more shares than planned, which changes the maths.",
+      "implications": {
+        "you": "If you don't own Patanjali Foods shares, there's no direct effect. If you do, the 4 January board meeting is the next key date. More broadly, this shows why a single company's share can swing far more than an index fund.",
+        "markets": "The fall is specific to Patanjali Foods. It doesn't signal a wider problem with buybacks or the FMCG sector, though the FMCG index also fell on Wednesday.",
+        "economy": "No effect on the wider economy.",
+        "prices": "No effect on the prices of Patanjali's products, such as edible oils and foods."
+      },
+      "watch": "Patanjali Foods' board meets on 4 January 2027 to consider revised buyback terms.",
+      "terms": [
+        "Share buyback",
+        "Volatile",
+        "Intraday",
+        "SEBI",
+        "FMCG",
+        "Index fund"
+      ],
+      "explainers": {
+        "like12": "Imagine a company is like a big pizza, and shares are slices. A buyback is when the company uses its own pocket money to buy some slices back from people. That usually makes people think the pizza is tasty, because the company itself wants more.\n\nPatanjali Foods said it would buy back slices. Then it said, 'Wait, we need to think about this again.' People who bought slices expecting the company to buy them back got worried and tried to sell all at once.\n\nWhen everyone wants to sell and hardly anyone wants to buy, the price drops quickly. Today it fell by about a quarter at one point.\n\nThe company will decide what to do on 4 January.",
+        "real_life": "Meena, 45, runs a tailoring shop in Jaipur and earns about ₹35,000 a month. A relative told her to buy Patanjali Foods shares because of the buyback news, so she bought 50 shares at about ₹300, a ₹15,000 investment.\n\nAt the low point on Wednesday, those shares were worth around ₹11,100, nearly ₹4,000 less.\n\nThis shows the risk of putting a large amount into one company's shares because of a single piece of news. Plans can change, and prices can fall sharply.\n\nSpreading money across many companies, for example through a mutual fund, means one company's bad day hurts much less."
+      }
+    },
+    {
+      "id": "oil-falls-to-about-87-rupee-slips-to-93-68-fiis-buy-4731-crore",
+      "category": "Oil and rupee",
+      "title": "Brent crude falls about 2.4% to around $87 on hopes of US–Iran talks and higher US stockpiles; the rupee slips 5 paise to 93.68 despite strong foreign buying",
+      "tldr": "Oil prices fell sharply, with Brent around $87 a barrel, as hopes of direct US–Iran talks and a rise in US crude stocks outweighed tanker attacks in the Gulf. The rupee still slipped 5 paise to about 93.68 a dollar because of a stronger dollar and month-end demand. Foreign investors had bought ₹4,731 crore of Indian shares on Tuesday.",
+      "what_happened": "Brent crude fell 2.39% to $87.23 a barrel in futures trading during the day, PTI reported, and HDFC Sky put it about 2.5% lower at around $87. Business Today said hopes of direct engagement between the US and Iran helped pull prices down. HDFC Sky pointed to a rise in US crude inventories. Iran has said any talks would need the US naval blockade ended and sanctions lifted, Quartz reported.\n\nThe rupee ended at a provisional 93.68 a dollar, 5 paise weaker than Tuesday's close of 93.63, according to PTI. It moved between 93.58 and 93.78 during the day. Dealers told Business Recorder that month-end settling of non-deliverable forward positions and dollar buying by government and defence agencies weighed on it, and that the RBI appeared to step in around 93.80.\n\nProvisional exchange data show foreign institutional investors bought a net ₹4,731.02 crore of Indian shares on Tuesday, while domestic institutions sold a net ₹2,094 crore.",
+      "simple_explanation": "India imports most of its oil, so cheaper oil is good news: it cuts the country's import bill and can help keep fuel prices in check.\n\nThe rupee, though, didn't benefit today. At the end of the month, many companies and government agencies need dollars to pay bills, and that extra demand pushed the dollar up a little.\n\nForeign investors bought a lot of Indian shares on Tuesday, which brings dollars in and normally helps the rupee. But that wasn't enough to offset the month-end demand.",
+      "analogy": "It's like your monthly grocery bill getting smaller, but your rent and EMI being due on the same day, so your wallet still feels a little tight.",
+      "why": "Oil prices react to two forces: fears of supply disruption, such as tanker attacks near the Strait of Hormuz, and signs of oversupply, such as rising US stockpiles. Today, the second force, plus diplomacy, won.\n\nThe rupee depends on the balance of dollars coming in and going out. Month-end payments and settling of currency contracts outside India increased demand for dollars, while the RBI's presence limited the fall.",
+      "implications": {
+        "you": "Petrol and diesel prices in India don't move day to day with global oil. A weaker rupee makes foreign travel, overseas education and imported gadgets slightly costlier, but a 5 paise move is tiny.",
+        "markets": "Lower oil is good for oil marketing companies, airlines and paint makers. Finrex Treasury Advisors' Anil Kumar Bhansali expects the rupee to trade between 93.25 and 94 on Thursday.",
+        "economy": "If oil stays lower, India's import bill and inflation pressures ease. But one day's fall isn't a trend.",
+        "prices": "No immediate change to fuel prices. Sustained lower oil would help keep transport and goods prices from rising."
+      },
+      "watch": "Watch whether US–Iran talks actually happen and whether tanker attacks continue. Final flow figures for Wednesday will show whether foreign investors kept buying on a falling day.",
+      "terms": [
+        "Brent crude",
+        "Crude inventories",
+        "Sanctions",
+        "Strait of Hormuz",
+        "Paise",
+        "Rupee depreciation",
+        "Non-deliverable forward (NDF)",
+        "RBI intervention",
+        "FII",
+        "DII",
+        "Net buyer",
+        "Net seller",
+        "Provisional",
+        "Import bill"
+      ],
+      "explainers": {
+        "like12": "Oil is like the food that cars, trucks and factories eat. India buys most of its oil from other countries and pays in dollars.\n\nToday oil got cheaper. There's talk that America and Iran might sit down and talk, which could make the oil routes safer. And America has more oil stored than expected. More oil around means a lower price.\n\nThe rupee, India's money, got very slightly weaker against the dollar. Why? At the end of every month, many people need dollars to pay bills, like everyone queuing at an ATM on the first of the month.\n\nForeign investors also bought lots of Indian shares on Tuesday, which usually helps the rupee, but today the month-end queue was bigger.",
+        "real_life": "Farhan, 27, works in logistics in Chennai and earns ₹50,000 a month. His younger sister is studying in Australia, and he sends her ₹20,000 a month.\n\nThe rupee slipping 5 paise doesn't change his transfers in any way he'd notice: on a ₹20,000 transfer, the difference is just a few rupees.\n\nCheaper oil matters more for him in the long run. His company's transport costs depend on diesel. If oil stays lower for months, freight rates may ease, which helps his company and could keep prices of goods in shops from rising.\n\nBut petrol prices at the pump haven't changed, and one day's fall in oil doesn't mean they will."
+      }
+    },
+    {
+      "id": "transline-technologies-ipo-subscribed-12-times",
+      "category": "IPO",
+      "title": "Transline Technologies' IPO closes about 12.2 times subscribed, led by wealthy individual investors; allotment is due on Thursday",
+      "tldr": "The ₹429.07 crore IPO of Transline Technologies received bids for about 12.19 times the shares on offer by the end of its last day, HDFC Sky reported. Non-institutional investors bid 36.42 times their quota, retail investors 7.84 times and large institutions 1.64 times. Shares are due to be allotted on 31 December and the stock is expected to list on 4 January 2027.",
+      "what_happened": "Transline Technologies' IPO closed on Wednesday. By about 5 pm, investors had bid for 13.82 crore shares against 1.13 crore on offer, about 12.19 times, according to HDFC Sky. The final figures may differ slightly.\n\nBy category, non-institutional investors (wealthier individuals and companies) bid 36.42 times, retail investors 7.84 times and qualified institutional buyers 1.64 times. Demand had been 3.30 times at the end of day two.\n\nThe issue is entirely an offer for sale, so the money goes to selling shareholders, not the company. The price band is ₹252–265 a share, with a lot size of 56 shares. Before the issue opened, the company raised about ₹128.72 crore from anchor investors.\n\nShares are due to be allotted on 31 December, with refunds and demat credits on 1 January 2027. The tentative listing date on BSE and NSE is 4 January 2027.",
+      "simple_explanation": "An IPO is when a company sells shares to the public for the first time. Transline's IPO got far more applications than it had shares to sell, about 12 times more.\n\nThat means most applicants, especially small investors, won't get shares. Retail investors are chosen by lottery.\n\nStrong demand shows interest, but it doesn't promise the share price will rise after listing.",
+      "analogy": "It's like a popular school with 100 seats getting 1,200 applications. Most families will be disappointed, and getting a seat says nothing about the exam results later.",
+      "why": "Investors often apply to IPOs hoping the shares will list above the issue price. Wealthier investors frequently borrow to bid big, which explains very high subscription in their category.\n\nBecause this is an offer for sale, the company itself won't get new money to grow. That's worth knowing, as it means existing owners are selling part of their stake.",
+      "implications": {
+        "you": "If you applied, check your allotment status on Thursday on the registrar's or exchange website. If you don't get shares, the money blocked in your bank account will be released. If you didn't apply, there is no effect.",
+        "markets": "Strong subscription suggests healthy demand for new listings at year-end, even though the broader market fell on Wednesday.",
+        "economy": "No measurable effect on the economy.",
+        "prices": "No effect on everyday prices."
+      },
+      "watch": "Allotment on Thursday 31 December; listing expected on Monday 4 January 2027.",
+      "terms": [
+        "IPO",
+        "Offer for sale",
+        "Subscription",
+        "Oversubscribed",
+        "Non-institutional investor",
+        "Retail investor",
+        "QIB",
+        "Price band",
+        "Lot size",
+        "Anchor investor",
+        "Allotment",
+        "Listing",
+        "Demat account"
+      ],
+      "explainers": {
+        "like12": "When a company wants to let the public own a piece of it for the first time, it holds an IPO. It's like a shop saying, 'Anyone can buy a small piece of our business.'\n\nTransline Technologies did this, and lots of people wanted pieces, about 12 times more than were available. That's like 12 kids queuing for every single ice cream.\n\nSo not everyone will get one. For ordinary people, a computer lottery decides who gets shares.\n\nThe company's existing owners are the ones selling pieces, so the money goes to them, not to the business itself.\n\nOn 4 January, the shares will start trading, and their price will go up or down from there.",
+        "real_life": "Divya, 26, is a graphic designer in Kochi earning ₹40,000 a month. She applied for one lot of Transline's IPO: 56 shares at ₹265, so ₹14,840 was blocked in her bank account.\n\nWith retail investors bidding about 7.8 times their quota, her chances of getting shares are modest. On Thursday she can check whether she got them. If she didn't, the ₹14,840 is unblocked and she can use it again.\n\nIf she does get shares, they will appear in her demat account by 1 January. She should remember that a heavily subscribed IPO can still list below its issue price, so she shouldn't count on a quick profit."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Share buyback",
+    "explanation": "A share buyback is when a company uses its own cash to buy back some of its shares from investors. The shares it buys are cancelled, so fewer remain, and each remaining share represents a slightly bigger slice of the company.\n\nThere are two main ways to do it. In a tender offer, the company announces a fixed price and shareholders can offer to sell at that price. In an open market buyback, the company buys gradually on the stock exchange over a period, at prices up to a set maximum.\n\nCompanies usually do buybacks when they have spare cash and think their shares are undervalued. Investors often see a buyback as a vote of confidence, and the company's buying can support the price.\n\nSEBI sets detailed rules on buybacks, including how much must be spent in an open market buyback and how long it can run. These rules change from time to time.",
+    "example": "On 16 December, Patanjali Foods' board approved an open market buyback of up to ₹965 crore at a price of up to ₹400 a share. Its buyback committee later said going ahead on the original terms may not be in shareholders' best interests, and on 30 December the shares fell as much as 26% as investors worried about what would happen next. The board will consider revised terms on 4 January 2027.",
+    "takeaway": "A buyback means a company is buying its own shares, often a sign of confidence. But until it actually happens, plans can change, and a share price that leaned on a buyback can fall fast if doubts appear."
+  },
+  "quiz": [
+    {
+      "q": "How did the market move during Wednesday's session?",
+      "options": [
+        "It fell all day",
+        "It rose about 0.9% in the morning, then reversed to close about 0.8% lower",
+        "It was closed",
+        "It closed at a record high"
+      ],
+      "answer": 1,
+      "why": "Both indices rose about 0.9% early as oil fell, but selling wiped out the gains. The Sensex closed 635.56 points lower at 81,546.42."
+    },
+    {
+      "q": "What does SMBC plan to do at Yes Bank?",
+      "options": [
+        "Sell its whole stake",
+        "Raise its stake from 24.9% to about 62% by investing up to ₹53,180 crore",
+        "Close Yes Bank's branches",
+        "Lend money to Yes Bank"
+      ],
+      "answer": 1,
+      "why": "SMBC plans to buy new Yes Bank shares at ₹22.10 each, investing up to ₹53,180 crore, which would lift its stake to about 62% and make it the promoter, subject to approvals."
+    },
+    {
+      "q": "In a share buyback, what does a company do?",
+      "options": [
+        "Issues new shares to the public",
+        "Uses its own cash to buy back some of its shares",
+        "Borrows money from shareholders",
+        "Pays a dividend"
+      ],
+      "answer": 1,
+      "why": "A buyback means the company buys its own shares from investors, usually cancelling them, so fewer shares remain."
+    },
+    {
+      "q": "Why did the rupee slip even though oil prices fell?",
+      "options": [
+        "The RBI cut interest rates",
+        "Month-end dollar demand and settling of currency contracts outweighed the help from oil and foreign buying",
+        "India's markets were closed",
+        "Gold prices jumped"
+      ],
+      "answer": 1,
+      "why": "Dealers pointed to month-end settling of non-deliverable forward positions and dollar buying by government and defence agencies. The rupee fell 5 paise to about 93.68."
+    },
+    {
+      "q": "Transline Technologies' IPO is an offer for sale. Who gets the money raised?",
+      "options": [
+        "The company, to expand",
+        "The selling shareholders",
+        "SEBI",
+        "The stock exchanges"
+      ],
+      "answer": 1,
+      "why": "In an offer for sale, existing shareholders sell their shares, so the ₹429.07 crore goes to them rather than to the company."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, December 30, 2026: Sensex, Nifty plunge as oil fails to inspire initial gains",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+    },
+    {
+      "title": "Business Today: BT Closing Bell: Sensex, Nifty extend losses; key things to know before 2026's last trading session",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30"
+    },
+    {
+      "title": "Nation Press (IANS): Sensex sheds 636 points, Nifty ends at 25,078 as metals drag",
+      "url": "https://www.nationpress.com/business/sensex-sheds-636-nifty-clings-above-25000"
+    },
+    {
+      "title": "Marketcalls: Post-Market Report 30 December 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"
+    },
+    {
+      "title": "Business Standard: Stock Market Close: Sensex falls for 2nd day, down 636pts, Nifty at 25,079",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    },
+    {
+      "title": "Nation Press (IANS): SMBC to invest ₹53,180 crore in YES Bank, lift stake to 62%",
+      "url": "https://www.nationpress.com/business/smbc-to-lift-yes-bank-stake-to-62percent"
+    },
+    {
+      "title": "Deccan Herald: SMBC to become Yes Bank promoter by acquiring 62% stake; to infuse Rs 53,180 cr",
+      "url": "https://www.deccanherald.com/business/companies/smbc-to-become-yes-bank-promoter-by-acquiring-62-stake-to-infuse-rs-53180-cr-4272353"
+    },
+    {
+      "title": "Kotak Neo: Yes Bank share price rises 1.6% as board approves ₹53,180 crore SMBC investment",
+      "url": "https://www.kotakneo.com/news/stocks/yes-bank-share-price-rises-1-6-percent-as-board-approves-53180-crore-smbc-investment-open-offer-at-22-10/"
+    },
+    {
+      "title": "Upstox: Jio Financial Services shares hit 52-week low on confirming cyber incident at Jio Payments Bank",
+      "url": "https://upstox.com/news/market-news/stocks/jio-financial-services-shares-hit-52-week-low-on-confirming-cyber-incident-at-jio-payments-bank/article-205820/"
+    },
+    {
+      "title": "Business Today: Jio Financial shares hit record low; company issues clarification on JPBL cyber fraud",
+      "url": "https://www.businesstoday.in/markets/stocks/story/jio-financial-shares-hit-52-week-low-company-clarifies-on-jpbl-cyber-fraud-576375-2026-12-30"
+    },
+    {
+      "title": "Business Today: Patanjali Foods shares plunge 26% as buyback uncertainty weighs on investor sentiment",
+      "url": "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30"
+    },
+    {
+      "title": "Kotak Neo: Patanjali Foods share price crashes in record intraday fall as buyback uncertainty triggers heavy selling",
+      "url": "https://www.kotakneo.com/news/sectors/patanjali-foods-share-price-crashes-18-percent-in-record-intraday-fall-as-buyback-uncertainty-triggers-heavy-selling/"
+    },
+    {
+      "title": "The Pioneer (PTI): Rupee falls 5 paise to 93.68 against US dollar amid global uncertainty",
+      "url": "https://dailypioneer.com/business/rupee-falls-5-paise-to-9368-against-us-dollar-amid-global-uncertainty"
+    },
+    {
+      "title": "Business Recorder: Indian rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+      "url": "https://www.brecorder.com/news/40456023/indian-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids"
+    },
+    {
+      "title": "Quartz: Oil prices edge up after Iran rejects U.S. offer of direct talks",
+      "url": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926"
+    },
+    {
+      "title": "Marketcalls: Pre-Market Report 30 December 2026: FIIs buy ₹4,731 crore",
+      "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-30-december-2026.html"
+    },
+    {
+      "title": "HDFC Sky: Transline Technologies IPO subscription status, day 3",
+      "url": "https://hdfcsky.com/news/transline-technologies-ipo-subscription-status-day-3"
+    },
+    {
+      "title": "Upstox: Small savings scheme interest rates for January-March 2027; announcement expected on December 31",
+      "url": "https://upstox.com/news/personal-finance/investing/small-savings-scheme-interest-rates-for-january-march-2027-announcement-on-december-31/article-205785/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "52-week low",
+      "definition": "The lowest price a share or index has traded at over the past year.",
+      "more": "Investors track the highest and lowest prices of the past 52 weeks to see where today's price sits within its recent range. When a share hits a 52-week low, it is cheaper than at any point in the last year. That can mean bad news or worry about the company, but not always. It's like a mobile phone that has dropped to its lowest price in a year: it could be a bargain, or a sign a newer model is coming. News reports flag stocks hitting 52-week highs or lows each day."
+    },
+    {
+      "term": "Allotment",
+      "definition": "The step after an IPO closes, when the company decides who gets shares and how many.",
+      "more": "If an IPO receives more bids than shares, not everyone gets what they asked for. Retail investors are usually given shares by a computerised lottery, with each lucky applicant getting at least one lot. If an IPO is not fully subscribed, everyone who applied gets shares. Money for unsuccessful bids, which was only blocked, is released back to the bank account. It's like a housing lottery for flats: you apply, wait for the draw and then learn if you got one. News reports give the allotment date so applicants know when to check."
+    },
+    {
+      "term": "Amalgamation",
+      "definition": "When two businesses are legally combined into one, usually under a scheme approved by courts or regulators.",
+      "more": "An amalgamation joins two or more businesses into a single company. Usually one absorbs the other, and the owners of the business being absorbed get shares in the combined company in return. In India this normally happens through a 'scheme of amalgamation' that needs approval from shareholders, regulators and sometimes a tribunal, so it can take many months. Think of two neighbouring kirana shops deciding to knock down the wall between them and run as one store, with both owners getting a share of the bigger business. In the news, you'll see it in bank mergers and in groups simplifying their structure."
+    },
+    {
+      "term": "Anchor investor",
+      "definition": "A large investor, such as a mutual fund or insurer, that commits to buy shares in an IPO a day before it opens to the public.",
+      "more": "Anchor investors are big institutions that agree to buy part of an IPO at a fixed price before ordinary investors can bid. They must hold the shares for a set period before selling. Their participation is meant to show confidence and give the IPO a steady start. It's like a few well-known guests confirming for a wedding early, which reassures others that the event will be good. News reports mention how much a company raised from anchors, but anchor interest doesn't guarantee a good listing."
+    },
+    {
+      "term": "Book value",
+      "definition": "What a company's assets are worth on its own books after subtracting what it owes, often stated per share.",
+      "more": "Book value is the accounting value of a company: everything it owns, minus everything it owes, as written in its balance sheet. Divide it by the number of shares and you get book value per share. For banks, investors often compare the share price with book value. A price of 1.3 times book value means a buyer is paying 30% more than the bank's accounting worth, betting on future profits. It's like buying a shop for a little more than the value of its stock and fittings because you think it will earn well. In deal news you'll see prices described as a multiple of book value."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Business correspondent",
+      "definition": "An agent, such as a local shop or individual, who offers basic banking services in a bank's name in places without a branch.",
+      "more": "Many Indians live far from a bank branch. The RBI allows banks to appoint business correspondents, often a local shopkeeper or trained agent with a small device, who can open simple accounts, take cash deposits, pay out withdrawals and help with transfers on the bank's behalf. The bank stays responsible for the service. It's like a medicine shop that also works as the courier company's local pickup point. Banks use software systems to manage thousands of these agents, and in the news you'll see business correspondent networks mentioned in stories about financial inclusion, payments banks and, sometimes, fraud."
+    },
+    {
+      "term": "CERT-In",
+      "definition": "The Indian Computer Emergency Response Team, the government agency that handles cyber security incidents.",
+      "more": "CERT-In is the national agency, under the electronics and IT ministry, that responds to cyber attacks in India. Companies, including banks, are required to report serious cyber incidents to it within a short time, so it can warn others and help investigate. It also issues advisories about software weaknesses that hackers are exploiting. Think of it as the fire brigade for computer systems: you must call it when something catches fire, and it also tells everyone else which wiring is faulty. In the news, you'll see that a company 'reported the incident to CERT-In' as part of its official response."
+    },
+    {
+      "term": "Competition Commission of India (CCI)",
+      "definition": "The government body that checks whether mergers and big deals could reduce competition and hurt consumers.",
+      "more": "The CCI reviews large acquisitions and mergers before they happen to make sure no single company gets so big that it can push up prices or squeeze out rivals. It also investigates cartels and unfair business practices. Think of it as a referee in a cricket match who makes sure no team bends the rules to win. Big deals often need a nod from the CCI as well as from the sector regulator, such as the RBI for banks or SEBI for listed companies. News reports say a deal is 'subject to CCI approval'."
+    },
+    {
+      "term": "Controlling stake",
+      "definition": "Owning enough of a company's shares, usually more than half, to decide how it is run.",
+      "more": "Shareholders vote on major decisions in proportion to the shares they own. Anyone with more than 50% can usually appoint the board and set the company's direction. In the IDBI Bank deal, the government and LIC together are selling 60.72%, so a Fairfax-backed buyer would take control. It's like owning most of the seats on a housing society committee: you get to decide on repairs and rules. When control changes, investors look closely at the price paid per share, which sets a reference point for the stock."
+    },
+    {
+      "term": "Crude inventories",
+      "definition": "The amount of crude oil and fuel held in storage, closely watched in the US through weekly reports.",
+      "more": "Every week, the US publishes figures showing how much crude oil, petrol and diesel is held in storage tanks. If stocks rise more than expected, it suggests supply is plentiful or demand is weak, which tends to push oil prices down. If they fall sharply, prices often rise. Traders worldwide watch these numbers because the US is one of the biggest oil users and producers. It's like checking the stock in a kirana store's back room: a full room means no rush to reorder, an empty one means prices may go up."
+    },
+    {
+      "term": "Cybersecurity incident",
+      "definition": "Any attempt, successful or not, by outsiders to break into a company's computer systems, steal data or misuse customer accounts.",
+      "more": "A cybersecurity incident can range from a failed hacking attempt to stolen passwords or money moved out of accounts. Banks are frequent targets because they hold money and personal data. When one happens, a bank may switch off some online services while it investigates, much like a housing society shutting the main gate after a break-in attempt until the guards have checked every floor. Listed companies must tell the stock exchanges about serious incidents, and the RBI expects banks to report them quickly. In the news you'll see words like 'suspected compromise', 'breach' or 'no material impact'."
+    },
+    {
+      "term": "Demat account",
+      "definition": "An electronic account that holds your shares and other securities, like a bank account for investments.",
+      "more": "'Demat' is short for dematerialised. Shares used to be paper certificates; now they are held electronically in a demat account, opened through a broker with a depository such as NSDL or CDSL. You need one to buy shares or apply for an IPO. When you are allotted IPO shares, they are credited to this account before listing day. It's like a bank locker, but for shares instead of jewellery. News reports about IPOs mention the date shares will be 'credited to demat accounts'."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dilution",
+      "definition": "When a company issues new shares, each existing share becomes a slightly smaller slice of the company.",
+      "more": "Imagine a pizza cut into 8 slices and you own one. If the cook makes the pizza a bit bigger but cuts it into 10 slices, your one slice is now a smaller share of the whole. That is dilution. When a company sells new shares through a QIP, preferential issue or rights issue, existing shareholders own a smaller percentage, though the company has more cash. Whether that is bad depends on how well the money is used. If it helps the company earn much more, each smaller slice can still end up worth more. News reports often say a fundraise will 'dilute' shareholders by a certain percentage."
+    },
+    {
+      "term": "Fed minutes",
+      "definition": "The detailed written record of a US Federal Reserve rate-setting meeting, released about three weeks later.",
+      "more": "When the Fed announces a decision, it gives only a short statement and a press conference. About three weeks later it publishes the minutes, which summarise what the officials discussed, how many worried about inflation and what they thought might come next. Traders read them for hints about future interest rates. It's like reading the full notes of a family meeting after hearing only the final decision: you learn who argued for what. India's RBI publishes similar minutes for its Monetary Policy Committee. Hawkish minutes can push the dollar up and weigh on shares."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "FMCG",
+      "definition": "Fast-moving consumer goods: everyday items like soap, biscuits, tea, toothpaste and cigarettes.",
+      "more": "FMCG companies sell things families buy again and again, often every week. In India, big FMCG names include ITC, Hindustan Unilever, Nestle India and Britannia. Their sales tend to be steady because people keep buying soap and tea even when times are hard, so investors often treat these shares as 'defensive'. It's a bit like the corner kirana shop that keeps doing business in every season. The Nifty FMCG index tracks these companies, and news reports often mention it when worried investors move money into safer-feeling shares."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "IPO",
+      "definition": "Initial Public Offering: when a company sells its shares to the public for the first time and then lists on a stock exchange.",
+      "more": "Before an IPO, a company is owned by its founders and private investors. In the IPO, it offers shares to the public at a fixed price or within a price band, and anyone with a demat account can apply. After allotment, the shares start trading on the NSE and BSE on the listing day. Some IPOs list above the issue price, giving applicants a quick gain; others list below it. It's like a new restaurant's grand opening: the buzz beforehand doesn't always match what customers decide once the doors open."
+    },
+    {
+      "term": "Listing",
+      "definition": "The day a newly issued share starts trading on a stock exchange, and its first trading price.",
+      "more": "After an IPO closes and shares are allotted, the company's shares are 'listed' on the NSE and BSE. The first price at which they trade is decided by buyers and sellers, not by the company. If that price is above the IPO price, it's a 'listing gain' or 'premium'; if below, a 'listing discount'. News reports watch listings closely because they show how keen the wider market is on a company once the IPO excitement fades. A weak listing doesn't decide a company's long-term future, but it does show the mood on day one."
+    },
+    {
+      "term": "Lot size",
+      "definition": "The minimum number of shares you must apply for in an IPO. You can apply only in multiples of it.",
+      "more": "IPO shares are sold in fixed bundles called lots. If the lot size is 49 shares, you must apply for 49, 98, 147 and so on, not 10 or 60. The smallest application therefore costs the lot size multiplied by the price: at ₹305, one lot of 49 shares costs ₹14,945. It's like a shop selling eggs only by the tray, not singly. News reports mention the lot size so readers know the minimum amount needed to apply."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    },
+    {
+      "term": "Net worth",
+      "definition": "What a company owns minus what it owes. For a lender, it is the cushion of its own money that absorbs losses.",
+      "more": "Add up everything a company owns, such as cash, loans given and buildings, then subtract everything it owes, such as borrowings and deposits. What is left is its net worth, also called shareholders' equity. For banks and finance companies it matters a lot: RBI rules require them to keep enough of their own money relative to the loans they give. A big unexpected bill, like a large penalty, eats into net worth and can limit how much the company can lend. For a family, net worth is the value of your house, savings and gold minus your home loan and other debts."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Financial Services",
+      "definition": "An index tracking banks, lenders, insurers and other finance companies.",
+      "more": "The Nifty Financial Services index covers big banks like HDFC Bank and ICICI Bank, non-bank lenders like Bajaj Finance and Shriram Finance, insurers and other finance firms. Because these companies make up a big share of the Nifty 50, when they rise strongly the whole market usually does too. They tend to do well when investors expect lower interest rates, steady loan growth and few bad loans. Think of them as the market's moneylenders: when the economy looks healthier, people expect them to lend more and get repaid on time."
+    },
+    {
+      "term": "Nifty FMCG",
+      "definition": "An NSE index that tracks the biggest listed makers of everyday consumer goods, such as Hindustan Unilever, ITC and Nestle India.",
+      "more": "FMCG stands for fast-moving consumer goods: soap, shampoo, biscuits, tea, noodles and other things households buy every week. The Nifty FMCG index adds up the share prices of the biggest companies that make them. Because people keep buying these items even in hard times, investors often treat this index as a steady, defensive part of the market. It is like the kirana shop on your street: business rarely booms, but it rarely collapses either. News reports mention it when consumer shares move sharply or when companies report sales in towns and villages."
+    },
+    {
+      "term": "Nifty Metal",
+      "definition": "An index that tracks India's big metal and mining companies, such as steel, aluminium and copper makers.",
+      "more": "The Nifty Metal index follows companies like Tata Steel, JSW Steel, Hindalco and Vedanta. Metal prices are set on world markets, so these shares often move with global demand, especially from China, and with the dollar. Think of a vegetable seller whose earnings depend on the wholesale mandi price that day: when global metal prices rise, these companies tend to earn more, and when prices fall, they earn less. In the news you will see it called 'metal stocks' or 'metals', and it is often one of the most up-and-down sectors."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Realty",
+      "definition": "An NSE index that tracks the share prices of large listed property developers.",
+      "more": "The Nifty Realty index follows companies that build and sell homes, offices and shopping centres. Property shares are sensitive to interest rates, because most buyers take home loans: when EMIs look likely to fall, these shares often rise, and when rates go up they tend to suffer. Think of it as a thermometer for how investors feel about the housing business. In the news you will see lines like 'realty was the top sector', which simply means property developers' shares rose more than other groups on that day. One day's move says little about house prices."
+    },
+    {
+      "term": "Non-deliverable forward (NDF)",
+      "definition": "A currency contract, often traded outside India, that is settled only by paying the difference in price, without exchanging rupees.",
+      "more": "Foreign investors who want to bet on or protect against rupee moves can use non-deliverable forwards, mostly traded in centres such as Singapore, Dubai and London. At the end of the contract, no rupees change hands: the two sides simply settle the gain or loss in dollars. Because these contracts track the rupee closely, positions in the NDF market can affect the rupee in India, especially around month-end when many contracts are closed. It's like two friends betting on a cricket score and settling only the difference, without either of them playing. Rupee reports often mention NDF activity."
+    },
+    {
+      "term": "Non-institutional investor",
+      "definition": "In an IPO, wealthier individuals and companies who apply for shares worth more than ₹2 lakh. Also called NIIs or HNIs.",
+      "more": "When a company sells shares in an IPO, it splits them into separate quotas for different kinds of buyers. The non-institutional investor (NII) quota is for individuals, family trusts and companies who apply for more than ₹2 lakh worth of shares but are not big institutions such as mutual funds. They are often called high-net-worth individuals, or HNIs. Think of it as the 'bulk buyer' queue at a sale, separate from both the shopkeepers (institutions) and ordinary shoppers (retail). News reports give subscription figures for each queue, for example 'the NII portion was booked 1.32 times'."
+    },
+    {
+      "term": "Offer for sale",
+      "definition": "The part of an IPO where existing shareholders sell some of their own shares to the public. The company itself gets no money from this part.",
+      "more": "An IPO can have two parts. In the 'fresh issue', the company creates new shares and keeps the money to spend on its business. In the 'offer for sale' (OFS), existing owners, such as founders or early investors, sell shares they already hold, and the money goes to them. Investors read this split closely: a large OFS can mean early backers want to cash out. It's like the difference between a shop owner raising money to open a new branch, and a partner selling their stake in the existing shop."
+    },
+    {
+      "term": "Open offer",
+      "definition": "An offer that a buyer of a big stake in a listed company must make to buy more shares from ordinary shareholders, at a set price.",
+      "more": "Under SEBI's takeover rules, a buyer who crosses a set ownership level in a listed company must also offer to buy more shares from the public. Ordinary shareholders can choose to sell into the offer or keep their shares. The idea is fairness: if control of the company is changing hands, small shareholders should get a chance to exit at a fair price too. It's like a new owner buying a housing society's biggest flat and being required to offer to buy other flats as well. News reports give the offer price and how much it would cost if every eligible share were tendered."
+    },
+    {
+      "term": "Oversubscribed",
+      "definition": "When investors apply for more shares in an IPO than are on offer.",
+      "more": "If a company offers 1 crore shares and investors apply for 3 crore, the issue is oversubscribed three times. Then not everyone gets what they asked for: small investors are usually chosen by a lottery, and big investors get a proportion of their bids. It's like more students applying for a college than there are seats. In the news, you'll see subscription figures like 'subscribed 3.3 times'. Heavy oversubscription shows strong demand, but it does not guarantee that the share price will rise after listing."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Payments bank",
+      "definition": "A limited type of bank that can accept small deposits and handle payments, but cannot give loans.",
+      "more": "Payments banks were created in India to bring basic banking to more people. They can open savings accounts up to a deposit limit, issue debit cards and handle money transfers, but they are not allowed to lend. Airtel Payments Bank and India Post Payments Bank are examples. Think of a post office counter that accepts and sends money but does not hand out loans. Paytm Payments Bank was one, until the RBI stopped it from taking new customers and later cancelled its licence. In the news, payments banks come up mostly around rules and licences."
+    },
+    {
+      "term": "PPF",
+      "definition": "Public Provident Fund: a long-term, government-backed savings scheme with a 15-year lock-in and tax benefits.",
+      "more": "The PPF is one of India's most popular savings products for salaried and self-employed people. You can open an account at a post office or bank and deposit money every year. The money is locked in for 15 years, with some partial withdrawals allowed earlier. Interest is set by the government every quarter and, under current rules, is tax-free. It's like a sturdy steel trunk in which a family puts away money for a child's education or retirement. Rules on limits and tax can change, so check before investing."
+    },
+    {
+      "term": "Price band",
+      "definition": "The range of prices, from lowest to highest, within which investors can bid for shares in an IPO.",
+      "more": "Before an IPO opens, the company announces a price band, such as ₹290–305 per share. Investors bid for shares at a price inside that range. Once bidding closes, the company fixes the final issue price, usually at the top of the band if demand is strong. It's like a seller saying a used bike will go for somewhere between ₹29,000 and ₹30,500 depending on interest. Most small investors simply bid at the top price (called the 'cut-off') to improve their chance of getting shares."
+    },
+    {
+      "term": "Private bank",
+      "definition": "A bank owned mainly by private shareholders rather than the government, such as HDFC Bank, ICICI Bank or Axis Bank.",
+      "more": "India's banks fall into two broad groups. Public sector banks, like SBI, are majority-owned by the government. Private banks, like HDFC Bank, ICICI Bank, Axis Bank and Kotak Mahindra Bank, are owned mostly by ordinary and institutional shareholders. The big private banks are among the heaviest companies in the Sensex and Nifty, so when they fall together the whole index usually falls too. Think of them as the senior players in a team: when they have an off day, the team score suffers. News reports often track them through the Nifty Private Bank index."
+    },
+    {
+      "term": "Promoter",
+      "definition": "The founder, family or parent company that controls a listed Indian company and usually owns a large part of it.",
+      "more": "In India, the people or companies who started or control a business are officially called its promoters. Think of the Ambanis at Reliance or the Tata group's holding company at Tata companies. Listed companies must disclose how much the promoters own every quarter. When a promoter sells its stake, control of the company can change. Investors watch promoter holdings closely, because promoters usually know the business best. News reports say things like 'promoter holding rose to 52%' or 'the buyer will acquire the promoter stake'."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "QIB",
+      "definition": "Qualified institutional buyer: a large professional investor, such as a mutual fund, bank or insurer, that gets a separate share of an IPO.",
+      "more": "In an Indian IPO, the shares on offer are divided into portions for different kinds of investors. QIBs are big, regulated institutions like mutual funds, insurance companies, banks and foreign funds. Retail investors, who apply for smaller amounts, get their own portion, and wealthy individuals (NIIs or HNIs) get another. Reports on IPO demand usually break down subscription by category. It's like a cinema holding separate queues for bulk bookings, families and single tickets. Strong QIB demand is often read as a sign that professionals like the issue."
+    },
+    {
+      "term": "RBI",
+      "definition": "The Reserve Bank of India, the country's central bank. It sets interest rates, regulates banks and manages the rupee.",
+      "more": "The RBI is like the bank of all banks. It decides the repo rate, the interest rate at which banks borrow from it, which shapes the rates on your home loan EMI and fixed deposit. It also supervises banks, prints currency notes, manages India's foreign exchange reserves and steps in when the rupee moves too sharply. It runs markets for government bonds and money markets too. When the RBI changes a rule, it usually issues a circular on its website, so a 'circular' shared on WhatsApp should be checked there."
+    },
+    {
+      "term": "RBI intervention",
+      "definition": "When the Reserve Bank of India buys or sells dollars to steady the rupee.",
+      "more": "The RBI holds large foreign currency reserves. When the rupee falls too fast, it can sell dollars from these reserves, adding supply and slowing the fall. When the rupee rises too quickly, it may buy dollars. It can also use 'swaps', agreeing to swap currencies now and reverse later. The RBI says it aims to reduce sharp swings, not to fix a level. It's like a dam releasing water to stop a river from flooding or running dry."
+    },
+    {
+      "term": "Regulation 30",
+      "definition": "The SEBI rule that makes listed companies quickly tell the stock exchanges about important events that could affect their share price.",
+      "more": "Regulation 30 is part of SEBI's listing rules (called LODR). It lists events a listed company must disclose promptly, such as big orders, mergers, fraud, top-level resignations and cyber incidents. The idea is fairness: every investor, big or small, should learn important news at the same time, from the company itself, rather than through rumours. It's like a school notice board where the principal must pin every important announcement for all students, not just whisper it to a few. News reports often say a company 'disclosed under Regulation 30' or 'informed the exchanges'."
+    },
+    {
+      "term": "Retail investor",
+      "definition": "An ordinary individual who buys shares with their own money, in small amounts.",
+      "more": "A retail investor is an everyday person, like a salaried employee or a shopkeeper, who invests their own savings. In an IPO, retail investors are those who apply for shares worth up to ₹2 lakh, and they get their own reserved quota so big investors cannot crowd them out. Retail investors also invest indirectly through mutual funds and SIPs. News reports often compare 'retail demand' with 'institutional demand'. A low retail subscription on the first day of an IPO is common, because many individuals apply on the last day."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "Sanctions",
+      "definition": "Penalties one country places on another, such as blocking trade, freezing money or banning certain dealings, to pressure it.",
+      "more": "Countries use sanctions instead of force to push another government to change its behaviour. The US has placed sanctions on Iran for years, including limits on its oil sales and frozen funds held abroad. Easing sanctions is often a bargaining chip in talks. For oil markets, sanctions matter because they affect how much oil can reach buyers. Any hint that sanctions may ease can push oil prices down, and a denial can push them back up, as happened on Wednesday. For India, which imports most of its oil, these swings affect costs and the rupee."
+    },
+    {
+      "term": "SEBI",
+      "definition": "The Securities and Exchange Board of India, the regulator of India's stock markets.",
+      "more": "SEBI makes and enforces the rules for stock exchanges, brokers, mutual funds, listed companies and IPOs. Its job is to protect investors and keep markets fair. It can fine companies, ban traders and change how trading or account-opening works. Think of it as the umpire in a cricket match: it doesn't play, but it makes sure everyone follows the rules. SEBI announces changes through documents called circulars, and news reports usually explain who is affected and from when."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "Share buyback",
+      "definition": "When a company uses its own cash to buy back some of its shares from shareholders.",
+      "more": "In a buyback, a company spends spare cash to purchase its own shares, which are then cancelled. Fewer shares remain, so each one represents a slightly bigger slice of the company. Buybacks can be done through a tender offer, where shareholders offer their shares at a fixed price, or by buying gradually on the stock exchange, called the open market route. SEBI sets detailed rules on how they work, and these change from time to time. It's like a family business buying back a cousin's share. In the news, a buyback is often read as a sign that the company thinks its shares are cheap."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Small savings schemes",
+      "definition": "Government-backed savings products such as PPF, NSC, Sukanya Samriddhi and post office deposits, whose interest rates are set every quarter.",
+      "more": "Small savings schemes are run by the government through post offices and banks. They include the Public Provident Fund (PPF), National Savings Certificate (NSC), Sukanya Samriddhi Yojana (SSY) for daughters, the Senior Citizens' Savings Scheme (SCSS), Kisan Vikas Patra and post office time deposits. Because the government stands behind them, they are seen as very safe. The finance ministry reviews their interest rates every three months, usually announcing them on the last day of a quarter. Rates can go up, down or stay the same, so check the latest figures before investing."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Stake",
+      "definition": "The share of a company that a person or company owns, usually stated as a percentage.",
+      "more": "If a company has 100 shares and you own 26 of them, you have a 26% stake. A bigger stake means more say in big decisions, such as who sits on the board, and a bigger share of profits paid out as dividends. In India, owning more than 50% usually gives control, and 26% or more lets an owner block some special decisions. It's like owning several flats in a building: the more you own, the louder your voice at society meetings. News reports say a company is 'buying a stake' or 'selling its stake'."
+    },
+    {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes.",
+      "more": "The Strait of Hormuz connects the Persian Gulf to the open sea. Tankers carrying oil from Saudi Arabia, Iraq, the UAE, Kuwait and Iran pass through it, so any trouble there can raise oil prices worldwide. India buys a lot of its oil from Gulf countries, so disruptions matter here. It's like the only bridge into a busy market town: if traffic there is blocked, prices in the town rise. News reports mention it whenever Middle East tensions affect oil."
+    },
+    {
+      "term": "Subscription",
+      "definition": "How much of an IPO investors have applied for. '0.48 times' means bids came in for about half of the shares on offer.",
+      "more": "During an IPO, the exchanges publish how many shares investors have bid for compared with how many are available, called the subscription figure. '1 times' means demand exactly matches supply; '5 times' means five shares were sought for each one offered; '0.48 times' means only about half were sought so far. Many investors bid on the last day, so early figures often rise sharply at the end. It's like counting RSVPs for a wedding: many replies arrive only on the last day."
+    },
+    {
+      "term": "Subsidiary",
+      "definition": "A company that is owned or controlled by another company, called its parent.",
+      "more": "Big Indian groups often run different businesses through separate companies. Jio Platforms is a subsidiary of Reliance Industries, and Reliance Jio Infocomm, the telecom company, is in turn a subsidiary of Jio Platforms. It's like a joint family where each son runs his own shop, but the head of the family still has the final say. When a subsidiary is listed through an IPO, outsiders can buy a piece of it directly, while the parent usually keeps control. News reports often discuss whether listing a subsidiary 'unlocks value' for the parent's shareholders."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Thin trading",
+      "definition": "A session in which fewer shares than usual change hands, often around holidays.",
+      "more": "Trading is 'thin' when many big investors are away, for example in the days around Christmas and New Year when foreign fund managers take holidays. With fewer buyers and sellers, even modest orders can move prices more than usual, in either direction. It's like a vegetable market late in the evening: with only a few shoppers left, one big purchase or one vendor's clearance sale can swing prices. Analysts often warn that moves during thin trading may not reflect a lasting change in mood, and news reports mention low turnover or 'holiday-thinned volumes'."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Volatile",
+      "definition": "Describes prices that swing up and down sharply within a short time.",
+      "more": "A volatile market moves a lot, sometimes in both directions on the same day. A share that rises 2% in the morning and falls 1% by afternoon is volatile. Think of the price of tomatoes at a mandi during the monsoon: it can jump one week and crash the next. Volatility is not good or bad by itself, but it makes short-term prices hard to predict. India VIX measures how much volatility traders expect over the next month. News reports call a session 'volatile' when the Sensex or Nifty swings several hundred points between its high and low, even if it ends almost flat."
+    },
+    {
+      "term": "Year-to-date",
+      "definition": "The period from 1 January of this year up to today. A 'year-to-date loss' compares today's level with the start of the year.",
+      "more": "Year-to-date, often written YTD, measures change from the first trading day of the calendar year to now. If the Nifty is down 1.5% year-to-date, it means it is 1.5% lower than where it began in January. It is like checking how much your weight has changed since New Year's Day, rather than since last week. News reports use it to give a longer view than daily moves. Note that India's financial year starts in April, so 'year-to-date' in market news usually means the calendar year unless stated otherwise."
+    }
+  ]
+}
