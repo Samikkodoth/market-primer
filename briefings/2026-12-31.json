@@ -1,0 +1,768 @@
+{
+  "date": "2026-12-31",
+  "session_label": "Thursday 31 December 2026",
+  "prepared_for": "Read tonight or over the New Year holiday, before Friday's open",
+  "headline": "The Sensex jumped 703 points to 82,249 and the Nifty closed at 25,310 on the last trading day of 2026, led by banks and metals, but both indices ended the year lower for the first time since 2015; oil rose after Houthi strikes on Riyadh while the rupee gained 26 paise.",
+  "mood": "Relieved",
+  "mood_note": "A cheerful last session after two days of losses: most sectors rose and more shares gained than fell. But the year as a whole was a losing one, the first since 2015, and worries about oil and US interest rates have not gone away.",
+  "reading_minutes": 13,
+  "since_yesterday": [
+    "Wednesday's provisional flow figures: foreign investors sold a net ₹369 crore of Indian shares and domestic institutions bought a net ₹2,479 crore, ending a two-day run of foreign buying.",
+    "We said to watch whether the Nifty held 25,000. It did, and rose 231 points to 25,309.90 (story 1).",
+    "The US Fed minutes we flagged came out overnight and were hawkish, pointing to more rate hikes in 2027 (story 4). The government's small savings rates for January–March 2027 had not been reported by the time we wrote this."
+  ],
+  "one_minute": [
+    "The Sensex rose 702.77 points (0.86%) to 82,249.19 and the Nifty 50 gained 231.25 points (0.92%) to 25,309.90, snapping a two-day fall. Metal, auto and financial shares led; pharma fell.",
+    "For 2026 as a whole, the Nifty fell 3.33% and the Sensex 3.60%, according to Business Today: their first losing year since 2015.",
+    "The RBI's Financial Stability Report says banks' bad loans fell to 1.6% in September and capital stays healthy even in a severe stress test, though it flags fast-growing gold loans and AI-driven cyber risks.",
+    "Brent crude rose about 3% to around $87 a barrel after Houthi strikes on Riyadh, but the rupee still gained 26 paise to a provisional 93.45 a dollar. It lost 3.90% in 2026.",
+    "On Wall Street, the Dow fell 0.98% after the Fed's meeting minutes showed most officials favour more rate hikes in 2027."
+  ],
+  "big_picture": "The final trading day of 2026 was a good one. After two days of losses, buyers came back across most sectors. Banks rose after the RBI's half-yearly health check said they are in good shape, and metal companies jumped as global copper prices rebounded. Both main indices gained about 0.9%.\n\nThe mood elsewhere was less calm. Oil rose sharply after Yemen's Houthi group struck targets in Saudi Arabia, and US shares fell overnight after the Federal Reserve's meeting minutes pointed to more interest rate rises next year. Indian shares shrugged off both for the day.\n\nOne good day could not rescue the year. The Nifty ended 2026 down 3.33% and the Sensex down 3.60%, their first annual losses since 2015. High oil prices after the war involving Iran, a weaker rupee, rising US interest rates and heavy foreign selling for most of the year weighed on prices. Foreign investors turned buyers in November and December, and many analysts expect better company earnings to drive markets in 2027, but nobody can promise that.\n\nIndian markets reopen on Friday, 1 January.",
+  "chain": [
+    {
+      "label": "Two down days",
+      "note": "The Nifty had fallen to 25,078.65 on Wednesday, just above 25,000."
+    },
+    {
+      "label": "RBI health check",
+      "note": "The Financial Stability Report, out on 30 December, says bad loans are low and banks have plenty of capital."
+    },
+    {
+      "label": "Banks and metals lead",
+      "note": "Financial shares rise on the RBI's view and metal shares jump about 2% as copper rebounds."
+    },
+    {
+      "label": "Shrugging off worries",
+      "note": "Higher oil after Houthi strikes and hawkish US Fed minutes fail to stop the buying."
+    },
+    {
+      "label": "Higher close, losing year",
+      "note": "Sensex ends at 82,249.19 and Nifty at 25,309.90, but both finish 2026 down more than 3%."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,249.19",
+      "change": "+702.77 (+0.86%)",
+      "direction": "up",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,309.90",
+      "change": "+231.25 (+0.92%)",
+      "direction": "up",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty 50 in 2026",
+      "value": "",
+      "change": "-3.33% for the year",
+      "direction": "down",
+      "what_it_is": "How much the Nifty 50 changed between the last trading days of 2025 and 2026."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "+0.75%",
+      "direction": "up",
+      "what_it_is": "Tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap",
+      "value": "",
+      "change": "+0.33%",
+      "direction": "up",
+      "what_it_is": "Tracks smaller listed companies."
+    },
+    {
+      "name": "Nifty Metal",
+      "value": "",
+      "change": "about +2%",
+      "direction": "up",
+      "what_it_is": "Tracks steel, aluminium, copper and other metal companies."
+    },
+    {
+      "name": "India VIX",
+      "value": "13.35",
+      "change": "-0.37%",
+      "direction": "down",
+      "what_it_is": "A measure of how much traders expect the Nifty to swing. Higher means more nervousness."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "93.45 (provisional)",
+      "change": "26 paise stronger",
+      "direction": "up",
+      "what_it_is": "How many rupees one US dollar costs. A lower number means a stronger rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $87",
+      "change": "about +3%",
+      "direction": "up",
+      "what_it_is": "The global benchmark price for a barrel of oil."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-jumps-703-nifty-ends-2026-at-25310-first-annual-loss-since-2015",
+      "category": "Stock market",
+      "title": "Sensex jumps 703 points to 82,249 and the Nifty ends at 25,310 on 2026's last trading day, but both indices post their first annual loss since 2015",
+      "tldr": "The Sensex rose 702.77 points (0.86%) to 82,249.19 and the Nifty 50 gained 231.25 points (0.92%) to 25,309.90, ending a two-day fall. Metal, auto and financial shares led and pharma lagged. Even so, the Nifty ended 2026 down 3.33% and the Sensex down 3.60%, their first losing year since 2015.",
+      "what_happened": "The Sensex closed at 82,249.19, up 702.77 points or 0.86%, and the Nifty 50 closed at 25,309.90, up 231.25 points or 0.92%, according to Business Today and HDFC Sky. It was the last trading session of 2026.\n\nThe buying was broad. On the BSE, 2,503 shares rose and 1,599 fell, HDFC Sky reported. Metal, auto, FMCG and realty indices gained between 1% and 2%, while the Nifty Pharma index fell about 1% and consumer durables also slipped. The Nifty Midcap 100 rose 0.75% and the Nifty Smallcap 0.33%, so smaller companies lagged the big ones.\n\nAmong Nifty 50 shares, BSE Ltd, Bajaj Auto and Hindalco each rose about 4% and TCS about 3.4%, according to HDFC Sky's data. UltraTech Cement fell about 3.6% and Sun Pharma about 3%. India VIX, a gauge of expected swings, slipped 0.37% to 13.35.\n\nFor the full year, Business Today says the Nifty fell 3.33% and the Sensex 3.60%, their first annual losses since 2015 after ten straight years of gains.",
+      "simple_explanation": "After two bad days, the market had a good one. Most kinds of companies rose, led by banks, carmakers and metal producers. Medicine makers were the main exception, as some investors cashed in earlier gains.\n\nBut the year as a whole was disappointing. Prices on 31 December 2026 are a little over 3% lower than on 31 December 2025. That has not happened since 2015.\n\nA losing year sounds alarming, but it needs perspective. A 3% fall is modest, and someone who has invested steadily for several years is likely still well ahead, because the earlier years were mostly strong.",
+      "analogy": "It's like a shop that has a busy, profitable last day of the year but still closes its annual books slightly in the red after a tough twelve months.",
+      "why": "Business Today said the gain came from broad buying across sectors after two days of losses. HDFC Sky linked the rise in lenders to the RBI's Financial Stability Report, which said banks' bad loans should stay contained (story 2), and metal shares to firmer global metal prices (story 5). Pharma shares fell on profit booking, Business Today said.\n\nFor the year, Business Today pointed to high oil prices after the US–Iran conflict, uncertainty over US tariffs, rising US bond yields, a weaker rupee, heavy share sales by companies, and foreign money flowing to chip-heavy markets such as South Korea and Taiwan. It said sentiment improved from November as company earnings picked up and foreign investors began buying again.",
+      "implications": {
+        "you": "If you invest through a SIP in a Nifty index fund, today's 0.92% rise adds about ₹920 to a ₹1 lakh holding. Over 2026, that same holding would have lost about ₹3,330 in price terms. For anyone investing for many years, one losing year is normal and does not change the long-term picture.",
+        "markets": "Osho Krishan of Angel One sees immediate support for the Nifty at 25,100–25,000 and resistance at 25,450–25,500. Siddhartha Khemka of Motilal Oswal expects better company earnings to be the main driver of returns in 2027, and Ankur Punj of Equirus Wealth said returns will depend more on earnings growth than on shares getting pricier.",
+        "economy": "One day's rise has no direct effect on jobs or growth. The losing year mainly reflects global pressures such as oil and US interest rates, which matter more for the economy than the index level.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Markets reopen on Friday, 1 January 2027. Carmakers usually report monthly sales on the first day of the month, which may move auto shares. The Nifty's next test is whether it can climb above the 25,450–25,500 zone analysts mention.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Market breadth",
+        "Nifty Auto",
+        "Nifty Metal",
+        "Nifty Pharma",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "India VIX",
+        "Calendar year",
+        "Annual loss",
+        "Profit booking",
+        "Losing streak",
+        "Winning streak",
+        "Earnings",
+        "Support and resistance",
+        "Index fund",
+        "SIP"
+      ],
+      "explainers": {
+        "like12": "Think of the Sensex and Nifty as scoreboards that show how India's biggest companies are doing on the share market.\n\nToday was the last school day of the year, so to speak, and the scoreboards went up nicely. Banks, carmakers and metal companies did especially well.\n\nBut when you compare today's score with the score on the last day of 2025, it's a little lower, about 3%. It's the first time in eleven years that the market has finished a whole year lower.\n\nThat's a bit like a student who has topped the class for ten years and then slips a few marks in one exam. It's disappointing, but it doesn't erase all the good years before it.",
+        "real_life": "Kavya, 31, is a nurse in Kochi earning ₹55,000 a month. Since 2022 she has put ₹3,000 a month into a Nifty 50 index fund through a SIP. Her fund is now worth about ₹1.9 lakh.\n\nToday it rose by roughly ₹1,750. But looking at her year-end statement, she sees the fund lost value in 2026, even though she kept investing every month.\n\nThe good news is that her SIP bought units at lower prices this year, which helps if prices recover. Her total is still above what she paid in, because earlier years were stronger.\n\nWhat matters for Kavya is whether the fund fits her long-term goals, not whether one calendar year was red."
+      }
+    },
+    {
+      "id": "rbi-financial-stability-report-banks-healthy-gold-loans-ai-cyber-risks",
+      "category": "Banking",
+      "title": "RBI's Financial Stability Report says banks' bad loans are down to 1.6% and capital stays strong in stress tests; it flags fast-growing gold loans and AI-related cyber risks",
+      "tldr": "The RBI's half-yearly Financial Stability Report, released on 30 December, says banks' gross bad loans fell to 1.6% of all loans in September 2026 from 1.8% in March. Banks' capital is 17.6% of their risk-weighted loans and would stay above the minimum even in a severe stress test. Bank shares rose on Thursday, though HDFC Bank still ended 2026 down 14.46%.",
+      "what_happened": "The Reserve Bank of India released its Financial Stability Report on 30 December. According to summaries by Vision IAS and other outlets, banks' gross NPA ratio, the share of loans that have gone bad, fell to 1.6% in September 2026 from 1.8% in March 2026. Their capital adequacy ratio stood at 17.6%.\n\nIn the RBI's most severe stress-test scenario, the combined capital ratio of 46 banks would fall to 13% by March 2028, still above the 9% minimum, though one bank would slip below it.\n\nThe report flagged gold loans, which grew 51.3% in a year and now make up 7.7% of bank and NBFC lending. A rising share is being used for consumption rather than business, and bad gold loans at NBFCs were 2.1% in July–September, against 0.3% at private banks. It also warned about AI and cyber risks: about 70% of surveyed banks and NBFCs said they had detected attempted attacks using AI.\n\nOn Thursday, financial shares rose. HDFC Bank gained about 1.7% to ₹847.45, but Business Today says it fell 14.46% in 2026, its first annual loss since 2013.",
+      "simple_explanation": "Twice a year, the RBI does a full health check of India's banks and lenders. This time the report card was good. Very few loans have gone bad, and banks have a big cushion of their own money to absorb losses.\n\nThe RBI also imagines a really bad year, with slow growth and lots of defaults, and checks whether banks would survive. Almost all would.\n\nIt did raise two warnings. First, gold loans are growing very fast, and more people are using them to fund everyday spending. Second, criminals are using AI tools to attack banks, and the RBI wants lenders to manage those risks carefully.",
+      "analogy": "It's like a school health camp where almost every child is fit, but the doctor notes that more children are skipping meals and asks parents to keep an eye on it.",
+      "why": "Investors watch this report because it shows whether banks could face trouble. HDFC Sky said the RBI's view that bad loans should stay contained supported heavyweight lenders on Thursday.\n\nBanks have had a difficult year in the market. Business Today linked HDFC Bank's fall to tight monetary policy and a run of cyber incidents in the banking sector. G Chokkalingam of Equinomics Research said the sector's basic strengths remain intact, pointing to bad-loan levels near the best in its history.",
+      "implications": {
+        "you": "If you have savings or an FD in a bank, the report suggests the banking system is in good health. Bank deposits are also covered by deposit insurance up to a set limit per bank. If you have taken a gold loan, the RBI's concern is about borrowers relying on such loans for daily spending, so it's worth knowing your repayment terms.",
+        "markets": "A clean health report can support bank shares, which are a large part of the Nifty. Lenders that rely heavily on gold loans may face closer scrutiny if the RBI tightens rules.",
+        "economy": "Healthy banks can keep lending to businesses and households, which supports growth. The RBI's warnings on gold loans and cyber attacks point to risks it wants addressed before they grow.",
+        "prices": "No direct effect on everyday prices."
+      },
+      "watch": "Whether the RBI follows the report with new rules on gold loans or on how lenders use AI. Banks begin reporting October–December results in mid-January.",
+      "terms": [
+        "RBI",
+        "Financial Stability Report",
+        "Gross NPA",
+        "Capital adequacy ratio",
+        "Stress test",
+        "Gold loan",
+        "NBFC",
+        "Private bank",
+        "Asset quality",
+        "Cybersecurity incident",
+        "Heavyweight stock",
+        "Fixed deposit"
+      ],
+      "explainers": {
+        "like12": "Imagine the RBI is like a head teacher who checks on all the banks in India twice a year, the way a school checks every student's health.\n\nThis time, the banks look healthy. Out of every ₹100 they have lent, only about ₹1.60 isn't being paid back. And they have a big piggy bank of their own money in case things go wrong.\n\nThe RBI also played a game of 'what if': what if lots of people couldn't repay their loans? Even then, almost every bank would be fine.\n\nBut the head teacher had two warnings. Many people are borrowing against their gold jewellery to pay for everyday things, and some criminals are using clever computer tools to try to break into banks.",
+        "real_life": "Suresh, 45, runs a small hardware shop in Coimbatore and keeps ₹3 lakh in an FD at a private bank. Reading about the RBI report, he's reassured that bad loans are low and banks have strong capital, so his FD's safety isn't in question.\n\nHis neighbour Meena took a ₹60,000 gold loan from an NBFC last year to pay for a family wedding. The RBI's report notes that more people are using gold loans for spending like this, and that such loans go bad more often at NBFCs than at banks.\n\nFor Meena, the practical point is to know her interest rate and repayment date. If gold prices fall sharply, a lender can ask her to repay part of the loan or add more gold."
+      }
+    },
+    {
+      "id": "brent-rises-about-3-percent-houthi-strikes-riyadh-rupee-gains-26-paise-93-45",
+      "category": "Oil and rupee",
+      "title": "Brent crude rises about 3% to around $87 after Houthi strikes on Riyadh; the rupee gains 26 paise to 93.45 but ends 2026 down 3.9%",
+      "tldr": "Oil prices rose after Yemen's Houthi group said it struck four sites in Saudi Arabia, with Brent at about $87 a barrel. The rupee still gained 26 paise to a provisional 93.45 a dollar on Thursday, but it lost 3.90% over 2026, its ninth straight yearly fall.",
+      "what_happened": "Brent crude futures rose $2.01, or 2.4%, to $86.33 a barrel early on Thursday, CNBC reported, after settling about 3% lower on Wednesday. Later in the Indian day, PTI reported Brent at $87.04, up 3.23%. US WTI crude rose 2.4% to $78.18 in early trade.\n\nThe Houthis said they hit four sites in Saudi Arabia late on Wednesday. They had called for the evacuation of a tower in Riyadh, and a British maritime agency reported that a tanker was struck by a projectile at a Saudi Aramco refinery on the Red Sea coast. Reports did not say whether Saudi oil output or exports were disrupted.\n\nThe rupee opened at 93.77 and closed at a provisional 93.45 a dollar, up 26 paise from Wednesday's 93.71, according to PTI. For 2026, it fell 351 paise, or 3.90%, its ninth annual decline in a row. The dollar index stood at 106.99.",
+      "simple_explanation": "Oil prices jump whenever there's trouble near the big oil-producing countries of the Gulf. This time, an armed group in Yemen attacked targets in Saudi Arabia, one of the world's biggest oil exporters, so traders worried about supply.\n\nIndia buys most of its oil from abroad and pays in dollars, so pricier oil usually weakens the rupee. On Thursday, though, the rupee rose, helped by foreign money that had been flowing into Indian shares and by RBI support, dealers said.\n\nOver the whole year, the rupee lost ground. A dollar cost about ₹89.9 at the end of 2025 and about ₹93.5 now.",
+      "analogy": "It's like vegetable prices in your local market shooting up when news arrives of a road blockage on the way from the farms, even before anyone knows whether trucks are actually stuck.",
+      "why": "Analysts said Houthi attacks revive fears of supply disruption in the Gulf. The conflict between the Houthis and Saudi Arabia is a spillover from the US-Israeli war on Iran that began in late February. MUFG analysts noted that rising US stockpiles and expectations of a large global supply surplus in 2027 are pushing prices the other way.\n\nOn the rupee, Anil Kumar Bhansali of Finrex Treasury Advisors blamed its weakness over the year on a high trade deficit, heavy imports and lower service exports. PTI said steady foreign inflows into shares and periodic RBI intervention limited the fall. Dilip Parmar of HDFC Securities expects the dollar to trade with a mild upward bias against the rupee in the short term, with support at 92.60.",
+      "implications": {
+        "you": "A weaker rupee over the year makes foreign holidays, overseas education fees and imported gadgets costlier. If you're paying ₹10 lakh a year in fees abroad priced in dollars, a 3.9% weaker rupee adds about ₹39,000. One day's oil rise has no immediate effect on petrol prices, which are set by oil companies.",
+        "markets": "Higher oil can hurt airlines, paint makers and oil marketing companies, which use crude as a raw material, and help oil producers. A stronger rupee helps importers but slightly reduces what IT exporters earn in rupees.",
+        "economy": "India imports most of its crude, so high oil raises the import bill and the trade deficit, and can feed inflation. Oil is still well below the $100–113 range seen in October.",
+        "prices": "If oil stays higher for weeks, it can eventually push up transport and fuel costs. One day's move makes little difference."
+      },
+      "watch": "Whether the Houthi attacks disrupt Saudi exports, and whether Brent holds near $87. For the rupee, watch foreign investor flows in early January.",
+      "terms": [
+        "Brent crude",
+        "WTI",
+        "Barrel",
+        "Houthis",
+        "Supply surplus",
+        "Crude inventories",
+        "Rupee appreciation",
+        "Rupee depreciation",
+        "Provisional",
+        "Dollar index",
+        "Trade deficit",
+        "RBI intervention",
+        "Import bill",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "Oil is like the food that cars, buses, trucks and factories eat. India has to buy most of its oil from other countries and pay for it in US dollars.\n\nToday, a fighting group in Yemen attacked places in Saudi Arabia, which sells a lot of oil. When there's fighting near oil, people worry there might not be enough, so the price goes up.\n\nThe rupee is India's money. Usually, when oil gets pricier, the rupee gets weaker because India needs more dollars. Today, though, the rupee got a little stronger, partly because foreigners have been bringing dollars into India to buy shares.\n\nOver the whole year, though, the rupee became weaker: a dollar costs more rupees now than a year ago.",
+        "real_life": "Farhan, 38, is a sales manager in Pune earning ₹1.2 lakh a month. His daughter is studying in Australia, and he sends money for her fees and rent.\n\nThe rupee's 3.9% fall in 2026 means every ₹10 lakh he sent at the start of the year now needs about ₹10.4 lakh to buy the same amount of foreign currency. That's a real extra cost he has to plan for.\n\nToday's oil rise doesn't change what he pays at the petrol pump tomorrow, because Indian oil companies set fuel prices and don't change them every day.\n\nIf oil stays high for months, though, transport and travel could get costlier, and the rupee could face more pressure."
+      }
+    },
+    {
+      "id": "fed-minutes-point-to-more-us-rate-hikes-in-2027-dow-falls-493-points",
+      "category": "Global markets",
+      "title": "US Federal Reserve minutes point to more interest rate hikes in 2027; the Dow falls 493 points and the 10-year US Treasury yield is near 5.07%",
+      "tldr": "Minutes of the Fed's 8–9 December meeting, when it raised its key rate to 4–4.25%, showed almost all officials expect more increases. US shares fell on Wednesday: the Dow lost 493.43 points (0.98%) to 49,962.51 and the S&P 500 fell 0.84%. Indian shares rose regardless on Thursday.",
+      "what_happened": "The US Federal Reserve published the minutes of its 8–9 December meeting on Wednesday, US time. At that meeting it raised its fed funds target range to 4%–4.25%, with all members in favour. According to HDFC Sky, the minutes showed almost all officials saw further increases as appropriate, and most said progress towards the Fed's 2% inflation goal had stalled. Officials' median forecast pointed to two more quarter-point hikes in 2027, and eight of 19 projected three.\n\nUS shares fell. The Dow Jones lost 493.43 points (0.98%) to 49,962.51, the S&P 500 fell 0.84% to 7,331.43 and the Nasdaq dropped 0.83% to 24,729.82, HDFC Sky reported. Chip companies were weak on worries about heavily borrowed spending on AI infrastructure.\n\nThe 10-year US Treasury yield stood at 5.066%. HDFC Sky said Asian markets also fell on Thursday morning.",
+      "simple_explanation": "The Federal Reserve is America's central bank, like our RBI. It has been raising interest rates to bring down prices that are rising too fast.\n\nThe notes from its last meeting show most of its officials think they'll need to raise rates even more in 2027. Higher US interest rates make borrowing costlier for American companies, and US shares fell.\n\nThis matters for India because higher US rates let investors earn more by keeping money in the US. That can pull foreign money away from countries like India. On Thursday, though, Indian shares rose anyway.",
+      "analogy": "It's like a school principal's meeting notes showing that most teachers want stricter homework rules next term: students don't like it, even though nothing has changed yet.",
+      "why": "Fed officials are worried that inflation in the US is not coming down fast enough, partly because of higher energy prices. HDFC Sky said the minutes' tough tone pushed US yields and the dollar higher and weighed on shares, along with worries about AI spending.\n\nUS 10-year yields above 5% are high by recent standards. That narrows the gap between what investors can earn safely in the US and in riskier markets such as India.",
+      "implications": {
+        "you": "US interest rates don't directly change your home loan EMI, which depends on the RBI and your bank. But higher US rates can weaken the rupee and make foreign investors less keen on Indian shares, which can affect your mutual fund's value over time.",
+        "markets": "Indian shares ignored the US fall on Thursday, but if US yields keep rising, foreign investors may become more cautious about Indian shares again, as they were for most of 2026.",
+        "economy": "Higher US rates tend to strengthen the dollar, which can make imports, especially oil, costlier for India and keep pressure on the RBI to keep its own rates high.",
+        "prices": "No direct effect on everyday prices in India."
+      },
+      "watch": "The next Fed meeting is due in late January. Watch US 10-year yields and whether foreign investors keep buying Indian shares in early 2027.",
+      "terms": [
+        "Federal Reserve",
+        "Fed minutes",
+        "Fed funds rate",
+        "Rate hike",
+        "Hawkish",
+        "Inflation",
+        "Dow Jones",
+        "S&P 500",
+        "Nasdaq",
+        "Semiconductor",
+        "US Treasury yield",
+        "FPI",
+        "Repo rate",
+        "EMI"
+      ],
+      "explainers": {
+        "like12": "Every country has a central bank that controls how expensive it is to borrow money. In America, it's called the Federal Reserve, or the Fed.\n\nWhen prices of things like food and fuel rise too fast, the Fed makes borrowing more expensive by raising interest rates. That encourages people to spend a little less, which helps cool prices down.\n\nThe Fed has just released notes from its last meeting. They show most members think they'll need to raise rates a few more times next year.\n\nAmerican investors didn't like that, and US share prices fell. Big investors around the world pay attention, because when America pays more interest, some of them move their money there instead of to countries like India.",
+        "real_life": "Anjali, 29, is a software tester in Hyderabad earning ₹80,000 a month. She invests ₹5,000 a month in a flexi-cap mutual fund and has a car loan.\n\nThe Fed's decision doesn't change her car loan EMI, which depends on the RBI and her bank. But it can affect her indirectly. When US rates rise, some foreign investors pull money out of Indian shares, which can weigh on her fund's value.\n\nIt can also weaken the rupee, which makes her next phone, or a trip abroad she's planning, a bit costlier.\n\nThe effect on Anjali in any single week is small. It's one of many forces that move markets over the year."
+      }
+    },
+    {
+      "id": "metal-shares-lead-as-copper-rebounds-hindustan-copper-jumps-7-pharma-lags",
+      "category": "Sectors",
+      "title": "Metal shares lead the rally as copper prices rebound; Hindustan Copper jumps about 7% and NALCO about 4%, while pharma shares slip on profit booking",
+      "tldr": "The Nifty Metal index rose about 2%, the best of the sector indices, as global base metal prices strengthened. Hindustan Copper gained about 7%, National Aluminium about 4% and Hindalco about 3.9%. The Nifty Pharma index fell about 1%, with Sun Pharma down about 3%.",
+      "what_happened": "Metal shares were the standout on Thursday. The Nifty Metal index rose about 2%, according to HDFC Sky. Hindustan Copper gained about 7%, National Aluminium (NALCO) about 4.5% and Hindalco Industries about 3.9%. Business Today said a sharp rebound in copper prices supported the sector.\n\nOther gainers included Bajaj Auto, up about 4%, TCS, up about 3.5%, and Kotak Mahindra Bank, which HDFC Sky's figures show rising between 2.3% and 3%.\n\nAt the other end, the Nifty Pharma index fell about 1%, the weakest sector. Sun Pharma lost about 3%. Business Today attributed the fall in pharma shares to profit booking. Consumer durables companies, which make goods such as appliances and watches, also slipped, with Titan down about 1.5%.",
+      "simple_explanation": "Companies that dig up or make metals, like copper and aluminium, earn more when world metal prices rise. Copper prices bounced back strongly, so investors bought shares in Indian metal companies.\n\nMedicine makers went the other way. Their shares had done relatively well, and some investors sold to lock in profits before the year ended.\n\nThis kind of rotation, where money moves from one group of companies to another, happens all the time. It doesn't necessarily say anything new about the companies themselves.",
+      "analogy": "It's like a mandi where the price of onions suddenly jumps: onion farmers have a great day, while traders who had stocked up on tomatoes sell some to free up cash.",
+      "why": "HDFC Sky linked the metal gains to strength in global base metal prices, with copper rising on worries about supply. Hindustan Copper is India's main copper miner, so its earnings depend heavily on world copper prices.\n\nWe did not find a company-specific reason for the falls in Sun Pharma or UltraTech Cement; reports described the pharma weakness as profit booking.",
+      "implications": {
+        "you": "Higher metal prices have little direct effect on your daily spending in the short term. If you own a sector fund focused on metals or pharma, its value would have moved with these shares today.",
+        "markets": "Metal shares are known for big swings because global metal prices move a lot. A one-day jump doesn't tell us much about the trend.",
+        "economy": "Higher copper and aluminium prices help Indian metal producers but raise costs for companies that use these metals, such as makers of electric wires, cars and appliances.",
+        "prices": "If copper and aluminium stay expensive for months, products such as wires, fans and air conditioners could eventually cost a little more. One day's move makes no difference."
+      },
+      "watch": "Whether copper prices hold their gains in early January, and how metal companies' October–December results look when they come out from mid-January.",
+      "terms": [
+        "Nifty Metal",
+        "Base metals",
+        "Metal stocks",
+        "Nifty Pharma",
+        "Pharma",
+        "Profit booking",
+        "Valuation"
+      ],
+      "explainers": {
+        "like12": "Copper is the shiny orange metal inside electric wires. Aluminium is used in drink cans, cars and aeroplanes. Some Indian companies dig these metals out of the ground or make things from them.\n\nWhen the world price of copper goes up, these companies earn more money for every tonne they sell. Today copper's price jumped, so lots of people bought shares in these companies, and their share prices went up a lot.\n\nAt the same time, some people sold shares in medicine companies. Those shares had done well, and some investors wanted to take their winnings before the year ended.\n\nIt's like friends swapping cricket cards: some cards are suddenly popular, others get traded away.",
+        "real_life": "Pradeep, 50, is an electrician in Jaipur earning about ₹40,000 a month. He buys copper wire for his jobs, and he has a small SIP in a diversified equity fund.\n\nWhen copper prices rise, wire gets more expensive at the wholesale shop after a while. If prices stay high for months, he may have to quote customers a little more for wiring a house.\n\nHis mutual fund probably holds a few metal and pharma shares among many others, so today's ups and downs in those sectors roughly cancel out for him.\n\nFor Pradeep, the copper price matters more for his work costs than for his savings."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Stress test",
+    "explanation": "A stress test is a 'what if' exercise. A regulator imagines a really bad future, such as a sharp slowdown in growth, a jump in interest rates or many borrowers failing to repay, and works out what would happen to each bank's finances.\n\nThe key thing it checks is capital: the bank's own money that can absorb losses before depositors are affected. Rules set a minimum level of capital, measured against the bank's risk-weighted loans. If a bank's capital stays above that minimum even in the bad scenario, it is judged able to survive the shock.\n\nThe RBI usually runs several scenarios, from mild to severe, and publishes the results in its Financial Stability Report. Banks that would fall short may be pushed to raise more capital or lend more carefully.\n\nA stress test is not a forecast. It doesn't say a crisis is coming; it checks whether the system is ready if one does.",
+    "example": "In its December 2026 Financial Stability Report, the RBI found that under its most severe scenario, the combined capital ratio of 46 banks would fall from 17.6% to 13% by March 2028. That's still above the 9% minimum, though one bank would slip below it.",
+    "takeaway": "A stress test asks whether banks could survive a really bad year. India's banks mostly pass comfortably, which is reassuring, but it's a test of readiness, not a promise that nothing will go wrong."
+  },
+  "quiz": [
+    {
+      "q": "How did the Nifty 50 do in calendar year 2026?",
+      "options": [
+        "It rose about 10%",
+        "It fell 3.33%, its first annual loss since 2015",
+        "It was unchanged",
+        "It fell more than 20%"
+      ],
+      "answer": 1,
+      "why": "Business Today reports the Nifty ended 2026 down 3.33% and the Sensex down 3.60%, ending ten straight years of gains."
+    },
+    {
+      "q": "What did the RBI's Financial Stability Report say about banks' bad loans?",
+      "options": [
+        "They doubled",
+        "They fell to 1.6% of all loans in September 2026 from 1.8% in March",
+        "Banks stopped reporting them",
+        "They rose above 10%"
+      ],
+      "answer": 1,
+      "why": "The gross NPA ratio fell to 1.6% in September 2026, and banks' capital would stay above the minimum even in a severe stress test."
+    },
+    {
+      "q": "What is a stress test?",
+      "options": [
+        "A medical check for bank staff",
+        "A 'what if' exercise that checks whether banks would have enough capital in a really bad scenario",
+        "A test of ATM machines",
+        "A forecast that a crisis is coming"
+      ],
+      "answer": 1,
+      "why": "A stress test imagines a severe shock and checks whether banks' capital stays above the minimum. It is not a prediction."
+    },
+    {
+      "q": "Why did oil prices rise on Thursday?",
+      "options": [
+        "OPEC+ cut output",
+        "Yemen's Houthi group said it struck four sites in Saudi Arabia",
+        "India stopped importing oil",
+        "US stockpiles fell to zero"
+      ],
+      "answer": 1,
+      "why": "The Houthi strikes revived fears of supply disruption, lifting Brent to around $87 a barrel."
+    },
+    {
+      "q": "What did the US Fed's meeting minutes suggest?",
+      "options": [
+        "Rate cuts in January",
+        "Most officials favour more interest rate increases in 2027",
+        "The Fed will stop meeting",
+        "Inflation has been defeated"
+      ],
+      "answer": 1,
+      "why": "Almost all officials saw further increases as appropriate, with the median forecast pointing to two more hikes in 2027."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Business Today: BT Closing Bell: Sensex, Nifty end 2026 on a positive note; can earnings growth drive markets in 2027?",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    },
+    {
+      "title": "Business Today: Nifty, Sensex end decade-long winning streak in 2026: What went wrong, what's ahead?",
+      "url": "https://www.businesstoday.in/markets/stocks/story/nifty-sensex-end-decade-long-winning-streak-in-2026-what-went-wrong-whats-ahead-576620-2026-12-31"
+    },
+    {
+      "title": "HDFC Sky: Market close report, December 31, 2026: D-Street ends 2026 on a high",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high"
+    },
+    {
+      "title": "HDFC Sky: Sectoral snapshot, December 31, 2026: banking, metal stocks lead rally; pharma, consumer durables lag",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-31-2026-banking-metal-stocks-lead-rally-pharma-consumer-durables-lag"
+    },
+    {
+      "title": "HDFC Sky: India VIX falls 0.37% on final trading day of 2026",
+      "url": "https://hdfcsky.com/news/india-vix-falls-0-37percent-as-banking-and-metal-gains-offset-year-end-market-uncertainty-dec-31-2026"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell, 31 December 2026: Sensex jumps 703 points and Nifty 50 crosses 25,300",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+    },
+    {
+      "title": "Zee Business: Closing Bell: Sensex jumps 703 points, Nifty reclaims 25,300 on 2026's last trading day",
+      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-703-points-nifty-reclaims-25300-on-2026s-last-trading-day-407955"
+    },
+    {
+      "title": "Business Today: HDFC Bank shares log first annual loss since 2013; stock ends 2026 down over 14%",
+      "url": "https://businesstoday.in/markets/stocks/story/hdfc-bank-shares-log-first-annual-loss-since-2013-stock-ends-2026-down-over-14-576664-2026-12-31"
+    },
+    {
+      "title": "Vision IAS: RBI Financial Stability Report, December 2026",
+      "url": "https://visionias.in/current-affairs/news-today/2026-12-31/economy/rbi-financial-stability-report-december-2026"
+    },
+    {
+      "title": "StudyIQ: RBI Financial Stability Report December 2026: key highlights",
+      "url": "https://www.studyiq.com/articles/rbi-financial-stability-report-december-2026/"
+    },
+    {
+      "title": "Business Standard: Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-126123100069_1.html"
+    },
+    {
+      "title": "Business Recorder: Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "url": "https://www.brecorder.com/news/40456135/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh"
+    },
+    {
+      "title": "The Hans India (PTI): Rupee ends 2026 at 93.45/US dollar; registers ninth annual drop",
+      "url": "https://www.thehansindia.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-1157961"
+    },
+    {
+      "title": "HDFC Sky: Dow Jones falls as hawkish Fed minutes and AI concerns drive US markets lower",
+      "url": "https://hdfcsky.com/news/dow-jones-falls-482-points-as-hawkish-fed-minutes-and-ai-concerns-drive-us-markets-lower-dec-31-2026"
+    },
+    {
+      "title": "HDFC Sky: Global markets today, December 31, 2026",
+      "url": "https://hdfcsky.com/news/global-markets-today-december-31-2026-asia-wall-street-decline-as-ai-jitters-persist-oil-rises-indian-equities-may-open-subdued"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annual loss",
+      "definition": "When a share or index ends the calendar year lower than where it began.",
+      "more": "An annual loss means the price on 31 December is below the price on the previous 31 December. For the Sensex and Nifty, 2026 was the first such year since 2015, ending a run of ten straight years of gains. An annual loss doesn't wipe out earlier gains: someone who invested five or ten years ago may still be well ahead. It's like a cricketer who has a poor season after ten good ones: his career average is still strong. News reports usually compare a losing year with the long-run record."
+    },
+    {
+      "term": "Asset quality",
+      "definition": "How likely a bank's loans are to be repaid. Poor asset quality means more loans are at risk of going bad.",
+      "more": "For a bank, loans are its 'assets', because they earn interest. Asset quality measures how healthy those loans are. Analysts track it through numbers like gross NPAs (loans where repayments have stopped for 90 days) and new slippages (loans turning bad in a quarter). When asset quality worsens, a bank has to set aside more money as provisions, which cuts its profit. It is like lending money to friends: if most pay you back on time your 'asset quality' is good; if several stop paying, it is poor."
+    },
+    {
+      "term": "Barrel",
+      "definition": "The standard unit for measuring oil, equal to about 159 litres.",
+      "more": "Oil prices are quoted per barrel, a unit equal to about 159 litres. When Brent is $105 a barrel, that is roughly $0.66 per litre of crude, before refining, transport, taxes and dealer margins. So petrol at the pump costs far more than crude per litre. It's a bit like quoting rice prices per quintal at a wholesale market, even though you buy a few kilos at the shop. News reports always use 'per barrel' for crude oil prices."
+    },
+    {
+      "term": "Base metals",
+      "definition": "Common industrial metals such as copper, aluminium, zinc and nickel, as opposed to precious metals like gold and silver.",
+      "more": "Base metals are the everyday metals used to build things: copper for electric wires and motors, aluminium for cans, cars and aircraft, zinc for rust-proofing steel. Their prices are set on global exchanges and rise or fall with demand from factories, construction and power grids, especially in China and the US. When base metal prices rise, Indian producers such as Hindalco, NALCO and Hindustan Copper usually earn more on each tonne. It's like a farmer who benefits when the mandi price of his crop rises. News reports often link metal share moves to global metal prices."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Calendar year",
+      "definition": "The year from 1 January to 31 December, as opposed to India's financial year, which runs from April to March.",
+      "more": "Markets are often measured in two kinds of year. The calendar year runs January to December, which is how most people count. India's financial year, used by the government and companies for budgets and accounts, runs from 1 April to 31 March. So 31 December is the end of the calendar year 2026 but the middle of financial year 2026–27, written FY27. It's like a school that ends its academic year in March while the family celebrates New Year in January. Year-end market reviews use the calendar year."
+    },
+    {
+      "term": "Capital adequacy ratio",
+      "definition": "A measure of how much of its own money a bank has, compared with the risk in its loans. Higher means a bigger safety cushion.",
+      "more": "Banks lend mostly depositors' money, so they must keep enough of their own capital to absorb losses if some loans go bad. The capital adequacy ratio compares that capital with the bank's loans, weighted by how risky they are. The RBI sets a minimum, and banks that want to grow their lending fast often raise fresh capital to stay well above it. Think of a shopkeeper who keeps some savings aside in case customers don't pay their credit. News mentions it when banks raise money or report results."
+    },
+    {
+      "term": "Crude inventories",
+      "definition": "The amount of crude oil and fuel held in storage, closely watched in the US through weekly reports.",
+      "more": "Every week, the US publishes figures showing how much crude oil, petrol and diesel is held in storage tanks. If stocks rise more than expected, it suggests supply is plentiful or demand is weak, which tends to push oil prices down. If they fall sharply, prices often rise. Traders worldwide watch these numbers because the US is one of the biggest oil users and producers. It's like checking the stock in a kirana store's back room: a full room means no rush to reorder, an empty one means prices may go up."
+    },
+    {
+      "term": "Cybersecurity incident",
+      "definition": "Any attempt, successful or not, by outsiders to break into a company's computer systems, steal data or misuse customer accounts.",
+      "more": "A cybersecurity incident can range from a failed hacking attempt to stolen passwords or money moved out of accounts. Banks are frequent targets because they hold money and personal data. When one happens, a bank may switch off some online services while it investigates, much like a housing society shutting the main gate after a break-in attempt until the guards have checked every floor. Listed companies must tell the stock exchanges about serious incidents, and the RBI expects banks to report them quickly. In the news you'll see words like 'suspected compromise', 'breach' or 'no material impact'."
+    },
+    {
+      "term": "DII",
+      "definition": "Domestic institutional investor: a large Indian investor such as a mutual fund, insurer or pension fund.",
+      "more": "DIIs include Indian mutual funds, LIC and other insurers, banks and pension funds like the EPFO. Much of their money comes from ordinary Indians through SIPs and insurance premiums. In recent years, DIIs have often bought when foreign investors sold, cushioning the market. It's like local buyers stepping in at a mandi when out-of-town traders leave. News reports usually show FII and DII figures side by side each evening, for example 'DIIs bought ₹3,319.39 crore'."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Dow Jones",
+      "definition": "A US stock index of 30 large American companies, one of the world's most watched market numbers.",
+      "more": "The Dow Jones Industrial Average, usually just 'the Dow', tracks 30 big US companies such as Apple, JPMorgan and Coca-Cola. It is one of the oldest stock indices in the world. Indian news reports mention it because what happens on Wall Street overnight often sets the mood for Asian and Indian markets the next morning. It is like checking the weather in a big neighbouring city before you step out. The S&P 500, which covers 500 companies, and the tech-heavy Nasdaq are the other two US indices you will often see quoted."
+    },
+    {
+      "term": "Earnings",
+      "definition": "A company's profit, the money left after paying all its costs. Investors value companies largely on expected future earnings.",
+      "more": "Earnings are the bottom line: revenue minus expenses, interest and tax. Share prices tend to follow what investors expect a company to earn in future, not just today. It's like valuing a small shop by how much profit it's likely to make over the coming years, not just this month's sales. When analysts 'cut earnings estimates', they expect less profit, and share prices often fall. News reports mention earnings every quarter when companies announce results, and whenever a new rule could change a company's profits."
+    },
+    {
+      "term": "EMI",
+      "definition": "Equated monthly instalment: the fixed amount you pay every month to repay a loan with interest.",
+      "more": "An EMI combines part of the loan amount and the interest due. In the early years, most of it goes towards interest. If your loan has a floating rate, a rise in interest rates can increase your EMI, or your bank may keep the EMI the same and extend the number of months instead. It's like a phone bought on instalments where the monthly payment depends on the shop's interest rate. News about RBI rate decisions usually includes a section on 'what it means for your EMI'."
+    },
+    {
+      "term": "Fed funds rate",
+      "definition": "The main interest rate set by the US Federal Reserve, which affects borrowing costs around the world.",
+      "more": "The fed funds rate is the rate at which US banks lend to each other overnight, and the Federal Reserve sets a target range for it, such as 3.75% to 4%. It's America's version of the RBI's repo rate. When it goes up, money in the US becomes costlier to borrow, and global investors may pull money from places like India to earn more in the US, which can weaken the rupee. When it falls, the reverse can happen. News reports talk about the Fed 'holding', 'hiking' or 'cutting' rates, meaning this target."
+    },
+    {
+      "term": "Fed minutes",
+      "definition": "The detailed written record of a US Federal Reserve rate-setting meeting, released about three weeks later.",
+      "more": "When the Fed announces a decision, it gives only a short statement and a press conference. About three weeks later it publishes the minutes, which summarise what the officials discussed, how many worried about inflation and what they thought might come next. Traders read them for hints about future interest rates. It's like reading the full notes of a family meeting after hearing only the final decision: you learn who argued for what. India's RBI publishes similar minutes for its Monetary Policy Committee. Hawkish minutes can push the dollar up and weigh on shares."
+    },
+    {
+      "term": "Federal Reserve",
+      "definition": "The central bank of the United States, often called 'the Fed'. It sets US interest rates, much as the RBI does in India.",
+      "more": "The Federal Reserve decides the main interest rate in the US to keep prices stable and jobs growing. Because the dollar is the world's main currency, the Fed's decisions ripple across the globe, including into India. It's like the head of the largest joint family in the neighbourhood: when they tighten spending, everyone around notices. News reports talk about markets 'pricing in' a Fed rate hike, meaning traders are betting it will happen, and that expectation alone can move markets before the Fed acts."
+    },
+    {
+      "term": "FII",
+      "definition": "Foreign institutional investor: a large overseas fund that buys or sells Indian shares and bonds.",
+      "more": "FIIs, also called FPIs (foreign portfolio investors), include big pension funds, mutual funds and hedge funds based abroad. Because they move large sums, their buying or selling can push the market and the rupee. When they sell Indian shares, they often convert rupees back into dollars, which can weaken the rupee. The exchanges publish provisional figures each evening, like 'FIIs sold ₹5,285.37 crore'. Think of them as big out-of-town wholesale buyers at a mandi: when they leave, prices can drop."
+    },
+    {
+      "term": "Financial Stability Report",
+      "definition": "A report the RBI publishes twice a year, in June and December, on how healthy and safe India's financial system is.",
+      "more": "The Financial Stability Report, often shortened to FSR, is the RBI's health check-up of banks, NBFCs, insurers and markets. It reports how many loans have gone bad, how much capital lenders hold, and what could go wrong, from global shocks to cyber attacks. It also runs stress tests to see how banks would cope in a bad year. Think of it as the annual medical report a family doctor gives after a full body check-up: mostly numbers, plus a few warnings. News reports usually pick out the bad-loan ratio and the risks the RBI flags."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "FPI",
+      "definition": "Foreign portfolio investor: a foreign fund or investor that buys Indian shares, bonds or similar investments, registered with SEBI.",
+      "more": "FPI is the official term SEBI uses for foreign investors who buy financial investments in India, such as shares and bonds, without taking control of a company. In everyday market news, 'FII' and 'FPI' are often used to mean the same group. Before they can invest, FPIs must register and complete checks, which can take time and paperwork. Think of it as the entry process at a big exhibition: the quicker and simpler the gate, the easier it is for visitors to come in. Their buying and selling can move the Sensex and the rupee."
+    },
+    {
+      "term": "Gold loan",
+      "definition": "A loan where you hand over gold jewellery or coins as security and get cash in return.",
+      "more": "A gold loan lets you borrow money by pledging gold. The lender keeps your gold safely, gives you cash worth a part of its value, and returns the gold once you repay with interest. If you do not repay, the lender can sell the gold. Many Indian families use gold loans for school fees, weddings, farming or small businesses because they are quick and need little paperwork. Banks and NBFCs both offer them. In the news, a rise in 'overdue gold loans' means more borrowers are late with repayments, which can hint at money stress among households."
+    },
+    {
+      "term": "Gross NPA",
+      "definition": "Loans that borrowers have stopped repaying for 90 days or more, shown as a percentage of all loans.",
+      "more": "NPA stands for non-performing asset: a loan that has gone bad because the borrower has stopped paying interest or instalments for at least 90 days. Gross NPA is the total of such loans, usually expressed as a share of all the bank's loans. A gross NPA of 1.2% means about ₹1.20 of every ₹100 lent is not being repaid. It is like a lender at a chit fund tracking how many members have stopped paying. A falling NPA ratio is a sign of healthier lending, and banks with low bad loans need to set aside less money for losses."
+    },
+    {
+      "term": "Hawkish",
+      "definition": "Describes a central bank, or its message, that leans towards keeping interest rates high or raising them to fight inflation.",
+      "more": "Markets borrow two bird names to describe central banks. A 'hawk' worries most about rising prices and prefers higher interest rates. A 'dove' worries more about jobs and growth and prefers lower rates. So a 'hawkish' message hints that rates may stay high or rise; a 'dovish' one hints at cuts. It's like a strict parent who keeps pocket money tight because prices keep rising, versus a relaxed one who loosens it. News reports often say a decision was a 'hawkish hold': rates unchanged, but with a warning that a hike could come."
+    },
+    {
+      "term": "Heavyweight stock",
+      "definition": "A very large company whose share price has a big influence on an index like the Sensex or Nifty.",
+      "more": "Indices like the Nifty give bigger companies more weight. So a 4% rise in a giant like Reliance Industries or ICICI Bank moves the index far more than a 4% rise in a smaller member. It's like a class average where a few students' marks count several times over. That is why news reports often say a few heavyweights 'led' or 'dragged' the market. When only heavyweights rise and most other shares fall, the index can look strong even though the typical share had a bad day. Checking market breadth helps you spot this."
+    },
+    {
+      "term": "Houthis",
+      "definition": "An armed group that controls much of Yemen and has attacked ships and Saudi targets.",
+      "more": "The Houthis are an armed movement that controls large parts of Yemen, including its capital. They are opposed to Saudi Arabia and are widely reported to be backed by Iran. Over the years they have fired missiles and drones at Saudi oil sites and at ships in the Red Sea. Because Saudi Arabia is one of the world's largest oil exporters, any attack on its facilities can push oil prices up, even if supply is not actually cut. For India, which imports most of its oil, such news matters for fuel prices and the rupee."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "India VIX",
+      "definition": "A number that shows how much the market expects the Nifty to swing over the next month. Higher means more nervousness.",
+      "more": "India VIX is often called the 'fear gauge'. It is worked out from the prices of Nifty options, which traders buy to protect themselves or bet on big moves. When traders expect wild swings, they pay more for that protection and the VIX rises. When they feel calm, it falls. Think of it like the price of umbrellas going up before a storm is forecast. A VIX in the low teens is usually considered fairly calm. News reports quote its level and daily change, for example 'India VIX rose 1.98% to 13.88'."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Losing streak",
+      "definition": "A run of trading days in a row on which an index or share closed lower.",
+      "more": "News reports count how many sessions in a row the Sensex or Nifty has fallen, and say a streak is 'snapped' or 'broken' when the index finally closes higher. A streak tells you about mood rather than size: four small falls can add up to less than one big one. Think of a cricket team that loses four matches in a row. The fifth win lifts spirits, but it doesn't erase the earlier losses from the points table. When you read that a losing run ended, check how much ground was actually recovered."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "A measure of how many shares rose compared with how many fell on a given day.",
+      "more": "Indices like the Nifty give the biggest companies much more weight, so a few giants can push the index up even when most shares fall. Counting rising and falling shares, called the advance–decline ratio, shows whether a move is broad or narrow. If 2,000 shares rise and 1,000 fall, breadth is strongly positive; if the numbers are close, the rise was led by a smaller group. It's like checking whether a whole class did better in an exam, not just the toppers. Analysts often say a rally is healthier when breadth is strong."
+    },
+    {
+      "term": "Metal stocks",
+      "definition": "Shares of companies that mine or make metals like steel, aluminium, copper and zinc.",
+      "more": "Metal stocks include steelmakers like Tata Steel and JSW Steel, and companies like Hindalco and Vedanta. Their profits rise and fall with global metal prices, which in turn depend on how fast economies are building roads, factories and homes. China is the world's biggest metal buyer, so news from China matters a lot. These shares often swing more than the overall market. It's like a construction labourer's income: plenty of work in boom times, lean months when building slows."
+    },
+    {
+      "term": "Nasdaq",
+      "definition": "A US stock exchange and its main index, the Nasdaq Composite, which is heavy with technology companies.",
+      "more": "The Nasdaq Composite tracks thousands of companies listed on the Nasdaq exchange in the US. Big technology names such as Apple, Microsoft, Nvidia and chip makers carry a lot of weight in it, so it is often treated as a measure of how tech shares are doing. When the Nasdaq falls sharply, Asian technology shares and Indian IT shares often feel the effect the next day. Think of it as the 'tech mood' of the world's biggest stock market. News reports usually mention it alongside the Dow Jones and the S&P 500."
+    },
+    {
+      "term": "NBFC",
+      "definition": "A non-banking financial company: a lender that gives loans but is not a bank and cannot offer savings accounts.",
+      "more": "NBFC stands for non-banking financial company. Firms like Bajaj Finance lend money for phones, cars, homes, businesses and gold, just like banks do, but they cannot take ordinary savings or current account deposits. They raise money by borrowing from banks, issuing bonds or taking fixed deposits under strict rules. The RBI regulates them. Think of a big, organised moneylender who follows the RBI's rulebook. NBFCs often lend to people banks find harder to serve, so their results are watched for signs of stress among ordinary borrowers. News reports often group them with banks as 'financials'."
+    },
+    {
+      "term": "Net buyer",
+      "definition": "An investor, or group of investors, who bought more shares than they sold over a period.",
+      "more": "Big investors buy and sell every day. Being a 'net buyer' means that after adding up all the buying and subtracting all the selling, the buying was bigger. If foreign investors bought ₹10,000 crore of shares and sold ₹4,000 crore, they were net buyers of ₹6,000 crore. It is like a shopkeeper who takes in more stock than he sells in a week: his shelves fill up. News reports use this to show which way big money is flowing. Steady net buying tends to support share prices; steady net selling tends to weigh on them."
+    },
+    {
+      "term": "Net seller",
+      "definition": "An investor group that sold more shares than it bought over a period, such as a day or a month.",
+      "more": "Every day, exchanges report how much foreign investors (FPIs) and domestic institutions (DIIs) bought and sold. If a group sold ₹10,000 crore of shares and bought ₹6,000 crore, it was a net seller of ₹4,000 crore. The opposite is a net buyer. It's like checking your bank statement: what matters is whether more money went out or came in overall. News reports often show foreign and domestic institutions moving in opposite directions, with one group buying what the other sells."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Auto",
+      "definition": "An index that tracks India's biggest vehicle and vehicle-parts makers.",
+      "more": "The Nifty Auto index includes carmakers like Maruti Suzuki, Mahindra & Mahindra and Tata Motors, two-wheeler makers like Bajaj Auto and Hero MotoCorp, and parts suppliers. These shares are sensitive to fuel prices, interest rates on vehicle loans, festive demand and monthly sales figures. Cheaper oil helps them twice: it can make running a vehicle cheaper, and it lowers the cost of some raw materials. It's like a barometer for how keen Indians are to buy scooters, cars and trucks. News reports quote it when vehicle shares lead or drag the market."
+    },
+    {
+      "term": "Nifty Financial Services",
+      "definition": "An index tracking banks, lenders, insurers and other finance companies.",
+      "more": "The Nifty Financial Services index covers big banks like HDFC Bank and ICICI Bank, non-bank lenders like Bajaj Finance and Shriram Finance, insurers and other finance firms. Because these companies make up a big share of the Nifty 50, when they rise strongly the whole market usually does too. They tend to do well when investors expect lower interest rates, steady loan growth and few bad loans. Think of them as the market's moneylenders: when the economy looks healthier, people expect them to lend more and get repaid on time."
+    },
+    {
+      "term": "Nifty Metal",
+      "definition": "An index that tracks India's big metal and mining companies, such as steel, aluminium and copper makers.",
+      "more": "The Nifty Metal index follows companies like Tata Steel, JSW Steel, Hindalco and Vedanta. Metal prices are set on world markets, so these shares often move with global demand, especially from China, and with the dollar. Think of a vegetable seller whose earnings depend on the wholesale mandi price that day: when global metal prices rise, these companies tend to earn more, and when prices fall, they earn less. In the news you will see it called 'metal stocks' or 'metals', and it is often one of the most up-and-down sectors."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Pharma",
+      "definition": "An NSE index that tracks the biggest listed medicine makers, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "India is one of the world's biggest makers of generic medicines, the cheaper copies of drugs whose patents have run out. The Nifty Pharma index adds up the share prices of the largest of these companies. Many of them earn a big part of their income in the US, so the index reacts to US drug rules, US inspections of factories and the rupee-dollar rate. People need medicines in good times and bad, so investors often see pharma as a defensive sector, like a chemist's shop that stays busy whatever the economy is doing."
+    },
+    {
+      "term": "Pharma",
+      "definition": "Short for pharmaceuticals: companies that make medicines, such as Sun Pharma, Cipla and Dr Reddy's.",
+      "more": "Pharma companies research, make and sell medicines. India is one of the world's biggest makers of generic medicines, which are cheaper copies of drugs whose patents have expired, and many Indian pharma firms earn a large part of their money from the US. The Nifty Pharma index tracks the big listed ones. Investors often treat these shares as 'defensive', because people need medicines in good times and bad, a bit like the neighbourhood chemist who stays busy whatever the economy is doing. News reports often mention pharma shares rising on days when investors are nervous about other sectors."
+    },
+    {
+      "term": "PPF",
+      "definition": "Public Provident Fund: a long-term, government-backed savings scheme with a 15-year lock-in and tax benefits.",
+      "more": "The PPF is one of India's most popular savings products for salaried and self-employed people. You can open an account at a post office or bank and deposit money every year. The money is locked in for 15 years, with some partial withdrawals allowed earlier. Interest is set by the government every quarter and, under current rules, is tax-free. It's like a sturdy steel trunk in which a family puts away money for a child's education or retirement. Rules on limits and tax can change, so check before investing."
+    },
+    {
+      "term": "Private bank",
+      "definition": "A bank owned mainly by private shareholders rather than the government, such as HDFC Bank, ICICI Bank or Axis Bank.",
+      "more": "India's banks fall into two broad groups. Public sector banks, like SBI, are majority-owned by the government. Private banks, like HDFC Bank, ICICI Bank, Axis Bank and Kotak Mahindra Bank, are owned mostly by ordinary and institutional shareholders. The big private banks are among the heaviest companies in the Sensex and Nifty, so when they fall together the whole index usually falls too. Think of them as the senior players in a team: when they have an off day, the team score suffers. News reports often track them through the Nifty Private Bank index."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "Public sector bank",
+      "definition": "A bank in which the government owns the majority of shares, such as Punjab National Bank or Bank of Baroda.",
+      "more": "India has a dozen public sector banks, often called PSBs or 'government banks'. The government owns most of their shares, appoints their top bosses and has a big say in their policies, though they are also listed on the stock market. SBI is the largest. Their staff are represented by strong unions, which is why bank strikes mostly hit these banks. Think of them like a government school that also takes private fees: public ownership, but run as a business. News reports track the Nifty PSU Bank index to see how their shares are doing."
+    },
+    {
+      "term": "Rate hike",
+      "definition": "An increase in the interest rate set by a central bank such as the RBI or the US Federal Reserve.",
+      "more": "When a central bank raises its key interest rate, borrowing becomes costlier across the economy. In India, an RBI repo rate hike usually leads banks to raise rates on floating-rate home and car loans over the following weeks, so EMIs can rise. FD rates may also go up. Central banks hike rates mainly to control inflation or to support the currency. Share markets often fall when they fear a hike, because costlier loans can slow spending and company profits. Talk of a possible hike can move markets even before any decision."
+    },
+    {
+      "term": "RBI",
+      "definition": "The Reserve Bank of India, the country's central bank. It sets interest rates, regulates banks and manages the rupee.",
+      "more": "The RBI is like the bank of all banks. It decides the repo rate, the interest rate at which banks borrow from it, which shapes the rates on your home loan EMI and fixed deposit. It also supervises banks, prints currency notes, manages India's foreign exchange reserves and steps in when the rupee moves too sharply. It runs markets for government bonds and money markets too. When the RBI changes a rule, it usually issues a circular on its website, so a 'circular' shared on WhatsApp should be checked there."
+    },
+    {
+      "term": "RBI intervention",
+      "definition": "When the Reserve Bank of India buys or sells dollars to steady the rupee.",
+      "more": "The RBI holds large foreign currency reserves. When the rupee falls too fast, it can sell dollars from these reserves, adding supply and slowing the fall. When the rupee rises too quickly, it may buy dollars. It can also use 'swaps', agreeing to swap currencies now and reverse later. The RBI says it aims to reduce sharp swings, not to fix a level. It's like a dam releasing water to stop a river from flooding or running dry."
+    },
+    {
+      "term": "Repo rate",
+      "definition": "The interest rate at which the RBI lends money to banks. It is India's main policy interest rate.",
+      "more": "When the RBI changes the repo rate, banks' own borrowing costs change, and they usually adjust the rates on loans and deposits. Many home loans are directly linked to the repo rate, so their EMIs move soon after a change. It's like the wholesale price of milk: when it rises, the tea stall's chai eventually costs more. The RBI raises the repo rate to fight inflation and cuts it to encourage borrowing and growth. News reports announce changes in basis points, such as 'a 25 bps hike'."
+    },
+    {
+      "term": "Rupee appreciation",
+      "definition": "When the rupee gets stronger against another currency, so fewer rupees are needed to buy one dollar.",
+      "more": "If the rate moves from 94.19 to 93.92 rupees per dollar, the rupee has appreciated: one dollar now costs 27 paise less. This happens when more dollars flow into India, for example when foreign investors buy Indian shares, or when India needs fewer dollars, for example when oil gets cheaper. A stronger rupee makes imports, foreign travel and overseas education slightly cheaper. It earns IT and other exporters slightly fewer rupees for each dollar. Daily moves are usually small, and the RBI steps in when moves become sharp."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A computer chip, the tiny electronic part that powers phones, computers, cars and AI systems.",
+      "more": "Semiconductors, or chips, are made from materials like silicon that can control electricity very precisely. Memory chips store data, and processors do the calculations. AI data centres need huge numbers of advanced chips, so chip makers in South Korea, Taiwan, Japan and the US have boomed. Think of chips as the engines of the digital world. India mostly imports chips but is building its own factories. When investors worry that AI spending will slow, chip-maker shares are among the first to fall."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Small savings schemes",
+      "definition": "Government-backed savings products such as PPF, NSC, Sukanya Samriddhi and post office deposits, whose interest rates are set every quarter.",
+      "more": "Small savings schemes are run by the government through post offices and banks. They include the Public Provident Fund (PPF), National Savings Certificate (NSC), Sukanya Samriddhi Yojana (SSY) for daughters, the Senior Citizens' Savings Scheme (SCSS), Kisan Vikas Patra and post office time deposits. Because the government stands behind them, they are seen as very safe. The finance ministry reviews their interest rates every three months, usually announcing them on the last day of a quarter. Rates can go up, down or stay the same, so check the latest figures before investing."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Stress test",
+      "definition": "An exercise that checks whether a bank would still have enough capital if the economy suffered a serious shock.",
+      "more": "In a stress test, the regulator imagines a bad scenario, such as much slower growth, higher interest rates or a jump in bad loans, and works out what would happen to each bank's capital. If capital stays above the legal minimum even in the worst case, the system is judged resilient. It's like checking whether a family's savings would last if the main earner lost their job for a year. The RBI's stress tests appear in its Financial Stability Report, and news reports quote how far capital would fall and how many banks would slip below the minimum."
+    },
+    {
+      "term": "Supply surplus",
+      "definition": "When more of something is being produced than buyers want, which usually pushes its price down.",
+      "more": "In the oil market, a surplus means the world is pumping more barrels each day than it is using, so unsold oil piles up in storage tanks. Sellers then cut prices to find buyers. It is like a bumper tomato harvest: when mandis are overflowing, the price per kilo drops. The opposite, a deficit, pushes prices up. Forecasts of a surplus can lower oil prices even before the extra oil arrives, because traders act on expectations. A surplus is usually good news for oil-importing countries such as India."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "Trade deficit",
+      "definition": "The gap when a country spends more on imports than it earns from exports.",
+      "more": "India buys more goods from the world, such as oil, gold and electronics, than it sells abroad. The difference is the trade deficit. Imports are mostly paid for in dollars, so a wider deficit means more demand for dollars, which tends to weaken the rupee. Think of a household whose monthly shopping bill is bigger than its income: it has to borrow or dip into savings to cover the gap. Monthly trade figures from the government are watched closely, especially when oil prices are high."
+    },
+    {
+      "term": "US Treasury yield",
+      "definition": "The interest rate the US government pays on its bonds. It affects borrowing costs worldwide.",
+      "more": "US Treasury bonds are loans to the US government. The yield is the return investors earn on them. Because these bonds are seen as very safe, their yields set a baseline for interest rates around the world. When US yields rise, global investors may pull money from riskier places like India; when they fall, India can look more attractive. It's like a bank's FD rate rising: people move savings from riskier options into the safe deposit."
+    },
+    {
+      "term": "Valuation",
+      "definition": "How expensive a share or market is compared with what the company earns or owns.",
+      "more": "A share's price alone doesn't tell you if it is cheap or costly. Valuation compares the price with measures like profit, often using the price-to-earnings or P/E ratio. When prices rise much faster than profits, investors say valuations are 'stretched'. It's like a flat in your city whose price has doubled while rents stayed the same: buyers start to wonder if it's worth it. Worries about stretched valuations of AI-related companies have recently led to sharp falls in US and Asian tech shares."
+    },
+    {
+      "term": "Winning streak",
+      "definition": "A run of consecutive days, weeks or matches in which something keeps going up or winning.",
+      "more": "In market news, a winning streak means an index such as the Sensex has closed higher than the day before for several sessions in a row. Reporters count the days because long streaks are fairly rare: on most stretches, up days and down days mix. It is like a batsman scoring fifties in five matches in a row. A streak says nothing about what happens next. It can end the following day, and a long run of gains often tempts some investors to sell and lock in profits, which is called profit booking."
+    },
+    {
+      "term": "WTI",
+      "definition": "West Texas Intermediate: the main benchmark price for crude oil produced in the United States.",
+      "more": "WTI is a type of light crude oil produced in the US, and its price is the main reference for American oil. It usually trades a few dollars below Brent, the international benchmark India watches most closely. When both rise together, it tells you the price jump is global, not a local problem. It's like comparing the price of rice in two big wholesale mandis: if both go up, the shortage is widespread. News reports often quote both, as in 'Brent at $114, WTI at $101'."
+    },
+    {
+      "term": "Year-to-date",
+      "definition": "The period from 1 January of this year up to today. A 'year-to-date loss' compares today's level with the start of the year.",
+      "more": "Year-to-date, often written YTD, measures change from the first trading day of the calendar year to now. If the Nifty is down 1.5% year-to-date, it means it is 1.5% lower than where it began in January. It is like checking how much your weight has changed since New Year's Day, rather than since last week. News reports use it to give a longer view than daily moves. Note that India's financial year starts in April, so 'year-to-date' in market news usually means the calendar year unless stated otherwise."
+    }
+  ]
+}
