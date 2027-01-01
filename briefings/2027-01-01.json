@@ -1,0 +1,676 @@
+{
+  "date": "2027-01-01",
+  "session_label": "Friday 1 January 2027",
+  "prepared_for": "Read tonight or over the weekend, before Monday's open",
+  "headline": "The Sensex slipped 95 points to 82,154 and the Nifty ended at 25,276 in 2027's first session, recovering most of an early fall as Brent crude jumped about 7% above $90 on fears of new US strikes on Iran; GST collections rose 24%, Royal Enfield had a record month and the rupee eased 10 paise to 93.56.",
+  "mood": "Cautious",
+  "mood_note": "A jumpy start to the year: oil's sharp rise knocked shares down early, but strong GST and vehicle sales figures pulled them back. The worry about a possible US–Iran escalation hasn't gone away.",
+  "reading_minutes": 12,
+  "since_yesterday": [
+    "Thursday's provisional flow figures: foreign investors bought a net ₹1,492.62 crore of Indian shares and domestic institutions bought a net ₹1,282.50 crore, so both were buyers on the last day of 2026.",
+    "We said the government's small savings rates for January–March had not been reported. They came out on Thursday evening: all unchanged, with PPF at 7.1% (story 5).",
+    "We flagged the monthly vehicle sales numbers. They were mostly strong, lifting auto shares, though Maruti's fell after a supplier fire (story 4)."
+  ],
+  "one_minute": [
+    "The Sensex fell 94.64 points (0.12%) to 82,154.55 and the Nifty 50 fell 34.40 points (0.14%) to 25,275.50, after recovering most of a much bigger early fall. PSU banks and oil companies fell; carmakers rose.",
+    "Brent crude jumped about 7% to around $90 a barrel on reports that the US is weighing new strikes on Iran. Indian Oil, BPCL and HPCL fell about 2%, and the rupee slipped 10 paise to a provisional 93.56.",
+    "Gross GST collections rose 24% to ₹2.16 lakh crore in December, helped by festive and wedding spending and a 38% rise in tax on imports.",
+    "Royal Enfield sold a record 1,51,474 motorcycles in December and Eicher shares rose about 4%; Maruti's sales fell 19.1% after a fire at a supplier's plant.",
+    "The government kept PPF at 7.1% and other small savings rates unchanged for January–March, and new RBI rules on digital fraud compensation and loan recovery took effect."
+  ],
+  "big_picture": "The new year began with a fright. Overnight reports said US President Donald Trump was considering fresh military strikes on Iran, and oil prices jumped about 7% to just over $90 a barrel. India imports most of its oil, so that is bad news for the country's import bill, for inflation and for companies that sell fuel. Shares fell sharply in the first hour.\n\nThen came two pieces of good home-grown news. GST collections for December rose 24%, a sign that people spent freely during the festive and wedding season, and most vehicle makers reported strong December sales. Buyers returned, and by the close the Sensex and Nifty had lost only about 0.1%.\n\nTrading was quieter than usual because most big financial centres abroad were closed for New Year's Day. The real test comes on Monday, when global markets fully reopen and traders see whether oil stays above $90.",
+  "chain": [
+    {
+      "label": "Iran fears return",
+      "note": "Reports say Trump is weighing new strikes on Iran; Houthis claim attacks on Saudi sites."
+    },
+    {
+      "label": "Oil jumps about 7%",
+      "note": "Brent rises about 7% to around $90.33 a barrel."
+    },
+    {
+      "label": "Early slide",
+      "note": "The Sensex falls more than 450 points in early trade; oil marketing shares and PSU banks drop."
+    },
+    {
+      "label": "Good data at home",
+      "note": "GST collections rise 24% and vehicle makers, led by Royal Enfield, report strong December sales."
+    },
+    {
+      "label": "Small loss at close",
+      "note": "Sensex ends at 82,154.55 and Nifty at 25,275.50, down only about 0.1%; the rupee slips to 93.56."
+    }
+  ],
+  "snapshot": [
+    {
+      "name": "Sensex",
+      "value": "82,154.55",
+      "change": "-94.64 (-0.12%)",
+      "direction": "down",
+      "what_it_is": "The Sensex tracks 30 large companies listed on the BSE."
+    },
+    {
+      "name": "Nifty 50",
+      "value": "25,275.50",
+      "change": "-34.40 (-0.14%)",
+      "direction": "down",
+      "what_it_is": "The Nifty 50 tracks 50 large companies listed on the NSE."
+    },
+    {
+      "name": "Nifty Midcap 100",
+      "value": "",
+      "change": "-0.12%",
+      "direction": "down",
+      "what_it_is": "Tracks 100 medium-sized companies."
+    },
+    {
+      "name": "Nifty Smallcap 100",
+      "value": "",
+      "change": "+0.07%",
+      "direction": "up",
+      "what_it_is": "Tracks 100 smaller listed companies."
+    },
+    {
+      "name": "Nifty Auto",
+      "value": "28,273.25",
+      "change": "+0.51%",
+      "direction": "up",
+      "what_it_is": "Tracks India's biggest vehicle and vehicle-parts makers."
+    },
+    {
+      "name": "Nifty PSU Bank",
+      "value": "",
+      "change": "-0.96%",
+      "direction": "down",
+      "what_it_is": "Tracks government-owned banks such as SBI."
+    },
+    {
+      "name": "Rupee vs dollar",
+      "value": "93.56 (provisional)",
+      "change": "10 paise weaker",
+      "direction": "down",
+      "what_it_is": "How many rupees one US dollar costs. A higher number means a weaker rupee."
+    },
+    {
+      "name": "Brent crude",
+      "value": "about $90.33",
+      "change": "about +7%",
+      "direction": "up",
+      "what_it_is": "The global benchmark price for a barrel of oil."
+    },
+    {
+      "name": "Gross GST (December)",
+      "value": "₹2.16 lakh crore",
+      "change": "+24% year-on-year",
+      "direction": "up",
+      "what_it_is": "Total GST collected by the government in a month, before refunds."
+    }
+  ],
+  "stories": [
+    {
+      "id": "sensex-slips-95-nifty-ends-at-25276-in-first-session-of-2027",
+      "category": "Stock market",
+      "title": "Sensex slips 95 points to 82,154 and the Nifty ends at 25,276 in 2027's first session, recovering most of an early fall as oil jumps",
+      "tldr": "The Sensex fell 94.64 points (0.12%) to 82,154.55 and the Nifty 50 fell 34.40 points (0.14%) to 25,275.50. Both had dropped much further in early trade after oil prices jumped, but strong GST and car sales data helped them recover. PSU banks and oil companies fell; carmakers rose.",
+      "what_happened": "The BSE Sensex closed at 82,154.55, down 94.64 points or 0.12%, and the NSE Nifty 50 closed at 25,275.50, down 34.40 points or 0.14%, according to PTI reports. Early in the day the Sensex had been down more than 450 points and the Nifty had slipped below 25,150, but buyers stepped in and most of the loss was recovered by the close.\n\nAmong sectors, the Nifty PSU Bank index fell 0.96% and the Nifty Oil & Gas index fell 0.92%, according to Zee Business. The Nifty Auto index rose 0.51%, HDFC Sky reported. Smaller companies were mixed: Kotak Neo reported the Nifty Midcap 100 down 0.12% and the Nifty Smallcap 100 up 0.07%.\n\nEicher Motors, Nestle India and Axis Bank were among the biggest gainers in the Nifty, while SBI Life Insurance, Adani Ports and Cipla were among the biggest losers, according to Kotak Neo.",
+      "simple_explanation": "It was a nervous start to the new year. Oil prices shot up because of fears of a new US attack on Iran, and India buys most of its oil from abroad. So shares fell sharply in the morning.\n\nThen some good news arrived. The government said GST collections, a sign of how much people and businesses are spending, rose strongly in December. Several vehicle makers also reported good sales. That encouraged buyers, and by the end of the day the market had lost only a little.\n\nGovernment-owned banks and oil companies were the weakest. Vehicle makers did best.",
+      "analogy": "It's like a cricket team that loses three quick wickets in the first over, then steadies the innings with a good partnership and ends the day only slightly behind.",
+      "why": "PTI reports linked the early fall to a sharp rise in crude oil prices on fears that the US-Iran conflict could escalate again. They said robust GST collections and encouraging vehicle sales data cushioned the fall.\n\nAnil Singhvi of Zee Business said oil above $90 a barrel, a stronger dollar and weakness in US markets were limiting any rise, and that investors were selling to lock in gains whenever the Nifty neared its resistance levels.\n\nTrading was also quieter than usual because major financial centres in the US, Europe and much of Asia were shut for New Year's Day. On Thursday, the last day of 2026, Wall Street had fallen: the S&P 500 lost 0.90% to 7,265.61, though it still ended the year up 6.14%.",
+      "implications": {
+        "you": "If you invest through a SIP in a Nifty index fund, today's 0.14% fall is about ₹140 on a ₹1 lakh holding: too small to notice. The early drop and recovery are a reminder that daily swings are normal and usually don't matter for long-term savers.",
+        "markets": "An outlook from Univest published before the open saw support for the Nifty at 25,150 and 25,000 and resistance at 25,450 and 25,500. The Nifty closed inside that range. Oil prices and any US action on Iran are likely to stay the main influences in the coming days.",
+        "economy": "A small fall on one day has no direct effect on jobs or growth. The GST and vehicle sales numbers that supported the market suggest spending held up well at the end of 2026.",
+        "prices": "No direct effect on everyday prices from the market move itself. Higher oil prices are a separate worry (see story 2)."
+      },
+      "watch": "Indian markets reopen on Monday, 4 January, after the weekend, as do US markets. Watch whether oil stays above $90 and whether the Nifty holds 25,000, which analysts see as an important support level.",
+      "terms": [
+        "Sensex",
+        "Nifty 50",
+        "Nifty PSU Bank",
+        "Nifty Oil & Gas",
+        "Nifty Auto",
+        "Nifty Midcap 100",
+        "Smallcap",
+        "Intraday",
+        "Support and resistance",
+        "Profit booking",
+        "Thin trading",
+        "S&P 500",
+        "SIP",
+        "Index fund"
+      ],
+      "explainers": {
+        "like12": "Imagine the Sensex and Nifty are scoreboards showing how India's biggest companies are doing on the share market.\n\nOn the first school day of the new year, everyone walked in worried. There was news that oil, which India buys from other countries, had suddenly become much more expensive. So in the morning the scoreboards dropped quite a lot.\n\nThen, around lunchtime, good news came in: people in India had spent lots of money in December, and many companies had sold plenty of cars and motorbikes. Buyers felt better and came back.\n\nBy home time, the scoreboards were only a tiny bit lower than the day before. Bike and car makers had a good day; oil companies and government banks had a bad one.",
+        "real_life": "Rohan, 29, is a software tester in Pune earning ₹70,000 a month. He puts ₹5,000 a month into a Nifty 50 index fund through a SIP and has about ₹2 lakh saved in it.\n\nAt 10 am he saw a news alert saying the Sensex had fallen over 450 points and felt a jolt of worry. By evening, the Nifty had ended just 0.14% lower, which is about ₹280 on his ₹2 lakh. His next SIP instalment will go in as usual.\n\nFor Rohan, the lesson is that a scary morning headline can look very different by the close. Checking his fund once a month, rather than every hour, saves him needless stress."
+      }
+    },
+    {
+      "id": "brent-jumps-7-percent-above-90-on-iran-strike-fears-oil-firms-fall-rupee-slips-to-93-56",
+      "category": "Oil and rupee",
+      "title": "Brent crude jumps about 7% to just over $90 as Trump weighs fresh strikes on Iran; oil marketing shares fall and the rupee slips 10 paise to 93.56",
+      "tldr": "Brent crude rose about 7% to around $90.33 a barrel after reports that US President Donald Trump was considering new military strikes on Iran and Houthi attacks hit Saudi Arabia. Indian Oil, BPCL and HPCL fell about 2%, and the rupee weakened 10 paise to a provisional 93.56 a dollar.",
+      "what_happened": "Brent crude, the global oil benchmark, rose 7.1% to $90.33 a barrel, and US WTI crude rose 5.9% to $80.87, according to HDFC Sky. Reports said President Trump was weighing renewed military strikes on Iran after talks with senior security officials, and Iran warned it was ready for a return to full-scale war. Yemen's Houthi group also claimed attacks on four sites in Saudi Arabia, including energy facilities, and a British maritime agency reported a tanker was hit near an Aramco refinery on the Red Sea coast. Brent rose about 48% during 2026.\n\nIn India, oil marketing companies fell: Indian Oil about 1.7%, BPCL about 2.2% and HPCL about 2.3%, according to HDFC Sky. Petronet LNG fell 2.7% after reissuing a force majeure notice to QatarEnergy, and IndiGo fell about 1.6% on worries about jet fuel costs.\n\nThe rupee ended at a provisional 93.56 to the dollar, 10 paise weaker than Thursday's 93.46, according to news agency reports. It moved between 93.16 and 93.90 during the day.",
+      "simple_explanation": "India buys most of its oil from other countries and pays in dollars. When oil prices jump, India has to spend more dollars, and companies that sell petrol, diesel and cooking gas see their costs rise before they can pass them on.\n\nToday, oil jumped because of fears of a new US attack on Iran, a big oil producer next to the main sea route for Gulf oil. That's why shares of India's oil sellers and its biggest airline fell.\n\nThe rupee weakened a little too, because paying for costlier oil means India needs more dollars.",
+      "analogy": "It's like the price of cooking gas suddenly going up for a dhaba owner: the food on the menu costs the same today, but the owner's profit shrinks until prices on the menu can be raised.",
+      "why": "Traders blamed the rupee's fall on higher oil prices, renewed fears of US military action against Iran and a firm dollar, news agency reports said; the dollar index, which measures the dollar against six major currencies, stood at 107.44.\n\nHDFC Sky said higher crude raises India's import bill, adds to inflation and squeezes the profits of oil marketing companies. Petronet LNG's notice related to a blockade that raised concerns about gas supplies from Qatar.\n\nRBI Governor Sanjay Malhotra has said the central bank has no target price, level or band for the rupee.",
+      "implications": {
+        "you": "Oil companies don't usually pass a one-day jump in crude straight on to petrol pumps. If oil stays high for long, fuel, transport and some food prices could rise later. A weaker rupee also makes foreign travel, imported gadgets and studying abroad a little costlier.",
+        "markets": "Oil companies, airlines, paint makers and tyre makers use oil-based inputs, so their shares often fall when oil rises. Companies that earn in dollars, like IT exporters, can benefit slightly from a weaker rupee.",
+        "economy": "Costlier oil widens India's import bill and can push up inflation, which makes it harder for the RBI to cut interest rates. A lasting rise would also add to the current account deficit.",
+        "prices": "A one-day jump usually doesn't reach pump prices straight away. A sustained rise in oil would raise costs for transport, cooking gas and many goods, but the size and timing depend on government and oil company decisions."
+      },
+      "watch": "Whether the US takes any military action against Iran, and whether Brent stays above $90 when global markets fully reopen on Monday.",
+      "terms": [
+        "Brent crude",
+        "WTI",
+        "Oil marketing companies",
+        "Houthis",
+        "Force majeure",
+        "LNG",
+        "Paise",
+        "Provisional",
+        "Rupee depreciation",
+        "Dollar index",
+        "Import bill",
+        "Current account deficit",
+        "RBI"
+      ],
+      "explainers": {
+        "like12": "Imagine India is a big family that has to buy most of its cooking fuel from a shop in another country, and the shop only accepts dollars.\n\nToday, the shop suddenly raised its price by about 7%, because people were scared a fight might break out near where the fuel comes from. So the family has to spend more dollars for the same fuel.\n\nThe companies that sell petrol and cooking gas in India were hurt, because they pay more but can't raise their own prices straight away. Their shares fell.\n\nAnd because India now needs more dollars, the dollar got a little more expensive in rupees. That's what it means when the news says the rupee fell.",
+        "real_life": "Anita, 38, is a sales executive in Lucknow who drives about 1,200 km a month for work, spending around ₹9,000 on petrol.\n\nToday's jump in oil prices is unlikely to change what she pays at the pump right away, because Indian fuel prices don't usually move day by day with global oil. But if oil stays high for months, the government and oil companies may eventually raise prices. A ₹3 a litre increase would add roughly ₹240 a month to her fuel bill.\n\nHer sister is planning a trip to Dubai in March. With the rupee at 93.56, a $1,000 budget costs about ₹93,560, around ₹100 more than it did on Thursday."
+      }
+    },
+    {
+      "id": "gst-collections-jump-24-percent-to-2-16-lakh-crore-in-december",
+      "category": "Economy",
+      "title": "GST collections jump 24% to ₹2.16 lakh crore in December, with tax on imports up 38%",
+      "tldr": "Gross GST collections were ₹2,16,363 crore in December 2026, up 24% from a year earlier, according to government data released on 1 January. Tax on domestic sales rose 17.9% and tax on imports rose 38.3%. After refunds, net GST was about ₹1.75 lakh crore, up 19.9%.",
+      "what_happened": "Gross GST collections in December 2026 were ₹2,16,363 crore, up 24% from ₹1,74,550 crore in December 2025, according to government data reported by Business Today and others. GST on domestic transactions rose 17.9% to ₹1,44,476 crore, while GST collected on imports rose 38.3% to ₹71,887 crore.\n\nRefunds paid to businesses rose 44.2% to ₹41,795 crore, so net GST, what the government keeps after refunds, grew 19.9% to about ₹1.75 lakh crore.\n\nFor April–December of the financial year 2026-27, gross collections rose 15.8% to ₹19.10 lakh crore. Among states, Punjab (45%), Madhya Pradesh (40%) and Telangana (33%) showed the fastest growth; Maharashtra was the biggest contributor at ₹31,427 crore. The government called the figures provisional.",
+      "simple_explanation": "GST is the tax added to almost everything you buy, from a restaurant bill to a new phone. The more people and businesses spend, the more GST the government collects.\n\nIn December, the government collected about a quarter more GST than a year earlier. Part of the rise came from shoppers and businesses spending more at home. An even bigger jump came from tax on goods brought in from abroad.\n\nThat sounds like great news, and partly it is. But some of the increase comes from prices being higher and the rupee being weaker, which makes imports cost more in rupees and so raises the tax on them.",
+      "analogy": "It's like a shopkeeper whose takings jump 24% in a month: some of it is because more customers came in, and some is simply because prices on the shelves went up.",
+      "why": "Vivek Jalan of Tax Connect Advisory Services linked the strength to festive demand around Dhanteras and Deepawali, the start of the wedding season, record vehicle sales and rural demand. He noted that the collections reflect November transactions, and that November 2025 was when the economy was still adjusting to the new lower GST rate structure, known as GST 2.0, which makes the comparison flattering.\n\nBusiness Today noted that a weaker rupee and higher import values can lift import-related GST, and that domestic net revenue for April–December grew only 6.9%, a reason for some caution. PTI reports said the data helped the stock market recover on Friday.",
+      "implications": {
+        "you": "No direct effect on what you pay: GST rates did not change. Strong collections give the government more room to spend on roads, schemes and subsidies without borrowing as much.",
+        "markets": "Strong tax data is read as a sign that consumer spending is healthy, which helps shares of companies that sell to households, such as carmakers and consumer goods firms.",
+        "economy": "Higher collections strengthen government finances. But part of the growth reflects higher prices and a weaker rupee rather than more goods being sold, and the slower nine-month domestic growth suggests the picture is good rather than spectacular.",
+        "prices": "No effect on prices. The data partly reflects prices that have already risen, rather than causing new increases."
+      },
+      "watch": "The government's advance estimate of GDP growth for 2026-27, usually released in early January, and whether GST growth holds up in the January data released on 1 February.",
+      "terms": [
+        "GST",
+        "Net GST revenue",
+        "Year-on-year",
+        "Financial year",
+        "Provisional",
+        "Dhanteras",
+        "Rupee depreciation",
+        "Inflation"
+      ],
+      "explainers": {
+        "like12": "Whenever your family buys something, like a new school bag or a pizza, a small part of the price is a tax called GST that goes to the government.\n\nIn December, the government collected ₹2.16 lakh crore in GST. That's about 24% more than last December. It's a bit like a school canteen finding its money box much fuller than last year.\n\nWhy? Lots of people shopped for festivals and weddings, and bought new bikes and cars. But there's a catch: things also cost more than they did last year, and things bought from other countries cost more rupees because the rupee is weaker. So the money box is fuller partly because prices are higher, not only because people bought more.",
+        "real_life": "Deepak, 42, runs a small electronics shop in Indore and is registered for GST. In November, the wedding season brought in more customers for TVs and mixers, and he paid more GST than a year earlier. That money is part of the December collections.\n\nHe also noticed that the imported phone accessories he stocks cost him more because of the weaker rupee, so the GST on them is higher too, even though he hasn't sold many more.\n\nFor a salaried customer in Indore, the news doesn't change anything at the till: GST rates are the same. But strong collections mean the government is less likely to need to raise taxes to pay for its plans."
+      }
+    },
+    {
+      "id": "eicher-royal-enfield-sales-jump-46-percent-maruti-falls-19-percent-after-supplier-fire",
+      "category": "Companies",
+      "title": "Royal Enfield's sales jump 46% to a monthly record and Eicher shares rise 4%; Maruti's December sales fall 19% after a supplier fire",
+      "tldr": "Vehicle makers reported December sales on 1 January. Eicher Motors' Royal Enfield sold 1,51,474 motorcycles, up 46% and an all-time monthly high, and Eicher shares rose about 4.25%. Mahindra's sales rose 29% and Tata Motors' passenger vehicles 20%, but Maruti Suzuki's fell 19.1% after a fire at a supplier's plant.",
+      "what_happened": "Eicher Motors' Royal Enfield sold 1,51,474 motorcycles in December, up 46% from a year earlier and its best month ever, according to HDFC Sky. Eicher shares rose about 4.25% to ₹8,846 after touching a record ₹8,914 during the day.\n\nMahindra & Mahindra's total sales rose 29% to 1,10,940 vehicles, with domestic SUV sales up 23% to 62,612, though tractor sales fell 14.5% and its shares slipped 0.37%. Tata Motors' passenger vehicle arm sold 60,711 vehicles, up 20%, and its commercial vehicle sales rose 18% to 50,154. Hyundai Motor India's sales rose 12.7%.\n\nMaruti Suzuki sold 1,76,153 vehicles, down 19.1%, with domestic sales down about 28% while exports rose to 37,332. The company said a fire at a supplier's plant disrupted component supplies. It had earlier said the fire could cut its 2026-27 production by up to about 35,000 vehicles. Maruti still sold a record 27,43,338 vehicles in calendar 2026, and its shares rose 0.95%. Partly because of Maruti, overall passenger vehicle dispatches across the industry fell 4.4% in December, Business Standard reported.",
+      "simple_explanation": "On the first day of every month, vehicle companies tell everyone how many cars, bikes and trucks they sent to dealers in the month before. Investors use these numbers to judge how business is going.\n\nDecember's numbers were mostly strong. Royal Enfield, the maker of the famous Bullet and Classic motorcycles, had its best month ever. Mahindra and Tata sold many more SUVs and trucks.\n\nThe big exception was Maruti, India's largest carmaker. A fire at a factory that makes its parts meant it couldn't build as many cars, so its sales dropped sharply. This was a supply problem, not a lack of buyers.",
+      "analogy": "It's like a popular sweet shop that runs out of boxes because its box supplier had a fire: customers still want the sweets, but the shop can't pack and send as many.",
+      "why": "HDFC Sky said Eicher rose because Royal Enfield's sales beat expectations, with sales of bikes above 350cc nearly doubling. It noted that market reactions don't always follow headline numbers: Hero MotoCorp's shares fell 1.31% despite 19% sales growth.\n\nMaruti's sales missed analysts' estimates of about 2,01,000 units, but the company said the fall should be seen in the context of the supplier fire. Strong vehicle sales were one reason PTI gave for the wider market's recovery on Friday.",
+      "implications": {
+        "you": "If you're planning to buy a Maruti car, waiting periods for some models may be longer for a while because of the supply disruption; check with your dealer. For other brands, strong sales suggest supply is flowing normally.",
+        "markets": "Auto shares were among the few gainers today. Analysts will watch whether Maruti's production recovers quickly and how carmakers' profits look when October–December results arrive from mid-January.",
+        "economy": "Strong two-wheeler and commercial vehicle sales are often read as signs of healthy demand in smaller towns and in trade and transport. Weaker tractor sales at Mahindra may point to softer farm demand.",
+        "prices": "No direct effect on vehicle prices from this data, though carmakers often announce price increases at the start of a new year."
+      },
+      "watch": "Registration data for December, which shows retail sales to customers rather than factory dispatches, and whether Maruti says its supplies have returned to normal.",
+      "terms": [
+        "Monthly auto sales",
+        "Wholesales",
+        "Two-wheeler",
+        "SUV",
+        "Passenger vehicles",
+        "Commercial vehicles",
+        "Year-on-year",
+        "Calendar year",
+        "Street estimates",
+        "Nifty Auto"
+      ],
+      "explainers": {
+        "like12": "Every month, companies that make cars and motorbikes count how many they sent to showrooms, and tell everyone on the 1st of the next month. It's like a report card for the month.\n\nRoyal Enfield, which makes big, thumping motorbikes, sent out more than 1.5 lakh bikes in December. That's its best month ever, so people who own its shares were happy and the share price went up.\n\nMaruti, which makes lots of India's cars, had a bad report card. But not because people stopped wanting its cars. A factory that makes some of Maruti's parts caught fire, so Maruti couldn't build as many. It's like a bakery that couldn't bake enough cakes because its flour delivery didn't come.",
+        "real_life": "Karthik, 33, is a bank clerk in Madurai who wants to buy a Maruti hatchback with a ₹5 lakh car loan. He hears that Maruti's sales fell 19% in December.\n\nThis doesn't mean anything is wrong with the cars. It means a parts supplier had a fire, so fewer cars were made. For Karthik, the practical effect may be a longer wait for delivery, so he asks the dealer for a written delivery date before paying a booking amount.\n\nMeanwhile, his colleague Priya, who holds a few Eicher shares she bought years ago, sees them rise about 4% in a day. She knows one good day doesn't change the long-term picture."
+      }
+    },
+    {
+      "id": "small-savings-rates-unchanged-ppf-7-1-new-rbi-customer-rules-from-january-1",
+      "category": "Personal finance",
+      "title": "Government keeps PPF at 7.1% and other small savings rates unchanged for January–March; new RBI rules on digital fraud compensation and loan recovery take effect",
+      "tldr": "The government left interest rates on small savings schemes unchanged for January–March 2027: PPF at 7.1%, Senior Citizens Savings Scheme and Sukanya Samriddhi at 8.2%, and NSC at 7.7%. Separately, new RBI rules began on 1 January, including compensation of up to ₹25,000 for some small digital frauds.",
+      "what_happened": "On 31 December, the Finance Ministry said interest rates on small savings schemes for January–March 2027 would stay the same as in October–December, Business Today and others reported. The Public Provident Fund (PPF) stays at 7.1%, the Senior Citizens Savings Scheme and Sukanya Samriddhi Yojana at 8.2%, the National Savings Certificate at 7.7%, Kisan Vikas Patra and five-year post office time deposits at 7.5%, the Monthly Income Scheme at 7.4% and five-year recurring deposits at 6.7%.\n\nSeparately, several RBI rules took effect on 1 January, according to Upstox. For eligible small-value digital frauds on transactions from 1 January, customers can get compensation of up to ₹25,000 if they report to their bank and to the cybercrime portal or the 1930 helpline within five calendar days. Loan recovery agents may only contact borrowers between 8 am and 7 pm. Banks also cannot make buying an insurance policy a condition for giving a loan or opening an account.",
+      "simple_explanation": "The government runs savings schemes through post offices and banks, like PPF and Sukanya Samriddhi, and decides their interest rates every three months. For the next three months, nothing changes.\n\nAlso from today, the RBI's new rules give bank customers more protection. If someone is tricked out of a small amount in an online fraud and reports it quickly, they may get up to ₹25,000 back. Loan recovery agents can't call at odd hours. And banks can't force you to buy insurance just to get a loan.",
+      "analogy": "It's like a school canteen that keeps its prices the same for another term, while the principal also puts up new rules to protect students from bullies at the gate.",
+      "why": "Reports noted the freeze came despite rising inflation, higher yields on government bonds and growing competition from bank FDs, all of which might have argued for higher rates.\n\nThe RBI announced these rules during 2026 to give bank customers more protection. The fraud compensation rules apply only to electronic transactions made on or after 1 January 2027.",
+      "implications": {
+        "you": "If you have a PPF account or an SSY account for your daughter, your interest rate stays the same until at least March. For digital fraud, the key point is speed: report to your bank and to 1930 or cybercrime.gov.in within five calendar days to be eligible for compensation.",
+        "markets": "No direct effect on shares. Unchanged small savings rates keep them competitive with bank FDs, especially for senior citizens at 8.2%.",
+        "economy": "Keeping rates unchanged holds down the government's interest costs. The RBI's rules aim to make people more confident using digital banking.",
+        "prices": "No effect on prices."
+      },
+      "watch": "The next small savings rate review at the end of March, and how quickly banks settle the first fraud compensation claims under the new rules.",
+      "terms": [
+        "Small savings schemes",
+        "PPF",
+        "Senior Citizens Savings Scheme (SCSS)",
+        "Sukanya Samriddhi Yojana (SSY)",
+        "National Savings Certificate (NSC)",
+        "Government securities",
+        "Fixed deposit",
+        "National Cyber Crime Reporting Portal",
+        "Recovery agent",
+        "Mis-selling",
+        "RBI"
+      ],
+      "explainers": {
+        "like12": "Some families save money in special government piggy banks with names like PPF and Sukanya Samriddhi. The government pays interest, which is a little extra money each year for keeping your savings there. Every three months, it decides how much.\n\nThis time it said: no change. So a PPF account still earns ₹7.10 a year for every ₹100 saved.\n\nThe RBI, which is like the head teacher for banks, also made new rules starting today. If a trickster steals a small amount from someone online and they tell the bank and the police helpline 1930 quickly, they might get up to ₹25,000 back. And people who collect loan money can't phone late at night.",
+        "real_life": "Lakshmi, 62, a retired schoolteacher in Mysuru, has ₹10 lakh in the Senior Citizens Savings Scheme. At 8.2%, it pays her about ₹82,000 a year, paid out quarterly. With rates unchanged, her income stays the same.\n\nHer son Arjun, 35, pays an EMI on a personal loan. Under the new RBI rules, a recovery agent can only contact him between 8 am and 7 pm if he misses a payment.\n\nLast week Arjun's friend lost ₹8,000 to a fake UPI request. Had it happened after 1 January, reporting it to the bank and 1930 within five days could have made him eligible for compensation under the new rules."
+      }
+    }
+  ],
+  "concept": {
+    "term": "Wholesale vs retail sales",
+    "explanation": "When a carmaker announces its 'sales' on the 1st of each month, it usually means wholesales, also called dispatches: the vehicles sent from its factories to dealers. Retail sales are different. They count vehicles actually bought by customers and registered with the transport authorities.\n\nThe two can differ a lot. Before a festival, companies push extra stock to dealers, so wholesales look strong even if customers haven't bought yet. And if a factory can't make enough vehicles, wholesales fall even when customers are queuing up. Analysts look at both to understand whether demand is really rising, or whether stock is just piling up at dealers.",
+    "example": "In December 2026, Maruti Suzuki's wholesales fell 19.1% to 1,76,153 vehicles. The company said this was because a fire at a supplier's plant disrupted parts supplies, in other words a problem with making cars, not with customer demand. Retail registration data for the month will help show how many cars customers actually bought.",
+    "takeaway": "Monthly 'sales' figures from vehicle makers show what left the factory, not what customers bought. To judge real demand, compare them with retail registration numbers."
+  },
+  "quiz": [
+    {
+      "q": "How did the Nifty 50 end the first trading session of 2027?",
+      "options": [
+        "Up more than 1%",
+        "Down 0.14% at 25,275.50, after recovering most of an early fall",
+        "Down more than 2%",
+        "Unchanged"
+      ],
+      "answer": 1,
+      "why": "The Nifty fell 34.40 points, or 0.14%, to 25,275.50. It had fallen much further in early trade before strong GST and vehicle sales data helped it recover."
+    },
+    {
+      "q": "Why did shares of Indian Oil, BPCL and HPCL fall on Friday?",
+      "options": [
+        "The government cut petrol prices",
+        "Brent crude jumped about 7%, raising their costs",
+        "They reported losses for the quarter",
+        "They were removed from the Nifty"
+      ],
+      "answer": 1,
+      "why": "Oil marketing companies buy crude oil and sell fuel. When crude prices jump, their costs rise before they can raise selling prices, squeezing profits."
+    },
+    {
+      "q": "Why did Maruti Suzuki's December sales fall 19.1%?",
+      "options": [
+        "Customers stopped buying cars",
+        "The government banned small cars",
+        "A fire at a supplier's plant disrupted parts supplies",
+        "It stopped exporting cars"
+      ],
+      "answer": 2,
+      "why": "Maruti said a fire at a supplier's plant disrupted component supplies. Its exports actually rose, and it sold a record number of vehicles in calendar 2026."
+    },
+    {
+      "q": "What happened to the PPF interest rate for January–March 2027?",
+      "options": [
+        "It rose to 8%",
+        "It stayed at 7.1%",
+        "It fell to 6.5%",
+        "The scheme was closed"
+      ],
+      "answer": 1,
+      "why": "The government kept all small savings rates unchanged, so PPF stays at 7.1%, and the Senior Citizens Savings Scheme and Sukanya Samriddhi at 8.2%."
+    },
+    {
+      "q": "A carmaker's monthly 'sales' figure usually counts…",
+      "options": [
+        "Cars registered by customers",
+        "Cars sent from its factories to dealers",
+        "Cars exported only",
+        "Cars still being built"
+      ],
+      "answer": 1,
+      "why": "Monthly figures are usually wholesales, or dispatches to dealers. Retail sales, counted through registrations, show what customers actually bought."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ANI: Sensex, Nifty erase opening losses, end flat on first trading of 2027 amid geopolitical concerns, elevated crude",
+      "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
+    },
+    {
+      "title": "Deccan Herald (PTI): Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+      "url": "https://www.deccanherald.com/business/markets/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices-4274401"
+    },
+    {
+      "title": "Ommcom News: Sensex falls over 450 points, Nifty slips below 25,150 in early deals",
+      "url": "https://ommcomnews.com/business-news/sensex-falls-over-450-points-nifty-slips-below-25150-in-early-deals/"
+    },
+    {
+      "title": "Kotak Neo: Benchmarks finish in the red as BSE Sensex drops a little over 94 points; Nifty 50 sheds more than 34 points",
+      "url": "https://www.kotakneo.com/news/market-news/share-market-today-benchmarks-finish-in-the-red-as-bse-sensex-drops-a-little-over-94-points-nifty-50-sheds-more-than-34-points/"
+    },
+    {
+      "title": "Zee Business: Closing Bell: Sensex, Nifty fail to cheer New Year; IT, PSU bank and realty stocks drag",
+      "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fail-to-cheer-new-year-it-psu-bank-and-realty-stocks-drag-408026"
+    },
+    {
+      "title": "HDFC Sky: Sectoral snapshot, 1 January 2027: oil, auto stocks",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-january-1-2027-oil-auto-stocks-buck-market-weakness"
+    },
+    {
+      "title": "HDFC Sky: Brent crude surges 7% as Trump mulls fresh Iran strikes",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-january-1-2027-crude-surges-7percent-as-trump-mulls-fresh-iran-strikes-houthi-attacks-add-to-supply-concerns"
+    },
+    {
+      "title": "Zee Business: Rupee slips against US dollar on first trading day of 2027",
+      "url": "https://www.zeebiz.com/markets/currency/news-usd-vs-inr-rupee-slips-against-us-dollar-on-first-trading-day-of-2027-what-lies-ahead-408032"
+    },
+    {
+      "title": "Business Recorder: Indian rupee starts 2027 on the defensive, slips on oil and dollar worries",
+      "url": "https://www.brecorder.com/news/40456342/indian-rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries"
+    },
+    {
+      "title": "Business Today: GST collections jump 24% to ₹2.16 lakh crore",
+      "url": "https://www.businesstoday.in/latest/economy/story/gst-collections-jump-24-to-rs2-16-lakh-crore-is-indias-consumption-engine-back-in-full-gear-576743-2027-01-01"
+    },
+    {
+      "title": "HDFC Sky: Auto stocks: Eicher Motors leads gains as December sales trigger stock-specific moves",
+      "url": "https://hdfcsky.com/news/auto-stocks-eicher-motors-leads-gains-as-december-sales-trigger-stock-specific-moves"
+    },
+    {
+      "title": "Business Standard: PV wholesales fall 4.4% in December amid production disruption at Maruti",
+      "url": "https://www.business-standard.com/amp/industry/auto/pv-wholesales-fall-4-4-in-december-amid-production-disruption-at-maruti-127010100754_1.html"
+    },
+    {
+      "title": "Upstox: December auto sales 2026 live updates",
+      "url": "https://upstox.com/news/market-news/stocks/december-auto-sales-2026-live-updates-tata-motors-pv-maruti-suzuki-mahindra-and-mahindra-bajaj-auto-hyundai-eicher-tvs-hero-motocorp-force-share-price/liveblog-205919/"
+    },
+    {
+      "title": "Business Today: PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2%: Govt keeps small savings rates unchanged for Q4",
+      "url": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31"
+    },
+    {
+      "title": "Upstox: New RBI rules from today, January 1, 2027",
+      "url": "https://upstox.com/news/personal-finance/financial-regulations/new-rbi-rules-from-today-january-1-2027-4-key-changes-bank-customers-and-borrowers-should-know/article-205934/"
+    },
+    {
+      "title": "NSE: FII/FPI & DII trading activity",
+      "url": "https://www.nseindia.in/reports/fii-dii"
+    },
+    {
+      "title": "Univest: Stock market outlook today, 1 January 2027",
+      "url": "https://univest.in/blogs/stock-market-outlook-today-1-january-2027-sensex-nifty-prediction-gift-nifty-brent-wall-street-cues"
+    },
+    {
+      "title": "NDAQ: Market close, Thursday, December 31, 2026",
+      "url": "https://ndaq.com/market-close-thursday-december-31-2026/"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Brent crude",
+      "definition": "A widely used international benchmark price for crude oil.",
+      "more": "Brent crude is a type of oil originally from the North Sea, and its price is used as a reference for much of the world's oil trade. India imports most of its crude oil, so a higher Brent price raises India's import bill, can weaken the rupee and can push up fuel and transport costs. Think of it like the wholesale price of wheat that sets what bakeries pay. News reports quote Brent in dollars per barrel, like '$105.56 a barrel'."
+    },
+    {
+      "term": "Calendar year",
+      "definition": "The year from 1 January to 31 December, as opposed to India's financial year, which runs from April to March.",
+      "more": "Markets are often measured in two kinds of year. The calendar year runs January to December, which is how most people count. India's financial year, used by the government and companies for budgets and accounts, runs from 1 April to 31 March. So 31 December is the end of the calendar year 2026 but the middle of financial year 2026–27, written FY27. It's like a school that ends its academic year in March while the family celebrates New Year in January. Year-end market reviews use the calendar year."
+    },
+    {
+      "term": "Commercial vehicles",
+      "definition": "Trucks, buses, tippers and delivery vans used to carry goods or passengers for business.",
+      "more": "Commercial vehicles (CVs) are bought by transport companies, builders, logistics firms and fleet owners, not by families for personal use. When the economy is busy, with more goods to move and more construction, CV sales usually rise. That is why economists watch them as a sign of business activity. It is like counting how many new delivery tempos appear in your market: more of them usually means more trade. Tata Motors' CV arm is one of India's biggest truck makers."
+    },
+    {
+      "term": "Current account deficit",
+      "definition": "When a country pays more to the rest of the world for imports and services than it earns from exports and other income.",
+      "more": "The current account is like a country's household budget with the outside world. India earns money by selling goods, IT services and through money sent home by Indians abroad. It spends money on imports, above all oil, gold and electronics. When spending is bigger than earnings, there is a deficit, and India must cover the gap with foreign investment or borrowing. A family that spends more than it earns each month must dip into savings or take a loan. When oil gets costlier, India's deficit usually widens, which can weaken the rupee."
+    },
+    {
+      "term": "Dhanteras",
+      "definition": "A Hindu festival two days before Diwali when many families traditionally buy gold, silver, utensils or vehicles.",
+      "more": "Dhanteras marks the start of the Diwali festivities in much of India. Buying something made of metal on this day is considered lucky, so jewellers see some of their biggest sales of the year. That is why news about gold in October and November often mentions Dhanteras demand, and why a price fall just before the festival is closely watched: shoppers may buy more, or buy heavier pieces, if prices dip. Carmakers and two-wheeler makers also report a rush of bookings and deliveries around this time."
+    },
+    {
+      "term": "Dollar index",
+      "definition": "A measure of the US dollar's value against six major currencies, such as the euro and yen.",
+      "more": "The dollar index, often called DXY, shows whether the US dollar is getting stronger or weaker against a basket of major currencies. When it rises, currencies like the rupee usually weaken; when it falls, they often gain. It's like a thermometer for the dollar's strength worldwide. Forex reports in India often mention it alongside the rupee's close, because it helps separate two questions: is the rupee weak because of India-specific reasons such as oil, or simply because the dollar is strong against everyone?"
+    },
+    {
+      "term": "Financial year",
+      "definition": "The 12-month period used for accounts and budgets; in India it runs from 1 April to 31 March.",
+      "more": "Companies, the government and taxpayers in India keep their accounts for a financial year, also called a fiscal year, that starts on 1 April and ends on 31 March. So the current financial year, written as FY27 or 2026-27, ends on 31 March 2027. Your income tax return is filed for a financial year too. It is a bit like a school's academic year, which does not match the calendar year. News reports use it for things like 'the rupee's fall this financial year' or 'company profits in the first half of the financial year'."
+    },
+    {
+      "term": "Fixed deposit",
+      "definition": "A bank deposit where you lock in money for a set period at a fixed interest rate.",
+      "more": "A fixed deposit, or FD, is one of India's most popular ways to save. You choose a period, from a few days to several years, and the bank promises an interest rate for that whole time. If rates rise later, your existing FD keeps its old rate until it matures; only new deposits or renewals get the higher rate. It's like booking a train ticket: the fare you paid stays the same even if fares go up later. News reports on RBI hikes often say 'FD rates may rise'."
+    },
+    {
+      "term": "Force majeure",
+      "definition": "A clause that lets a company suspend its obligations under a contract because of events outside its control, such as war or natural disaster.",
+      "more": "Force majeure is French for 'superior force'. Many business contracts say a company won't be penalised if it can't deliver because of something it couldn't prevent, like a war, blockade, flood or pandemic. When a company 'declares force majeure', it is telling its partner it can't meet the deal for now. It's like a caterer telling a family that it can't serve a wedding because the roads are flooded: nobody is at fault, but the deal is paused. In the news, it often appears when wars or disasters disrupt oil, gas or shipping."
+    },
+    {
+      "term": "Government securities",
+      "definition": "Bonds and bills issued by the central or state governments to borrow money, also called G-secs.",
+      "more": "When the government spends more than it collects in taxes, it borrows by selling government securities. Buyers lend money and get regular interest and their money back on a set date. Short-term ones, under a year, are treasury bills; longer ones are dated bonds, some lasting 30 or 40 years. Banks, insurers, pension funds and mutual funds are the biggest buyers, but individuals can also buy them through the RBI's Retail Direct portal. Their yields act as a base for many other interest rates in India, including loan rates."
+    },
+    {
+      "term": "GST",
+      "definition": "Goods and Services Tax: the tax added to the price of most things you buy in India, collected by the central and state governments.",
+      "more": "GST replaced many older taxes in 2017. When you pay a restaurant bill or buy a phone, part of the price is GST, and the shop passes it on to the government. Every month the government reports how much GST it collected. 'Gross' is the total; 'net' is what remains after refunds to businesses. Higher collections usually mean more buying and selling in the economy, and give the government more money for roads, schemes and salaries. GST rates differ by product and are changed from time to time by the GST Council."
+    },
+    {
+      "term": "Houthis",
+      "definition": "An armed group that controls much of Yemen and has attacked ships and Saudi targets.",
+      "more": "The Houthis are an armed movement that controls large parts of Yemen, including its capital. They are opposed to Saudi Arabia and are widely reported to be backed by Iran. Over the years they have fired missiles and drones at Saudi oil sites and at ships in the Red Sea. Because Saudi Arabia is one of the world's largest oil exporters, any attack on its facilities can push oil prices up, even if supply is not actually cut. For India, which imports most of its oil, such news matters for fuel prices and the rupee."
+    },
+    {
+      "term": "Import bill",
+      "definition": "The total amount a country pays to buy goods from other countries over a period.",
+      "more": "India buys most of its crude oil, plus gold, electronics and more, from abroad, and pays in dollars. The import bill is the total of those payments. When oil prices rise, the import bill swells even if India buys the same number of barrels. It is like a household's grocery bill going up because the price of cooking oil jumped, not because the family ate more. A bigger import bill means more demand for dollars, which tends to weaken the rupee, and it can push up prices at home."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A mutual fund that simply copies an index such as the Nifty 50, holding the same shares in the same proportions.",
+      "more": "An index fund does not try to pick winners. If the Nifty 50 rises 0.58% in a day, a Nifty 50 index fund rises by roughly the same amount, minus small costs. It is like ordering a fixed thali instead of choosing dishes: you get a bit of everything on the menu. Because nobody is paid to pick shares, fees are usually low. Many people invest in index funds through monthly SIPs. When the news says 'the Nifty rose', index fund investors can expect their holding to have moved in the same direction."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The rate at which prices of everyday goods and services rise, so the same money buys less over time.",
+      "more": "Inflation is usually measured by the Consumer Price Index, which tracks the prices of a basket of goods like food, fuel, rent and clothing. If inflation is 5%, something that cost ₹100 last year costs about ₹105 now. It's why your grandparents remember cinema tickets costing a few rupees. Mild inflation is normal, but high inflation hurts savers and people on fixed incomes. News reports quote the monthly CPI figure, and the RBI watches it closely when setting interest rates."
+    },
+    {
+      "term": "Intraday",
+      "definition": "Something that happens during a single trading day, between the market's opening and its close.",
+      "more": "Share prices move all day, so a report may say a share 'rose 2% intraday' even if it finished the day flat. The closing level is the one that counts for the day's record, but the intraday range shows how nervous or excited traders were. Think of a cricket match: a team may be 150 for 2 at one point and still lose. The intraday high and low are like the best and worst moments of the innings; the closing level is the final score. News reports often say a market had a 'choppy' day when it swung up and down a lot."
+    },
+    {
+      "term": "LNG",
+      "definition": "Liquefied natural gas: natural gas cooled into a liquid so it can be shipped by sea in special tankers.",
+      "more": "Natural gas is used to make fertiliser, generate power, run CNG vehicles and supply piped cooking gas. India produces some but imports a lot, mostly from Qatar. To ship it, the gas is cooled to about minus 160°C, turning it into a liquid that takes up far less space. At import terminals, such as those run by Petronet LNG, it is turned back into gas. It's like squeezing a big quilt into a vacuum bag to carry it, then letting it puff up at home. News about LNG often involves supply deals and Gulf tensions."
+    },
+    {
+      "term": "Mis-selling",
+      "definition": "Selling someone a financial product that doesn't suit them, or using misleading claims or pressure to make the sale.",
+      "more": "Mis-selling happens when a bank or agent pushes a product, often an insurance policy or investment plan, that the customer didn't need or fully understand. A common example in India is a customer being told they must buy insurance to get a loan or open an account. Regulators such as the RBI and IRDAI have rules to stop this. It's like a shopkeeper insisting you can only buy rice if you also buy an expensive pressure cooker. If you think you were mis-sold something, you can complain to the company and then to the regulator's ombudsman."
+    },
+    {
+      "term": "Monthly auto sales",
+      "definition": "The number of vehicles each carmaker and two-wheeler maker sold in a month, published on the first day of the next month.",
+      "more": "On the 1st of every month, companies such as Maruti Suzuki, Mahindra & Mahindra, Tata Motors and Bajaj Auto announce how many vehicles they sent to dealers in the previous month. Investors treat these numbers as an early report card, weeks before full quarterly results. They also read them as a sign of how much ordinary families are spending, because a scooter or car is often a household's biggest purchase after a home. Reports split the figures into domestic sales and exports, and compare them year-on-year."
+    },
+    {
+      "term": "National Cyber Crime Reporting Portal",
+      "definition": "The government website, cybercrime.gov.in, for reporting online fraud and cyber crimes; the 1930 helpline does the same by phone.",
+      "more": "The National Cyber Crime Reporting Portal is run by the Ministry of Home Affairs. Anyone who is a victim of online fraud, such as UPI scams, card fraud or fake calls, can file a complaint there, or call the 1930 helpline. Reporting quickly helps because police and banks can sometimes freeze money before fraudsters move it. It's like calling the police control room right after a theft rather than a week later. In the news, it comes up in stories about rising digital fraud, and the RBI's new compensation rules require victims to report there within five calendar days."
+    },
+    {
+      "term": "National Savings Certificate (NSC)",
+      "definition": "A five-year government-backed savings certificate sold at post offices, with a fixed interest rate.",
+      "more": "The National Savings Certificate is bought at a post office, usually for five years. The interest rate at the time you buy it stays fixed for the whole period, and the interest is added to your investment and paid out at maturity. It also offers tax benefits under certain rules. Many families in smaller towns use NSCs as a safe, simple way to save. It's like a fixed deposit run by the government. The rate for new certificates is reviewed every quarter, so certificates bought at different times can earn different rates."
+    },
+    {
+      "term": "Net GST revenue",
+      "definition": "GST collected after subtracting the refunds the government pays back to businesses.",
+      "more": "Businesses pay GST on what they sell, but some, such as exporters, can claim refunds of tax already paid. Gross GST is the total collected. Net GST is what is left after those refunds. It's like a shop's takings at the end of the day minus the money returned to customers who brought items back. The government publishes both numbers on the 1st of each month for the previous month. Higher collections can reflect more spending in the economy, though tax rate changes and imports also affect the totals."
+    },
+    {
+      "term": "Nifty 50",
+      "definition": "An index of 50 large companies listed on the NSE, India's biggest stock exchange.",
+      "more": "The Nifty 50 is the NSE's headline index and the most widely followed measure of Indian shares. It covers 50 large companies from many sectors, weighted by size. Many index funds and ETFs simply copy it, so when the Nifty rises 0.65%, a Nifty index fund rises by about the same. Think of it as a basket of India's 50 biggest shops: if the basket's total value rises, the index rises. News reports often quote it alongside the Sensex; the two usually move in the same direction."
+    },
+    {
+      "term": "Nifty Auto",
+      "definition": "An index that tracks India's biggest vehicle and vehicle-parts makers.",
+      "more": "The Nifty Auto index includes carmakers like Maruti Suzuki, Mahindra & Mahindra and Tata Motors, two-wheeler makers like Bajaj Auto and Hero MotoCorp, and parts suppliers. These shares are sensitive to fuel prices, interest rates on vehicle loans, festive demand and monthly sales figures. Cheaper oil helps them twice: it can make running a vehicle cheaper, and it lowers the cost of some raw materials. It's like a barometer for how keen Indians are to buy scooters, cars and trucks. News reports quote it when vehicle shares lead or drag the market."
+    },
+    {
+      "term": "Nifty Midcap 100",
+      "definition": "An NSE index of 100 medium-sized companies, ranked just below the biggest ones.",
+      "more": "The Nifty Midcap 100 follows 100 companies that are bigger than small firms but smaller than the giants in the Nifty 50. Many are well-known names that are still growing, such as regional banks, consumer brands and engineering firms. Midcap shares often rise faster than big companies in good times and fall harder in bad times. It's like a mid-sized boat: quicker to turn than a ship, but rocked more by waves. Reporters use it, with the Smallcap 100, to show whether a move was limited to big companies or spread across the market."
+    },
+    {
+      "term": "Nifty Oil & Gas",
+      "definition": "An NSE index that tracks oil, gas and fuel companies such as Reliance, ONGC and the oil marketing companies.",
+      "more": "The Nifty Oil & Gas index follows companies that explore for oil and gas, refine it, or sell fuel and gas to customers. Reliance is by far its biggest member, so a big move in Reliance can swing the whole index. Oil prices affect these companies in different ways: producers like ONGC earn more when crude rises and less when it falls, while fuel retailers and gas distributors can gain from cheaper crude. It's a bit like a cricket team with one superstar: when that player has a good or bad day, the whole team's total shows it."
+    },
+    {
+      "term": "Nifty PSU Bank",
+      "definition": "An NSE index that tracks the share prices of 12 government-owned banks, such as SBI, Punjab National Bank and Canara Bank.",
+      "more": "The Nifty PSU Bank index adds up the share prices of the biggest listed banks in which the government owns a majority stake. Because these banks share the same owner and many of the same rules, news that affects one often moves all of them together, like this week's Supreme Court pension ruling. Think of it as a single report card for a whole family of government banks. When reporters say 'PSU banks dragged the market', they usually mean this index fell sharply. It is one of the most volatile sector indices on the NSE."
+    },
+    {
+      "term": "Oil marketing companies",
+      "definition": "The government-owned firms, such as Indian Oil, BPCL and HPCL, that buy crude oil, refine it and sell petrol, diesel and cooking gas.",
+      "more": "Oil marketing companies, often shortened to OMCs, run most of India's refineries and petrol pumps. Because India imports most of its crude oil, they are among the country's biggest buyers of US dollars. When they buy dollars in the currency market, that demand can push the rupee down; when the RBI supplies them dollars directly, the pressure eases. Think of them as the biggest customer at a money changer's counter: when they show up, the rate moves. News reports on the rupee often mention 'dollar demand from oil importers'."
+    },
+    {
+      "term": "Paise",
+      "definition": "One-hundredth of a rupee. Rupee moves against the dollar are usually reported in paise.",
+      "more": "There are 100 paise in a rupee. When reports say 'the rupee rose 31 paise', it means one dollar now costs 31 paise less than before. That sounds tiny, but on large sums it adds up: on $1 million, 31 paise is ₹3.1 lakh. That's why importers, exporters and the RBI follow these small moves closely. Think of a small change in the price of petrol per litre: small for one litre, big across millions of litres."
+    },
+    {
+      "term": "Passenger vehicles",
+      "definition": "Cars, SUVs and vans that carry people, as opposed to trucks and buses used for business.",
+      "more": "In sales reports, carmakers split their numbers into passenger vehicles (PVs), commercial vehicles (CVs), two-wheelers and tractors. Passenger vehicles are what most families buy: hatchbacks, sedans and SUVs. Their sales are watched as a sign of how confident middle-class households feel, because a car is usually the biggest purchase after a home. Think of it as the 'family car' column in the industry's monthly scorecard. News reports often compare PV sales with a year earlier and with analysts' forecasts."
+    },
+    {
+      "term": "PPF",
+      "definition": "Public Provident Fund: a long-term, government-backed savings scheme with a 15-year lock-in and tax benefits.",
+      "more": "The PPF is one of India's most popular savings products for salaried and self-employed people. You can open an account at a post office or bank and deposit money every year. The money is locked in for 15 years, with some partial withdrawals allowed earlier. Interest is set by the government every quarter and, under current rules, is tax-free. It's like a sturdy steel trunk in which a family puts away money for a child's education or retirement. Rules on limits and tax can change, so check before investing."
+    },
+    {
+      "term": "Profit booking",
+      "definition": "Selling shares that have risen, to lock in gains, which can push their prices down.",
+      "more": "When a share has gone up, some investors sell to turn paper gains into actual cash. If many do it at once, the price can dip even without any bad news. News reports often use 'profit booking' to explain why a sector fell on an otherwise good day. It's like selling some of your mango harvest when prices are high, rather than waiting and risking a drop. It doesn't necessarily mean investors expect bad times for the company."
+    },
+    {
+      "term": "Provisional",
+      "definition": "An early figure that may be revised slightly when final numbers come in.",
+      "more": "Many market figures are first reported as provisional, meaning early and subject to change. The rupee's closing rate is often reported right at the close and then confirmed later, and the daily FII and DII buying and selling figures from the exchanges are provisional too. The final number is usually close, but can differ by a few paise or a few hundred crore. It's like an exam's provisional answer key: mostly right, but a few marks can change. News reports add '(provisional)' so readers know the figure may be revised."
+    },
+    {
+      "term": "RBI",
+      "definition": "The Reserve Bank of India, the country's central bank. It sets interest rates, regulates banks and manages the rupee.",
+      "more": "The RBI is like the bank of all banks. It decides the repo rate, the interest rate at which banks borrow from it, which shapes the rates on your home loan EMI and fixed deposit. It also supervises banks, prints currency notes, manages India's foreign exchange reserves and steps in when the rupee moves too sharply. It runs markets for government bonds and money markets too. When the RBI changes a rule, it usually issues a circular on its website, so a 'circular' shared on WhatsApp should be checked there."
+    },
+    {
+      "term": "Recovery agent",
+      "definition": "A person hired by a bank or lender to contact borrowers who have missed loan payments and collect the money.",
+      "more": "When a borrower misses EMIs, banks and lenders often use recovery agents, either their own staff or outside firms, to remind them and collect dues. Over the years there have been many complaints about agents calling late at night, threatening borrowers or embarrassing them in front of family. The RBI has rules to stop this, such as limiting contact hours and requiring agents to be trained and certified. It's like a shop that is allowed to ask for its money back, but not to shout at your door at midnight. Complaints can be made to the bank and then to the RBI Ombudsman."
+    },
+    {
+      "term": "Rupee depreciation",
+      "definition": "When the rupee loses value against another currency, so you need more rupees to buy one dollar.",
+      "more": "If the rate moves from ₹95 to ₹96 per dollar, the rupee has depreciated, or weakened. This makes imports such as oil, electronics and foreign education costlier, but helps exporters like IT companies, whose dollar earnings are worth more rupees. Common causes are foreign investors pulling money out, high oil prices and a strong dollar. It's like the price of a foreign holiday going up while you were still saving for it. News reports often describe the move in paise, for example 'the rupee fell 37 paise'."
+    },
+    {
+      "term": "S&P 500",
+      "definition": "An index of about 500 large US companies, the most widely followed measure of the US stock market.",
+      "more": "The S&P 500 tracks the shares of around 500 of America's biggest companies, from Apple and Microsoft to banks and retailers, weighted by size. Because so much of the world's money is invested in US companies, its moves often set the mood for markets elsewhere, including India, the next morning. It's like the Nifty 50 for America, but bigger. When news reports say 'Wall Street rose', they usually mean the S&P 500, the Dow Jones or the Nasdaq went up."
+    },
+    {
+      "term": "Senior Citizens Savings Scheme (SCSS)",
+      "definition": "A government-backed savings scheme for people aged 60 and above that pays interest every quarter.",
+      "more": "The Senior Citizens Savings Scheme lets retired people deposit a lump sum, up to a set limit, for five years, with the option to extend. Interest is paid every three months, which makes it popular as a steady income after retirement. The rate is set by the government each quarter and is usually among the highest of the small savings schemes. It's like a pension top-up that arrives four times a year. The limits and tax rules change from time to time, so check the current terms at a post office or bank before investing."
+    },
+    {
+      "term": "Sensex",
+      "definition": "An index of 30 large companies listed on the BSE. Its number goes up or down as their share prices change.",
+      "more": "The Sensex, short for 'sensitive index', is one of India's two headline market numbers. It combines the share prices of 30 big, established companies such as banks, IT firms and Reliance, giving bigger companies more weight. It's like a class's average marks where toppers count extra: a few big names can move it a lot. When a news report says 'the market rose 400 points', it usually means the Sensex. The percentage change matters more than the points, because 400 points is a smaller share of a bigger number."
+    },
+    {
+      "term": "SIP",
+      "definition": "A Systematic Investment Plan: investing a fixed amount in a mutual fund at regular intervals, usually monthly.",
+      "more": "An SIP lets you invest a set sum, say ₹2,000, into a mutual fund automatically every month. It's like a recurring deposit, but the money goes into a fund whose value rises and falls with the market. Because you invest the same amount every month, you buy more units when prices are low and fewer when prices are high. Millions of Indians invest this way, and the total monthly SIP inflow is reported regularly in the news. Those flows are a big reason domestic funds have been steady buyers of shares."
+    },
+    {
+      "term": "Small savings schemes",
+      "definition": "Government-backed savings products such as PPF, NSC, Sukanya Samriddhi and post office deposits, whose interest rates are set every quarter.",
+      "more": "Small savings schemes are run by the government through post offices and banks. They include the Public Provident Fund (PPF), National Savings Certificate (NSC), Sukanya Samriddhi Yojana (SSY) for daughters, the Senior Citizens' Savings Scheme (SCSS), Kisan Vikas Patra and post office time deposits. Because the government stands behind them, they are seen as very safe. The finance ministry reviews their interest rates every three months, usually announcing them on the last day of a quarter. Rates can go up, down or stay the same, so check the latest figures before investing."
+    },
+    {
+      "term": "Smallcap",
+      "definition": "A smaller listed company by stock market value. These shares usually rise and fall more sharply.",
+      "more": "Smallcaps are the smallest group of listed companies by market value. They can grow quickly, but they are also riskier: their shares can fall hard in bad times and are sometimes harder to sell. The Nifty Smallcap 100 index tracks 100 such firms. They are like small neighbourhood shops: some become big chains, many stay small, and a few close. When news reports say 'smallcaps underperformed', it means these shares did worse than the big indices that day."
+    },
+    {
+      "term": "Street estimates",
+      "definition": "What analysts, taken together, expected a company or economic figure to be before it was announced.",
+      "more": "'The Street' is market slang for professional investors and analysts, after Wall Street in New York. Before sales or profit numbers come out, brokerages publish their forecasts. Share prices usually already reflect these expectations. So when the actual number arrives, investors compare it with the forecast, not with zero. A company can report growth and still see its shares fall if the growth is smaller than expected. It's like a student who usually scores 90 getting 80: still a good mark, but parents react to the drop."
+    },
+    {
+      "term": "Sukanya Samriddhi Yojana (SSY)",
+      "definition": "A government savings scheme for a girl child, opened by parents, that matures when she turns 21.",
+      "more": "Sukanya Samriddhi Yojana was launched in 2015 to help families save for a daughter's education and marriage. Parents can open an account for a girl under 10 at a post office or bank and deposit money every year for 15 years. The account matures when she turns 21. The interest rate is set every quarter by the government and is usually among the highest of the small savings schemes, with tax benefits. It's like a dedicated piggy bank for a daughter's future that pays better interest than most. Rules and limits can change, so check current terms."
+    },
+    {
+      "term": "Support and resistance",
+      "definition": "Price levels where analysts expect an index or share to stop falling (support) or stop rising (resistance), based on past trading.",
+      "more": "Analysts look at charts and notice levels where buyers have often stepped in or sellers have often appeared. Support is like a floor and resistance is like a ceiling. Think of a sabzi seller: if customers always start buying tomatoes when they drop to ₹30 a kilo, ₹30 acts as support; if nobody buys above ₹50, that's resistance. In the news you'll read lines like 'Nifty has support at 22,500 and resistance at 22,800'. These are educated guesses, not rules. Prices often break through them."
+    },
+    {
+      "term": "SUV",
+      "definition": "Sport utility vehicle: a taller, roomier car, often with higher ground clearance.",
+      "more": "SUVs sit higher than ordinary hatchbacks and sedans, with more space and a tougher look. In India they have become the most popular type of car in recent years, as buyers upgrade from small hatchbacks. Models like the Mahindra Scorpio, XUV700 and Thar, Tata Nexon and Hyundai Creta are well-known examples. For carmakers, SUVs usually earn more profit per car than small cars. Think of the shift as families moving from a two-room flat to a three-room one once they can afford it. Results news often reports SUV sales separately."
+    },
+    {
+      "term": "Thin trading",
+      "definition": "A session in which fewer shares than usual change hands, often around holidays.",
+      "more": "Trading is 'thin' when many big investors are away, for example in the days around Christmas and New Year when foreign fund managers take holidays. With fewer buyers and sellers, even modest orders can move prices more than usual, in either direction. It's like a vegetable market late in the evening: with only a few shoppers left, one big purchase or one vendor's clearance sale can swing prices. Analysts often warn that moves during thin trading may not reflect a lasting change in mood, and news reports mention low turnover or 'holiday-thinned volumes'."
+    },
+    {
+      "term": "Two-wheeler",
+      "definition": "A motorcycle, scooter or moped. Two-wheelers are the most common vehicles bought by Indian families.",
+      "more": "India is one of the world's largest markets for motorcycles and scooters. Makers include Hero MotoCorp, Bajaj Auto, TVS Motor, Honda and Royal Enfield, which belongs to Eicher Motors. Because a two-wheeler is often the first vehicle a family buys, especially in small towns and villages, investors watch two-wheeler sales as a sign of how comfortable ordinary households feel about spending. A fall in domestic two-wheeler sales can hint at stretched budgets, while strong sales often follow a good harvest or the festival season."
+    },
+    {
+      "term": "Wholesales",
+      "definition": "Vehicles a carmaker sends from its factories to dealers, which companies report as monthly sales.",
+      "more": "When Maruti or Tata Motors reports 'sales' at the start of each month, it usually means wholesales, or dispatches: cars sent from factories to dealers. That is different from retail sales, which are cars actually bought by customers and registered with the transport department. Before a festival, companies often fill dealers' showrooms, so wholesales can jump ahead of retail sales. It's like a sweet shop stocking up before Diwali: the shop's purchases rise before customers have actually bought the sweets. Analysts watch both numbers."
+    },
+    {
+      "term": "WTI",
+      "definition": "West Texas Intermediate: the main benchmark price for crude oil produced in the United States.",
+      "more": "WTI is a type of light crude oil produced in the US, and its price is the main reference for American oil. It usually trades a few dollars below Brent, the international benchmark India watches most closely. When both rise together, it tells you the price jump is global, not a local problem. It's like comparing the price of rice in two big wholesale mandis: if both go up, the shortage is widespread. News reports often quote both, as in 'Brent at $114, WTI at $101'."
+    },
+    {
+      "term": "Year-on-year",
+      "definition": "A comparison with the same period one year earlier.",
+      "more": "Year-on-year, often written YoY, compares a figure with the same period last year, such as July–September 2026 against July–September 2025. This removes seasonal effects: many businesses naturally earn more in festive months, so comparing with the previous quarter can mislead. It's like comparing this Diwali's sweet-shop sales with last Diwali's, not with a quiet month. Company results, inflation and GDP are usually reported year-on-year."
+    }
+  ]
+}
